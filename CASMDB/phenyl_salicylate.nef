@@ -1,0 +1,482 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:48:07.142108
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:48:07.142108-574884910
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_phenyl_salicylate`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_phenyl_salicylate`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               phenyl_salicylate
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FA8072'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FF00FF'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FA8072'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_phenyl_salicylate
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  90  151.1972312  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.2953070923  -136.0495777  15.14765355  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  1000  .  10.499  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  884   .  10.495  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  176   .  8.123   .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  166   .  8.117   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  215   .  8.103   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  185   .  8.098   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  200   .  8.036   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  194   .  8.029   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  246   .  8.014   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  208   .  8.009   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  76    .  7.621   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  67    .  7.616   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  81    .  7.601   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  73    .  7.596   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  70    .  7.552   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  111   .  7.543   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  111   .  7.538   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  234   .  7.526   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  206   .  7.521   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  161   .  7.506   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  65    .  7.489   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  54    .  7.483   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  113   .  7.468   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  311   .  7.46    .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  243   .  7.452   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  219   .  7.447   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  203   .  7.442   .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  171   .  7.438   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  224   .  7.427   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  264   .  7.422   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  211   .  7.393   .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  522   .  7.374   .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  392   .  7.366   .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  243   .  7.352   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  254   .  7.345   .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  294   .  7.328   .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  70    .  7.311   .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  218   .  7.283   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  167   .  7.274   .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  472   .  7.249   .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  256   .  7.235   .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  450   .  7.225   .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  340   .  7.219   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  120   .  7.197   .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  163   .  7.176   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  244   .  7.154   .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  222   .  7.135   .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  160   .  7.083   .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  246   .  7.076   .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  347   .  7.069   .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  264   .  7.063   .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  272   .  7.037   .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  136   .  7.023   .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  162   .  6.987   .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  186   .  6.982   .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  216   .  6.973   .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  189   .  6.968   .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  222   .  6.959   .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  250   .  6.949   .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  170   .  6.935   .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  143   .  6.869   .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  128   .  6.856   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  14260  .  .  .  0  1  1  '(7.485741935483873, 230.0)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  phenyl_salicylate  1  1
+         1  1  phenyl_salicylate  1  2
+         1  1  phenyl_salicylate  1  3
+         1  1  phenyl_salicylate  1  4
+         1  1  phenyl_salicylate  1  5
+         1  1  phenyl_salicylate  1  6
+         1  1  phenyl_salicylate  1  7
+         1  1  phenyl_salicylate  1  8
+         1  1  phenyl_salicylate  1  9
+         1  1  phenyl_salicylate  1  10
+         1  1  phenyl_salicylate  1  11
+         1  1  phenyl_salicylate  1  12
+         1  1  phenyl_salicylate  1  13
+         1  1  phenyl_salicylate  1  14
+         1  1  phenyl_salicylate  1  15
+         1  1  phenyl_salicylate  1  16
+         1  1  phenyl_salicylate  1  17
+         1  1  phenyl_salicylate  1  18
+         1  1  phenyl_salicylate  1  19
+         1  1  phenyl_salicylate  1  20
+         1  1  phenyl_salicylate  1  21
+         1  1  phenyl_salicylate  1  22
+         1  1  phenyl_salicylate  1  23
+         1  1  phenyl_salicylate  1  24
+         1  1  phenyl_salicylate  1  25
+         1  1  phenyl_salicylate  1  26
+         1  1  phenyl_salicylate  1  27
+         1  1  phenyl_salicylate  1  28
+         1  1  phenyl_salicylate  1  29
+         1  1  phenyl_salicylate  1  30
+         1  1  phenyl_salicylate  1  31
+         1  1  phenyl_salicylate  1  32
+         1  1  phenyl_salicylate  1  33
+         1  1  phenyl_salicylate  1  34
+         1  1  phenyl_salicylate  1  35
+         1  1  phenyl_salicylate  1  36
+         1  1  phenyl_salicylate  1  37
+         1  1  phenyl_salicylate  1  38
+         1  1  phenyl_salicylate  1  39
+         1  1  phenyl_salicylate  1  40
+         1  1  phenyl_salicylate  1  41
+         1  1  phenyl_salicylate  1  42
+         1  1  phenyl_salicylate  1  43
+         1  1  phenyl_salicylate  1  44
+         1  1  phenyl_salicylate  1  45
+         1  1  phenyl_salicylate  1  46
+         1  1  phenyl_salicylate  1  47
+         1  1  phenyl_salicylate  1  48
+         1  1  phenyl_salicylate  1  49
+         1  1  phenyl_salicylate  1  50
+         1  1  phenyl_salicylate  1  51
+         1  1  phenyl_salicylate  1  52
+         1  1  phenyl_salicylate  1  53
+         1  1  phenyl_salicylate  1  54
+         1  1  phenyl_salicylate  1  55
+         1  1  phenyl_salicylate  1  56
+         1  1  phenyl_salicylate  1  57
+         1  1  phenyl_salicylate  1  58
+         1  1  phenyl_salicylate  1  59
+         1  1  phenyl_salicylate  1  60
+         1  1  phenyl_salicylate  1  61
+         1  1  phenyl_salicylate  1  62
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_phenyl_salicylate
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_phenyl_salicylate
+      _ccpn_sample.name          pure_phenyl_salicylate
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         phenyl_salicylate  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_phenyl_salicylate.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_phenyl_salicylate.metabolite
+      _ccpn_substance.name               phenyl_salicylate
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             OC1=CC=CC=C1C(=O)OC1=CC=CC=C1
+      _ccpn_substance.inchi              InChI=1S/C13H10O3/c14-12-9-5-4-8-11(12)13(15)16-10-6-2-1-3-7-10/h1-9,14H
+      _ccpn_substance.cas_number         118-55-8
+      _ccpn_substance.empirical_formula  C13H10O3
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     214.2167
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Phenyl salicylate, also known as salol or musol, belongs to the class of organic compounds known as depsides and depsidones. These are polycyclic compounds that is either a polyphenolic compound composed of two or more monocyclic aromatic units linked by an ester bond (depside), or a compound containing the depsidone structure (depsidone). Phenyl salicylate is a mild, sweet, and balsam tasting compound. Phenyl salicylate is a potentially toxic compound. Phenyl salicylate is used as a food additive ("EAFUS: Everything Added to Food in the United States. "). It is hydrolyzed to salicylic acid . It is used for the treatment of inflammation in the lower urinary tract. '
+      _ccpn_substance.hmdb_accession     HMDB0032018
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         'phenyl 2-hydroxybenzoate'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '2-Hydroxy-benzoic acid phenyl ester'
+         2-Phenoxycarbonylphenol
+         'Phenol salicylate'
+         Phenyl-2-hydroxybenzoate
+         'Salicylic acid phenyl ester'
+         Salol
+         '2-Hydroxy-benzoate phenyl ester'
+         'Phenol salicylic acid'
+         'Phenyl-2-hydroxybenzoic acid'
+         'Salicylate phenyl ester'
+         'Phenyl salicylic acid'
+         '2-Hydroxybenzoic acid phenyl ester'
+         '2-Hydroxybenzoic acid, phenyl ester'
+         'Benzoic acid, 2-hydroxy-, phenyl ester'
+         'Fenylester kyseliny salicylove'
+         Musol
+         'Phenyl 2-hydroxybenzoate'
+         'Salicylic acid, phenyl ester'
+         Salphenyl
+         'Seesorb 201'
+         'Seesorb K 201'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:phenyl_salicylate.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:phenyl_salicylate.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                          
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_phenyl_salicylate            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:phenyl_salicylate               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:48:06 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:48:06 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:phenyl_salicylate.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

@@ -1,0 +1,544 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:47:59.940983
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:47:59.940983-1876102387
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_enilconazole`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_enilconazole`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               enilconazole
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#0000FF'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FFA07A'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#0000FF'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_enilconazole
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  400  34.01937703  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.06644409576  -18.98615498  15.03322205  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  677   .  7.43   .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  691   .  7.404  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  773   .  7.402  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  717   .  7.399  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  779   .  7.398  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  249   .  7.285  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  783   .  7.256  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  665   .  7.251  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  159   .  7.235  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  168   .  7.23   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  498   .  7.009  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  834   .  7.006  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  528   .  7.004  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  539   .  6.912  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  1000  .  6.909  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  509   .  6.906  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  132   .  5.792  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  142   .  5.779  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  149   .  5.777  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  152   .  5.766  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  144   .  5.764  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  156   .  5.753  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  169   .  5.751  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  166   .  5.749  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  154   .  5.738  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  176   .  5.736  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  179   .  5.734  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  172   .  5.723  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  172   .  5.721  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  177   .  5.71   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  185   .  5.708  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  166   .  5.695  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  138   .  5.191  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  443   .  5.187  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  498   .  5.183  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  192   .  5.179  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  188   .  5.162  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  423   .  5.159  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  346   .  5.155  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  141   .  5.152  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  115   .  5.148  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  370   .  5.144  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  450   .  5.14   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  326   .  5.136  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  415   .  5.133  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  310   .  5.129  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  112   .  5.126  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  298   .  4.942  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  322   .  4.935  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  342   .  4.924  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  314   .  4.917  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  277   .  4.202  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  280   .  4.195  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  429   .  4.166  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  410   .  4.159  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  423   .  4.043  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  405   .  4.025  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  281   .  4.007  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  276   .  3.988  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  124   .  3.946  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  180   .  3.942  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  126   .  3.938  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  125   .  3.933  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  182   .  3.929  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  122   .  3.925  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  172   .  3.914  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  253   .  3.91   .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  178   .  3.906  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  173   .  3.901  .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  256   .  3.897  .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  173   .  3.893  .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  174   .  3.769  .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  282   .  3.765  .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  173   .  3.762  .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  173   .  3.753  .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  284   .  3.75   .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  170   .  3.747  .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  124   .  3.737  .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  204   .  3.733  .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  129   .  3.73   .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  124   .  3.722  .  .  .  .  .  1  .  .  .  1
+         82  82  .  .  205   .  3.718  .  .  .  .  .  1  .  .  .  1
+         83  83  .  .  125   .  3.715  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  24915  .  .  .  0  1  1  '(5.164987951807228, 300.1807228915663)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  enilconazole  1  1
+         1  1  enilconazole  1  2
+         1  1  enilconazole  1  3
+         1  1  enilconazole  1  4
+         1  1  enilconazole  1  5
+         1  1  enilconazole  1  6
+         1  1  enilconazole  1  7
+         1  1  enilconazole  1  8
+         1  1  enilconazole  1  9
+         1  1  enilconazole  1  10
+         1  1  enilconazole  1  11
+         1  1  enilconazole  1  12
+         1  1  enilconazole  1  13
+         1  1  enilconazole  1  14
+         1  1  enilconazole  1  15
+         1  1  enilconazole  1  16
+         1  1  enilconazole  1  17
+         1  1  enilconazole  1  18
+         1  1  enilconazole  1  19
+         1  1  enilconazole  1  20
+         1  1  enilconazole  1  21
+         1  1  enilconazole  1  22
+         1  1  enilconazole  1  23
+         1  1  enilconazole  1  24
+         1  1  enilconazole  1  25
+         1  1  enilconazole  1  26
+         1  1  enilconazole  1  27
+         1  1  enilconazole  1  28
+         1  1  enilconazole  1  29
+         1  1  enilconazole  1  30
+         1  1  enilconazole  1  31
+         1  1  enilconazole  1  32
+         1  1  enilconazole  1  33
+         1  1  enilconazole  1  34
+         1  1  enilconazole  1  35
+         1  1  enilconazole  1  36
+         1  1  enilconazole  1  37
+         1  1  enilconazole  1  38
+         1  1  enilconazole  1  39
+         1  1  enilconazole  1  40
+         1  1  enilconazole  1  41
+         1  1  enilconazole  1  42
+         1  1  enilconazole  1  43
+         1  1  enilconazole  1  44
+         1  1  enilconazole  1  45
+         1  1  enilconazole  1  46
+         1  1  enilconazole  1  47
+         1  1  enilconazole  1  48
+         1  1  enilconazole  1  49
+         1  1  enilconazole  1  50
+         1  1  enilconazole  1  51
+         1  1  enilconazole  1  52
+         1  1  enilconazole  1  53
+         1  1  enilconazole  1  54
+         1  1  enilconazole  1  55
+         1  1  enilconazole  1  56
+         1  1  enilconazole  1  57
+         1  1  enilconazole  1  58
+         1  1  enilconazole  1  59
+         1  1  enilconazole  1  60
+         1  1  enilconazole  1  61
+         1  1  enilconazole  1  62
+         1  1  enilconazole  1  63
+         1  1  enilconazole  1  64
+         1  1  enilconazole  1  65
+         1  1  enilconazole  1  66
+         1  1  enilconazole  1  67
+         1  1  enilconazole  1  68
+         1  1  enilconazole  1  69
+         1  1  enilconazole  1  70
+         1  1  enilconazole  1  71
+         1  1  enilconazole  1  72
+         1  1  enilconazole  1  73
+         1  1  enilconazole  1  74
+         1  1  enilconazole  1  75
+         1  1  enilconazole  1  76
+         1  1  enilconazole  1  77
+         1  1  enilconazole  1  78
+         1  1  enilconazole  1  79
+         1  1  enilconazole  1  80
+         1  1  enilconazole  1  81
+         1  1  enilconazole  1  82
+         1  1  enilconazole  1  83
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_enilconazole
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_enilconazole
+      _ccpn_sample.name          pure_enilconazole
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         enilconazole  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_enilconazole.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_enilconazole.metabolite
+      _ccpn_substance.name               enilconazole
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             ClC1=CC(Cl)=C(C=C1)C(CN1C=CN=C1)OCC=C
+      _ccpn_substance.inchi              InChI=1S/C14H14Cl2N2O/c1-2-7-19-14(9-18-6-5-17-10-18)12-4-3-11(15)8-13(12)16/h2-6,8,10,14H,1,7,9H2
+      _ccpn_substance.cas_number         35554-44-0
+      _ccpn_substance.empirical_formula  C14H14Cl2N2O
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     297.18
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Enilconazole is an Agricultural fungicide Enilconazole is a fungicide widely used in agriculture, particularly in the growing of citrus fruits. It is also called Imazalil, Chloramizole, Freshgard, Fungaflor, and Nuzone'
+      _ccpn_substance.hmdb_accession     HMDB0031794
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         1-[2-(2,4-dichlorophenyl)-2-(prop-2-en-1-yloxy)ethyl]-1H-imidazole
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         Imazalil
+         '(+ Or -)-1-(beta-allyloxy-2,4-dichlorophenylethyl)imidazole'
+         (+-)-1-(beta-(Allyloxy)-2,4-dichlorophenethyl)-imidazole
+         1-(2-(Allyloxy)-2-(2,4-dichlorophenyl)ethyl)-1H-imidazole
+         '1-[2-(2,4-Dichlorophenyl)-2-(2-propenyloxy)ethyl]-1H-imidazole, 9ci'
+         1-[2-(Allyloxy)-2-(2,4-dichlorophenyl)ethyl]-1H-imidazole
+         'Allyl-1-(2,4-dichlorophenyl)-2-imidazol-1-ylethyl ether'
+         Bromazil
+         Chloramizol
+         Clinafarm
+         Deccozil
+         'Deccozil S 75'
+         'Deccozil S75'
+         Enilconazol
+         'Enilconazole (BPC)'
+         Eniloconazol
+         'Eniloconazol (SP)'
+         Fecundal
+         'Flo pro imz'
+         Florasan
+         Freshguard
+         Fung-azil
+         Fungaflor
+         Fungazil
+         Imaverol
+         Imaversol
+         'Imazalil (enilconazole)'
+         'Imazalil mononitrate'
+         'Imazalil phosphate'
+         'Imazalil sulfate'
+         'Imazalil sulfate (1:1)'
+         'Imazalil sulphate'
+         'Imazalil sulphate (1:1)'
+         'Imazalil, ansi, bsi, iso'
+         Magnate
+         Nuzone
+         'R 23979'
+         'Rappor plus'
+         'Enilconazole sulfate'
+         '1H-Imidazole, 1-(2-(2,4-dichlorophenyl)-2-(2-propen-1-yloxy)ethyl)-, sulfate (1:1)'
+         Enilconazole
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:enilconazole.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:enilconazole.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                     
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_enilconazole            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:enilconazole               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:47:59 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:47:59 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:enilconazole.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

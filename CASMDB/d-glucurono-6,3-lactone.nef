@@ -1,0 +1,626 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:46:00.056020
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:46:00.056020-22090421
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_d-glucurono-6,3-lactone`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_d-glucurono-6,3-lactone`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               d-glucurono-6,3-lactone
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#00BFFF'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#008080'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#00BFFF'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_d-glucurono-6,3-lactone
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1  1  .  .  0.4836  .  4.36  .  .  .  .  .  1  .  .  .  1
+         2  2  .  .  0.0545  .  4.73  .  .  .  .  .  1  .  .  .  1
+         3  3  .  .  0.0731  .  4.74  .  .  .  .  .  1  .  .  .  1
+         4  4  .  .  0.1225  .  5.02  .  .  .  .  .  1  .  .  .  1
+         5  5  .  .  0.2116  .  5.02  .  .  .  .  .  1  .  .  .  1
+         6  6  .  .  0.1999  .  5.03  .  .  .  .  .  1  .  .  .  1
+         7  7  .  .  0.3228  .  5.05  .  .  .  .  .  1  .  .  .  1
+         8  8  .  .  0.1746  .  5.05  .  .  .  .  .  1  .  .  .  1
+         9  9  .  .  0.4285  .  5.47  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  0.4836  .  .  .  0  1  1  '(4.359999999999999, 0.4836)'               ()  ()  ()  ()  .  .
+         1  2  0.1276  .  .  .  0  1  1  '(4.735, 0.0638)'                           ()  ()  ()  ()  .  .
+         1  3  1.0314  .  .  .  0  1  1  '(5.034000000000001, 0.20628000000000002)'  ()  ()  ()  ()  .  .
+         1  4  0.4285  .  .  .  0  1  1  '(5.469999999999999, 0.4285)'               ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  d-glucurono-6,3-lactone  1  1
+         1  2  d-glucurono-6,3-lactone  1  2
+         1  2  d-glucurono-6,3-lactone  1  3
+         1  3  d-glucurono-6,3-lactone  1  4
+         1  3  d-glucurono-6,3-lactone  1  5
+         1  3  d-glucurono-6,3-lactone  1  6
+         1  3  d-glucurono-6,3-lactone  1  7
+         1  3  d-glucurono-6,3-lactone  1  8
+         1  4  d-glucurono-6,3-lactone  1  9
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_d-glucurono-6,3-lactone_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_d-glucurono-6,3-lactone_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               d-glucurono-6,3-lactone_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#483D8B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#0000CD'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#483D8B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_d-glucurono-6,3-lactone_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2834.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.961127066
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  11.84  .  5.4702  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  4.58   .  5.0551  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  8.93   .  5.0462  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  5.94   .  5.0342  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  2.93   .  5.025   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  5.51   .  5.0217  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  3.26   .  5.0128  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.97   .  4.9992  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  1.21   .  4.9925  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  1.03   .  4.7568  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  5.57   .  4.7471  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  4.26   .  4.7346  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  15     .  4.3619  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  71.03  .  .  .  0  1  1  '(4.942869230769231, 5.463846153846154)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  d-glucurono-6,3-lactone_1  1  1
+         1  1  d-glucurono-6,3-lactone_1  1  2
+         1  1  d-glucurono-6,3-lactone_1  1  3
+         1  1  d-glucurono-6,3-lactone_1  1  4
+         1  1  d-glucurono-6,3-lactone_1  1  5
+         1  1  d-glucurono-6,3-lactone_1  1  6
+         1  1  d-glucurono-6,3-lactone_1  1  7
+         1  1  d-glucurono-6,3-lactone_1  1  8
+         1  1  d-glucurono-6,3-lactone_1  1  9
+         1  1  d-glucurono-6,3-lactone_1  1  10
+         1  1  d-glucurono-6,3-lactone_1  1  11
+         1  1  d-glucurono-6,3-lactone_1  1  12
+         1  1  d-glucurono-6,3-lactone_1  1  13
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_d-glucurono-6,3-lactone
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_d-glucurono-6,3-lactone
+      _ccpn_sample.name          pure_d-glucurono-6,3-lactone
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        40
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         d-glucurono-6,3-lactone  metabolite  Compound  40  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_d-glucurono-6,3-lactone_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_d-glucurono-6,3-lactone_1
+      _ccpn_sample.name          pure_d-glucurono-6,3-lactone_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         d-glucurono-6,3-lactone  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_d-glucurono-6,3-lactone.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_d-glucurono-6,3-lactone.metabolite
+      _ccpn_substance.name               d-glucurono-6,3-lactone
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             O[C@@H]1O[C@@H]2[C@@H](O)C(=O)O[C@@H]2[C@H]1O
+      _ccpn_substance.inchi              InChI=1S/C6H8O6/c7-1-3-4(12-5(1)9)2(8)6(10)11-3/h1-5,7-9H/t1-,2-,3-,4-,5-/m1/s1
+      _ccpn_substance.cas_number         32449-92-6
+      _ccpn_substance.empirical_formula  C6H8O6
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     176.1241
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'D-Glucurono-6,3-lactone belongs to the class of organic compounds known as isosorbides. These are organic polycyclic compounds containing an isosorbide(1,4-Dianhydrosorbitol) moiety, which consists of two -oxolan-3-ol rings. D-Glucurono-6,3-lactone is a very mild and mentholic tasting compound. Glucuronolactone is a naturally occurring substance that is an important structural component of nearly all connective tissues. It is frequently used in energy drinks to increase energy levels and improve alertness, and can also be used to reduce "brain fog" caused by various medical conditions. Glucuronolactone is also found in many plant gums. Glucuronolactone is a white solid odorless compound, soluble in hot and cold water. Its melting point ranges from 176 to 178 °C. The compound can exist in a monocyclic aldehyde form or in a bicyclic hemiacetal (lactol) form. Glucuronolactone is a popular ingredient in energy drinks because it has been shown to be effective at increasing energy levels and improving alertness. Glucuronolactone supplementation also significantly reduces "brain fog" cause by various medical conditions. Although levels of glucuronolactone in energy drinks can far exceed those found in the rest of the diet, glucuronolactone is extremely safe and well tolerated. The European Food Safety Authority (EFSA) has concluded that exposure to glucuronolactone from regular consumption of energy drinks is not a safety concern.[2] The no-observed-adverse-effect level of glucuronolactone is 1000 mg/kg/day. Additionally, according to The Merck Index, glucuronolactone is used as a detoxicant. The liver uses glucose to create glucuronolactone, which inhibits the enzyme B-glucuronidase (metabolizes glucuronides), which should cause blood-glucuronide levels to rise. Glucuronides combines with toxic substances, such as morphine and depot medroxyprogesterone acetate, by converting them to water-soluble glucuronide-conjugates which are excreted in the urine. Higher blood-glucuronides help remove toxins from the body, leading to the claim that energy drinks are detoxifying. Free glucuronic acid (or its self-ester glucuronolactone) has less effect on detoxification than glucose, because the body synthesizes UDP-glucuronic acid from glucose. Therefore, sufficient carbohydrate intake provides enough UDP-glucuronic acid for detoxication, and foods rich in glucose are usually abundant in developed nations. Glucuronolactone is also metabolized to glucaric acid, xylitol, and L-xylulose, and humans may also be able to use glucuronolactone as a precursor for ascorbic acid synthesis.'
+      _ccpn_substance.hmdb_accession     HMDB0006355
+      _ccpn_substance.bmrb_accession     bmse001023
+      _ccpn_substance.iupac_name         (3R,3aR,5R,6R,6aR)-3,5,6-trihydroxy-hexahydrofuro[3,2-b]furan-2-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         D-Glucurone
+         'D-Glucuronic acid'
+         'D-Glucuronic acid lactone'
+         D-glucurono-3,6-Lactone
+         D-Glucuronolactone
+         Dicurone
+         glucofuranurono-6,3-Lactone
+         Glucoxy
+         Glucurolactone
+         Glucuron
+         Glucurone
+         'Glucuronic acid lactone'
+         Glucuronolactone
+         Glucuronosan
+         Gluronsan
+         Glycurone
+         Guronsan
+         'Reulatt s.s.'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:d-glucurono-6,3-lactone.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:d-glucurono-6,3-lactone_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:d-glucurono-6,3-lactone.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:d-glucurono-6,3-lactone_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_d-glucurono-6,3-lactone              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_d-glucurono-6,3-lactone_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:d-glucurono-6,3-lactone                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:59 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:59 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:d-glucurono-6,3-lactone_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:59 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:59 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:d-glucurono-6,3-lactone.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:d-glucurono-6,3-lactone_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

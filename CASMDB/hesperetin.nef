@@ -1,0 +1,682 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:45:40.728980
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:45:40.728980-1760458713
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_hesperetin`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_hesperetin`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               hesperetin
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#000080'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#BD9D46'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#000080'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_hesperetin
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  400  34.01937703  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.06644409576  -18.98615498  15.03322205  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  598   .  12.151  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  90    .  10.816  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  156   .  9.122   .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  132   .  6.948   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  177   .  6.943   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  197   .  6.938   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  221   .  6.927   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  121   .  6.891   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  103   .  6.886   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  62    .  6.87    .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  55    .  6.866   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  179   .  5.913   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  387   .  5.908   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  394   .  5.9     .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  175   .  5.895   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  60    .  5.454   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  68    .  5.447   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  70    .  5.423   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  64    .  5.416   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  1000  .  3.781   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  65    .  3.241   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  64    .  3.21    .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  73    .  3.198   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  73    .  3.167   .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  75    .  2.741   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  82    .  2.733   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  70    .  2.698   .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  65    .  2.69    .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  4876  .  .  .  0  1  1  '(5.720464285714287, 174.14285714285714)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  hesperetin  1  1
+         1  1  hesperetin  1  2
+         1  1  hesperetin  1  3
+         1  1  hesperetin  1  4
+         1  1  hesperetin  1  5
+         1  1  hesperetin  1  6
+         1  1  hesperetin  1  7
+         1  1  hesperetin  1  8
+         1  1  hesperetin  1  9
+         1  1  hesperetin  1  10
+         1  1  hesperetin  1  11
+         1  1  hesperetin  1  12
+         1  1  hesperetin  1  13
+         1  1  hesperetin  1  14
+         1  1  hesperetin  1  15
+         1  1  hesperetin  1  16
+         1  1  hesperetin  1  17
+         1  1  hesperetin  1  18
+         1  1  hesperetin  1  19
+         1  1  hesperetin  1  20
+         1  1  hesperetin  1  21
+         1  1  hesperetin  1  22
+         1  1  hesperetin  1  23
+         1  1  hesperetin  1  24
+         1  1  hesperetin  1  25
+         1  1  hesperetin  1  26
+         1  1  hesperetin  1  27
+         1  1  hesperetin  1  28
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_hesperetin_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_hesperetin_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               hesperetin_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#9932CC'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FF0000'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#9932CC'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_hesperetin_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2516.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.9588610223
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  4.9   .  12.1476  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  2.03  .  10.8145  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  2.81  .  9.1273   .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  1.71  .  6.9439   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  4.53  .  6.9268   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  1.61  .  6.8843   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  1.27  .  6.88     .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.9   .  6.8676   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.83  .  6.8636   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  2.03  .  5.9009   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  3.75  .  5.8967   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  3.68  .  5.8881   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  1.93  .  5.8839   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.87  .  5.4504   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.95  .  5.4443   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.96  .  5.4256   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.9   .  5.4195   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  15    .  3.7757   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  1.57  .  3.3862   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.99  .  3.2372   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.98  .  3.2124   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  1.08  .  3.203    .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  1.08  .  3.1781   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  1.11  .  2.7257   .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  1.19  .  2.7194   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  1.05  .  2.6915   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.97  .  2.6852   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  60.68  .  .  .  0  1  1  '(5.539977777777777, 2.247407407407407)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  hesperetin_1  1  1
+         1  1  hesperetin_1  1  2
+         1  1  hesperetin_1  1  3
+         1  1  hesperetin_1  1  4
+         1  1  hesperetin_1  1  5
+         1  1  hesperetin_1  1  6
+         1  1  hesperetin_1  1  7
+         1  1  hesperetin_1  1  8
+         1  1  hesperetin_1  1  9
+         1  1  hesperetin_1  1  10
+         1  1  hesperetin_1  1  11
+         1  1  hesperetin_1  1  12
+         1  1  hesperetin_1  1  13
+         1  1  hesperetin_1  1  14
+         1  1  hesperetin_1  1  15
+         1  1  hesperetin_1  1  16
+         1  1  hesperetin_1  1  17
+         1  1  hesperetin_1  1  18
+         1  1  hesperetin_1  1  19
+         1  1  hesperetin_1  1  20
+         1  1  hesperetin_1  1  21
+         1  1  hesperetin_1  1  22
+         1  1  hesperetin_1  1  23
+         1  1  hesperetin_1  1  24
+         1  1  hesperetin_1  1  25
+         1  1  hesperetin_1  1  26
+         1  1  hesperetin_1  1  27
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_hesperetin
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_hesperetin
+      _ccpn_sample.name          pure_hesperetin
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         hesperetin  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_hesperetin_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_hesperetin_1
+      _ccpn_sample.name          pure_hesperetin_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         hesperetin  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_hesperetin.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_hesperetin.metabolite
+      _ccpn_substance.name               hesperetin
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             COC1=C(O)C=C(C=C1)[C@@H]1CC(=O)C2=C(O)C=C(O)C=C2O1
+      _ccpn_substance.inchi              InChI=1S/C16H14O6/c1-21-13-3-2-8(4-10(13)18)14-7-12(20)16-11(19)5-9(17)6-15(16)22-14/h2-6,14,17-19H,7H2,1H3/t14-/m0/s1
+      _ccpn_substance.cas_number         520-33-2
+      _ccpn_substance.empirical_formula  C16H14O6
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     302.2788
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            "Hesperetin, also known as prestwick_908 or YSO2, belongs to the class of organic compounds known as 4'-o-methylated flavonoids. These are flavonoids with methoxy groups attached to the C4' atom of the flavonoid backbone. Thus, hesperetin is considered to be a flavonoid lipid molecule. Hesperetin also seems to upregulate the LDL receptor. Hesperetin, in the form of its glycoside , is the predominant flavonoid in lemons and oranges. Hesperetin is a drug which is used for lowering cholesterol and, possibly, otherwise favorably affecting lipids. In vitro research also suggests the possibility that hesperetin might have some anticancer effects and that it might have some anti-aromatase activity. Hesperetin is a very hydrophobic molecule, practically insoluble in water, and relatively neutral. Hesperetin is a bitter tasting compound. Hesperetin is found, on average, in the highest concentration within a few different foods, such as limes, persian limes, and sweet oranges and in a lower concentration in pummelo, welsh onions, and lemons. Hesperetin has also been detected, but not quantified, in several different foods, such as yellow bell peppers, carrots, rapinis, hazelnuts, and beers. Hesperetin is a biomarker for the consumption of citrus fruits. Hesperetin reduces or inhibits the activity of acyl-coenzyme A:cholesterol acyltransferase genes (ACAT1 and ACAT2) and it reduces microsomal triglyceride transfer protein (MTP) activity. "
+      _ccpn_substance.hmdb_accession     HMDB0005782
+      _ccpn_substance.bmrb_accession     bmse001127
+      _ccpn_substance.iupac_name         (2S)-5,7-dihydroxy-2-(3-hydroxy-4-methoxyphenyl)-3,4-dihydro-2H-1-benzopyran-4-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (-)-(S)-Hesperetin
+         (-)-Hesperetin
+         (S)-2,3-Dihydro-5,7-dihydroxy-2-(3-hydroxy-4-methoxyphenyl)-4H-1-benzopyran-4-one
+         3',5,7-Trihydroxy-4'-methoxyflavanone
+         "5,7, 3'-Trihydroxy-4'-methoxyflavanone"
+         5,7,3'-Trihydroxy-4'-methoxyflavanone
+         "Cyanidanon 4'-methyl ether 1626"
+         Hesperin
+         Hesperitin
+         Prestwick_908
+         YSO2
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:hesperetin.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:hesperetin_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:hesperetin.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:hesperetin_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                     
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_hesperetin              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_hesperetin_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:hesperetin                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:40 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:40 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:hesperetin_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:40 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:40 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:hesperetin.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:hesperetin_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

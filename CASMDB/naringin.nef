@@ -1,0 +1,541 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:43:56.755464
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:43:56.755464-968623452
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_naringin`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_naringin`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               naringin
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#00BFFF'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#008080'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#00BFFF'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_naringin
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-1179.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.592086249
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.3689187677   .  1.287846346  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.383593823    .  1.286013374  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.3748841812   .  1.277215107  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.3770781628   .  1.275748729  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.06185125623  .  2.766321813  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.07460883471  .  2.763022463  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.08547278353  .  2.76118949   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.06388862799  .  2.758256735  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.06014166168  .  2.737727445  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.07069986084  .  2.734428095  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.06977355436  .  2.732961717  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.05189496717  .  2.729662367  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.05086004541  .  3.188638634  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0440936042   .  3.182039933  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.04847764425  .  3.16700956   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.09675793037  .  3.160044265  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.05083100699  .  3.153078971  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.05549381974  .  3.138781787  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.04993537984  .  3.131816492  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0415604283   .  3.459185347  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.04156640505  .  3.455885997  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.04287246522  .  3.45038708   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.04500594373  .  3.44635454   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.07080332814  .  3.44305519   .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.07229990189  .  3.43975584   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.07325435437  .  3.434256923  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.06572650612  .  3.430590979  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.1129324453   .  3.400530233  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.1548937843   .  3.396864288  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.2678566168   .  3.381833915  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.06398498098  .  3.369369703  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.1213978901   .  3.365703759  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.04420954814  .  3.693072614  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.07029576967  .  3.684274347  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.04970642642  .  3.676942457  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.0460281648   .  3.672909918  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.05541155912  .  3.665211435  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.05682226762  .  3.664111651  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.04020250908  .  3.656413167  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.04786052426  .  3.652747223  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.05113894495  .  3.646881711  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.05356952015  .  3.639549822  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.08474619826  .  3.637350255  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.06808147895  .  3.634050905  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.09581844038  .  3.631484744  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.07756630692  .  3.624519449  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.08671783805  .  3.619020532  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.1807203397   .  3.595191892  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.08398721269  .  3.589326381  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.2120371377   .  3.580528114  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  0.1042850249   .  3.573562819  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  0.08176528715  .  3.565497741  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  0.08305205015  .  3.933191986  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  0.1464547563   .  3.930259231  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  0.1595072267   .  3.92769307   .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  0.1536299521   .  3.924760314  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  0.08384437284  .  3.922194153  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  0.03491271318  .  3.895432757  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  0.04627603295  .  3.884434923  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  0.05360075718  .  3.882601951  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  0.0493252494   .  3.880035789  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  0.1256743104   .  3.871970711  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  0.1365539873   .  3.868671361  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  0.05762820871  .  3.856207149  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  0.1064327025   .  3.851808016  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  0.1031701961   .  3.848508666  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  0.11882049     .  5.1106934    .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  0.1244153076   .  5.097862593  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  0.1082020474   .  5.092730271  .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  0.108604087    .  5.080266059  .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  0.1173233189   .  5.248166323  .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  0.112972791    .  5.245600162  .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  0.1382269977   .  5.237901678  .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  0.1319712272   .  5.234968922  .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  0.05171181242  .  5.386372435  .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  0.09239368295  .  5.381973302  .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  0.05200989517  .  5.377574168  .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  0.05940026472  .  5.365109956  .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  0.09634317957  .  5.360710823  .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  0.05162355058  .  5.356311689  .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  0.2414161299   .  6.173450746  .  .  .  .  .  1  .  .  .  1
+         82  82  .  .  0.3405786978   .  6.169418207  .  .  .  .  .  1  .  .  .  1
+         83  83  .  .  0.3059790044   .  6.152921456  .  .  .  .  .  1  .  .  .  1
+         84  84  .  .  0.228362936    .  6.149622106  .  .  .  .  .  1  .  .  .  1
+         85  85  .  .  0.3570066666   .  6.820489972  .  .  .  .  .  1  .  .  .  1
+         86  86  .  .  0.3538224501   .  6.806192788  .  .  .  .  .  1  .  .  .  1
+         87  87  .  .  0.2354788817   .  7.31979163   .  .  .  .  .  1  .  .  .  1
+         88  88  .  .  0.2660705754   .  7.306227634  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   1.504474935   .  .  .  0  1  1  '(1.2817058889750004, 0.37611873365318077)'   ()  ()  ()  ()  .  .
+         1  2   0.5383315465  .  .  .  0  1  1  '(2.747946265424999, 0.06729144331467739)'    ()  ()  ()  ()  .  .
+         1  3   0.3964494308  .  .  .  0  1  1  '(3.1602013773142845, 0.056635632973748594)'  ()  ()  ()  ()  .  .
+         1  4   1.17415505    .  .  .  0  1  1  '(3.4210595225923077, 0.0903196192434461)'    ()  ()  ()  ()  .  .
+         1  5   1.590970499   .  .  .  0  1  1  '(3.6351323588750004, 0.07954852494612388)'   ()  ()  ()  ()  .  .
+         1  6   1.340062516   .  .  .  0  1  1  '(3.891269291178571, 0.09571875112668025)'    ()  ()  ()  ()  .  .
+         1  7   0.460041932   .  .  .  0  1  1  '(5.095388080725, 0.11501048300353425)'       ()  ()  ()  ()  .  .
+         1  8   0.5004943349  .  .  .  0  1  1  '(5.241659271225, 0.12512358371515875)'       ()  ()  ()  ()  .  .
+         1  9   0.4034823854  .  .  .  0  1  1  '(5.37134206225, 0.06724706423560604)'        ()  ()  ()  ()  .  .
+         1  10  1.116336768   .  .  .  0  1  1  '(6.161353128625, 0.27908419202684526)'       ()  ()  ()  ()  .  .
+         1  11  0.7108291167  .  .  .  0  1  1  '(6.813341379899999, 0.35541455834155555)'    ()  ()  ()  ()  .  .
+         1  12  0.5015494571  .  .  .  0  1  1  '(7.31300963205, 0.2507747285413695)'         ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   naringin  1  1
+         1  1   naringin  1  2
+         1  1   naringin  1  3
+         1  1   naringin  1  4
+         1  2   naringin  1  5
+         1  2   naringin  1  6
+         1  2   naringin  1  7
+         1  2   naringin  1  8
+         1  2   naringin  1  9
+         1  2   naringin  1  10
+         1  2   naringin  1  11
+         1  2   naringin  1  12
+         1  3   naringin  1  13
+         1  3   naringin  1  14
+         1  3   naringin  1  15
+         1  3   naringin  1  16
+         1  3   naringin  1  17
+         1  3   naringin  1  18
+         1  3   naringin  1  19
+         1  4   naringin  1  20
+         1  4   naringin  1  21
+         1  4   naringin  1  22
+         1  4   naringin  1  23
+         1  4   naringin  1  24
+         1  4   naringin  1  25
+         1  4   naringin  1  26
+         1  4   naringin  1  27
+         1  4   naringin  1  28
+         1  4   naringin  1  29
+         1  4   naringin  1  30
+         1  4   naringin  1  31
+         1  4   naringin  1  32
+         1  5   naringin  1  33
+         1  5   naringin  1  34
+         1  5   naringin  1  35
+         1  5   naringin  1  36
+         1  5   naringin  1  37
+         1  5   naringin  1  38
+         1  5   naringin  1  39
+         1  5   naringin  1  40
+         1  5   naringin  1  41
+         1  5   naringin  1  42
+         1  5   naringin  1  43
+         1  5   naringin  1  44
+         1  5   naringin  1  45
+         1  5   naringin  1  46
+         1  5   naringin  1  47
+         1  5   naringin  1  48
+         1  5   naringin  1  49
+         1  5   naringin  1  50
+         1  5   naringin  1  51
+         1  5   naringin  1  52
+         1  6   naringin  1  53
+         1  6   naringin  1  54
+         1  6   naringin  1  55
+         1  6   naringin  1  56
+         1  6   naringin  1  57
+         1  6   naringin  1  58
+         1  6   naringin  1  59
+         1  6   naringin  1  60
+         1  6   naringin  1  61
+         1  6   naringin  1  62
+         1  6   naringin  1  63
+         1  6   naringin  1  64
+         1  6   naringin  1  65
+         1  6   naringin  1  66
+         1  7   naringin  1  67
+         1  7   naringin  1  68
+         1  7   naringin  1  69
+         1  7   naringin  1  70
+         1  8   naringin  1  71
+         1  8   naringin  1  72
+         1  8   naringin  1  73
+         1  8   naringin  1  74
+         1  9   naringin  1  75
+         1  9   naringin  1  76
+         1  9   naringin  1  77
+         1  9   naringin  1  78
+         1  9   naringin  1  79
+         1  9   naringin  1  80
+         1  10  naringin  1  81
+         1  10  naringin  1  82
+         1  10  naringin  1  83
+         1  10  naringin  1  84
+         1  11  naringin  1  85
+         1  11  naringin  1  86
+         1  12  naringin  1  87
+         1  12  naringin  1  88
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_naringin
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_naringin
+      _ccpn_sample.name          pure_naringin
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        36
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         naringin  metabolite  Compound  36  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_naringin.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_naringin.metabolite
+      _ccpn_substance.name               naringin
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             C[C@@H]1O[C@@H](O[C@@H]2[C@@H](O)[C@H](O)[C@@H](CO)O[C@H]2OC2=CC(O)=C3C(=O)C[C@H](OC3=C2)C2=CC=C(O)C=C2)[C@H](O)[C@H](O)[C@H]1O
+      _ccpn_substance.inchi              InChI=1S/C27H32O14/c1-10-20(32)22(34)24(36)26(37-10)41-25-23(35)21(33)18(9-28)40-27(25)38-13-6-14(30)19-15(31)8-16(39-17(19)7-13)11-2-4-12(29)5-3-11/h2-7,10,16,18,20-30,32-36H,8-9H2,1H3/t10-,16-,18+,20-,21+,22+,23-,24+,25+,26-,27+/m0/s1
+      _ccpn_substance.cas_number         10236-47-2
+      _ccpn_substance.empirical_formula  C27H32O14
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     580.5346
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Naringin, also known as naringoside or naringin hydrate, is a flavanone-7-O-glycoside between the flavanone naringenin and the disaccharide neohesperidose. Naringin belongs to the flavonoid family. Flavonoids consist of 15 carbon atoms in 3 rings, 2 of which must be benzene rings connected by a 3 carbon chain.  Naringin contains the basic flavonoid structure along with one rhamnose and one glucose unit attached to its aglycone portion, called naringenin, at the 7-carbon position. The steric hindrance provided by the two sugar units makes naringin less potent than its aglycone counterpart, naringenin. Naringin is a bitter tasting compound. Naringin is found, on average, in the highest concentration within a few different foods, such as rosemaries, grapefruit/pummelo hybrids, and grapefruits and in a lower concentration in grape wines, pummelo, and beers. Naringin has also been detected, but not quantified in several different foods, such as citrus, limes, herbs and spices, common oregano, and mandarin orange (clementine, tangerine). Both naringin and hesperetin, which are the aglycones of naringin and hesperidin, occur naturally in citrus fruits. Naringin is the major flavonoid glycoside in grapefruit and gives grapefruit juice its bitter taste. Narinigin exerts a variety of pharmacological effects such as antioxidant activity, blood lipid-lowering, anticarcinogenic activity, and inhibition of selected cytochrome P450 enzymes including CYP3A4 and CYP1A2, which may result in several drug interactions in-vitro.'
+      _ccpn_substance.hmdb_accession     HMDB0002927
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         (2S)-7-{[(2S,3R,4S,5S,6R)-4,5-dihydroxy-6-(hydroxymethyl)-3-{[(2S,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxy}oxan-2-yl]oxy}-5-hydroxy-2-(4-hydroxyphenyl)-3,4-dihydro-2H-1-benzopyran-4-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         'Naringenin 7-O-[alpha-L-rhamnosyl-(1->2)-beta-D-glucoside]'
+         'Naringenin 7-O-alpha-L-rhamnosyl-(1->2)-beta-D-glucoside'
+         'Naringenin 7-O-neohesperidoside'
+         Naringoside
+         'Naringenin 7-O-[a-L-rhamnosyl-(1->2)-b-D-glucoside]'
+         'Naringenin 7-O-[α-L-rhamnosyl-(1->2)-β-D-glucoside]'
+         'Naringenin 7-O-a-L-rhamnosyl-(1->2)-b-D-glucoside'
+         'Naringenin 7-O-α-L-rhamnosyl-(1->2)-β-D-glucoside'
+         "4',5,7-Trihydroxyflavanone 7-rhamnoglucoside"
+         Cyclorel
+         Aurantiin
+         Naringenin-7-hesperidoside
+         'Naringin dihydrochalcone'
+         'Naringin sodium'
+         4'5-DiOH-flavone-7-rhgluc
+         'Naringin hydrate'
+         Nobiletin
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:naringin.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:naringin.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                 
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_naringin            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:naringin               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:43:56 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:43:56 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:naringin.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

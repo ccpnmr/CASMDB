@@ -1,0 +1,534 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:32:17.147937
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:32:17.147937-672015113
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_melibiose`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_melibiose`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               melibiose
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#F08080'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#0000CD'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#F08080'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_melibiose
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   .
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  42.5   .  3.23  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  51.97  .  3.25  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  53.46  .  3.25  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  46.3   .  3.26  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  65.92  .  3.4   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  100    .  3.42  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  71.02  .  3.44  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  38.59  .  3.46  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  95.46  .  3.47  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  9.35   .  3.48  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  64.23  .  3.49  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  21.39  .  3.49  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  50.04  .  3.5   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  28.55  .  3.51  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  79.55  .  3.51  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  50.13  .  3.52  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  40.05  .  3.53  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  35.75  .  3.53  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  30.98  .  3.54  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  52.92  .  3.54  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  53.53  .  3.54  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  36.06  .  3.54  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  54.63  .  3.54  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  44.28  .  3.55  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  5.14   .  3.55  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  5.59   .  3.55  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  36.18  .  3.55  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  58.8   .  3.55  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  40.85  .  3.56  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  63.65  .  3.56  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  6.76   .  3.56  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  17.72  .  3.62  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  22.36  .  3.62  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  23.91  .  3.63  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  20.9   .  3.63  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  14.44  .  3.63  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  17.03  .  3.64  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  16.99  .  3.64  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  16     .  3.64  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  6.87   .  3.68  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  50.47  .  3.68  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  13.55  .  3.69  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  12.36  .  3.69  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  69.32  .  3.7   .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  16.84  .  3.7   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  43.67  .  3.71  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  86.81  .  3.71  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  40.5   .  3.72  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  25.54  .  3.72  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  49.87  .  3.73  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  74.4   .  3.73  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  30.81  .  3.73  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  54.88  .  3.74  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  37.72  .  3.74  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  32.73  .  3.74  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  60.18  .  3.75  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  60.51  .  3.75  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  49.16  .  3.76  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  36.94  .  3.76  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  52.54  .  3.77  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  34.23  .  3.77  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  37.18  .  3.77  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  26.26  .  3.78  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  27.03  .  3.83  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  65.1   .  3.83  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  49.3   .  3.83  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  18.12  .  3.85  .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  37.86  .  3.85  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  26.37  .  3.85  .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  34.49  .  3.93  .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  35.24  .  3.94  .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  30.26  .  3.95  .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  27.59  .  3.96  .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  13.32  .  3.97  .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  28.08  .  3.98  .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  6.77   .  3.98  .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  27.99  .  3.99  .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  20.89  .  4     .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  17.02  .  4     .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  15.67  .  4.01  .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  14.56  .  4.01  .  .  .  .  .  1  .  .  .  1
+         82  82  .  .  6.2    .  4.01  .  .  .  .  .  1  .  .  .  1
+         83  83  .  .  7.65   .  4.01  .  .  .  .  .  1  .  .  .  1
+         84  84  .  .  62.99  .  4.66  .  .  .  .  .  1  .  .  .  1
+         85  85  .  .  5.65   .  4.66  .  .  .  .  .  1  .  .  .  1
+         86  86  .  .  5.99   .  4.66  .  .  .  .  .  1  .  .  .  1
+         87  87  .  .  59.37  .  4.67  .  .  .  .  .  1  .  .  .  1
+         88  88  .  .  5.5    .  4.67  .  .  .  .  .  1  .  .  .  1
+         89  89  .  .  33.39  .  4.94  .  .  .  .  .  1  .  .  .  1
+         90  90  .  .  88.16  .  4.94  .  .  .  .  .  1  .  .  .  1
+         91  91  .  .  58.09  .  4.95  .  .  .  .  .  1  .  .  .  1
+         92  92  .  .  46.11  .  5.23  .  .  .  .  .  1  .  .  .  1
+         93  93  .  .  47.63  .  5.24  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  3508.71  .  .  .  0  1  1  '(3.8047311827957007, 37.72806451612902)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  melibiose  1  1
+         1  1  melibiose  1  2
+         1  1  melibiose  1  3
+         1  1  melibiose  1  4
+         1  1  melibiose  1  5
+         1  1  melibiose  1  6
+         1  1  melibiose  1  7
+         1  1  melibiose  1  8
+         1  1  melibiose  1  9
+         1  1  melibiose  1  10
+         1  1  melibiose  1  11
+         1  1  melibiose  1  12
+         1  1  melibiose  1  13
+         1  1  melibiose  1  14
+         1  1  melibiose  1  15
+         1  1  melibiose  1  16
+         1  1  melibiose  1  17
+         1  1  melibiose  1  18
+         1  1  melibiose  1  19
+         1  1  melibiose  1  20
+         1  1  melibiose  1  21
+         1  1  melibiose  1  22
+         1  1  melibiose  1  23
+         1  1  melibiose  1  24
+         1  1  melibiose  1  25
+         1  1  melibiose  1  26
+         1  1  melibiose  1  27
+         1  1  melibiose  1  28
+         1  1  melibiose  1  29
+         1  1  melibiose  1  30
+         1  1  melibiose  1  31
+         1  1  melibiose  1  32
+         1  1  melibiose  1  33
+         1  1  melibiose  1  34
+         1  1  melibiose  1  35
+         1  1  melibiose  1  36
+         1  1  melibiose  1  37
+         1  1  melibiose  1  38
+         1  1  melibiose  1  39
+         1  1  melibiose  1  40
+         1  1  melibiose  1  41
+         1  1  melibiose  1  42
+         1  1  melibiose  1  43
+         1  1  melibiose  1  44
+         1  1  melibiose  1  45
+         1  1  melibiose  1  46
+         1  1  melibiose  1  47
+         1  1  melibiose  1  48
+         1  1  melibiose  1  49
+         1  1  melibiose  1  50
+         1  1  melibiose  1  51
+         1  1  melibiose  1  52
+         1  1  melibiose  1  53
+         1  1  melibiose  1  54
+         1  1  melibiose  1  55
+         1  1  melibiose  1  56
+         1  1  melibiose  1  57
+         1  1  melibiose  1  58
+         1  1  melibiose  1  59
+         1  1  melibiose  1  60
+         1  1  melibiose  1  61
+         1  1  melibiose  1  62
+         1  1  melibiose  1  63
+         1  1  melibiose  1  64
+         1  1  melibiose  1  65
+         1  1  melibiose  1  66
+         1  1  melibiose  1  67
+         1  1  melibiose  1  68
+         1  1  melibiose  1  69
+         1  1  melibiose  1  70
+         1  1  melibiose  1  71
+         1  1  melibiose  1  72
+         1  1  melibiose  1  73
+         1  1  melibiose  1  74
+         1  1  melibiose  1  75
+         1  1  melibiose  1  76
+         1  1  melibiose  1  77
+         1  1  melibiose  1  78
+         1  1  melibiose  1  79
+         1  1  melibiose  1  80
+         1  1  melibiose  1  81
+         1  1  melibiose  1  82
+         1  1  melibiose  1  83
+         1  1  melibiose  1  84
+         1  1  melibiose  1  85
+         1  1  melibiose  1  86
+         1  1  melibiose  1  87
+         1  1  melibiose  1  88
+         1  1  melibiose  1  89
+         1  1  melibiose  1  90
+         1  1  melibiose  1  91
+         1  1  melibiose  1  92
+         1  1  melibiose  1  93
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_melibiose
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_melibiose
+      _ccpn_sample.name          pure_melibiose
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         melibiose  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_melibiose.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_melibiose.metabolite
+      _ccpn_substance.name               melibiose
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             OC[C@H]1O[C@H](OC[C@H]2O[C@H](O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@H]1O
+      _ccpn_substance.inchi              InChI=1S/C12H22O11/c13-1-3-5(14)8(17)10(19)12(23-3)21-2-4-6(15)7(16)9(18)11(20)22-4/h3-20H,1-2H2/t3-,4-,5+,6-,7+,8+,9-,10-,11+,12+/m1/s1
+      _ccpn_substance.cas_number         13299-20-2
+      _ccpn_substance.empirical_formula  C12H22O11
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     342.2965
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            "Melibiose (CAS: 585-99-9) is a disaccharide consisting of one galactose and one glucose moiety in an alpha (1-6) glycosidic linkage. This sugar is produced and metabolized only by enteric and lactic acid bacteria and other microbes, such as Dickeya dadantii, Escherichia, Leuconostoc, and Saccharomyces (PMID: 19734309, 28453942). It is not an endogenous metabolite but may be obtained from the consumption of partially fermented molasses, brown sugar, or honey. Antibodies to melibiose will appear in individuals affected by Chagas' disease (Trypanosoma cruzi infection). Melibiose is not metabolized by humans but can be broken down by gut microflora, such as E. coli. In fact, E. coli is able to utilize melibiose as a sole source of carbon. Melibiose is first imported by the melibiose permease, MelB and then converted into β-D-glucose and β-D-galactose by the α-galactosidase encoded by melA. Because of its poor digestibility, melibiose (along with rhamnose) can be used together for noninvasive intestinal mucosa barrier testing. This test can be used to assess malabsorption or impairment of intestinal permeability. Recent studies with dietary melibiose have shown that it can strongly affect the Th cell responses to an ingested antigen. It has been suggested that melibiose could be used to enhance the induction of oral tolerance (PMID: 17986780)."
+      _ccpn_substance.hmdb_accession     HMDB0000048
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         (2S,3R,4S,5S,6R)-6-({[(2S,3R,4S,5R,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}methyl)oxane-2,3,4,5-tetrol
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         6-O-alpha-D-Galactopyranosyl-D-glucose
+         6-O-alpha-D-Galactopyranosyl-alpha-D-glucopyranose
+         6-O-Α-D-galactopyranosyl-D-glucose
+         6-O-Α-D-galactopyranosyl-α-D-glucopyranose
+         D-(+)-Melibiose
+         D-Melibiose
+         alpha-D-Melibiose
+         alpha-Melibiose
+         Α-D-melibiose
+         Α-melibiose
+         Melibiose
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:melibiose.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:melibiose.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_melibiose            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:melibiose               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:32:16 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:32:16 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:melibiose.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

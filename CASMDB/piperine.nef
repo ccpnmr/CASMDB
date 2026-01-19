@@ -1,0 +1,485 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:46:58.108078
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:46:58.108078-1666927428
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_piperine`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_piperine`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               piperine
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FA8072'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FF00FF'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FA8072'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_piperine
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  400  34.01937703  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.06644409576  -18.98615498  15.03322205  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  43    .  7.436  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  41    .  7.431  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  41    .  7.416  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  48    .  7.411  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  47    .  7.4    .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  39    .  7.393  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  42    .  7.381  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  48    .  7.374  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  186   .  6.982  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  203   .  6.978  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  94    .  6.901  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  87    .  6.897  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  130   .  6.881  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  124   .  6.877  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  258   .  6.786  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  190   .  6.766  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  380   .  6.75   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  144   .  6.745  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  138   .  6.731  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  191   .  6.461  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  137   .  6.424  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  1000  .  5.972  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  54    .  3.633  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  54    .  3.632  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  54    .  3.63   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  54    .  3.629  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  54    .  3.627  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  53    .  3.626  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  51    .  3.621  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  49    .  3.618  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  42    .  3.611  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  40    .  3.608  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  38    .  3.605  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  32    .  3.597  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  31    .  3.593  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  30    .  3.592  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  30    .  3.59   .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  30    .  3.589  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  30    .  3.588  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  30    .  3.574  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  30    .  3.574  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  30    .  3.572  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  32    .  3.566  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  34    .  3.563  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  34    .  3.562  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  37    .  3.557  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  49    .  3.543  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  52    .  3.538  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  53    .  3.535  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  53    .  3.534  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  53    .  3.531  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  53    .  3.53   .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  53    .  3.528  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  49    .  3.522  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  42    .  1.685  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  44    .  1.68   .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  85    .  1.666  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  91    .  1.654  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  62    .  1.647  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  62    .  1.641  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  83    .  1.61   .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  154   .  1.597  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  190   .  1.585  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  105   .  1.571  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  43    .  1.558  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  5940  .  .  .  0  1  1  '(4.398538461538462, 91.38461538461539)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  piperine  1  1
+         1  1  piperine  1  2
+         1  1  piperine  1  3
+         1  1  piperine  1  4
+         1  1  piperine  1  5
+         1  1  piperine  1  6
+         1  1  piperine  1  7
+         1  1  piperine  1  8
+         1  1  piperine  1  9
+         1  1  piperine  1  10
+         1  1  piperine  1  11
+         1  1  piperine  1  12
+         1  1  piperine  1  13
+         1  1  piperine  1  14
+         1  1  piperine  1  15
+         1  1  piperine  1  16
+         1  1  piperine  1  17
+         1  1  piperine  1  18
+         1  1  piperine  1  19
+         1  1  piperine  1  20
+         1  1  piperine  1  21
+         1  1  piperine  1  22
+         1  1  piperine  1  23
+         1  1  piperine  1  24
+         1  1  piperine  1  25
+         1  1  piperine  1  26
+         1  1  piperine  1  27
+         1  1  piperine  1  28
+         1  1  piperine  1  29
+         1  1  piperine  1  30
+         1  1  piperine  1  31
+         1  1  piperine  1  32
+         1  1  piperine  1  33
+         1  1  piperine  1  34
+         1  1  piperine  1  35
+         1  1  piperine  1  36
+         1  1  piperine  1  37
+         1  1  piperine  1  38
+         1  1  piperine  1  39
+         1  1  piperine  1  40
+         1  1  piperine  1  41
+         1  1  piperine  1  42
+         1  1  piperine  1  43
+         1  1  piperine  1  44
+         1  1  piperine  1  45
+         1  1  piperine  1  46
+         1  1  piperine  1  47
+         1  1  piperine  1  48
+         1  1  piperine  1  49
+         1  1  piperine  1  50
+         1  1  piperine  1  51
+         1  1  piperine  1  52
+         1  1  piperine  1  53
+         1  1  piperine  1  54
+         1  1  piperine  1  55
+         1  1  piperine  1  56
+         1  1  piperine  1  57
+         1  1  piperine  1  58
+         1  1  piperine  1  59
+         1  1  piperine  1  60
+         1  1  piperine  1  61
+         1  1  piperine  1  62
+         1  1  piperine  1  63
+         1  1  piperine  1  64
+         1  1  piperine  1  65
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_piperine
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_piperine
+      _ccpn_sample.name          pure_piperine
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         piperine  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_piperine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_piperine.metabolite
+      _ccpn_substance.name               piperine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             O=C(\C=C\C=C\C1=CC2=C(OCO2)C=C1)N1CCCCC1
+      _ccpn_substance.inchi              InChI=1S/C17H19NO3/c19-17(18-10-4-1-5-11-18)7-3-2-6-14-8-9-15-16(12-14)21-13-20-15/h2-3,6-9,12H,1,4-5,10-11,13H2/b6-2+,7-3+
+      _ccpn_substance.cas_number         94-62-2
+      _ccpn_substance.empirical_formula  C17H19NO3
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     285.3377
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Piperine, also known as fema 2909, belongs to the class of organic compounds known as alkaloids and derivatives. These are naturally occurring chemical compounds that contain mostly basic nitrogen atoms. This group also includes some related compounds with neutral and even weakly acidic properties. Also some synthetic compounds of similar structure are attributed to alkaloids. In addition to carbon, hydrogen and nitrogen, alkaloids may also contain oxygen, sulfur and more rarely other elements such as chlorine, bromine, and phosphorus. Piperine is a pepper tasting compound. Piperine is found in the highest concentration within pepper (Piper nigrum) and many other Piper species. Piperine has also been detected, but not quantified, in dills and herbs and spices.  Piperine is responsible for the hot taste of pepper. Piperine has been used in trials studying the treatment of Multiple Myeloma and Deglutition Disorders. It is used to impart pungent taste to brandy.'
+      _ccpn_substance.hmdb_accession     HMDB0029377
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         (2E,4E)-5-(2H-1,3-benzodioxol-5-yl)-1-(piperidin-1-yl)penta-2,4-dien-1-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (e,e)-1-Piperoylpiperidine
+         1-[(2E,4E)-5-(1,3-Benzodioxol-5-yl)-1-oxo-2,4-pentadienyl]piperidine
+         1-[(2E,4E)-5-(1,3-Benzodioxol-5-yl)-2,4-pentadienoyl]piperidine
+         1-Piperoyl-piperidine
+         1-Piperoylpiperidine
+         N-[(e,e)-Piperoyl]piperidine
+         Bioperine
+         1-Piperoyl-(e,e)-piperidine
+         'FEMA 2909'
+         N-(e,e)-Piperoyl-piperidine
+         N-Ee-piperoyl-piperidine
+         Piperin
+         'Piperine, (e,Z)-isomer'
+         'Piperine, (Z,e)-isomer'
+         'Piperine, (Z,Z)-isomer'
+         ((1-5-(1,3)-Benzodioxol-5-yl)-1-oxo-2,4-pentadienyl)piperidine
+         (1-(5-(1,3)-Benzodioxol-5-yl)-1-oxo-2,4-pentadienyl)piperidine
+         'Piperine, (e,e)-isomer'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:piperine.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:piperine.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                 
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_piperine            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:piperine               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:46:57 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:46:57 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:piperine.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

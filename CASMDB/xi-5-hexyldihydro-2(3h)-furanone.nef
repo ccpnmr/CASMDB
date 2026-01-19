@@ -1,0 +1,131 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:49:32.365115
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:49:32.365115-444478807
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_ccpn_substance_xi-5-hexyldihydro-2(3h)-furanone.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_xi-5-hexyldihydro-2(3h)-furanone.metabolite
+      _ccpn_substance.name               xi-5-hexyldihydro-2(3h)-furanone
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCCCCCC1CCC(=O)O1
+      _ccpn_substance.inchi              InChI=1S/C10H18O2/c1-2-3-4-5-6-9-7-8-10(11)12-9/h9H,2-8H2,1H3
+      _ccpn_substance.cas_number         .
+      _ccpn_substance.empirical_formula  C10H18O2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     170.2487
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'xi-5-Hexyldihydro-2(3H)-furanone, also known as 4-hexyl-4-butanolide or gamma-lactone decanoic acid, belongs to the class of organic compounds known as gamma butyrolactones. Gamma butyrolactones are compounds containing a gamma butyrolactone moiety, which consists of an aliphatic five-member ring with four carbon atoms, one oxygen atom, and bears a carboxy group on the carbon adjacent to the oxygen atom. xi-5-Hexyldihydro-2(3H)-furanone has been detected, but not quantified, in fruits. This could make XI-5-hexyldihydro-2(3H)-furanone a potential biomarker for the consumption of these foods.'
+      _ccpn_substance.hmdb_accession     HMDB0037217
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         5-hexyloxolan-2-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         4-Decanolide
+         4-Hexyl-gamma-butyrolactone
+         '4-Hydroxydecanoic acid gamma-lactone'
+         5-Hexyldihydro-2(3H)-furanone
+         5-Hexyloxolan-2-one
+         5-Hexyltetrahydro-2-furanone
+         Decan-4-olide
+         gamma-Decanolactone
+         gamma-Hexyl-gamma-butyrolactone
+         gamma-N-Decalactone
+         gamma-N-Hexyl-gamma-butyrolactone
+         4-Hexyl-g-butyrolactone
+         4-Hexyl-γ-butyrolactone
+         '4-Hydroxydecanoate g-lactone'
+         '4-Hydroxydecanoate gamma-lactone'
+         '4-Hydroxydecanoate γ-lactone'
+         '4-Hydroxydecanoic acid g-lactone'
+         '4-Hydroxydecanoic acid γ-lactone'
+         g-Decanolactone
+         Γ-decanolactone
+         g-Hexyl-g-butyrolactone
+         Γ-hexyl-γ-butyrolactone
+         g-N-Decalactone
+         Γ-N-decalactone
+         g-N-Hexyl-g-butyrolactone
+         Γ-N-hexyl-γ-butyrolactone
+         4-Hexyl-4-butanolide
+         'gamma-Lactone decanoic acid'
+         gamma-Decalactone
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         Project:default  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

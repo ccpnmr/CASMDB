@@ -1,0 +1,546 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:34:46.849724
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:34:46.849724-1496711574
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_n-acetylgalactosamine`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_n-acetylgalactosamine`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               n-acetylgalactosamine
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#20B2AA'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#BDB76B'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#20B2AA'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_n-acetylgalactosamine
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-234.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.2233793371
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  1       .  2.047711412  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.0275  .  3.677277553  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.0388  .  3.685480402  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.0405  .  3.692682905  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.0793  .  3.701085824  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.0495  .  3.707688118  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.0656  .  3.729295625  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.1872  .  3.737498475  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.2183  .  3.750102854  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.091   .  3.760706537  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.0685  .  3.769709665  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0864  .  3.773310916  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0516  .  3.788916338  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0206  .  3.796719049  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.0334  .  3.869944489  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.018   .  3.875146296  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.0573  .  3.910558599  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.0583  .  3.926964298  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.1016  .  3.932766314  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0597  .  3.936167496  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.0567  .  3.991786819  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.0593  .  3.998389113  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0238  .  4.089820878  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.042   .  4.101624979  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.0518  .  4.114629497  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.0307  .  4.122032068  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.026   .  4.137237351  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.0242  .  4.144439853  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.0368  .  5.224815195  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.0316  .  5.232417837  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  1       .  .  .  0  1  1  '(2.0477114119507505, 1.0)'                   ()  ()  ()  ()  .  .
+         1  2  0.2356  .  .  .  0  1  1  '(3.692842960381493, 0.047119999999999995)'   ()  ()  ()  ()  .  .
+         1  3  0.7892  .  .  .  0  1  1  '(3.7632824323270313, 0.09865)'               ()  ()  ()  ()  .  .
+         1  4  0.0514  .  .  .  0  1  1  '(3.8725453922539055, 0.0257)'                ()  ()  ()  ()  .  .
+         1  5  0.0573  .  .  .  0  1  1  '(3.9105585987288105, 0.0573)'                ()  ()  ()  ()  .  .
+         1  6  0.2196  .  .  .  0  1  1  '(3.9319660360594164, 0.0732)'                ()  ()  ()  ()  .  .
+         1  7  0.116   .  .  .  0  1  1  '(3.9950879657585343, 0.057999999999999996)'  ()  ()  ()  ()  .  .
+         1  8  0.1985  .  .  .  0  1  1  '(4.118297437622369, 0.03308333333333333)'    ()  ()  ()  ()  .  .
+         1  9  0.0684  .  .  .  0  1  1  '(5.22861651586917, 0.0342)'                  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  n-acetylgalactosamine  1  1
+         1  2  n-acetylgalactosamine  1  2
+         1  2  n-acetylgalactosamine  1  3
+         1  2  n-acetylgalactosamine  1  4
+         1  2  n-acetylgalactosamine  1  5
+         1  2  n-acetylgalactosamine  1  6
+         1  3  n-acetylgalactosamine  1  7
+         1  3  n-acetylgalactosamine  1  8
+         1  3  n-acetylgalactosamine  1  9
+         1  3  n-acetylgalactosamine  1  10
+         1  3  n-acetylgalactosamine  1  11
+         1  3  n-acetylgalactosamine  1  12
+         1  3  n-acetylgalactosamine  1  13
+         1  3  n-acetylgalactosamine  1  14
+         1  4  n-acetylgalactosamine  1  15
+         1  4  n-acetylgalactosamine  1  16
+         1  5  n-acetylgalactosamine  1  17
+         1  6  n-acetylgalactosamine  1  18
+         1  6  n-acetylgalactosamine  1  19
+         1  6  n-acetylgalactosamine  1  20
+         1  7  n-acetylgalactosamine  1  21
+         1  7  n-acetylgalactosamine  1  22
+         1  8  n-acetylgalactosamine  1  23
+         1  8  n-acetylgalactosamine  1  24
+         1  8  n-acetylgalactosamine  1  25
+         1  8  n-acetylgalactosamine  1  26
+         1  8  n-acetylgalactosamine  1  27
+         1  8  n-acetylgalactosamine  1  28
+         1  9  n-acetylgalactosamine  1  29
+         1  9  n-acetylgalactosamine  1  30
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_n-acetylgalactosamine
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_n-acetylgalactosamine
+      _ccpn_sample.name          pure_n-acetylgalactosamine
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         n-acetylgalactosamine  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_n-acetylgalactosamine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_n-acetylgalactosamine.metabolite
+      _ccpn_substance.name               n-acetylgalactosamine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CC(=O)N[C@H]1[C@@H](O)O[C@H](CO)[C@H](O)[C@@H]1O
+      _ccpn_substance.inchi              InChI=1S/C8H15NO6/c1-3(11)9-5-7(13)6(12)4(2-10)15-8(5)14/h4-8,10,12-14H,2H2,1H3,(H,9,11)/t4-,5-,6+,7-,8+/m1/s1
+      _ccpn_substance.cas_number         1811-31-0
+      _ccpn_substance.empirical_formula  C8H15NO6
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     221.2078
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'N-Acetylgalactosamine, also known as GalNAc, belongs to the class of organic compounds known as N-acyl-alpha-hexosamines. These are carbohydrate derivatives containing a hexose moiety in which the oxygen atom is replaced by an N-acyl group. N-Acetylgalactosamine is also classified as an amino sugar derivative of galactose. In humans GalNAc functions as the terminal carbohydrate forming the antigen of blood group A. GalNAc is typically the first monosaccharide that connects serine or threonine during protein O-glycosylation and the formation of glycoproteins. This is often referred to as mucin-type O-glycosylation, as the mucins (a class of a family of high molecular weight, heavily glycosylated proteins produced by epithelial tissues in most animals which have an ability to form gels) are heavily O-GalNAc modified. Interestingly, mammals have genes encoding for approximately 20 different polypeptide-N-acetylgalactosaminyltransferases (ppGalNAcTs), all of which transfer GalNAc from UDP-GalNAc to a hydroxyl-containing amino acids such as serine or threonine. N- O-GalNAc-containing glycoproteins appear to play a variety of essential roles. Among these is the ability of the mucins to hydrate and protect tissues by trapping bacteria. These O-glycans can also significantly alter the conformation of the protein and on the heavily modified proteins may protect the polypeptide from proteolytic digestion. O-GalNAc structures also appear to play an essential role in sperm‚Äìegg interactions. From a pathophysiological perspective, O-GalNAc modification appears to play a critical role in the immune system, cell‚Äìcell interactions, and cancer.  N-Acetylgalactosamine is an important constituent of brain heteropolysaccharides (glycoproteins). The concentration of the N-acetylgalactosamine-containing glycoproteins in the 3-year-old cerebral gray matter from human brain is 7-15 times greater than in 8-year old tissue and 15-30 times greater than in 72-year-old tissue. Outside of the human body, N-Acetylgalactosamine has been detected, but not quantified in, several different foods, such as prickly pears, italian sweet red peppers, wheats, silver lindens, and sour cherries. This could make N-acetylgalactosamine a potential biomarker for the consumption of these foods. '
+      _ccpn_substance.hmdb_accession     HMDB0000212
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         N-[(2S,3R,4R,5R,6R)-2,4,5-trihydroxy-6-(hydroxymethyl)oxan-3-yl]acetamide
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         2-(Acetylamino)-2-deoxy-alpha-D-galactopyranose
+         alpha-GalNAc
+         alpha-GalpNAc
+         GalNAc-alpha
+         Tn
+         'TN Antigen saccharide'
+         'TN Antigen saccharide component'
+         'TN Saccharide'
+         'TN Saccharide component'
+         2-(Acetylamino)-2-deoxy-a-D-galactopyranose
+         2-(Acetylamino)-2-deoxy-α-D-galactopyranose
+         a-GalNAc
+         Α-galnac
+         a-GalpNAc
+         Α-galpnac
+         GalNAc-a
+         GalNAc-α
+         2-Acetamido-2-deoxy-a-D-allopyranose
+         2-Acetamido-2-deoxy-a-D-glucopyranose
+         2-Acetamido-2-deoxy-alpha-D-allopyranose
+         2-Acetamido-2-deoxy-alpha-D-glucopyranose
+         2-Acetamido-2-deoxy-alpha-delta-allopyranose
+         2-Acetamido-2-deoxy-alpha-delta-glucopyranose
+         2-Acetamido-2-deoxy-b-D-glucopyranose
+         2-Acetamido-2-deoxy-beta-D-glucopyranose
+         2-Acetamido-2-deoxy-beta-delta-glucopyranose
+         2-Acetamido-2-desoxy-b-D-talofuranose
+         2-Acetamido-2-desoxy-beta-D-talofuranose
+         2-Acetamido-2-desoxy-beta-delta-talofuranose
+         2-Acetamino-2-deoxy-a-D-glucose
+         2-Acetamino-2-deoxy-alpha-D-glucose
+         2-Acetamino-2-deoxy-alpha-delta-glucose
+         2-Acetamino-2-desoxy-a-D-glucopyranose
+         2-Acetamino-2-desoxy-alpha-D-glucopyranose
+         2-Acetamino-2-desoxy-alpha-delta-glucopyranose
+         2-Acetamino-2-desoxy-D-galaktose
+         2-Acetamino-2-desoxy-D-glucose
+         2-Acetamino-2-desoxy-delta-galaktose
+         2-Acetamino-2-desoxy-delta-glucose
+         2-Acetylamino-2-deoxy-a-D-galactopyranose
+         2-Acetylamino-2-deoxy-a-D-glucopyranose
+         2-Acetylamino-2-deoxy-a-D-mannopyranose
+         2-Acetylamino-2-deoxy-alpha-D-galactopyranose
+         2-Acetylamino-2-deoxy-alpha-D-glucopyranose
+         2-Acetylamino-2-deoxy-alpha-D-mannopyranose
+         2-Acetylamino-2-deoxy-alpha-delta-galactopyranose
+         2-Acetylamino-2-deoxy-alpha-delta-glucopyranose
+         2-Acetylamino-2-deoxy-alpha-delta-mannopyranose
+         2-Acetylamino-2-deoxy-b-D-allopyranose
+         2-Acetylamino-2-deoxy-b-D-altropyranose
+         2-Acetylamino-2-deoxy-b-D-galactopyranose
+         2-Acetylamino-2-deoxy-b-D-glucopyranose
+         2-Acetylamino-2-deoxy-b-D-mannopyranose
+         2-Acetylamino-2-deoxy-beta-D-allopyranose
+         2-Acetylamino-2-deoxy-beta-D-altropyranose
+         2-Acetylamino-2-deoxy-beta-D-galactopyranose
+         2-Acetylamino-2-deoxy-beta-D-glucopyranose
+         2-Acetylamino-2-deoxy-beta-D-mannopyranose
+         2-Acetylamino-2-deoxy-beta-delta-allopyranose
+         2-Acetylamino-2-deoxy-beta-delta-altropyranose
+         2-Acetylamino-2-deoxy-beta-delta-galactopyranose
+         2-Acetylamino-2-deoxy-beta-delta-glucopyranose
+         2-Acetylamino-2-deoxy-beta-delta-mannopyranose
+         2-Acetylamino-2-desoxy-a-D-galaktose
+         2-Acetylamino-2-desoxy-a-D-mannose
+         2-Acetylamino-2-desoxy-alpha-D-galaktose
+         2-Acetylamino-2-desoxy-alpha-D-mannose
+         2-Acetylamino-2-desoxy-alpha-delta-galaktose
+         2-Acetylamino-2-desoxy-alpha-delta-mannose
+         2-Acetylamino-2-desoxy-b-D-galaktose
+         2-Acetylamino-2-desoxy-b-D-mannose
+         2-Acetylamino-2-desoxy-beta-D-galaktose
+         2-Acetylamino-2-desoxy-beta-D-mannose
+         2-Acetylamino-2-desoxy-beta-delta-galaktose
+         2-Acetylamino-2-desoxy-beta-delta-mannose
+         2-Acetylamino-2-desoxy-D-mannose
+         2-Acetylamino-2-desoxy-delta-mannose
+         2-Acetylamino-2-desoxy-DL-glucopyranose
+         2-Acetylamino-a-D-2-deoxy-galactopyranose
+         2-Acetylamino-a-D-2-deoxy-glucopyranose
+         2-Acetylamino-a-D-2-deoxy-glucose
+         2-Acetylamino-a-D-2-deoxy-mannopyranose
+         2-Acetylamino-alpha-D-2-deoxy-galactopyranose
+         2-Acetylamino-alpha-D-2-deoxy-glucopyranose
+         2-Acetylamino-alpha-D-2-deoxy-glucose
+         2-Acetylamino-alpha-D-2-deoxy-mannopyranose
+         2-Acetylamino-alpha-delta-2-deoxy-galactopyranose
+         2-Acetylamino-alpha-delta-2-deoxy-glucopyranose
+         2-Acetylamino-alpha-delta-2-deoxy-glucose
+         2-Acetylamino-alpha-delta-2-deoxy-mannopyranose
+         2-Acetylamino-b-D-2-deoxy-galactopyranose
+         2-Acetylamino-b-D-2-deoxy-glucopyranose
+         2-Acetylamino-b-D-2-deoxy-mannopyranose
+         2-Acetylamino-beta-D-2-deoxy-galactopyranose
+         2-Acetylamino-beta-D-2-deoxy-glucopyranose
+         2-Acetylamino-beta-D-2-deoxy-mannopyranose
+         2-Acetylamino-beta-delta-2-deoxy-galactopyranose
+         2-Acetylamino-beta-delta-2-deoxy-glucopyranose
+         2-Acetylamino-beta-delta-2-deoxy-mannopyranose
+         2-Acetylamino-D-2-deoxy-galactose
+         2-Acetylamino-D-2-deoxy-glucose
+         2-Acetylamino-D-2-deoxy-gulose
+         2-Acetylamino-D-2-deoxy-idose
+         2-Acetylamino-D-2-deoxy-mannose
+         2-Acetylamino-D-2-deoxy-talose
+         2-Acetylamino-delta-2-deoxy-galactose
+         2-Acetylamino-delta-2-deoxy-glucose
+         2-Acetylamino-delta-2-deoxy-gulose
+         2-Acetylamino-delta-2-deoxy-idose
+         2-Acetylamino-delta-2-deoxy-mannose
+         2-Acetylamino-delta-2-deoxy-talose
+         2-Acetylamino-L-2-deoxy-galactose
+         2-Acetylamino-L-2-deoxy-mannose
+         a-2-Acetamido-2-deoxy-D-galactose
+         alpha-2-Acetamido-2-deoxy-D-galactose
+         alpha-2-Acetamido-2-deoxy-delta-galactose
+         GalNAc
+         N-(2,4,5-Trihydroxy-6-hydroxymethyl-tetrahydro-pyran-3-yl)-acetamide
+         N-Acetyl-a-D-glucosamine
+         N-Acetyl-alpha-D-glucosamine
+         N-Acetyl-alpha-delta-glucosamine
+         N-Acetyl-D-allosamine
+         N-Acetyl-D-galactosamine
+         N-Acetyl-delta-allosamine
+         N-Acetyl-delta-galactosamine
+         N-Acetylgalactosamin
+         N-Acetylglucosamin
+         N-Acetylgluosamin
+         N-Acetylmannosamin
+         '2 Acetamido 2 deoxy D galactose'
+         2-Acetamido-2-D-galactopyranose
+         Acetylgalactosamine
+         2-Acetamido-2-deoxygalactose
+         'N Acetyl D galactosamine'
+         '2 Acetamido 2 D galactopyranose'
+         '2 Acetamido 2 deoxygalactose'
+         2-Acetamido-2-deoxy-D-galactose
+         N-Acetyl-a-D-galactosamine
+         N-Acetyl-α-D-galactosamine
+         a-N-Acetyl-D-galactosamine
+         Α-N-acetyl-D-galactosamine
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:n-acetylgalactosamine.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:n-acetylgalactosamine.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                              
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_n-acetylgalactosamine            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:n-acetylgalactosamine               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:34:46 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:34:46 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:n-acetylgalactosamine.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

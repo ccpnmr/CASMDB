@@ -1,0 +1,420 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:51:56.913487
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:51:56.913487-254527936
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_l_alpha_phosphatidyl_dl_glycerol`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_l_alpha_phosphatidyl_dl_glycerol`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               l_alpha_phosphatidyl_dl_glycerol
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#B8860B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#BD9D46'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#B8860B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_l_alpha_phosphatidyl_dl_glycerol
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2255.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.6885250483
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  1415101   .  5.37   .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  1656783   .  5.354  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  1325948   .  5.348  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  2908186   .  5.34   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  2594252   .  5.329  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  522620    .  5.221  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  293557    .  4.4    .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  398673    .  4.378  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  276259    .  4.161  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  1286898   .  3.919  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  198513    .  3.668  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  358859    .  3.65   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  271669    .  3.6    .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  90124     .  2.844  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  169366    .  2.833  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  188187    .  2.82   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  281275    .  2.809  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  226938    .  2.797  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  485669    .  2.778  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  1141344   .  2.764  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  531281    .  2.751  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  1265053   .  2.327  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  2381472   .  2.311  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  2798848   .  2.298  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  2782864   .  2.284  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  1637856   .  2.268  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  1768778   .  2.052  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  1934158   .  2.039  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  1653022   .  2.023  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  2691044   .  2.011  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  2517334   .  1.999  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  2373215   .  1.586  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  2625681   .  1.574  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  1548667   .  1.354  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  2430353   .  1.339  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  14265497  .  1.292  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  17890788  .  1.265  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  51348732  .  1.25   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  1630168   .  0.901  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  6232377   .  0.891  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  6409404   .  0.888  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  12364447  .  0.878  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  5355136   .  0.863  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  162526396  .  .  .  0  1  1  '(2.740162790697674, 3779683.6279069767)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  1
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  2
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  3
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  4
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  5
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  6
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  7
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  8
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  9
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  10
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  11
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  12
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  13
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  14
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  15
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  16
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  17
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  18
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  19
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  20
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  21
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  22
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  23
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  24
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  25
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  26
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  27
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  28
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  29
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  30
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  31
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  32
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  33
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  34
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  35
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  36
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  37
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  38
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  39
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  40
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  41
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  42
+         1  1  l_alpha_phosphatidyl_dl_glycerol  1  43
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_l_alpha_phosphatidyl_dl_glycerol
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_l_alpha_phosphatidyl_dl_glycerol
+      _ccpn_sample.name          pure_l_alpha_phosphatidyl_dl_glycerol
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         l_alpha_phosphatidyl_dl_glycerol  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_l_alpha_phosphatidyl_dl_glycerol.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_l_alpha_phosphatidyl_dl_glycerol.metabolite
+      _ccpn_substance.name               l_alpha_phosphatidyl_dl_glycerol
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             
+;[P](O)(OCC(COC(CCCCCCCCC=CCC=CCCCCC)=O)OC(CCCCCCCCCCCCCCCC)=O)(OCC(OC(CCCCCCCC=CCC=CCCCCCC)=O)COC(CCCCCCCCCCCCCCCC)=O)=O
+; 
+      _ccpn_substance.inchi              InChI=1S/C78H143O12P/c1-5-9-13-17-21-25-29-33-37-39-43-47-51-55-59-63-67-77(81)89-73(69-85-75(79)65-61-57-53-49-45-41-35-31-27-23-19-15-11-7-3)71-87-91(83,84)88-72-74(70-86-76(80)66-62-58-54-50-46-42-36-32-28-24-20-16-12-8-4)90-78(82)68-64-60-56-52-48-44-40-38-34-30-26-22-18-14-10-6-2/h21-22,25-26,33-34,37-38,73-74H,5-20,23-24,27-32,35-36,39-72H2,1-4H3,(H,83,84)/b25-21-,26-22-,37-33-,38-34-/t73-,74-/m1/s1
+      _ccpn_substance.cas_number         .
+      _ccpn_substance.empirical_formula  'C78 H143 O12 P'
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     1303.936581
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            ''
+      _ccpn_substance.hmdb_accession     .
+      _ccpn_substance.bmrb_accession     bmse001028
+      _ccpn_substance.iupac_name         .
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:l_alpha_phosphatidyl_dl_glycerol.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:l_alpha_phosphatidyl_dl_glycerol.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                         
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_l_alpha_phosphatidyl_dl_glycerol            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:l_alpha_phosphatidyl_dl_glycerol               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:51:56 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:51:56 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:l_alpha_phosphatidyl_dl_glycerol.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

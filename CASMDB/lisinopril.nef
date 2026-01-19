@@ -1,0 +1,494 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:42:42.774221
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:42:42.774221-29569819
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_lisinopril`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_lisinopril`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               lisinopril
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#2F705C'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#20B2AA'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#2F705C'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_lisinopril
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-1036.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         1
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.1155  .  1.54  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.2211  .  1.55  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.3075  .  1.56  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.2499  .  1.58  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.1159  .  1.6   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.2041  .  1.69  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.3055  .  1.71  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.3431  .  1.72  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.1877  .  1.74  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.2601  .  1.99  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.2657  .  1.99  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.3672  .  2.01  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.4523  .  2.02  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.3378  .  2.03  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.3818  .  2.04  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.3578  .  2.04  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.2847  .  2.05  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.2159  .  2.06  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.1546  .  2.06  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.1724  .  2.28  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.2195  .  2.29  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.25    .  2.3   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.3061  .  2.32  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.2959  .  2.33  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.244   .  2.35  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.1194  .  2.36  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.1253  .  2.79  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.1586  .  2.81  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.2006  .  2.82  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.1953  .  2.84  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.1668  .  2.85  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.1651  .  2.85  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.1609  .  2.87  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.1446  .  2.89  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.0911  .  2.9   .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.3181  .  3     .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.4265  .  3.01  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.2373  .  3.03  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.2387  .  3.03  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.1841  .  3.61  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.2724  .  3.62  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.1729  .  3.64  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.2203  .  3.76  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.3458  .  3.77  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.199   .  3.79  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.1325  .  4.32  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.2578  .  4.33  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.1125  .  4.34  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.2628  .  7.31  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.737   .  7.32  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  1       .  7.33  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  0.2509  .  7.34  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  0.5471  .  7.39  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  0.5571  .  7.4   .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  0.2736  .  7.42  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   1.0099  .  .  .  0  1  1  '(1.566, 0.20198)'                          ()  ()  ()  ()  .  .
+         1  2   1.0404  .  .  .  0  1  1  '(1.7150000000000003, 0.2601)'              ()  ()  ()  ()  .  .
+         1  3   3.0779  .  .  .  0  1  1  '(2.029, 0.30779)'                          ()  ()  ()  ()  .  .
+         1  4   1.6073  .  .  .  0  1  1  '(2.318571428571428, 0.22961428571428572)'  ()  ()  ()  ()  .  .
+         1  5   1.4083  .  .  .  0  1  1  '(2.846666666666667, 0.1564777777777778)'   ()  ()  ()  ()  .  .
+         1  6   1.2206  .  .  .  0  1  1  '(3.0174999999999996, 0.30515)'             ()  ()  ()  ()  .  .
+         1  7   0.6294  .  .  .  0  1  1  '(3.6233333333333335, 0.2098)'              ()  ()  ()  ()  .  .
+         1  8   0.7651  .  .  .  0  1  1  '(3.773333333333333, 0.2550333333333334)'   ()  ()  ()  ()  .  .
+         1  9   0.5028  .  .  .  0  1  1  '(4.33, 0.1676)'                            ()  ()  ()  ()  .  .
+         1  10  2.2507  .  .  .  0  1  1  '(7.325, 0.562675)'                         ()  ()  ()  ()  .  .
+         1  11  1.3778  .  .  .  0  1  1  '(7.403333333333333, 0.4592666666666667)'   ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   lisinopril  1  1
+         1  1   lisinopril  1  2
+         1  1   lisinopril  1  3
+         1  1   lisinopril  1  4
+         1  1   lisinopril  1  5
+         1  2   lisinopril  1  6
+         1  2   lisinopril  1  7
+         1  2   lisinopril  1  8
+         1  2   lisinopril  1  9
+         1  3   lisinopril  1  10
+         1  3   lisinopril  1  11
+         1  3   lisinopril  1  12
+         1  3   lisinopril  1  13
+         1  3   lisinopril  1  14
+         1  3   lisinopril  1  15
+         1  3   lisinopril  1  16
+         1  3   lisinopril  1  17
+         1  3   lisinopril  1  18
+         1  3   lisinopril  1  19
+         1  4   lisinopril  1  20
+         1  4   lisinopril  1  21
+         1  4   lisinopril  1  22
+         1  4   lisinopril  1  23
+         1  4   lisinopril  1  24
+         1  4   lisinopril  1  25
+         1  4   lisinopril  1  26
+         1  5   lisinopril  1  27
+         1  5   lisinopril  1  28
+         1  5   lisinopril  1  29
+         1  5   lisinopril  1  30
+         1  5   lisinopril  1  31
+         1  5   lisinopril  1  32
+         1  5   lisinopril  1  33
+         1  5   lisinopril  1  34
+         1  5   lisinopril  1  35
+         1  6   lisinopril  1  36
+         1  6   lisinopril  1  37
+         1  6   lisinopril  1  38
+         1  6   lisinopril  1  39
+         1  7   lisinopril  1  40
+         1  7   lisinopril  1  41
+         1  7   lisinopril  1  42
+         1  8   lisinopril  1  43
+         1  8   lisinopril  1  44
+         1  8   lisinopril  1  45
+         1  9   lisinopril  1  46
+         1  9   lisinopril  1  47
+         1  9   lisinopril  1  48
+         1  10  lisinopril  1  49
+         1  10  lisinopril  1  50
+         1  10  lisinopril  1  51
+         1  10  lisinopril  1  52
+         1  11  lisinopril  1  53
+         1  11  lisinopril  1  54
+         1  11  lisinopril  1  55
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_lisinopril
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_lisinopril
+      _ccpn_sample.name          pure_lisinopril
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         lisinopril  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_lisinopril.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_lisinopril.metabolite
+      _ccpn_substance.name               lisinopril
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             NCCCC[C@H](N[C@@H](CCC1=CC=CC=C1)C(O)=O)C(=O)N1CCC[C@H]1C(O)=O
+      _ccpn_substance.inchi              InChI=1S/C21H31N3O5/c22-13-5-4-9-16(19(25)24-14-6-10-18(24)21(28)29)23-17(20(26)27)12-11-15-7-2-1-3-8-15/h1-3,7-8,16-18,23H,4-6,9-14,22H2,(H,26,27)(H,28,29)/t16-,17-,18-/m0/s1
+      _ccpn_substance.cas_number         83915-83-7
+      _ccpn_substance.empirical_formula  C21H31N3O5
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     405.4879
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'One of the Angiotensin-converting enzyme inhibitors (ACE inhibitors), orally active, that has been used in the treatment of hypertension and congestive heart failure. -- Pubchem; Lisinopril is a drug of the angiotensin converting enzyme (ACE) inhibitor class that is primarily used in treatment of hypertension, congestive heart failure and heart attacks. Historically, lisinopril was the third ACE inhibitor, after captopril and enalapril that was introduced into therapy in early 1990s. Lisinopril has a number of properties that distinguish it from other ACE inhibitors: it is hydrophilic, has long half life and tissue penetration and is not metabolized by the liver. -- Wikipedia; Lisinopril is solely excreted in urine in the unchanged form. Elimination of the drug depends on glomerular filtration and tubular excretion. Rate of lisinopril elimination decreases with old age and kidney or heart failure. There is a relation between creatinine and lisinopril clearance. With prolonged therapy dose reduction can be necessary to avoid accumulation. -- Wikipedia.'
+      _ccpn_substance.hmdb_accession     HMDB0001938
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '(2S)-1-[(2S)-6-amino-2-{[(1S)-1-carboxy-3-phenylpropyl]amino}hexanoyl]pyrrolidine-2-carboxylic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (S)-1-(N(2)-(1-Carboxy-3-phenylpropyl)-L-lysyl)-L-proline
+         '[N2-[(S)-1-CARBOXY-3-phenylpropyl]-L-lysyl-L-proline'
+         'Lisinopril anhydrous'
+         Zestril
+         Acerbon
+         Acercomp
+         Alapril
+         Carace
+         Cipral
+         Cipril
+         Coric
+         Inhibril
+         Inopril
+         Linopril
+         Linvas
+         Lipril
+         Lisinal
+         Lisinoprilum
+         Lisipril
+         Lisoril
+         Lispril
+         Loril
+         LPR
+         Lysinopril
+         Noperten
+         Novatec
+         Presiten
+         Prinil
+         Prinivil
+         Sinopril
+         Sinopryl
+         Tensopril
+         Tensyn
+         Tersif
+         Vivatec
+         'Lisinopril maleate (1:1)'
+         'Lisinopril sulfate (1:2)'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:lisinopril.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:lisinopril.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                   
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_lisinopril            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:lisinopril               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:42:42 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:42:42 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:lisinopril.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

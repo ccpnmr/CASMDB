@@ -1,0 +1,461 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:49:37.534322
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:49:37.534322-1251661814
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_butyl_butyrate`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_butyl_butyrate`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               butyl_butyrate
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#9370DB'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#E9967A'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#9370DB'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_butyl_butyrate
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  90  151.1972312  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.2953070923  -136.0495777  15.14765355  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  187   .  4.149  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  513   .  4.076  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  261   .  4.004  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  150   .  2.37   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  157   .  2.358  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  317   .  2.28   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  269   .  2.205  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  271   .  2.197  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  54    .  1.86   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  104   .  1.786  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  126   .  1.777  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  116   .  1.772  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  63    .  1.763  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  124   .  1.711  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  299   .  1.699  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  177   .  1.687  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  129   .  1.681  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  82    .  1.67   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  52    .  1.651  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  282   .  1.62   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  246   .  1.612  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  283   .  1.606  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  166   .  1.555  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  183   .  1.548  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  265   .  1.532  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  157   .  1.49   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  105   .  1.474  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  81    .  1.456  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  88    .  1.451  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  85    .  1.444  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  110   .  1.425  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  104   .  1.406  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  101   .  1.363  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  104   .  1.33   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  50    .  1.31   .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  47    .  1.292  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  87    .  1.259  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  45    .  1.243  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  221   .  1.034  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  470   .  1.026  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  401   .  1.019  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  291   .  1.01   .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  261   .  1      .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  51    .  0.974  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  46    .  0.97   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  1000  .  0.95   .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  827   .  0.936  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  226   .  0.918  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  206   .  0.874  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  346   .  0.865  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  271   .  0.853  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  73    .  0.83   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  10730  .  .  .  0  1  1  '(1.6032884615384615, 206.34615384615384)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  butyl_butyrate  1  1
+         1  1  butyl_butyrate  1  2
+         1  1  butyl_butyrate  1  3
+         1  1  butyl_butyrate  1  4
+         1  1  butyl_butyrate  1  5
+         1  1  butyl_butyrate  1  6
+         1  1  butyl_butyrate  1  7
+         1  1  butyl_butyrate  1  8
+         1  1  butyl_butyrate  1  9
+         1  1  butyl_butyrate  1  10
+         1  1  butyl_butyrate  1  11
+         1  1  butyl_butyrate  1  12
+         1  1  butyl_butyrate  1  13
+         1  1  butyl_butyrate  1  14
+         1  1  butyl_butyrate  1  15
+         1  1  butyl_butyrate  1  16
+         1  1  butyl_butyrate  1  17
+         1  1  butyl_butyrate  1  18
+         1  1  butyl_butyrate  1  19
+         1  1  butyl_butyrate  1  20
+         1  1  butyl_butyrate  1  21
+         1  1  butyl_butyrate  1  22
+         1  1  butyl_butyrate  1  23
+         1  1  butyl_butyrate  1  24
+         1  1  butyl_butyrate  1  25
+         1  1  butyl_butyrate  1  26
+         1  1  butyl_butyrate  1  27
+         1  1  butyl_butyrate  1  28
+         1  1  butyl_butyrate  1  29
+         1  1  butyl_butyrate  1  30
+         1  1  butyl_butyrate  1  31
+         1  1  butyl_butyrate  1  32
+         1  1  butyl_butyrate  1  33
+         1  1  butyl_butyrate  1  34
+         1  1  butyl_butyrate  1  35
+         1  1  butyl_butyrate  1  36
+         1  1  butyl_butyrate  1  37
+         1  1  butyl_butyrate  1  38
+         1  1  butyl_butyrate  1  39
+         1  1  butyl_butyrate  1  40
+         1  1  butyl_butyrate  1  41
+         1  1  butyl_butyrate  1  42
+         1  1  butyl_butyrate  1  43
+         1  1  butyl_butyrate  1  44
+         1  1  butyl_butyrate  1  45
+         1  1  butyl_butyrate  1  46
+         1  1  butyl_butyrate  1  47
+         1  1  butyl_butyrate  1  48
+         1  1  butyl_butyrate  1  49
+         1  1  butyl_butyrate  1  50
+         1  1  butyl_butyrate  1  51
+         1  1  butyl_butyrate  1  52
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_butyl_butyrate
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_butyl_butyrate
+      _ccpn_sample.name          pure_butyl_butyrate
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         butyl_butyrate  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_butyl_butyrate.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_butyl_butyrate.metabolite
+      _ccpn_substance.name               butyl_butyrate
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCCCOC(=O)CCC
+      _ccpn_substance.inchi              InChI=1S/C8H16O2/c1-3-5-7-10-8(9)6-4-2/h3-7H2,1-2H3
+      _ccpn_substance.cas_number         109-21-7
+      _ccpn_substance.empirical_formula  C8H16O2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     144.2114
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Butyl butyrate, or butyl butanoate, is an organic compound that is an ester formed by the condensation of butyric acid and n-butanol. It is a clear, colorless liquid that is insoluble in water, but miscible with ethanol and diethyl ether. Its refractive index is 1.406 at 20 °C. Butyl butyrate is found in alcoholic beverages. Butyl butyrate is present in many fruits, e.g. banana, cherry, melon, plum, also present in gruyere de comte cheese, cider, soybean etc. Butyl butyrate is used in fruit flavour compositions Butyl butyrate is an organic compound which is an ester formed by the condensation of butyric acid and butanol. It is a clear, colorless liquid that is insoluble in water, but miscible with ethanol and diethyl ether.'
+      _ccpn_substance.hmdb_accession     HMDB0039620
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         'butyl butanoate'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         'N-Butyl butanoate'
+         'N-Butyl butyrate'
+         'N-Butyric N-butyl ester'
+         'N-Butyl butanoic acid'
+         'N-Butyl butyric acid'
+         'Butyl butyric acid'
+         '1-Butyl butyrate'
+         'Butanoic acid, butyl ester'
+         'Butyl butanoate'
+         'Butyl butylate'
+         'Butyl ester OF butanoic acid'
+         'Butyl N-butyrate'
+         'Butyric acid, butyl ester'
+         'FEMA 2186'
+         'N-Butyl N-butanoate'
+         'N-Butyl N-butyrate'
+         N-Butyl-N-butyrate
+         'N-Butyric acid N-butyl ester'
+         'Butryl butyric acid'
+         'Butyl butyrate'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:butyl_butyrate.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:butyl_butyrate.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                       
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_butyl_butyrate            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:butyl_butyrate               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:49:37 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:49:37 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:butyl_butyrate.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

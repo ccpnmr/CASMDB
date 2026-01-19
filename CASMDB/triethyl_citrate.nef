@@ -1,0 +1,122 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:49:05.177306
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:49:05.177306-1035565163
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_ccpn_substance_triethyl_citrate.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_triethyl_citrate.metabolite
+      _ccpn_substance.name               triethyl_citrate
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCOC(=O)CC(O)(CC(=O)OCC)C(=O)OCC
+      _ccpn_substance.inchi              InChI=1S/C12H20O7/c1-4-17-9(13)7-12(16,11(15)19-6-3)8-10(14)18-5-2/h16H,4-8H2,1-3H3
+      _ccpn_substance.cas_number         77-93-0
+      _ccpn_substance.empirical_formula  C12H20O7
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     276.283
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Triethyl citrate is used in foods as a flavouring agent, solvent and surface-active agent Triethyl citrate is an ester of citric acid. It is a colorless, odorless liquid used as a food additive (E number E1505) to stabilize foams, especially as whipping aid for egg white. In pharmaceutical coatings and plastics'
+      _ccpn_substance.hmdb_accession     HMDB0034263
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '1,2,3-triethyl 2-hydroxypropane-1,2,3-tricarboxylate'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         'Triethyl citric acid'
+         e1505
+         '1,2,3-Propanetricarboxylic acid, 2-hydroxy-, triethyl ester'
+         '2-Hydroxy-1,2,3-propanetricarboxylic acid, triethyl ester'
+         'Citric acid, triethyl ester'
+         'Citroflex 2'
+         'Crodamol TC'
+         'Ethyl citrate'
+         'Ethyl citrate, citric acid triethyl ester'
+         Eudraflex
+         'FEMA 3083'
+         'Hydagen c.a.t'
+         'Hydragen cat'
+         TEC
+         Triaethylcitrat
+         'Triethyl 2-hydroxy-1,2,3-propanetricarboxylate'
+         'Triethyl citrate (NF)'
+         'Triethylester kyseliny citronove'
+         'Uniflex tec'
+         'Uniplex 80'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         Project:default  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

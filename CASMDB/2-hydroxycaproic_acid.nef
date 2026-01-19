@@ -1,0 +1,440 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:41:48.110073
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:41:48.110073-814037369
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_2-hydroxycaproic_acid`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_2-hydroxycaproic_acid`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               2-hydroxycaproic_acid
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#228B22'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#E9967A'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#228B22'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_2-hydroxycaproic_acid
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-925.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.6155606925
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.1427  .  4.042998595   .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.1598  .  4.035824834   .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.1638  .  4.030986715   .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.1429  .  4.023812954   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.0171  .  1.747228039   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.0273  .  1.739887445   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.0407  .  1.73037804    .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.0673  .  1.723537942   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.0579  .  1.716531012   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.0686  .  1.70735527    .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.0646  .  1.700014677   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0271  .  1.690838936   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0243  .  1.655804286   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.047   .  1.647796366   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.0387  .  1.643792406   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.0614  .  1.635617654   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.0636  .  1.631780526   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.0457  .  1.625107259   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.0573  .  1.619601814   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0412  .  1.612594884   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.0287  .  1.608257261   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.0173  .  1.600416172   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0201  .  1.596078549   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.0238  .  1.388039462   .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.0509  .  1.379030552   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.0578  .  1.369020652   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.0859  .  1.362180553   .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.1231  .  1.352504317   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.0891  .  1.348166693   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.1684  .  1.3408261     .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.1888  .  1.327980062   .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.2005  .  1.31580135    .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.1099  .  1.304289965   .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.0705  .  1.297616699   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.0709  .  1.294613729   .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.0541  .  1.284103334   .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.0208  .  1.27476076    .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.2786  .  0.902726145   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.5468  .  0.8912147601  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.2447  .  0.8793697118  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  0.6092  .  .  .  0  1  1  '(4.0334057744597445, 0.1523)'                ()  ()  ()  ()  .  .
+         1  2  0.3706  .  .  .  0  1  1  '(1.7194714201886607, 0.046325000000000005)'  ()  ()  ()  ()  .  .
+         1  3  0.4453  .  .  .  0  1  1  '(1.6251679251347901, 0.04048181818181818)'   ()  ()  ()  ()  .  .
+         1  4  1.3145  .  .  .  0  1  1  '(1.3313524447883753, 0.09389285714285713)'   ()  ()  ()  ()  .  .
+         1  5  1.0701  .  .  .  0  1  1  '(0.8911035389730108, 0.35669999999999996)'   ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  2-hydroxycaproic_acid  1  1
+         1  1  2-hydroxycaproic_acid  1  2
+         1  1  2-hydroxycaproic_acid  1  3
+         1  1  2-hydroxycaproic_acid  1  4
+         1  2  2-hydroxycaproic_acid  1  5
+         1  2  2-hydroxycaproic_acid  1  6
+         1  2  2-hydroxycaproic_acid  1  7
+         1  2  2-hydroxycaproic_acid  1  8
+         1  2  2-hydroxycaproic_acid  1  9
+         1  2  2-hydroxycaproic_acid  1  10
+         1  2  2-hydroxycaproic_acid  1  11
+         1  2  2-hydroxycaproic_acid  1  12
+         1  3  2-hydroxycaproic_acid  1  13
+         1  3  2-hydroxycaproic_acid  1  14
+         1  3  2-hydroxycaproic_acid  1  15
+         1  3  2-hydroxycaproic_acid  1  16
+         1  3  2-hydroxycaproic_acid  1  17
+         1  3  2-hydroxycaproic_acid  1  18
+         1  3  2-hydroxycaproic_acid  1  19
+         1  3  2-hydroxycaproic_acid  1  20
+         1  3  2-hydroxycaproic_acid  1  21
+         1  3  2-hydroxycaproic_acid  1  22
+         1  3  2-hydroxycaproic_acid  1  23
+         1  4  2-hydroxycaproic_acid  1  24
+         1  4  2-hydroxycaproic_acid  1  25
+         1  4  2-hydroxycaproic_acid  1  26
+         1  4  2-hydroxycaproic_acid  1  27
+         1  4  2-hydroxycaproic_acid  1  28
+         1  4  2-hydroxycaproic_acid  1  29
+         1  4  2-hydroxycaproic_acid  1  30
+         1  4  2-hydroxycaproic_acid  1  31
+         1  4  2-hydroxycaproic_acid  1  32
+         1  4  2-hydroxycaproic_acid  1  33
+         1  4  2-hydroxycaproic_acid  1  34
+         1  4  2-hydroxycaproic_acid  1  35
+         1  4  2-hydroxycaproic_acid  1  36
+         1  4  2-hydroxycaproic_acid  1  37
+         1  5  2-hydroxycaproic_acid  1  38
+         1  5  2-hydroxycaproic_acid  1  39
+         1  5  2-hydroxycaproic_acid  1  40
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_2-hydroxycaproic_acid
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_2-hydroxycaproic_acid
+      _ccpn_sample.name          pure_2-hydroxycaproic_acid
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        3
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         2-hydroxycaproic_acid  metabolite  Compound  3  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_2-hydroxycaproic_acid.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_2-hydroxycaproic_acid.metabolite
+      _ccpn_substance.name               2-hydroxycaproic_acid
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCCCC(O)C(O)=O
+      _ccpn_substance.inchi              InChI=1S/C6H12O3/c1-2-3-4-5(7)6(8)9/h5,7H,2-4H2,1H3,(H,8,9)
+      _ccpn_substance.cas_number         6064-63-7
+      _ccpn_substance.empirical_formula  C6H12O3
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     132.1577
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            '2-hydroxycaproic acid, also known as 2-hydroxyhexanoic acid is a hydroxy fatty acid that is caproic (hexanoic) acid substituted by a hydroxy group at position 2. It has a role as an animal metabolite. It derives from a hexanoic acid. It is a conjugate acid of a 2-hydroxyhexanoate. 2-hydroxycaproic acid is a branched-chain alpha-keto acid that have been reported in normal human blood (PMID:7130306) and in normal amniotic fluid (PMID:7076774). It has been found that 2-hydroxycaproic acid is the most significant metabolite found in the CSF of patients infected with Nocardia. Nocardia sp. is an uncommon cause of meningitis, and Nocardia meningitis has a clinical picture similar to that of tuberculous meningitis (PMID:3818936; PMID:20615997).'
+      _ccpn_substance.hmdb_accession     HMDB0001624
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '2-hydroxyhexanoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         2-Hydroxycaproate
+         2-Hydroxyhexanoate
+         '2-Hydroxyhexanoic acid'
+         DL-2-Hydroxycaproate
+         'DL-2-Hydroxycaproic acid'
+         DL-2-Hydroxyhexanoate
+         'DL-2-Hydroxyhexanoic acid'
+         'DL-2-Hydroxyhexanoic acidhydroxyhexanoate'
+         'DL-2-Hydroxyhexanoic acidhydroxyhexanoic acid'
+         DL-Hydroxycaproate
+         'DL-Hydroxycaproic acid'
+         Hydroxy-N-caproate
+         'Hydroxy-N-caproic acid'
+         Hydroxycaproate
+         'Hydroxycaproic acid'
+         Hydroxyhexanoate
+         'Hydroxyhexanoic acid'
+         '2-Hydroxycaproic acid'
+         'DL-2-Hydroxy caproate'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:2-hydroxycaproic_acid.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:2-hydroxycaproic_acid.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                              
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_2-hydroxycaproic_acid            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:2-hydroxycaproic_acid               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:47 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:47 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:2-hydroxycaproic_acid.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

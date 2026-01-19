@@ -1,0 +1,500 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:54:58.088349
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:54:58.088349-1385554753
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_procyclidine`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_procyclidine`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               procyclidine
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#6495ED'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#663399'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#6495ED'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_procyclidine
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2926.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.7775348817
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  15.221  .  7.382  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  32.658  .  7.367  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  20.35   .  7.352  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  25.555  .  7.337  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  10.62   .  7.322  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  7.656   .  7.254  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  11.259  .  7.239  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  4.302   .  7.225  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  6.589   .  3.742  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  8.605   .  3.732  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  8.59    .  3.72   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  6.731   .  3.71   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  3.107   .  3.226  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  4.24    .  3.211  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  5.873   .  3.2    .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  3.455   .  3.18   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  1.291   .  2.824  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  3.987   .  2.808  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  5.082   .  2.793  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  5.019   .  2.787  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  3.456   .  2.778  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  3.835   .  2.772  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  1.193   .  2.756  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  5.356   .  2.673  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  8.032   .  2.66   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  8.846   .  2.652  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  9.178   .  2.641  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  6.816   .  2.629  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  6.158   .  2.618  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  8.905   .  2.607  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  7.445   .  2.582  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  5.745   .  2.575  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  3.672   .  2.563  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  3.176   .  2.555  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  4.267   .  2.5    .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  4.923   .  2.492  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  5.355   .  2.481  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  4.948   .  2.476  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  5.381   .  2.471  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  3.096   .  2.455  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  4.479   .  2.182  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  9.422   .  2.167  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  9.99    .  2.16   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  9.27    .  2.154  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  8.471   .  2.148  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  4.981   .  2.138  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  7.831   .  2.021  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  9.729   .  2.013  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  11.805  .  2.006  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  12.369  .  2      .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  6.714   .  1.963  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  5.135   .  1.788  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  5.704   .  1.763  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  8.83    .  1.654  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  14.257  .  1.629  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  10.209  .  1.605  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  5.653   .  1.581  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  5.499   .  1.352  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  6.074   .  1.328  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  1.525   .  1.247  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  3.121   .  1.227  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  4.964   .  1.221  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  3.066   .  1.215  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  3.862   .  1.202  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  5.784   .  1.195  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  2.225   .  1.17   .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  3.03    .  1.12   .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  4.529   .  1.113  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  4.224   .  1.094  .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  6.184   .  1.088  .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  4.324   .  1.062  .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  4.189   .  1.054  .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  6.528   .  1.033  .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  7.35    .  1.029  .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  5.331   .  1.02   .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  7.694   .  1.015  .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  9.297   .  1.008  .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  7.777   .  1.002  .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  7.921   .  0.99   .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  7.016   .  0.982  .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  7.601   .  0.975  .  .  .  .  .  1  .  .  .  1
+         82  82  .  .  7.604   .  0.969  .  .  .  .  .  1  .  .  .  1
+         83  83  .  .  5.154   .  0.95   .  .  .  .  .  1  .  .  .  1
+         84  84  .  .  4.857   .  0.944  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  591.552  .  .  .  0  1  1  '(2.5229047619047615, 7.042285714285716)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  procyclidine  1  1
+         1  1  procyclidine  1  2
+         1  1  procyclidine  1  3
+         1  1  procyclidine  1  4
+         1  1  procyclidine  1  5
+         1  1  procyclidine  1  6
+         1  1  procyclidine  1  7
+         1  1  procyclidine  1  8
+         1  1  procyclidine  1  9
+         1  1  procyclidine  1  10
+         1  1  procyclidine  1  11
+         1  1  procyclidine  1  12
+         1  1  procyclidine  1  13
+         1  1  procyclidine  1  14
+         1  1  procyclidine  1  15
+         1  1  procyclidine  1  16
+         1  1  procyclidine  1  17
+         1  1  procyclidine  1  18
+         1  1  procyclidine  1  19
+         1  1  procyclidine  1  20
+         1  1  procyclidine  1  21
+         1  1  procyclidine  1  22
+         1  1  procyclidine  1  23
+         1  1  procyclidine  1  24
+         1  1  procyclidine  1  25
+         1  1  procyclidine  1  26
+         1  1  procyclidine  1  27
+         1  1  procyclidine  1  28
+         1  1  procyclidine  1  29
+         1  1  procyclidine  1  30
+         1  1  procyclidine  1  31
+         1  1  procyclidine  1  32
+         1  1  procyclidine  1  33
+         1  1  procyclidine  1  34
+         1  1  procyclidine  1  35
+         1  1  procyclidine  1  36
+         1  1  procyclidine  1  37
+         1  1  procyclidine  1  38
+         1  1  procyclidine  1  39
+         1  1  procyclidine  1  40
+         1  1  procyclidine  1  41
+         1  1  procyclidine  1  42
+         1  1  procyclidine  1  43
+         1  1  procyclidine  1  44
+         1  1  procyclidine  1  45
+         1  1  procyclidine  1  46
+         1  1  procyclidine  1  47
+         1  1  procyclidine  1  48
+         1  1  procyclidine  1  49
+         1  1  procyclidine  1  50
+         1  1  procyclidine  1  51
+         1  1  procyclidine  1  52
+         1  1  procyclidine  1  53
+         1  1  procyclidine  1  54
+         1  1  procyclidine  1  55
+         1  1  procyclidine  1  56
+         1  1  procyclidine  1  57
+         1  1  procyclidine  1  58
+         1  1  procyclidine  1  59
+         1  1  procyclidine  1  60
+         1  1  procyclidine  1  61
+         1  1  procyclidine  1  62
+         1  1  procyclidine  1  63
+         1  1  procyclidine  1  64
+         1  1  procyclidine  1  65
+         1  1  procyclidine  1  66
+         1  1  procyclidine  1  67
+         1  1  procyclidine  1  68
+         1  1  procyclidine  1  69
+         1  1  procyclidine  1  70
+         1  1  procyclidine  1  71
+         1  1  procyclidine  1  72
+         1  1  procyclidine  1  73
+         1  1  procyclidine  1  74
+         1  1  procyclidine  1  75
+         1  1  procyclidine  1  76
+         1  1  procyclidine  1  77
+         1  1  procyclidine  1  78
+         1  1  procyclidine  1  79
+         1  1  procyclidine  1  80
+         1  1  procyclidine  1  81
+         1  1  procyclidine  1  82
+         1  1  procyclidine  1  83
+         1  1  procyclidine  1  84
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_procyclidine
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_procyclidine
+      _ccpn_sample.name          pure_procyclidine
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         procyclidine  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_procyclidine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_procyclidine.metabolite
+      _ccpn_substance.name               procyclidine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             C1CCC(CC1)C(CCN2CCCC2)(C3=CC=CC=C3)O
+      _ccpn_substance.inchi              InChI=1S/C19H29NO/c21-19(17-9-3-1-4-10-17,18-11-5-2-6-12-18)13-16-20-14-7-8-15-20/h1,3-4,9-10,18,21H,2,5-8,11-16H2/t19-/m1/s1
+      _ccpn_substance.cas_number         .
+      _ccpn_substance.empirical_formula  'C19 H29 N O'
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     287.43966
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            ''
+      _ccpn_substance.hmdb_accession     .
+      _ccpn_substance.bmrb_accession     bmse000755
+      _ccpn_substance.iupac_name         .
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:procyclidine.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:procyclidine.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                     
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_procyclidine            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:procyclidine               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:54:57 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:54:57 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:procyclidine.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

@@ -1,0 +1,660 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:35:55.426857
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:35:55.426857-229189221
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_3b-hydroxy-5-cholenoic_acid`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_3b-hydroxy-5-cholenoic_acid`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               3b-hydroxy-5-cholenoic_acid
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#663399'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FF1493'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#663399'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_3b-hydroxy-5-cholenoic_acid
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-339.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.3700457911
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1    1    .  .  0.014   .  5.288049949   .  .  .  .  .  1  .  .  .  1
+         2    2    .  .  0.0117  .  5.283848479   .  .  .  .  .  1  .  .  .  1
+         3    3    .  .  0.0117  .  5.282047849   .  .  .  .  .  1  .  .  .  1
+         4    4    .  .  0.0127  .  5.277446239   .  .  .  .  .  1  .  .  .  1
+         5    5    .  .  0.0221  .  3.487219954   .  .  .  .  .  1  .  .  .  1
+         6    6    .  .  0.0362  .  3.478817015   .  .  .  .  .  1  .  .  .  1
+         7    7    .  .  0.0473  .  3.465412325   .  .  .  .  .  1  .  .  .  1
+         8    8    .  .  0.0682  .  3.456409175   .  .  .  .  .  1  .  .  .  1
+         9    9    .  .  0.0468  .  3.446805816   .  .  .  .  .  1  .  .  .  1
+         10   10   .  .  0.035   .  3.433801266   .  .  .  .  .  1  .  .  .  1
+         11   11   .  .  0.0202  .  3.424598047   .  .  .  .  .  1  .  .  .  1
+         12   12   .  .  0.0349  .  2.368828701   .  .  .  .  .  1  .  .  .  1
+         13   13   .  .  0.0421  .  2.358425061   .  .  .  .  .  1  .  .  .  1
+         14   14   .  .  0.043   .  2.348421562   .  .  .  .  .  1  .  .  .  1
+         15   15   .  .  0.0878  .  2.337417712   .  .  .  .  .  1  .  .  .  1
+         16   16   .  .  0.0579  .  2.326814003   .  .  .  .  .  1  .  .  .  1
+         17   17   .  .  0.0625  .  2.316610433   .  .  .  .  .  1  .  .  .  1
+         18   18   .  .  0.0553  .  2.306406864   .  .  .  .  .  1  .  .  .  1
+         19   19   .  .  0.0484  .  2.245185446   .  .  .  .  .  1  .  .  .  1
+         20   20   .  .  0.0979  .  2.235582087   .  .  .  .  .  1  .  .  .  1
+         21   21   .  .  0.148   .  2.222377467   .  .  .  .  .  1  .  .  .  1
+         22   22   .  .  0.1304  .  2.216575437   .  .  .  .  .  1  .  .  .  1
+         23   23   .  .  0.1021  .  2.208372568   .  .  .  .  .  1  .  .  .  1
+         24   24   .  .  0.1243  .  2.203570888   .  .  .  .  .  1  .  .  .  1
+         25   25   .  .  0.1012  .  2.190166198   .  .  .  .  .  1  .  .  .  1
+         26   26   .  .  0.102   .  2.184764309   .  .  .  .  .  1  .  .  .  1
+         27   27   .  .  0.0694  .  2.170759409   .  .  .  .  .  1  .  .  .  1
+         28   28   .  .  0.0641  .  2.16315675    .  .  .  .  .  1  .  .  .  1
+         29   29   .  .  0.0221  .  2.14074891    .  .  .  .  .  1  .  .  .  1
+         30   30   .  .  0.0208  .  2.136947581   .  .  .  .  .  1  .  .  .  1
+         31   31   .  .  0.0106  .  2.000899986   .  .  .  .  .  1  .  .  .  1
+         32   32   .  .  0.013   .  1.989095857   .  .  .  .  .  1  .  .  .  1
+         33   33   .  .  0.0109  .  1.970489348   .  .  .  .  .  1  .  .  .  1
+         34   34   .  .  0.0112  .  1.969088858   .  .  .  .  .  1  .  .  .  1
+         35   35   .  .  0.0227  .  1.963086758   .  .  .  .  .  1  .  .  .  1
+         36   36   .  .  0.0497  .  1.949481998   .  .  .  .  .  1  .  .  .  1
+         37   37   .  .  0.0804  .  1.942879689   .  .  .  .  .  1  .  .  .  1
+         38   38   .  .  0.0922  .  1.939078359   .  .  .  .  .  1  .  .  .  1
+         39   39   .  .  0.0948  .  1.925073459   .  .  .  .  .  1  .  .  .  1
+         40   40   .  .  0.1102  .  1.91847115    .  .  .  .  .  1  .  .  .  1
+         41   41   .  .  0.0685  .  1.91106856    .  .  .  .  .  1  .  .  .  1
+         42   42   .  .  0.0365  .  1.90126513    .  .  .  .  .  1  .  .  .  1
+         43   43   .  .  0.0571  .  1.891061561   .  .  .  .  .  1  .  .  .  1
+         44   44   .  .  0.0548  .  1.886059811   .  .  .  .  .  1  .  .  .  1
+         45   45   .  .  0.0288  .  1.876656522   .  .  .  .  .  1  .  .  .  1
+         46   46   .  .  0.0256  .  1.834841893   .  .  .  .  .  1  .  .  .  1
+         47   47   .  .  0.0334  .  1.822837694   .  .  .  .  .  1  .  .  .  1
+         48   48   .  .  0.0511  .  1.816235384   .  .  .  .  .  1  .  .  .  1
+         49   49   .  .  0.067   .  1.803831045   .  .  .  .  .  1  .  .  .  1
+         50   50   .  .  0.103   .  1.796828595   .  .  .  .  .  1  .  .  .  1
+         51   51   .  .  0.1444  .  1.789826145   .  .  .  .  .  1  .  .  .  1
+         52   52   .  .  0.1747  .  1.784224185   .  .  .  .  .  1  .  .  .  1
+         53   53   .  .  0.1358  .  1.778422156   .  .  .  .  .  1  .  .  .  1
+         54   54   .  .  0.1211  .  1.771019566   .  .  .  .  .  1  .  .  .  1
+         55   55   .  .  0.1861  .  1.764217186   .  .  .  .  .  1  .  .  .  1
+         56   56   .  .  0.1514  .  1.757614877   .  .  .  .  .  1  .  .  .  1
+         57   57   .  .  0.075   .  1.745210537   .  .  .  .  .  1  .  .  .  1
+         58   58   .  .  0.0547  .  1.738008017   .  .  .  .  .  1  .  .  .  1
+         59   59   .  .  0.0342  .  1.731205638   .  .  .  .  .  1  .  .  .  1
+         60   60   .  .  0.0276  .  1.723402908   .  .  .  .  .  1  .  .  .  1
+         61   61   .  .  0.0262  .  1.718001018   .  .  .  .  .  1  .  .  .  1
+         62   62   .  .  0.0192  .  1.571949924   .  .  .  .  .  1  .  .  .  1
+         63   63   .  .  0.0197  .  1.570549434   .  .  .  .  .  1  .  .  .  1
+         64   64   .  .  0.0204  .  1.568548734   .  .  .  .  .  1  .  .  .  1
+         65   65   .  .  0.0416  .  1.557544885   .  .  .  .  .  1  .  .  .  1
+         66   66   .  .  0.0459  .  1.551142645   .  .  .  .  .  1  .  .  .  1
+         67   67   .  .  0.0527  .  1.542939775   .  .  .  .  .  1  .  .  .  1
+         68   68   .  .  0.0728  .  1.537737956   .  .  .  .  .  1  .  .  .  1
+         69   69   .  .  0.0737  .  1.533136346   .  .  .  .  .  1  .  .  .  1
+         70   70   .  .  0.0728  .  1.528134596   .  .  .  .  .  1  .  .  .  1
+         71   71   .  .  0.0724  .  1.524933476   .  .  .  .  .  1  .  .  .  1
+         72   72   .  .  0.0873  .  1.518531236   .  .  .  .  .  1  .  .  .  1
+         73   73   .  .  0.091   .  1.514529837   .  .  .  .  .  1  .  .  .  1
+         74   74   .  .  0.0729  .  1.509127947   .  .  .  .  .  1  .  .  .  1
+         75   75   .  .  0.1043  .  1.494322768   .  .  .  .  .  1  .  .  .  1
+         76   76   .  .  0.1082  .  1.488920878   .  .  .  .  .  1  .  .  .  1
+         77   77   .  .  0.1866  .  1.474115698   .  .  .  .  .  1  .  .  .  1
+         78   78   .  .  0.1851  .  1.469714159   .  .  .  .  .  1  .  .  .  1
+         79   79   .  .  0.1096  .  1.454108699   .  .  .  .  .  1  .  .  .  1
+         80   80   .  .  0.1093  .  1.453108349   .  .  .  .  .  1  .  .  .  1
+         81   81   .  .  0.132   .  1.447506389   .  .  .  .  .  1  .  .  .  1
+         82   82   .  .  0.1819  .  1.43710275    .  .  .  .  .  1  .  .  .  1
+         83   83   .  .  0.1708  .  1.4301003     .  .  .  .  .  1  .  .  .  1
+         84   84   .  .  0.156   .  1.422497641   .  .  .  .  .  1  .  .  .  1
+         85   85   .  .  0.1349  .  1.416095401   .  .  .  .  .  1  .  .  .  1
+         86   86   .  .  0.1693  .  1.403891131   .  .  .  .  .  1  .  .  .  1
+         87   87   .  .  0.1823  .  1.395888332   .  .  .  .  .  1  .  .  .  1
+         88   88   .  .  0.1338  .  1.382883782   .  .  .  .  .  1  .  .  .  1
+         89   89   .  .  0.1338  .  1.382283572   .  .  .  .  .  1  .  .  .  1
+         90   90   .  .  0.1337  .  1.379482592   .  .  .  .  .  1  .  .  .  1
+         91   91   .  .  0.1375  .  1.372880283   .  .  .  .  .  1  .  .  .  1
+         92   92   .  .  0.0814  .  1.364077203   .  .  .  .  .  1  .  .  .  1
+         93   93   .  .  0.0626  .  1.352473143   .  .  .  .  .  1  .  .  .  1
+         94   94   .  .  0.041   .  1.346270974   .  .  .  .  .  1  .  .  .  1
+         95   95   .  .  0.0289  .  1.333266424   .  .  .  .  .  1  .  .  .  1
+         96   96   .  .  0.0505  .  1.326063905   .  .  .  .  .  1  .  .  .  1
+         97   97   .  .  0.0541  .  1.315660265   .  .  .  .  .  1  .  .  .  1
+         98   98   .  .  0.0764  .  1.306457045   .  .  .  .  .  1  .  .  .  1
+         99   99   .  .  0.1212  .  1.301255226   .  .  .  .  .  1  .  .  .  1
+         100  100  .  .  0.0756  .  1.288850886   .  .  .  .  .  1  .  .  .  1
+         101  101  .  .  0.0884  .  1.279047457   .  .  .  .  .  1  .  .  .  1
+         102  102  .  .  0.0951  .  1.269444097   .  .  .  .  .  1  .  .  .  1
+         103  103  .  .  0.1341  .  1.263241927   .  .  .  .  .  1  .  .  .  1
+         104  104  .  .  0.1043  .  1.251237728   .  .  .  .  .  1  .  .  .  1
+         105  105  .  .  0.1236  .  1.226629119   .  .  .  .  .  1  .  .  .  1
+         106  106  .  .  0.2276  .  1.215825339   .  .  .  .  .  1  .  .  .  1
+         107  107  .  .  0.1158  .  1.20602191    .  .  .  .  .  1  .  .  .  1
+         108  108  .  .  0.2934  .  1.18661512    .  .  .  .  .  1  .  .  .  1
+         109  109  .  .  0.0448  .  1.152803292   .  .  .  .  .  1  .  .  .  1
+         110  110  .  .  0.0446  .  1.151802942   .  .  .  .  .  1  .  .  .  1
+         111  111  .  .  0.0448  .  1.150602522   .  .  .  .  .  1  .  .  .  1
+         112  112  .  .  0.0455  .  1.149001962   .  .  .  .  .  1  .  .  .  1
+         113  113  .  .  0.0434  .  1.145000562   .  .  .  .  .  1  .  .  .  1
+         114  114  .  .  0.0447  .  1.143400002   .  .  .  .  .  1  .  .  .  1
+         115  115  .  .  0.0434  .  1.136197482   .  .  .  .  .  1  .  .  .  1
+         116  116  .  .  0.0433  .  1.134997063   .  .  .  .  .  1  .  .  .  1
+         117  117  .  .  0.0434  .  1.134196783   .  .  .  .  .  1  .  .  .  1
+         118  118  .  .  0.0711  .  1.126594123   .  .  .  .  .  1  .  .  .  1
+         119  119  .  .  0.0695  .  1.117590973   .  .  .  .  .  1  .  .  .  1
+         120  120  .  .  0.0439  .  1.109188034   .  .  .  .  .  1  .  .  .  1
+         121  121  .  .  0.0968  .  1.100985164   .  .  .  .  .  1  .  .  .  1
+         122  122  .  .  0.0895  .  1.091982014   .  .  .  .  .  1  .  .  .  1
+         123  123  .  .  0.0679  .  1.075776345   .  .  .  .  .  1  .  .  .  1
+         124  124  .  .  0.1113  .  1.065772845   .  .  .  .  .  1  .  .  .  1
+         125  125  .  .  0.1473  .  1.046766196   .  .  .  .  .  1  .  .  .  1
+         126  126  .  .  0.126   .  1.039963817   .  .  .  .  .  1  .  .  .  1
+         127  127  .  .  0.1703  .  1.027559477   .  .  .  .  .  1  .  .  .  1
+         128  128  .  .  0.1465  .  1.014754998   .  .  .  .  .  1  .  .  .  1
+         129  129  .  .  0.1335  .  1.006352058   .  .  .  .  .  1  .  .  .  1
+         130  130  .  .  0.0681  .  0.9917469485  .  .  .  .  .  1  .  .  .  1
+         131  131  .  .  0.074   .  0.9863450588  .  .  .  .  .  1  .  .  .  1
+         132  132  .  .  0.0746  .  0.9791425391  .  .  .  .  .  1  .  .  .  1
+         133  133  .  .  1       .  0.9389284707  .  .  .  .  .  1  .  .  .  1
+         134  134  .  .  0.1026  .  0.9589354699  .  .  .  .  .  1  .  .  .  1
+         135  135  .  .  0.0904  .  0.9247235013  .  .  .  .  .  1  .  .  .  1
+         136  136  .  .  0.5502  .  0.8807081032  .  .  .  .  .  1  .  .  .  1
+         137  137  .  .  0.5325  .  0.8677035537  .  .  .  .  .  1  .  .  .  1
+         138  138  .  .  0.0779  .  0.8989144724  .  .  .  .  .  1  .  .  .  1
+         139  139  .  .  0.0362  .  0.6408241832  .  .  .  .  .  1  .  .  .  1
+         140  140  .  .  0.0331  .  0.6378231333  .  .  .  .  .  1  .  .  .  1
+         141  141  .  .  0.9005  .  0.6166157142  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.0501  .  .  .  0  1  1  '(5.282848129084545, 0.012525000000000001)'   ()  ()  ()  ()  .  .
+         1  2   0.2758  .  .  .  0  1  1  '(3.456151942615254, 0.039400000000000004)'   ()  ()  ()  ()  .  .
+         1  3   0.3835  .  .  .  0  1  1  '(2.3375606193919367, 0.054785714285714285)'  ()  ()  ()  ()  .  .
+         1  4   1.0307  .  .  .  0  1  1  '(2.193183920786551, 0.08589166666666664)'    ()  ()  ()  ()  .  .
+         1  5   0.7414  .  .  .  0  1  1  '(1.9355838030587416, 0.04942666666666667)'   ()  ()  ()  ()  .  .
+         1  6   1.4113  .  .  .  0  1  1  '(1.773482927712394, 0.08820625)'             ()  ()  ()  ()  .  .
+         1  7   3.3965  .  .  .  0  1  1  '(1.4665615404902574, 0.10292424242424245)'   ()  ()  ()  ()  .  .
+         1  8   1.7687  .  .  .  0  1  1  '(1.242990398021259, 0.0982611111111111)'     ()  ()  ()  ()  .  .
+         1  9   1.7085  .  .  .  0  1  1  '(1.0737156240999055, 0.085425)'              ()  ()  ()  ()  .  .
+         1  10  1       .  .  .  0  1  1  '(0.9389284707363679, 1.0)'                   ()  ()  ()  ()  .  .
+         1  11  0.193   .  .  .  0  1  1  '(0.941829485615056, 0.0965)'                 ()  ()  ()  ()  .  .
+         1  12  1.0827  .  .  .  0  1  1  '(0.8742058284429044, 0.54135)'               ()  ()  ()  ()  .  .
+         1  13  0.0779  .  .  .  0  1  1  '(0.8989144724096523, 0.0779)'                ()  ()  ()  ()  .  .
+         1  14  0.9698  .  .  .  0  1  1  '(0.6317543435816185, 0.32326666666666665)'   ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   3b-hydroxy-5-cholenoic_acid  1  1
+         1  1   3b-hydroxy-5-cholenoic_acid  1  2
+         1  1   3b-hydroxy-5-cholenoic_acid  1  3
+         1  1   3b-hydroxy-5-cholenoic_acid  1  4
+         1  2   3b-hydroxy-5-cholenoic_acid  1  5
+         1  2   3b-hydroxy-5-cholenoic_acid  1  6
+         1  2   3b-hydroxy-5-cholenoic_acid  1  7
+         1  2   3b-hydroxy-5-cholenoic_acid  1  8
+         1  2   3b-hydroxy-5-cholenoic_acid  1  9
+         1  2   3b-hydroxy-5-cholenoic_acid  1  10
+         1  2   3b-hydroxy-5-cholenoic_acid  1  11
+         1  3   3b-hydroxy-5-cholenoic_acid  1  12
+         1  3   3b-hydroxy-5-cholenoic_acid  1  13
+         1  3   3b-hydroxy-5-cholenoic_acid  1  14
+         1  3   3b-hydroxy-5-cholenoic_acid  1  15
+         1  3   3b-hydroxy-5-cholenoic_acid  1  16
+         1  3   3b-hydroxy-5-cholenoic_acid  1  17
+         1  3   3b-hydroxy-5-cholenoic_acid  1  18
+         1  4   3b-hydroxy-5-cholenoic_acid  1  19
+         1  4   3b-hydroxy-5-cholenoic_acid  1  20
+         1  4   3b-hydroxy-5-cholenoic_acid  1  21
+         1  4   3b-hydroxy-5-cholenoic_acid  1  22
+         1  4   3b-hydroxy-5-cholenoic_acid  1  23
+         1  4   3b-hydroxy-5-cholenoic_acid  1  24
+         1  4   3b-hydroxy-5-cholenoic_acid  1  25
+         1  4   3b-hydroxy-5-cholenoic_acid  1  26
+         1  4   3b-hydroxy-5-cholenoic_acid  1  27
+         1  4   3b-hydroxy-5-cholenoic_acid  1  28
+         1  4   3b-hydroxy-5-cholenoic_acid  1  29
+         1  4   3b-hydroxy-5-cholenoic_acid  1  30
+         1  5   3b-hydroxy-5-cholenoic_acid  1  31
+         1  5   3b-hydroxy-5-cholenoic_acid  1  32
+         1  5   3b-hydroxy-5-cholenoic_acid  1  33
+         1  5   3b-hydroxy-5-cholenoic_acid  1  34
+         1  5   3b-hydroxy-5-cholenoic_acid  1  35
+         1  5   3b-hydroxy-5-cholenoic_acid  1  36
+         1  5   3b-hydroxy-5-cholenoic_acid  1  37
+         1  5   3b-hydroxy-5-cholenoic_acid  1  38
+         1  5   3b-hydroxy-5-cholenoic_acid  1  39
+         1  5   3b-hydroxy-5-cholenoic_acid  1  40
+         1  5   3b-hydroxy-5-cholenoic_acid  1  41
+         1  5   3b-hydroxy-5-cholenoic_acid  1  42
+         1  5   3b-hydroxy-5-cholenoic_acid  1  43
+         1  5   3b-hydroxy-5-cholenoic_acid  1  44
+         1  5   3b-hydroxy-5-cholenoic_acid  1  45
+         1  6   3b-hydroxy-5-cholenoic_acid  1  46
+         1  6   3b-hydroxy-5-cholenoic_acid  1  47
+         1  6   3b-hydroxy-5-cholenoic_acid  1  48
+         1  6   3b-hydroxy-5-cholenoic_acid  1  49
+         1  6   3b-hydroxy-5-cholenoic_acid  1  50
+         1  6   3b-hydroxy-5-cholenoic_acid  1  51
+         1  6   3b-hydroxy-5-cholenoic_acid  1  52
+         1  6   3b-hydroxy-5-cholenoic_acid  1  53
+         1  6   3b-hydroxy-5-cholenoic_acid  1  54
+         1  6   3b-hydroxy-5-cholenoic_acid  1  55
+         1  6   3b-hydroxy-5-cholenoic_acid  1  56
+         1  6   3b-hydroxy-5-cholenoic_acid  1  57
+         1  6   3b-hydroxy-5-cholenoic_acid  1  58
+         1  6   3b-hydroxy-5-cholenoic_acid  1  59
+         1  6   3b-hydroxy-5-cholenoic_acid  1  60
+         1  6   3b-hydroxy-5-cholenoic_acid  1  61
+         1  7   3b-hydroxy-5-cholenoic_acid  1  62
+         1  7   3b-hydroxy-5-cholenoic_acid  1  63
+         1  7   3b-hydroxy-5-cholenoic_acid  1  64
+         1  7   3b-hydroxy-5-cholenoic_acid  1  65
+         1  7   3b-hydroxy-5-cholenoic_acid  1  66
+         1  7   3b-hydroxy-5-cholenoic_acid  1  67
+         1  7   3b-hydroxy-5-cholenoic_acid  1  68
+         1  7   3b-hydroxy-5-cholenoic_acid  1  69
+         1  7   3b-hydroxy-5-cholenoic_acid  1  70
+         1  7   3b-hydroxy-5-cholenoic_acid  1  71
+         1  7   3b-hydroxy-5-cholenoic_acid  1  72
+         1  7   3b-hydroxy-5-cholenoic_acid  1  73
+         1  7   3b-hydroxy-5-cholenoic_acid  1  74
+         1  7   3b-hydroxy-5-cholenoic_acid  1  75
+         1  7   3b-hydroxy-5-cholenoic_acid  1  76
+         1  7   3b-hydroxy-5-cholenoic_acid  1  77
+         1  7   3b-hydroxy-5-cholenoic_acid  1  78
+         1  7   3b-hydroxy-5-cholenoic_acid  1  79
+         1  7   3b-hydroxy-5-cholenoic_acid  1  80
+         1  7   3b-hydroxy-5-cholenoic_acid  1  81
+         1  7   3b-hydroxy-5-cholenoic_acid  1  82
+         1  7   3b-hydroxy-5-cholenoic_acid  1  83
+         1  7   3b-hydroxy-5-cholenoic_acid  1  84
+         1  7   3b-hydroxy-5-cholenoic_acid  1  85
+         1  7   3b-hydroxy-5-cholenoic_acid  1  86
+         1  7   3b-hydroxy-5-cholenoic_acid  1  87
+         1  7   3b-hydroxy-5-cholenoic_acid  1  88
+         1  7   3b-hydroxy-5-cholenoic_acid  1  89
+         1  7   3b-hydroxy-5-cholenoic_acid  1  90
+         1  7   3b-hydroxy-5-cholenoic_acid  1  91
+         1  7   3b-hydroxy-5-cholenoic_acid  1  92
+         1  7   3b-hydroxy-5-cholenoic_acid  1  93
+         1  7   3b-hydroxy-5-cholenoic_acid  1  94
+         1  8   3b-hydroxy-5-cholenoic_acid  1  95
+         1  8   3b-hydroxy-5-cholenoic_acid  1  96
+         1  8   3b-hydroxy-5-cholenoic_acid  1  97
+         1  8   3b-hydroxy-5-cholenoic_acid  1  98
+         1  8   3b-hydroxy-5-cholenoic_acid  1  99
+         1  8   3b-hydroxy-5-cholenoic_acid  1  100
+         1  8   3b-hydroxy-5-cholenoic_acid  1  101
+         1  8   3b-hydroxy-5-cholenoic_acid  1  102
+         1  8   3b-hydroxy-5-cholenoic_acid  1  103
+         1  8   3b-hydroxy-5-cholenoic_acid  1  104
+         1  8   3b-hydroxy-5-cholenoic_acid  1  105
+         1  8   3b-hydroxy-5-cholenoic_acid  1  106
+         1  8   3b-hydroxy-5-cholenoic_acid  1  107
+         1  8   3b-hydroxy-5-cholenoic_acid  1  108
+         1  8   3b-hydroxy-5-cholenoic_acid  1  109
+         1  8   3b-hydroxy-5-cholenoic_acid  1  110
+         1  8   3b-hydroxy-5-cholenoic_acid  1  111
+         1  8   3b-hydroxy-5-cholenoic_acid  1  112
+         1  9   3b-hydroxy-5-cholenoic_acid  1  113
+         1  9   3b-hydroxy-5-cholenoic_acid  1  114
+         1  9   3b-hydroxy-5-cholenoic_acid  1  115
+         1  9   3b-hydroxy-5-cholenoic_acid  1  116
+         1  9   3b-hydroxy-5-cholenoic_acid  1  117
+         1  9   3b-hydroxy-5-cholenoic_acid  1  118
+         1  9   3b-hydroxy-5-cholenoic_acid  1  119
+         1  9   3b-hydroxy-5-cholenoic_acid  1  120
+         1  9   3b-hydroxy-5-cholenoic_acid  1  121
+         1  9   3b-hydroxy-5-cholenoic_acid  1  122
+         1  9   3b-hydroxy-5-cholenoic_acid  1  123
+         1  9   3b-hydroxy-5-cholenoic_acid  1  124
+         1  9   3b-hydroxy-5-cholenoic_acid  1  125
+         1  9   3b-hydroxy-5-cholenoic_acid  1  126
+         1  9   3b-hydroxy-5-cholenoic_acid  1  127
+         1  9   3b-hydroxy-5-cholenoic_acid  1  128
+         1  9   3b-hydroxy-5-cholenoic_acid  1  129
+         1  9   3b-hydroxy-5-cholenoic_acid  1  130
+         1  9   3b-hydroxy-5-cholenoic_acid  1  131
+         1  9   3b-hydroxy-5-cholenoic_acid  1  132
+         1  10  3b-hydroxy-5-cholenoic_acid  1  133
+         1  11  3b-hydroxy-5-cholenoic_acid  1  134
+         1  11  3b-hydroxy-5-cholenoic_acid  1  135
+         1  12  3b-hydroxy-5-cholenoic_acid  1  136
+         1  12  3b-hydroxy-5-cholenoic_acid  1  137
+         1  13  3b-hydroxy-5-cholenoic_acid  1  138
+         1  14  3b-hydroxy-5-cholenoic_acid  1  139
+         1  14  3b-hydroxy-5-cholenoic_acid  1  140
+         1  14  3b-hydroxy-5-cholenoic_acid  1  141
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_3b-hydroxy-5-cholenoic_acid
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_3b-hydroxy-5-cholenoic_acid
+      _ccpn_sample.name          pure_3b-hydroxy-5-cholenoic_acid
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         3b-hydroxy-5-cholenoic_acid  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_3b-hydroxy-5-cholenoic_acid.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_3b-hydroxy-5-cholenoic_acid.metabolite
+      _ccpn_substance.name               3b-hydroxy-5-cholenoic_acid
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]12CC[C@H]([C@H](C)CCC(O)=O)[C@@]1(C)CC[C@@]1([H])[C@@]2([H])CC=C2C[C@@H](O)CC[C@]12C'
+      _ccpn_substance.inchi              InChI=1S/C24H38O3/c1-15(4-9-22(26)27)19-7-8-20-18-6-5-16-14-17(25)10-12-23(16,2)21(18)11-13-24(19,20)3/h5,15,17-21,25H,4,6-14H2,1-3H3,(H,26,27)/t15-,17+,18+,19-,20+,21+,23+,24-/m1/s1
+      _ccpn_substance.cas_number         5255-17-4
+      _ccpn_substance.empirical_formula  C24H38O3
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     374.5567
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            '3b-Hydroxy-5-cholenoic acid, also known as 3b-hydroxy-chol-5-en-24-oate or cholenate, belongs to the class of organic compounds known as monohydroxy bile acids. These are bile acids bearing a hydroxyl group. Bile acids facilitate fat absorption and cholesterol excretion. Bile acids are steroid acids found predominantly in the bile of mammals. The distinction between different bile acids is minute, and depends only on the presence or absence of hydroxyl groups on positions 3, 7, and 12. Bile acids are physiological detergents that facilitate excretion, absorption, and transport of fats and sterols in the intestine and liver. Bile acids are also steroidal amphipathic molecules derived from the catabolism of cholesterol. They modulate bile flow and lipid secretion, are essential for the absorption of dietary fats and vitamins, and have been implicated in the regulation of all the key enzymes involved in cholesterol homeostasis. Bile acids recirculate through the liver, bile ducts, small intestine, and portal vein to form an enterohepatic circuit. They exist as anions at physiological pH, and consequently require a carrier for transport across the membranes of the enterohepatic tissues. The unique detergent properties of bile acids are essential for the digestion and intestinal absorption of hydrophobic nutrients. Bile acids have potent toxic properties (e.g. membrane disruption) and there are a plethora of mechanisms to limit their accumulation in blood and tissues (PMID: 11316487 , 16037564 , 12576301 , 11907135 ). When present in sufficiently high levels, bile acids can act as hepatotoxins and metabotoxisn. A hepatotoxin causes damage to the liver or liver cells. A metabotoxin is an endogenously produced metabolite that causes adverse health effects at chronically high levels. Among the primary bile acids, cholic acid is considered to be the least hepatotoxic while deoxycholic acid is the most hepatoxic (PMID: 1641875 ). The liver toxicity of bile acids appears to be due to their ability to peroxidate lipids and to lyse liver cells. Chronically high levels of cholic acid are associated with familial hypercholanemia. In hypercholanemia, bile acids are elevated in the blood. This disease causes liver damage, extensive itching, poor fat absorption, and can lead to rickets due to lack of calcium in bones. The deficiency of normal bile acids in the intestines results in a deficiency of vitamin K, which also adversely affects clotting of the blood. '
+      _ccpn_substance.hmdb_accession     HMDB0000308
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '(4R)-4-[(1S,2R,5S,10S,11S,14R,15R)-5-hydroxy-2,15-dimethyltetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadec-7-en-14-yl]pentanoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         3b-Hydroxy-5-cholenoate
+         3b-Hydroxy-chol-5-en-24-Oate
+         '3b-Hydroxy-chol-5-en-24-Oic acid'
+         3b-Hydroxychol-5-en-24-ate
+         '3b-Hydroxychol-5-en-24-ic acid'
+         3b-Hydroxychol-5-en-24-Oate
+         '3b-Hydroxychol-5-en-24-Oic acid'
+         3b-Hydroxychol-5-enoate
+         '3b-Hydroxychol-5-enoic acid'
+         3b-Hydroxycholenoate
+         '3b-Hydroxycholenoic acid'
+         '3beta-Hydroxy-5-cholenic acid'
+         3beta-Hydroxy-5-cholenoate
+         '3beta-Hydroxy-5-cholenoic acid'
+         3beta-Hydroxy-chol-5-en-24-Oate
+         '3beta-Hydroxy-chol-5-en-24-Oic acid'
+         '3beta-Hydroxy-delta5-cholenic acid'
+         3beta-Hydroxychol-5-en-24-Oate
+         '3beta-Hydroxychol-5-en-24-Oic acid'
+         Cholenate
+         'Cholenic acid'
+         D5-Cholenate
+         'D5-Cholenic acid'
+         '3 beta-Hydroxy-5-cholenic acid'
+         '3 beta-Hydroxy-delta 5-cholenic acid, sodium salt'
+         '3 beta-Hydroxy-delta 5-cholenic acid'
+         '3 beta-Hydroxy-5-cholenoic acid'
+         (4R)-4-[(1S,2R,5S,10S,11S,14R,15R)-5-Hydroxy-2,15-dimethyltetracyclo[8.7.0.0²,⁷.0¹¹,¹⁵]heptadec-7-en-14-yl]pentanoate
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:3b-hydroxy-5-cholenoic_acid.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:3b-hydroxy-5-cholenoic_acid.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                    
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_3b-hydroxy-5-cholenoic_acid            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:3b-hydroxy-5-cholenoic_acid               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:35:55 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:35:55 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:3b-hydroxy-5-cholenoic_acid.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

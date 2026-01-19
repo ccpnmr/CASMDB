@@ -1,0 +1,1560 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:51:34.136447
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:51:34.136447-411327712
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_d_fructose`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_d_fructose`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               d_fructose
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FFA500'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#8B4513'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FFA500'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_d_fructose
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2172.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.9741341235
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  4.67   .  4.1056  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  3.22   .  4.1004  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  3.19   .  4.0985  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  6.19   .  4.0265  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  7.02   .  4.0246  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  7.1    .  4.0051  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  8.16   .  4.0033  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  5.6    .  3.9858  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  6.15   .  3.9832  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  5.96   .  3.9802  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  5.12   .  3.8949  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  4.36   .  3.8891  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  6.69   .  3.8782  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  6.1    .  3.8724  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  2.38   .  3.8006  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  9.78   .  3.7926  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  2.59   .  3.7805  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  8.22   .  3.7757  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  11.53  .  3.7112  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  6.57   .  3.7041  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  6.8    .  3.7009  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  15     .  3.6916  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  6.11   .  3.6828  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  5.95   .  3.6796  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  2.64   .  3.6752  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  2.22   .  3.6651  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  1.86   .  3.6549  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  1.84   .  3.6448  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  1.86   .  3.6402  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  1.81   .  3.6372  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  2.13   .  3.5916  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  5.06   .  3.5713  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  13.71  .  3.5533  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  5.11   .  3.5444  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  11.05  .  3.5337  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  2.26   .  3.5242  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  206.01  .  .  .  0  1  1  '(3.7889805555555562, 5.7225)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  d_fructose  1  1
+         1  1  d_fructose  1  2
+         1  1  d_fructose  1  3
+         1  1  d_fructose  1  4
+         1  1  d_fructose  1  5
+         1  1  d_fructose  1  6
+         1  1  d_fructose  1  7
+         1  1  d_fructose  1  8
+         1  1  d_fructose  1  9
+         1  1  d_fructose  1  10
+         1  1  d_fructose  1  11
+         1  1  d_fructose  1  12
+         1  1  d_fructose  1  13
+         1  1  d_fructose  1  14
+         1  1  d_fructose  1  15
+         1  1  d_fructose  1  16
+         1  1  d_fructose  1  17
+         1  1  d_fructose  1  18
+         1  1  d_fructose  1  19
+         1  1  d_fructose  1  20
+         1  1  d_fructose  1  21
+         1  1  d_fructose  1  22
+         1  1  d_fructose  1  23
+         1  1  d_fructose  1  24
+         1  1  d_fructose  1  25
+         1  1  d_fructose  1  26
+         1  1  d_fructose  1  27
+         1  1  d_fructose  1  28
+         1  1  d_fructose  1  29
+         1  1  d_fructose  1  30
+         1  1  d_fructose  1  31
+         1  1  d_fructose  1  32
+         1  1  d_fructose  1  33
+         1  1  d_fructose  1  34
+         1  1  d_fructose  1  35
+         1  1  d_fructose  1  36
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_d_fructose_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_d_fructose_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               d_fructose_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#008000'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#9ACD32'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#008000'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_d_fructose_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2195.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.9530792717
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  4.04   .  4.1063  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  3.73   .  4.0995  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  6.02   .  4.0265  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  7.8    .  4.0245  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  6.89   .  4.0051  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  9.06   .  4.0032  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  5.97   .  3.9867  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  6.82   .  3.9841  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  6.66   .  3.9812  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  4.91   .  3.8957  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  4.24   .  3.8899  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  6.46   .  3.8789  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  5.98   .  3.8732  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  1.51   .  3.8198  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  1.43   .  3.8148  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  1.22   .  3.8096  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  2.44   .  3.8     .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  9.47   .  3.7931  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  2.81   .  3.7801  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  7      .  3.7762  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  11.38  .  3.7108  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  6.93   .  3.7052  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  7.62   .  3.702   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  15     .  3.6912  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  6.42   .  3.6839  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  6.74   .  3.6807  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  3.14   .  3.6761  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  2.5    .  3.6659  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  1.92   .  3.6557  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  1.67   .  3.6454  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  2.12   .  3.6413  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  2.13   .  3.6382  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  2.18   .  3.5925  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  5.18   .  3.5723  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  13.63  .  3.5553  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  5.41   .  3.5454  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  10.97  .  3.5357  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  2.37   .  3.5251  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  211.77  .  .  .  0  1  1  '(3.783449999999999, 5.5728947368421045)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  d_fructose_1  1  1
+         1  1  d_fructose_1  1  2
+         1  1  d_fructose_1  1  3
+         1  1  d_fructose_1  1  4
+         1  1  d_fructose_1  1  5
+         1  1  d_fructose_1  1  6
+         1  1  d_fructose_1  1  7
+         1  1  d_fructose_1  1  8
+         1  1  d_fructose_1  1  9
+         1  1  d_fructose_1  1  10
+         1  1  d_fructose_1  1  11
+         1  1  d_fructose_1  1  12
+         1  1  d_fructose_1  1  13
+         1  1  d_fructose_1  1  14
+         1  1  d_fructose_1  1  15
+         1  1  d_fructose_1  1  16
+         1  1  d_fructose_1  1  17
+         1  1  d_fructose_1  1  18
+         1  1  d_fructose_1  1  19
+         1  1  d_fructose_1  1  20
+         1  1  d_fructose_1  1  21
+         1  1  d_fructose_1  1  22
+         1  1  d_fructose_1  1  23
+         1  1  d_fructose_1  1  24
+         1  1  d_fructose_1  1  25
+         1  1  d_fructose_1  1  26
+         1  1  d_fructose_1  1  27
+         1  1  d_fructose_1  1  28
+         1  1  d_fructose_1  1  29
+         1  1  d_fructose_1  1  30
+         1  1  d_fructose_1  1  31
+         1  1  d_fructose_1  1  32
+         1  1  d_fructose_1  1  33
+         1  1  d_fructose_1  1  34
+         1  1  d_fructose_1  1  35
+         1  1  d_fructose_1  1  36
+         1  1  d_fructose_1  1  37
+         1  1  d_fructose_1  1  38
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_d_fructose_2`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_d_fructose_2`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               d_fructose_2
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#00BFFF'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#008080'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#00BFFF'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_d_fructose_2
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2335.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.9406507925
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.88  .  4.1111  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.61  .  4.1027  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  1.57  .  4.0308  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  1.89  .  4.0051  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  1.43  .  3.988   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  1.55  .  3.9847  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  1.53  .  3.9815  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  1.13  .  3.9006  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.93  .  3.8937  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  1.58  .  3.8806  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  1.43  .  3.8737  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.51  .  3.8065  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  2.54  .  3.7965  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.49  .  3.783   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  1.84  .  3.7764  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  2.24  .  3.7166  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  1.51  .  3.7071  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  1.59  .  3.7036  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  3.04  .  3.6931  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  1.52  .  3.6814  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  1.64  .  3.6782  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.5   .  3.667   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.35  .  3.6547  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.48  .  3.6418  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.74  .  3.5704  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  2.79  .  3.5558  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.77  .  3.5451  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  2.14  .  3.5324  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  39.22  .  .  .  0  1  1  '(3.7950750000000006, 1.4007142857142856)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  d_fructose_2  1  1
+         1  1  d_fructose_2  1  2
+         1  1  d_fructose_2  1  3
+         1  1  d_fructose_2  1  4
+         1  1  d_fructose_2  1  5
+         1  1  d_fructose_2  1  6
+         1  1  d_fructose_2  1  7
+         1  1  d_fructose_2  1  8
+         1  1  d_fructose_2  1  9
+         1  1  d_fructose_2  1  10
+         1  1  d_fructose_2  1  11
+         1  1  d_fructose_2  1  12
+         1  1  d_fructose_2  1  13
+         1  1  d_fructose_2  1  14
+         1  1  d_fructose_2  1  15
+         1  1  d_fructose_2  1  16
+         1  1  d_fructose_2  1  17
+         1  1  d_fructose_2  1  18
+         1  1  d_fructose_2  1  19
+         1  1  d_fructose_2  1  20
+         1  1  d_fructose_2  1  21
+         1  1  d_fructose_2  1  22
+         1  1  d_fructose_2  1  23
+         1  1  d_fructose_2  1  24
+         1  1  d_fructose_2  1  25
+         1  1  d_fructose_2  1  26
+         1  1  d_fructose_2  1  27
+         1  1  d_fructose_2  1  28
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_d_fructose_3`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_d_fructose_3`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               d_fructose_3
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#483D8B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#0000CD'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#483D8B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_d_fructose_3
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2336.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.4554744314
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.67  .  4.1114  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.37  .  4.1057  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.44  .  4.1025  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.84  .  4.0329  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.87  .  4.0308  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.95  .  4.0072  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  1.05  .  4.0051  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.83  .  3.988   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.89  .  3.9847  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.86  .  3.9813  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.17  .  3.9305  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.77  .  3.9007  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.62  .  3.8938  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  1.09  .  3.8806  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.98  .  3.8737  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.13  .  3.8293  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.17  .  3.8207  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.14  .  3.8143  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.3   .  3.8071  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  1.92  .  3.7964  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.29  .  3.7833  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  1.37  .  3.7763  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  1.33  .  3.7168  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.88  .  3.7069  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.9   .  3.7032  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  1.78  .  3.6933  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.86  .  3.6813  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.89  .  3.6779  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.26  .  3.6667  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.19  .  3.6545  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.25  .  3.6415  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.18  .  3.6375  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.17  .  3.5943  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.47  .  3.5701  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  1.68  .  3.5555  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.47  .  3.5447  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  1.3   .  3.532   .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.18  .  3.5204  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  27.51  .  .  .  0  1  1  '(3.8040236842105277, 0.7239473684210526)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  d_fructose_3  1  1
+         1  1  d_fructose_3  1  2
+         1  1  d_fructose_3  1  3
+         1  1  d_fructose_3  1  4
+         1  1  d_fructose_3  1  5
+         1  1  d_fructose_3  1  6
+         1  1  d_fructose_3  1  7
+         1  1  d_fructose_3  1  8
+         1  1  d_fructose_3  1  9
+         1  1  d_fructose_3  1  10
+         1  1  d_fructose_3  1  11
+         1  1  d_fructose_3  1  12
+         1  1  d_fructose_3  1  13
+         1  1  d_fructose_3  1  14
+         1  1  d_fructose_3  1  15
+         1  1  d_fructose_3  1  16
+         1  1  d_fructose_3  1  17
+         1  1  d_fructose_3  1  18
+         1  1  d_fructose_3  1  19
+         1  1  d_fructose_3  1  20
+         1  1  d_fructose_3  1  21
+         1  1  d_fructose_3  1  22
+         1  1  d_fructose_3  1  23
+         1  1  d_fructose_3  1  24
+         1  1  d_fructose_3  1  25
+         1  1  d_fructose_3  1  26
+         1  1  d_fructose_3  1  27
+         1  1  d_fructose_3  1  28
+         1  1  d_fructose_3  1  29
+         1  1  d_fructose_3  1  30
+         1  1  d_fructose_3  1  31
+         1  1  d_fructose_3  1  32
+         1  1  d_fructose_3  1  33
+         1  1  d_fructose_3  1  34
+         1  1  d_fructose_3  1  35
+         1  1  d_fructose_3  1  36
+         1  1  d_fructose_3  1  37
+         1  1  d_fructose_3  1  38
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_d_fructose_4`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_d_fructose_4`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               d_fructose_4
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#8B008B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#EE82EE'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#8B008B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_d_fructose_4
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2337.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8484919873
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  23187020  .  4.107  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  21032106  .  4.101  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  43092404  .  4.029  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  52634340  .  4.003  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  48896212  .  3.985  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  22196826  .  3.9    .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  19437730  .  3.893  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  31207500  .  3.879  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  28250174  .  3.872  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  10487905  .  3.818  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  19107200  .  3.804  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  46223876  .  3.795  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  35521980  .  3.775  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  59880612  .  3.713  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  51880680  .  3.709  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  75208064  .  3.69   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  50337844  .  3.679  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  17634272  .  3.668  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  10423708  .  3.655  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  18526450  .  3.643  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  8473112   .  3.596  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  27468246  .  3.571  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  63485844  .  3.559  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  29648620  .  3.548  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  48156524  .  3.536  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  10794677  .  3.524  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  873193926  .  .  .  0  1  1  '(3.771230769230769, 33584381.76923077)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  d_fructose_4  1  1
+         1  1  d_fructose_4  1  2
+         1  1  d_fructose_4  1  3
+         1  1  d_fructose_4  1  4
+         1  1  d_fructose_4  1  5
+         1  1  d_fructose_4  1  6
+         1  1  d_fructose_4  1  7
+         1  1  d_fructose_4  1  8
+         1  1  d_fructose_4  1  9
+         1  1  d_fructose_4  1  10
+         1  1  d_fructose_4  1  11
+         1  1  d_fructose_4  1  12
+         1  1  d_fructose_4  1  13
+         1  1  d_fructose_4  1  14
+         1  1  d_fructose_4  1  15
+         1  1  d_fructose_4  1  16
+         1  1  d_fructose_4  1  17
+         1  1  d_fructose_4  1  18
+         1  1  d_fructose_4  1  19
+         1  1  d_fructose_4  1  20
+         1  1  d_fructose_4  1  21
+         1  1  d_fructose_4  1  22
+         1  1  d_fructose_4  1  23
+         1  1  d_fructose_4  1  24
+         1  1  d_fructose_4  1  25
+         1  1  d_fructose_4  1  26
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_d_fructose
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_d_fructose
+      _ccpn_sample.name          pure_d_fructose
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         d_fructose  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_d_fructose_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_d_fructose_1
+      _ccpn_sample.name          pure_d_fructose_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         d_fructose  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_d_fructose_2
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_d_fructose_2
+      _ccpn_sample.name          pure_d_fructose_2
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        0.5
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         d_fructose  metabolite  Compound  0.5  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_d_fructose_3
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_d_fructose_3
+      _ccpn_sample.name          pure_d_fructose_3
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        2
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         d_fructose  metabolite  Compound  2  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_d_fructose_4
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_d_fructose_4
+      _ccpn_sample.name          pure_d_fructose_4
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         d_fructose  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_d_fructose.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_d_fructose.metabolite
+      _ccpn_substance.name               d_fructose
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             C(C1C(C(C(O1)(CO)O)O)O)O
+      _ccpn_substance.inchi              InChI=1S/C6H12O6/c7-1-3-4(9)5(10)6(11,2-8)12-3/h3-5,7-11H,1-2H2/t3-,4-,5+,6+/m1/s1
+      _ccpn_substance.cas_number         .
+      _ccpn_substance.empirical_formula  'C6 H12 O6'
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     180.15588
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            ''
+      _ccpn_substance.hmdb_accession     .
+      _ccpn_substance.bmrb_accession     bmse001005
+      _ccpn_substance.iupac_name         .
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:d_fructose.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:d_fructose_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:d_fructose_2.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:d_fructose_3.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:d_fructose_4.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:d_fructose.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:d_fructose_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:d_fructose_2.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:d_fructose_3.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:d_fructose_4.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                     
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_d_fructose              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_d_fructose_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_d_fructose_2            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_d_fructose_3            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_d_fructose_4            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:d_fructose                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:51:33 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:51:33 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:d_fructose_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:51:33 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:51:33 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:d_fructose_2               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:51:33 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:51:33 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:d_fructose_3               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:51:33 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:51:33 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:d_fructose_4               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:51:33 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:51:33 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:d_fructose.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:d_fructose_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:d_fructose_2.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:d_fructose_3.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:d_fructose_4.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

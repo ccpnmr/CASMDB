@@ -1,0 +1,907 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:38:37.531092
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:38:37.531092-559525782
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_lithocholic_acid`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_lithocholic_acid`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               lithocholic_acid
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#2F705C'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#20B2AA'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#2F705C'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_lithocholic_acid
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   .
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1    1    .  .  0.0106  .  3.67  .  .  .  .  .  1  .  .  .  1
+         2    2    .  .  0.0211  .  3.66  .  .  .  .  .  1  .  .  .  1
+         3    3    .  .  0.0258  .  3.65  .  .  .  .  .  1  .  .  .  1
+         4    4    .  .  0.0429  .  3.64  .  .  .  .  .  1  .  .  .  1
+         5    5    .  .  0.0255  .  3.63  .  .  .  .  .  1  .  .  .  1
+         6    6    .  .  0.0217  .  3.62  .  .  .  .  .  1  .  .  .  1
+         7    7    .  .  0.0107  .  3.61  .  .  .  .  .  1  .  .  .  1
+         8    8    .  .  0.021   .  2.44  .  .  .  .  .  1  .  .  .  1
+         9    9    .  .  0.0234  .  2.43  .  .  .  .  .  1  .  .  .  1
+         10   10   .  .  0.0246  .  2.42  .  .  .  .  .  1  .  .  .  1
+         11   11   .  .  0.0519  .  2.41  .  .  .  .  .  1  .  .  .  1
+         12   12   .  .  0.0337  .  2.4   .  .  .  .  .  1  .  .  .  1
+         13   13   .  .  0.0371  .  2.39  .  .  .  .  .  1  .  .  .  1
+         14   14   .  .  0.0334  .  2.38  .  .  .  .  .  1  .  .  .  1
+         15   15   .  .  0.032   .  2.3   .  .  .  .  .  1  .  .  .  1
+         16   16   .  .  0.038   .  2.29  .  .  .  .  .  1  .  .  .  1
+         17   17   .  .  0.0373  .  2.28  .  .  .  .  .  1  .  .  .  1
+         18   18   .  .  0.0498  .  2.27  .  .  .  .  .  1  .  .  .  1
+         19   19   .  .  0.0245  .  2.25  .  .  .  .  .  1  .  .  .  1
+         20   20   .  .  0.0239  .  2.25  .  .  .  .  .  1  .  .  .  1
+         21   21   .  .  0.0229  .  2.24  .  .  .  .  .  1  .  .  .  1
+         22   22   .  .  0.0403  .  1.98  .  .  .  .  .  1  .  .  .  1
+         23   23   .  .  0.0257  .  1.97  .  .  .  .  .  1  .  .  .  1
+         24   24   .  .  0.0285  .  1.96  .  .  .  .  .  1  .  .  .  1
+         25   25   .  .  0.0426  .  1.96  .  .  .  .  .  1  .  .  .  1
+         26   26   .  .  0.0231  .  1.95  .  .  .  .  .  1  .  .  .  1
+         27   27   .  .  0.0202  .  1.89  .  .  .  .  .  1  .  .  .  1
+         28   28   .  .  0.0324  .  1.88  .  .  .  .  .  1  .  .  .  1
+         29   29   .  .  0.0334  .  1.87  .  .  .  .  .  1  .  .  .  1
+         30   30   .  .  0.0321  .  1.87  .  .  .  .  .  1  .  .  .  1
+         31   31   .  .  0.0407  .  1.86  .  .  .  .  .  1  .  .  .  1
+         32   32   .  .  0.0694  .  1.85  .  .  .  .  .  1  .  .  .  1
+         33   33   .  .  0.0542  .  1.85  .  .  .  .  .  1  .  .  .  1
+         34   34   .  .  0.0408  .  1.84  .  .  .  .  .  1  .  .  .  1
+         35   35   .  .  0.0557  .  1.82  .  .  .  .  .  1  .  .  .  1
+         36   36   .  .  0.0602  .  1.82  .  .  .  .  .  1  .  .  .  1
+         37   37   .  .  0.0633  .  1.81  .  .  .  .  .  1  .  .  .  1
+         38   38   .  .  0.0574  .  1.81  .  .  .  .  .  1  .  .  .  1
+         39   39   .  .  0.0244  .  1.8   .  .  .  .  .  1  .  .  .  1
+         40   40   .  .  0.0888  .  1.78  .  .  .  .  .  1  .  .  .  1
+         41   41   .  .  0.0475  .  1.76  .  .  .  .  .  1  .  .  .  1
+         42   42   .  .  0.0243  .  1.73  .  .  .  .  .  1  .  .  .  1
+         43   43   .  .  0.0255  .  1.68  .  .  .  .  .  1  .  .  .  1
+         44   44   .  .  0.0224  .  1.68  .  .  .  .  .  1  .  .  .  1
+         45   45   .  .  0.0256  .  1.66  .  .  .  .  .  1  .  .  .  1
+         46   46   .  .  0.0298  .  1.66  .  .  .  .  .  1  .  .  .  1
+         47   47   .  .  0.0204  .  1.6   .  .  .  .  .  1  .  .  .  1
+         48   48   .  .  0.027   .  1.6   .  .  .  .  .  1  .  .  .  1
+         49   49   .  .  0.0259  .  1.59  .  .  .  .  .  1  .  .  .  1
+         50   50   .  .  0.0313  .  1.59  .  .  .  .  .  1  .  .  .  1
+         51   51   .  .  0.0254  .  1.58  .  .  .  .  .  1  .  .  .  1
+         52   52   .  .  0.0171  .  1.57  .  .  .  .  .  1  .  .  .  1
+         53   53   .  .  0.0174  .  1.54  .  .  .  .  .  1  .  .  .  1
+         54   54   .  .  0.0327  .  1.53  .  .  .  .  .  1  .  .  .  1
+         55   55   .  .  0.032   .  1.53  .  .  .  .  .  1  .  .  .  1
+         56   56   .  .  0.0215  .  1.52  .  .  .  .  .  1  .  .  .  1
+         57   57   .  .  0.0268  .  1.51  .  .  .  .  .  1  .  .  .  1
+         58   58   .  .  0.0262  .  1.5   .  .  .  .  .  1  .  .  .  1
+         59   59   .  .  0.0139  .  1.5   .  .  .  .  .  1  .  .  .  1
+         60   60   .  .  0.0137  .  1.47  .  .  .  .  .  1  .  .  .  1
+         61   61   .  .  0.017   .  1.46  .  .  .  .  .  1  .  .  .  1
+         62   62   .  .  0.027   .  1.45  .  .  .  .  .  1  .  .  .  1
+         63   63   .  .  0.0342  .  1.45  .  .  .  .  .  1  .  .  .  1
+         64   64   .  .  0.0637  .  1.43  .  .  .  .  .  1  .  .  .  1
+         65   65   .  .  0.1402  .  1.41  .  .  .  .  .  1  .  .  .  1
+         66   66   .  .  0.1218  .  1.39  .  .  .  .  .  1  .  .  .  1
+         67   67   .  .  0.1209  .  1.39  .  .  .  .  .  1  .  .  .  1
+         68   68   .  .  0.1045  .  1.38  .  .  .  .  .  1  .  .  .  1
+         69   69   .  .  0.0846  .  1.37  .  .  .  .  .  1  .  .  .  1
+         70   70   .  .  0.0532  .  1.37  .  .  .  .  .  1  .  .  .  1
+         71   71   .  .  0.0573  .  1.35  .  .  .  .  .  1  .  .  .  1
+         72   72   .  .  0.0561  .  1.35  .  .  .  .  .  1  .  .  .  1
+         73   73   .  .  0.0282  .  1.34  .  .  .  .  .  1  .  .  .  1
+         74   74   .  .  0.0426  .  1.33  .  .  .  .  .  1  .  .  .  1
+         75   75   .  .  0.0379  .  1.3   .  .  .  .  .  1  .  .  .  1
+         76   76   .  .  0.0327  .  1.3   .  .  .  .  .  1  .  .  .  1
+         77   77   .  .  0.0226  .  1.29  .  .  .  .  .  1  .  .  .  1
+         78   78   .  .  0.0692  .  1.28  .  .  .  .  .  1  .  .  .  1
+         79   79   .  .  0.0614  .  1.25  .  .  .  .  .  1  .  .  .  1
+         80   80   .  .  0.062   .  1.25  .  .  .  .  .  1  .  .  .  1
+         81   81   .  .  0.0249  .  1.23  .  .  .  .  .  1  .  .  .  1
+         82   82   .  .  0.0235  .  1.22  .  .  .  .  .  1  .  .  .  1
+         83   83   .  .  0.0115  .  1.2   .  .  .  .  .  1  .  .  .  1
+         84   84   .  .  0.0288  .  1.18  .  .  .  .  .  1  .  .  .  1
+         85   85   .  .  0.0287  .  1.17  .  .  .  .  .  1  .  .  .  1
+         86   86   .  .  0.0347  .  1.16  .  .  .  .  .  1  .  .  .  1
+         87   87   .  .  0.0364  .  1.15  .  .  .  .  .  1  .  .  .  1
+         88   88   .  .  0.0393  .  1.14  .  .  .  .  .  1  .  .  .  1
+         89   89   .  .  0.0283  .  1.13  .  .  .  .  .  1  .  .  .  1
+         90   90   .  .  0.0743  .  1.12  .  .  .  .  .  1  .  .  .  1
+         91   91   .  .  0.0755  .  1.1   .  .  .  .  .  1  .  .  .  1
+         92   92   .  .  0.0811  .  1.08  .  .  .  .  .  1  .  .  .  1
+         93   93   .  .  0.0723  .  1.06  .  .  .  .  .  1  .  .  .  1
+         94   94   .  .  0.0793  .  1.06  .  .  .  .  .  1  .  .  .  1
+         95   95   .  .  0.0185  .  1.03  .  .  .  .  .  1  .  .  .  1
+         96   96   .  .  0.0295  .  1.01  .  .  .  .  .  1  .  .  .  1
+         97   97   .  .  0.0267  .  1     .  .  .  .  .  1  .  .  .  1
+         98   98   .  .  0.0458  .  0.98  .  .  .  .  .  1  .  .  .  1
+         99   99   .  .  0.0453  .  0.97  .  .  .  .  .  1  .  .  .  1
+         100  100  .  .  1       .  0.93  .  .  .  .  .  1  .  .  .  1
+         101  101  .  .  0.6178  .  0.65  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.1583  .  .  .  0  1  1  '(3.64, 0.02261428571428571)'                 ()  ()  ()  ()  .  .
+         1  2   0.2251  .  .  .  0  1  1  '(2.4099999999999997, 0.03215714285714286)'   ()  ()  ()  ()  .  .
+         1  3   0.2284  .  .  .  0  1  1  '(2.2685714285714282, 0.03262857142857143)'   ()  ()  ()  ()  .  .
+         1  4   0.1602  .  .  .  0  1  1  '(1.9640000000000004, 0.03204)'               ()  ()  ()  ()  .  .
+         1  5   0.7448  .  .  .  0  1  1  '(1.8275, 0.046549999999999994)'              ()  ()  ()  ()  .  .
+         1  6   0.1033  .  .  .  0  1  1  '(1.67, 0.025825)'                            ()  ()  ()  ()  .  .
+         1  7   0.1471  .  .  .  0  1  1  '(1.5883333333333332, 0.02451666666666667)'   ()  ()  ()  ()  .  .
+         1  8   0.1705  .  .  .  0  1  1  '(1.5185714285714282, 0.024357142857142855)'  ()  ()  ()  ()  .  .
+         1  9   0.965   .  .  .  0  1  1  '(1.396, 0.06433333333333334)'                ()  ()  ()  ()  .  .
+         1  10  0.9429  .  .  .  0  1  1  '(1.1761904761904762, 0.04490000000000001)'   ()  ()  ()  ()  .  .
+         1  11  0.1473  .  .  .  0  1  1  '(0.9900000000000002, 0.036825000000000004)'  ()  ()  ()  ()  .  .
+         1  12  1       .  .  .  0  1  1  '(0.9300000000000015, 1.0)'                   ()  ()  ()  ()  .  .
+         1  13  0.6178  .  .  .  0  1  1  '(0.6500000000000004, 0.6178)'                ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   lithocholic_acid  1  1
+         1  1   lithocholic_acid  1  2
+         1  1   lithocholic_acid  1  3
+         1  1   lithocholic_acid  1  4
+         1  1   lithocholic_acid  1  5
+         1  1   lithocholic_acid  1  6
+         1  1   lithocholic_acid  1  7
+         1  2   lithocholic_acid  1  8
+         1  2   lithocholic_acid  1  9
+         1  2   lithocholic_acid  1  10
+         1  2   lithocholic_acid  1  11
+         1  2   lithocholic_acid  1  12
+         1  2   lithocholic_acid  1  13
+         1  2   lithocholic_acid  1  14
+         1  3   lithocholic_acid  1  15
+         1  3   lithocholic_acid  1  16
+         1  3   lithocholic_acid  1  17
+         1  3   lithocholic_acid  1  18
+         1  3   lithocholic_acid  1  19
+         1  3   lithocholic_acid  1  20
+         1  3   lithocholic_acid  1  21
+         1  4   lithocholic_acid  1  22
+         1  4   lithocholic_acid  1  23
+         1  4   lithocholic_acid  1  24
+         1  4   lithocholic_acid  1  25
+         1  4   lithocholic_acid  1  26
+         1  5   lithocholic_acid  1  27
+         1  5   lithocholic_acid  1  28
+         1  5   lithocholic_acid  1  29
+         1  5   lithocholic_acid  1  30
+         1  5   lithocholic_acid  1  31
+         1  5   lithocholic_acid  1  32
+         1  5   lithocholic_acid  1  33
+         1  5   lithocholic_acid  1  34
+         1  5   lithocholic_acid  1  35
+         1  5   lithocholic_acid  1  36
+         1  5   lithocholic_acid  1  37
+         1  5   lithocholic_acid  1  38
+         1  5   lithocholic_acid  1  39
+         1  5   lithocholic_acid  1  40
+         1  5   lithocholic_acid  1  41
+         1  5   lithocholic_acid  1  42
+         1  6   lithocholic_acid  1  43
+         1  6   lithocholic_acid  1  44
+         1  6   lithocholic_acid  1  45
+         1  6   lithocholic_acid  1  46
+         1  7   lithocholic_acid  1  47
+         1  7   lithocholic_acid  1  48
+         1  7   lithocholic_acid  1  49
+         1  7   lithocholic_acid  1  50
+         1  7   lithocholic_acid  1  51
+         1  7   lithocholic_acid  1  52
+         1  8   lithocholic_acid  1  53
+         1  8   lithocholic_acid  1  54
+         1  8   lithocholic_acid  1  55
+         1  8   lithocholic_acid  1  56
+         1  8   lithocholic_acid  1  57
+         1  8   lithocholic_acid  1  58
+         1  8   lithocholic_acid  1  59
+         1  9   lithocholic_acid  1  60
+         1  9   lithocholic_acid  1  61
+         1  9   lithocholic_acid  1  62
+         1  9   lithocholic_acid  1  63
+         1  9   lithocholic_acid  1  64
+         1  9   lithocholic_acid  1  65
+         1  9   lithocholic_acid  1  66
+         1  9   lithocholic_acid  1  67
+         1  9   lithocholic_acid  1  68
+         1  9   lithocholic_acid  1  69
+         1  9   lithocholic_acid  1  70
+         1  9   lithocholic_acid  1  71
+         1  9   lithocholic_acid  1  72
+         1  9   lithocholic_acid  1  73
+         1  9   lithocholic_acid  1  74
+         1  10  lithocholic_acid  1  75
+         1  10  lithocholic_acid  1  76
+         1  10  lithocholic_acid  1  77
+         1  10  lithocholic_acid  1  78
+         1  10  lithocholic_acid  1  79
+         1  10  lithocholic_acid  1  80
+         1  10  lithocholic_acid  1  81
+         1  10  lithocholic_acid  1  82
+         1  10  lithocholic_acid  1  83
+         1  10  lithocholic_acid  1  84
+         1  10  lithocholic_acid  1  85
+         1  10  lithocholic_acid  1  86
+         1  10  lithocholic_acid  1  87
+         1  10  lithocholic_acid  1  88
+         1  10  lithocholic_acid  1  89
+         1  10  lithocholic_acid  1  90
+         1  10  lithocholic_acid  1  91
+         1  10  lithocholic_acid  1  92
+         1  10  lithocholic_acid  1  93
+         1  10  lithocholic_acid  1  94
+         1  10  lithocholic_acid  1  95
+         1  11  lithocholic_acid  1  96
+         1  11  lithocholic_acid  1  97
+         1  11  lithocholic_acid  1  98
+         1  11  lithocholic_acid  1  99
+         1  12  lithocholic_acid  1  100
+         1  13  lithocholic_acid  1  101
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_lithocholic_acid_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_lithocholic_acid_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               lithocholic_acid_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#800000'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#191970'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#800000'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_lithocholic_acid_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-3053.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.7057245562
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  6.314   .  3.529  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  4.179   .  3.519  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  2.893   .  3.506  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  -0.475  .  2.677  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  1.701   .  2.323  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  2.362   .  2.312  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  2.581   .  2.304  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  5.324   .  2.293  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  3.88    .  2.282  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  4.1     .  2.273  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  3.351   .  2.263  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  2.815   .  2.199  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  4.79    .  2.183  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  5.19    .  2.167  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  3.069   .  2.153  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  1.962   .  2.136  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  5.716   .  2.02   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  5.91    .  1.996  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  4.71    .  1.903  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  6.683   .  1.892  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  8.467   .  1.884  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  4.935   .  1.856  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  9.154   .  1.812  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  10.207  .  1.806  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  8.763   .  1.799  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  11.31   .  1.787  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  9.459   .  1.778  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  8.012   .  1.765  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  2.708   .  1.739  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  9.145   .  1.618  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  6.603   .  1.495  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  11.69   .  1.467  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  20.855  .  1.444  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  17.346  .  1.424  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  17.434  .  1.419  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  7.657   .  1.377  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  10.979  .  1.346  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  11.532  .  1.32   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  12.047  .  1.292  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  13.179  .  1.284  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  10.26   .  1.258  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  4.868   .  1.222  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  5.288   .  1.198  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  5.454   .  1.192  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  4.088   .  1.173  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  7.88    .  1.156  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  11.591  .  1.137  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  28.188  .  1.108  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  2.804   .  1.061  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  9.965   .  0.962  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  38.465  .  0.951  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  98.827  .  0.937  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  64.169  .  0.685  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  580.384  .  .  .  0  1  1  '(1.7675849056603772, 10.95064150943396)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  lithocholic_acid_1  1  1
+         1  1  lithocholic_acid_1  1  2
+         1  1  lithocholic_acid_1  1  3
+         1  1  lithocholic_acid_1  1  4
+         1  1  lithocholic_acid_1  1  5
+         1  1  lithocholic_acid_1  1  6
+         1  1  lithocholic_acid_1  1  7
+         1  1  lithocholic_acid_1  1  8
+         1  1  lithocholic_acid_1  1  9
+         1  1  lithocholic_acid_1  1  10
+         1  1  lithocholic_acid_1  1  11
+         1  1  lithocholic_acid_1  1  12
+         1  1  lithocholic_acid_1  1  13
+         1  1  lithocholic_acid_1  1  14
+         1  1  lithocholic_acid_1  1  15
+         1  1  lithocholic_acid_1  1  16
+         1  1  lithocholic_acid_1  1  17
+         1  1  lithocholic_acid_1  1  18
+         1  1  lithocholic_acid_1  1  19
+         1  1  lithocholic_acid_1  1  20
+         1  1  lithocholic_acid_1  1  21
+         1  1  lithocholic_acid_1  1  22
+         1  1  lithocholic_acid_1  1  23
+         1  1  lithocholic_acid_1  1  24
+         1  1  lithocholic_acid_1  1  25
+         1  1  lithocholic_acid_1  1  26
+         1  1  lithocholic_acid_1  1  27
+         1  1  lithocholic_acid_1  1  28
+         1  1  lithocholic_acid_1  1  29
+         1  1  lithocholic_acid_1  1  30
+         1  1  lithocholic_acid_1  1  31
+         1  1  lithocholic_acid_1  1  32
+         1  1  lithocholic_acid_1  1  33
+         1  1  lithocholic_acid_1  1  34
+         1  1  lithocholic_acid_1  1  35
+         1  1  lithocholic_acid_1  1  36
+         1  1  lithocholic_acid_1  1  37
+         1  1  lithocholic_acid_1  1  38
+         1  1  lithocholic_acid_1  1  39
+         1  1  lithocholic_acid_1  1  40
+         1  1  lithocholic_acid_1  1  41
+         1  1  lithocholic_acid_1  1  42
+         1  1  lithocholic_acid_1  1  43
+         1  1  lithocholic_acid_1  1  44
+         1  1  lithocholic_acid_1  1  45
+         1  1  lithocholic_acid_1  1  46
+         1  1  lithocholic_acid_1  1  47
+         1  1  lithocholic_acid_1  1  48
+         1  1  lithocholic_acid_1  1  49
+         1  1  lithocholic_acid_1  1  50
+         1  1  lithocholic_acid_1  1  51
+         1  1  lithocholic_acid_1  1  52
+         1  1  lithocholic_acid_1  1  53
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_lithocholic_acid
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_lithocholic_acid
+      _ccpn_sample.name          pure_lithocholic_acid
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        2
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         lithocholic_acid  metabolite  Compound  2  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_lithocholic_acid_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_lithocholic_acid_1
+      _ccpn_sample.name          pure_lithocholic_acid_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        1
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         lithocholic_acid  metabolite  Compound  1  .  mol/mol  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_lithocholic_acid.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_lithocholic_acid.metabolite
+      _ccpn_substance.name               lithocholic_acid
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]1(CC[C@@]2([H])[C@]3([H])CC[C@]4([H])C[C@H](O)CC[C@]4(C)[C@@]3([H])CC[C@]12C)[C@H](C)CCC(O)=O'
+      _ccpn_substance.inchi              InChI=1S/C24H40O3/c1-15(4-9-22(26)27)19-7-8-20-18-6-5-16-14-17(25)10-12-23(16,2)21(18)11-13-24(19,20)3/h15-21,25H,4-14H2,1-3H3,(H,26,27)/t15-,16-,17-,18+,19-,20+,21+,23+,24-/m1/s1
+      _ccpn_substance.cas_number         434-13-9
+      _ccpn_substance.empirical_formula  C24H40O3
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     376.5726
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Lithocholic acid, also known as 3alpha-hydroxy-5beta-cholan-24-oic acid or LCA, is a secondary bile acid. It is formed from chenodeoxycholate by bacterial action and is usually conjugated with glycine or taurine. It acts as a detergent to solubilize fats for absorption and is itself absorbed. It is used as cholagogue and choleretic. Bile acids are steroid acids found predominantly in the bile of mammals. The distinction between different bile acids is minute and depends only on the presence or absence of hydroxyl groups on positions 3, 7, and 12. Bile acids are physiological detergents that facilitate excretion, absorption, and transport of fats and sterols in the intestine and liver. Bile acids are also steroidal amphipathic molecules derived from the catabolism of cholesterol. They modulate bile flow and lipid secretion, are essential for the absorption of dietary fats and vitamins and have been implicated in the regulation of all the key enzymes involved in cholesterol homeostasis. Bile acids recirculate through the liver, bile ducts, small intestine, and portal vein to form an enterohepatic circuit. They exist as anions at physiological pH, and consequently require a carrier for transport across the membranes of the enterohepatic tissues. The unique detergent properties of bile acids are essential for the digestion and intestinal absorption of hydrophobic nutrients. Bile acids have potent toxic properties (e.g. membrane disruption) and there are a plethora of mechanisms to limit their accumulation in blood and tissues (PMID: 11316487, 16037564, 12576301, 11907135). When present in sufficiently high levels, lithocholic acid can act as an oncometabolite. An oncometabolite is a compound that when present at chronically high levels promotes tumour growth and survival. Chronically high levels of lithocholic acid are associated with several forms of cancer including colon cancer, pancreatic cancer, esophageal cancer, and many other GI cancers. High bile acid levels lead to the generation of reactive oxygen species and reactive nitrogen species, disruption of the cell membrane and mitochondria, induction of DNA damage, mutation and apoptosis, and the development of reduced apoptosis capability upon chronic exposure (PMID: 24884764). Dietary fibre can bind to lithocholic acid and aid in its excretion in stool. As such, fibre can protect against colon cancer.'
+      _ccpn_substance.hmdb_accession     HMDB0000761
+      _ccpn_substance.bmrb_accession     bmse000686
+      _ccpn_substance.iupac_name         '(4R)-4-[(1S,2S,5R,7R,10R,11S,14R,15R)-5-hydroxy-2,15-dimethyltetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadecan-14-yl]pentanoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '(3alpha,5beta)-3-Hydroxycholan-24-Oic acid'
+         3alpha-Hydroxy-5beta-cholanate
+         '3alpha-Hydroxy-5beta-cholanic acid'
+         '3alpha-Hydroxy-5beta-cholanoic acid'
+         '5beta-Cholanic acid-3alpha-ol'
+         Lithocholate
+         (3a,5b)-3-Hydroxycholan-24-Oate
+         '(3a,5b)-3-Hydroxycholan-24-Oic acid'
+         (3alpha,5beta)-3-Hydroxycholan-24-Oate
+         (3Α,5β)-3-hydroxycholan-24-Oate
+         '(3Α,5β)-3-hydroxycholan-24-Oic acid'
+         3a-Hydroxy-5b-cholanate
+         '3a-Hydroxy-5b-cholanic acid'
+         3Α-hydroxy-5β-cholanate
+         '3Α-hydroxy-5β-cholanic acid'
+         3a-Hydroxy-5b-cholanoate
+         '3a-Hydroxy-5b-cholanoic acid'
+         3alpha-Hydroxy-5beta-cholanoate
+         3Α-hydroxy-5β-cholanoate
+         '3Α-hydroxy-5β-cholanoic acid'
+         5b-Cholanate-3a-ol
+         '5b-Cholanic acid-3a-ol'
+         5beta-Cholanate-3alpha-ol
+         5Β-cholanate-3α-ol
+         '5Β-cholanic acid-3α-ol'
+         'Acid, lithocholic'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:lithocholic_acid.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:lithocholic_acid_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:lithocholic_acid.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:lithocholic_acid_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                           
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_lithocholic_acid              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_lithocholic_acid_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:lithocholic_acid                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:38:37 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:38:37 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:lithocholic_acid_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:38:37 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:38:37 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:lithocholic_acid.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:lithocholic_acid_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

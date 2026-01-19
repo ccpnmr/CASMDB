@@ -1,0 +1,699 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:37:04.860281
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:37:04.860281-964945218
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_gamma-butyrolactone`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_gamma-butyrolactone`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               gamma-butyrolactone
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#9370DB'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#E9967A'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#9370DB'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_gamma-butyrolactone
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.3645  .  2.23  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.5677  .  2.24  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.4862  .  2.26  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.2152  .  2.27  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.5424  .  2.45  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.8598  .  2.47  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.4695  .  2.48  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.5473  .  4.31  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  1       .  4.33  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.6297  .  4.34  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  1.6336  .  .  .  0  1  1  '(2.25, 0.4084)'                           ()  ()  ()  ()  .  .
+         1  2  1.8717  .  .  .  0  1  1  '(2.466666666666667, 0.6239)'              ()  ()  ()  ()  .  .
+         1  3  2.177   .  .  .  0  1  1  '(4.326666666666666, 0.7256666666666667)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  gamma-butyrolactone  1  1
+         1  1  gamma-butyrolactone  1  2
+         1  1  gamma-butyrolactone  1  3
+         1  1  gamma-butyrolactone  1  4
+         1  2  gamma-butyrolactone  1  5
+         1  2  gamma-butyrolactone  1  6
+         1  2  gamma-butyrolactone  1  7
+         1  3  gamma-butyrolactone  1  8
+         1  3  gamma-butyrolactone  1  9
+         1  3  gamma-butyrolactone  1  10
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_gamma-butyrolactone_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_gamma-butyrolactone_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               gamma-butyrolactone_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#DA70D6'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FFA500'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#DA70D6'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_gamma-butyrolactone_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  400  34.01937703  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.06644409576  -18.98615498  15.03322205  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  699   .  4.368  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  60    .  4.36   .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  1000  .  4.351  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  53    .  4.342  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  659   .  4.333  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  388   .  2.507  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  351   .  2.505  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  63    .  2.497  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  645   .  2.487  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  668   .  2.486  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  445   .  2.484  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  70    .  2.472  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  539   .  2.466  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  466   .  2.464  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  157   .  2.32   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  147   .  2.318  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  36    .  2.313  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  36    .  2.311  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  398   .  2.302  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  238   .  2.299  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  55    .  2.293  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  387   .  2.283  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  313   .  2.279  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  161   .  2.277  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  48    .  2.272  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  48    .  2.269  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  167   .  2.265  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  259   .  2.263  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  281   .  2.262  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  191   .  2.259  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  98    .  2.244  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  96    .  2.242  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  9222  .  .  .  0  1  1  '(2.662281250000001, 288.1875)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  gamma-butyrolactone_1  1  1
+         1  1  gamma-butyrolactone_1  1  2
+         1  1  gamma-butyrolactone_1  1  3
+         1  1  gamma-butyrolactone_1  1  4
+         1  1  gamma-butyrolactone_1  1  5
+         1  1  gamma-butyrolactone_1  1  6
+         1  1  gamma-butyrolactone_1  1  7
+         1  1  gamma-butyrolactone_1  1  8
+         1  1  gamma-butyrolactone_1  1  9
+         1  1  gamma-butyrolactone_1  1  10
+         1  1  gamma-butyrolactone_1  1  11
+         1  1  gamma-butyrolactone_1  1  12
+         1  1  gamma-butyrolactone_1  1  13
+         1  1  gamma-butyrolactone_1  1  14
+         1  1  gamma-butyrolactone_1  1  15
+         1  1  gamma-butyrolactone_1  1  16
+         1  1  gamma-butyrolactone_1  1  17
+         1  1  gamma-butyrolactone_1  1  18
+         1  1  gamma-butyrolactone_1  1  19
+         1  1  gamma-butyrolactone_1  1  20
+         1  1  gamma-butyrolactone_1  1  21
+         1  1  gamma-butyrolactone_1  1  22
+         1  1  gamma-butyrolactone_1  1  23
+         1  1  gamma-butyrolactone_1  1  24
+         1  1  gamma-butyrolactone_1  1  25
+         1  1  gamma-butyrolactone_1  1  26
+         1  1  gamma-butyrolactone_1  1  27
+         1  1  gamma-butyrolactone_1  1  28
+         1  1  gamma-butyrolactone_1  1  29
+         1  1  gamma-butyrolactone_1  1  30
+         1  1  gamma-butyrolactone_1  1  31
+         1  1  gamma-butyrolactone_1  1  32
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_gamma-butyrolactone
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_gamma-butyrolactone
+      _ccpn_sample.name          pure_gamma-butyrolactone
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         gamma-butyrolactone  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_gamma-butyrolactone_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_gamma-butyrolactone_1
+      _ccpn_sample.name          pure_gamma-butyrolactone_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         gamma-butyrolactone  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_gamma-butyrolactone.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_gamma-butyrolactone.metabolite
+      _ccpn_substance.name               gamma-butyrolactone
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             O=C1CCCO1
+      _ccpn_substance.inchi              InChI=1S/C4H6O2/c5-4-2-1-3-6-4/h1-3H2
+      _ccpn_substance.cas_number         96-48-0
+      _ccpn_substance.empirical_formula  C4H6O2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     86.0892
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Gamma-butyrolactone (GBL), also known as 1,4-butanolide or 1,4-lactone, belongs to the class of organic compounds known as gamma butyrolactones. Gamma butyrolactones are compounds containing a gamma butyrolactone moiety, which consists of an aliphatic five-member ring with four carbon atoms, one oxygen atom, and bears a ketone group on the carbon adjacent to the oxygen atom. GBL can also be classified as a tetrahydrofuran substituted by an oxo group at position 2. Gamma-butyrolactone is soluble in ethanol and moderately miscible in water. Gamma-butyrolactone is a sweet, caramel, and creamy tasting compound. Gamma-butyrolactone exists in all living species, ranging from bacteria to plants to humans. It can be endogenously produced from gamma-aminobutyrate and is the precursor of gamma-hydroxybutyrate. Outside of the human body, gamma-butyrolactone has been detected, but not quantified in, several different foods, such as pepper (c. annuum), yellow bell peppers, orange bell peppers, soy beans, evergreen blackberries and a variety of wines (at a concentration of 5 ug/mL) (PMID: 15939164). This could make gamma-butyrolactone a potential biomarker for the consumption of these foods.  Gamma-butyrolactone is rapidly converted into gamma-hydroxybutyrate by paraoxonase (lactonase) enzymes, found in the blood.  Because it can serve as a prodrug for gamma-hydroxybutyrate (GHB), Gamma-butyrolactone is commonly used as a recreational CNS depressant with effects similar to those of barbiturates.  Industrially gamma-butyrolactone is used as a common solvent for polymers and alcohols, a chemical intermediate, a raw material for pharmaceuticals, and as a paint stripper, superglue remover, and a stain remover.'
+      _ccpn_substance.hmdb_accession     HMDB0000549
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         oxolan-2-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         1,2-Butanolide
+         1,4-Butanolide
+         1,4-Lactone
+         4-Butyrolactone
+         '4-Deoxytetronic acid'
+         '4-Hydroxybutyric acid lactone'
+         Butyrolactone
+         Dihydro-2(3H)-furanone
+         gamma-Butanolactone
+         'gamma-Hydroxybutyric acid lactone'
+         gamma-Hydroxybutyrolactone
+         Tetrahydrofuran-2-one
+         4-Deoxytetronate
+         '4-Hydroxybutyrate lactone'
+         g-Butanolactone
+         Γ-butanolactone
+         'g-Hydroxybutyrate lactone'
+         'g-Hydroxybutyric acid lactone'
+         'gamma-Hydroxybutyrate lactone'
+         'Γ-hydroxybutyrate lactone'
+         'Γ-hydroxybutyric acid lactone'
+         g-Hydroxybutyrolactone
+         Γ-hydroxybutyrolactone
+         g-Butyrolactone
+         Γ-butyrolactone
+         1-Oxacyclopentan-2-one
+         2,3,4,5-Tetrahydro-2-furanone
+         2-Oxolanone
+         2-Oxotetrahydrofuran
+         4,5-Dihydro-2(3H)-furanone
+         4-Butanolide
+         4-Hydroxy-butanoate
+         '4-Hydroxy-butanoic acid'
+         '4-Hydroxy-butanoic acid g-lactone'
+         4-Hydroxybutanoate
+         '4-Hydroxybutanoic acid'
+         '4-Hydroxybutanoic acid lactone'
+         'Butyric acid lactone'
+         g-Butalactone
+         g-Butyryllactone
+         gamma-Butalactone
+         gamma-Butyryllactone
+         GBL
+         'Paint clean g'
+         Tetrahydro-2-furanone
+         '4 Butyrolactone'
+         'gamma Butyrolactone'
+         'Furanone, tetrahydro 2'
+         '1,4 Butanolide'
+         '4 Hydroxybutyric acid lactone'
+         'Lactone, 4-hydroxybutyric acid'
+         gamma-Butyrolactone
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:gamma-butyrolactone.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:gamma-butyrolactone_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:gamma-butyrolactone.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:gamma-butyrolactone_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                              
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_gamma-butyrolactone              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_gamma-butyrolactone_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:gamma-butyrolactone                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:37:04 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:37:04 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:gamma-butyrolactone_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:37:04 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:37:04 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:gamma-butyrolactone.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:gamma-butyrolactone_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

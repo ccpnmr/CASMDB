@@ -1,0 +1,919 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:36:00.733532
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:36:00.733532-1726556541
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_2-hydroxyestrone`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_2-hydroxyestrone`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               2-hydroxyestrone
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#9ACD32'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#0000CD'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#9ACD32'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_2-hydroxyestrone
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-351.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.6454354877
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.1308813233    .  0.8204384067  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.002798929967  .  1.380594745   .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.01706136055   .  1.359698861   .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.02034766011   .  1.345035082   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.004944550767  .  1.331471087   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.004408085027  .  1.327071954   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.002272539017  .  1.315340931   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.003724868882  .  1.304709691   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.004597598336  .  1.295178235   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.005310656844  .  1.284913591   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.004758794441  .  1.275382135   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.004833653351  .  1.265484084   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.002945299907  .  1.258518789   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.002529933067  .  1.245321389   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.00194879586   .  1.23725631    .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.002415776989  .  1.477375683   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.01215975926   .  1.459779149   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.01321886443   .  1.452080665   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.01163972014   .  1.446948343   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.010055784     .  1.439616454   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.007742602508  .  1.434484131   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.00149699185   .  1.421286731   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.001184695054  .  1.417254191   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.00126764618   .  1.605317151   .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.002644976217  .  1.592852939   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.002395966348  .  1.577089377   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.00273727523   .  1.565358354   .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.003418644224  .  1.560592626   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.005447597613  .  1.545928848   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.003318689469  .  1.53053188    .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.003283552068  .  1.526132747   .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.001246383513  .  1.511468968   .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.006562931232  .  1.750488558   .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.007088144569  .  1.746456019   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.008881114556  .  1.735458185   .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.008842803561  .  1.732158835   .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.004854055639  .  1.900059098   .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.005025701721  .  1.890527642   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.005594885379  .  1.879163214   .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.004992075248  .  1.869631758   .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.003627632722  .  1.959080807   .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.003994777656  .  1.951748917   .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.006396758749  .  1.938551517   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.003550782128  .  1.924987522   .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.003369623784  .  1.917655633   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.004216361361  .  2.198833585   .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.006431040725  .  2.192968074   .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.005305160458  .  2.187102562   .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.005602008188  .  2.183803212   .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.004029658263  .  2.172072189   .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  0.001464743194  .  2.159607978   .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  0.001567463111  .  2.14421101    .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  0.001734675773  .  2.128814043   .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  0.002686835449  .  2.122215343   .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  0.004491937296  .  2.112683887   .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  0.005931282598  .  2.09985308    .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  0.007557332281  .  2.085189302   .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  0.01112829977   .  2.070158929   .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  0.009501033222  .  2.054761961   .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  0.009210341224  .  2.038631805   .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  0.005126715373  .  2.023968027   .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  0.007654821928  .  2.447384631   .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  0.008022095071  .  2.433087447   .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  0.009780831397  .  2.415857507   .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  0.008768691016  .  2.401560323   .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  0.002067873967  .  2.706200321   .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  0.001886132617  .  2.695202487   .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  0.005266258487  .  2.678705736   .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  0.004630617954  .  2.66917428    .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  0.005210241862  .  2.65927623    .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  0.01047669905   .  2.647545207   .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  0.009152195393  .  2.636547373   .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  0.003415428686  .  2.617117867   .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  0.003031131582  .  2.609785977   .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  0.03972722986   .  6.411003958   .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  0.03592946126   .  6.622895557   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.1308813233   .  .  .  0  1  1  '(0.8204384066999992, 0.130881323296023)'     ()  ()  ()  ()  .  .
+         1  2   0.08248272613  .  .  .  0  1  1  '(1.3018554917357146, 0.005891623295239058)'  ()  ()  ()  ()  .  .
+         1  3   0.05991419424  .  .  .  0  1  1  '(1.4436031683875004, 0.007489274279391913)'  ()  ()  ()  ()  .  .
+         1  4   0.02576073086  .  .  .  0  1  1  '(1.5572525433111115, 0.002862303428998467)'  ()  ()  ()  ()  .  .
+         1  5   0.03137499392  .  .  .  0  1  1  '(1.7411403989000003, 0.00784374847949445)'   ()  ()  ()  ()  .  .
+         1  6   0.02046671799  .  .  .  0  1  1  '(1.8848454281500007, 0.005116679496758325)'  ()  ()  ()  ()  .  .
+         1  7   0.02093957504  .  .  .  0  1  1  '(1.9384048791000001, 0.00418791500793182)'   ()  ()  ()  ()  .  .
+         1  8   0.08598488828  .  .  .  0  1  1  '(2.1234296866562503, 0.005374055517698813)'  ()  ()  ()  ()  .  .
+         1  9   0.03422643941  .  .  .  0  1  1  '(2.4244724767, 0.008556609852910551)'        ()  ()  ()  ()  .  .
+         1  10  0.0451365796   .  .  .  0  1  1  '(2.6577283865333325, 0.005015175510797423)'  ()  ()  ()  ()  .  .
+         1  11  0.03972722986  .  .  .  0  1  1  '(6.4110039575, 0.0397272298649859)'          ()  ()  ()  ()  .  .
+         1  12  0.03592946126  .  .  .  0  1  1  '(6.6228955567, 0.0359294612623886)'          ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   2-hydroxyestrone  1  1
+         1  2   2-hydroxyestrone  1  2
+         1  2   2-hydroxyestrone  1  3
+         1  2   2-hydroxyestrone  1  4
+         1  2   2-hydroxyestrone  1  5
+         1  2   2-hydroxyestrone  1  6
+         1  2   2-hydroxyestrone  1  7
+         1  2   2-hydroxyestrone  1  8
+         1  2   2-hydroxyestrone  1  9
+         1  2   2-hydroxyestrone  1  10
+         1  2   2-hydroxyestrone  1  11
+         1  2   2-hydroxyestrone  1  12
+         1  2   2-hydroxyestrone  1  13
+         1  2   2-hydroxyestrone  1  14
+         1  2   2-hydroxyestrone  1  15
+         1  3   2-hydroxyestrone  1  16
+         1  3   2-hydroxyestrone  1  17
+         1  3   2-hydroxyestrone  1  18
+         1  3   2-hydroxyestrone  1  19
+         1  3   2-hydroxyestrone  1  20
+         1  3   2-hydroxyestrone  1  21
+         1  3   2-hydroxyestrone  1  22
+         1  3   2-hydroxyestrone  1  23
+         1  4   2-hydroxyestrone  1  24
+         1  4   2-hydroxyestrone  1  25
+         1  4   2-hydroxyestrone  1  26
+         1  4   2-hydroxyestrone  1  27
+         1  4   2-hydroxyestrone  1  28
+         1  4   2-hydroxyestrone  1  29
+         1  4   2-hydroxyestrone  1  30
+         1  4   2-hydroxyestrone  1  31
+         1  4   2-hydroxyestrone  1  32
+         1  5   2-hydroxyestrone  1  33
+         1  5   2-hydroxyestrone  1  34
+         1  5   2-hydroxyestrone  1  35
+         1  5   2-hydroxyestrone  1  36
+         1  6   2-hydroxyestrone  1  37
+         1  6   2-hydroxyestrone  1  38
+         1  6   2-hydroxyestrone  1  39
+         1  6   2-hydroxyestrone  1  40
+         1  7   2-hydroxyestrone  1  41
+         1  7   2-hydroxyestrone  1  42
+         1  7   2-hydroxyestrone  1  43
+         1  7   2-hydroxyestrone  1  44
+         1  7   2-hydroxyestrone  1  45
+         1  8   2-hydroxyestrone  1  46
+         1  8   2-hydroxyestrone  1  47
+         1  8   2-hydroxyestrone  1  48
+         1  8   2-hydroxyestrone  1  49
+         1  8   2-hydroxyestrone  1  50
+         1  8   2-hydroxyestrone  1  51
+         1  8   2-hydroxyestrone  1  52
+         1  8   2-hydroxyestrone  1  53
+         1  8   2-hydroxyestrone  1  54
+         1  8   2-hydroxyestrone  1  55
+         1  8   2-hydroxyestrone  1  56
+         1  8   2-hydroxyestrone  1  57
+         1  8   2-hydroxyestrone  1  58
+         1  8   2-hydroxyestrone  1  59
+         1  8   2-hydroxyestrone  1  60
+         1  8   2-hydroxyestrone  1  61
+         1  9   2-hydroxyestrone  1  62
+         1  9   2-hydroxyestrone  1  63
+         1  9   2-hydroxyestrone  1  64
+         1  9   2-hydroxyestrone  1  65
+         1  10  2-hydroxyestrone  1  66
+         1  10  2-hydroxyestrone  1  67
+         1  10  2-hydroxyestrone  1  68
+         1  10  2-hydroxyestrone  1  69
+         1  10  2-hydroxyestrone  1  70
+         1  10  2-hydroxyestrone  1  71
+         1  10  2-hydroxyestrone  1  72
+         1  10  2-hydroxyestrone  1  73
+         1  10  2-hydroxyestrone  1  74
+         1  11  2-hydroxyestrone  1  75
+         1  12  2-hydroxyestrone  1  76
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_2-hydroxyestrone_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_2-hydroxyestrone_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               2-hydroxyestrone_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#2F4F4F'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#EE82EE'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#2F4F4F'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_2-hydroxyestrone_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-1966.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.7643635417
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  3146730.5    .  0.8196901374  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  57815.25     .  1.234059731   .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  109479       .  1.259009967   .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  111750.5     .  1.271729695   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  131434.25    .  1.282981761   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  131001.5     .  1.295212269   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  72244.75     .  1.306464336   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  130188.625   .  1.320651725   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  120188.375   .  1.326033148   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  54415.5      .  1.2477579     .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  51916.34741  .  1.241918283   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  503527.25    .  1.342666638   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  423394.125   .  1.360278569   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  65146.125    .  1.386207245   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  40412.5      .  1.415560463   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  168961.7866  .  1.431767844   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  226401.375   .  1.437086156   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  250132.9091  .  1.445963738   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  301517.125   .  1.452741206   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  279072.875   .  1.461547171   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  66393.625    .  1.482583644   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  46949.125    .  1.504598557   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  198634.5562  .  1.467499839   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  93834.9436   .  1.521905648   .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  95486        .  1.527102691   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  144341.125   .  1.545693063   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  95376.25     .  1.563794214   .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  85819.11148  .  1.569888342   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  77377.49963  .  1.5749195     .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  75693        .  1.587766008   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  48618.125    .  1.604399499   .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  87363.06299  .  1.539905829   .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  66633.6331   .  1.593925918   .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  19036.82971  .  1.621553392   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  14104.03302  .  1.629993992   .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  26083.68109  .  1.705959327   .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  220074.75    .  1.728661455   .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  226695.5     .  1.733064437   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  176249.125   .  1.745784165   .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  166318.875   .  1.750676368   .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  21097.52539  .  1.771310203   .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  122768.25    .  1.866132359   .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  144734.5     .  1.876895206   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  124089.75    .  1.891082594   .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  122634       .  1.898420899   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  127082.5     .  1.901845441   .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  101857.5     .  1.910162186   .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  90586        .  1.921414253   .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  162556.25    .  1.938536964   .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  100348.386   .  1.954265055   .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  95158.25     .  1.962019538   .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  123087.7189  .  1.93107731    .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  67033.375    .  2.149880133   .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  138760.75    .  2.168470505   .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  159440.75    .  2.182657893   .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  172639.125   .  2.19390996    .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  117275.625   .  2.201248265   .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  137289.375   .  2.019258313   .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  231693.75    .  2.037359464   .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  251579.875   .  2.056928276   .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  323905.25    .  2.075029427   .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  303801       .  2.086770714   .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  111200.3822  .  2.067147478   .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  230689       .  2.093130578   .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  137817.3431  .  2.111098812   .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  74863.71826  .  2.129929827   .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  203327.875   .  2.398893266   .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  228210.25    .  2.415526756   .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  180928       .  2.436563229   .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  173773.875   .  2.453196719   .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  411118.5391  .  2.497642615   .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  893928.5938  .  2.501085218   .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  1264134.875  .  2.50407563    .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  1019565.764  .  2.507496069   .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  543697.6504  .  2.511030542   .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  64075.5      .  2.603387351   .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  75782.5      .  2.613171757   .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  254497.25    .  2.636654332   .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  339430.375   .  2.645460297   .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  125362.5     .  2.667964431   .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  150947.75    .  2.679216498   .  .  .  .  .  1  .  .  .  1
+         82  82  .  .  50318.125    .  2.702209852   .  .  .  .  .  1  .  .  .  1
+         83  83  .  .  59405.625    .  2.712972698   .  .  .  .  .  1  .  .  .  1
+         84  84  .  .  61508.03687  .  2.688697567   .  .  .  .  .  1  .  .  .  1
+         85  85  .  .  55685204     .  3.371463222   .  .  .  .  .  1  .  .  .  1
+         86  86  .  .  910911.125   .  6.410010506   .  .  .  .  .  1  .  .  .  1
+         87  87  .  .  153470.5     .  6.429090097   .  .  .  .  .  1  .  .  .  1
+         88  88  .  .  840266.75    .  6.622332116   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   3146730.5    .  .  .  0  1  1  '(0.8196901373530423, 3146730.5)'           ()  ()  ()  ()  .  .
+         1  2   970434.0974  .  .  .  0  1  1  '(1.2785818814138907, 97043.40974121094)'   ()  ()  ()  ()  .  .
+         1  3   926921.375   .  .  .  0  1  1  '(1.3514726034774007, 463460.6875)'         ()  ()  ()  ()  .  .
+         1  4   1643622.002  .  .  .  0  1  1  '(1.4485555862810302, 164362.20018310548)'  ()  ()  ()  ()  .  .
+         1  5   903683.6135  .  .  .  0  1  1  '(1.5734040078397122, 75306.96779505412)'   ()  ()  ()  ()  .  .
+         1  6   836519.4565  .  .  .  0  1  1  '(1.739242659408921, 139419.9094136556)'    ()  ()  ()  ()  .  .
+         1  7   1314903.105  .  .  .  0  1  1  '(1.9138047095021598, 119536.6459017667)'   ()  ()  ()  ()  .  .
+         1  8   655149.625   .  .  .  0  1  1  '(2.179233351115319, 131029.925)'           ()  ()  ()  ()  .  .
+         1  9   1802839.694  .  .  .  0  1  1  '(2.0751836544253504, 200315.52151150175)'  ()  ()  ()  ()  .  .
+         1  10  786240       .  .  .  0  1  1  '(2.4260449924766245, 196560.0)'            ()  ()  ()  ()  .  .
+         1  11  4132445.422  .  .  .  0  1  1  '(2.5042660148746236, 826489.084375)'       ()  ()  ()  ()  .  .
+         1  12  1181327.662  .  .  .  0  1  1  '(2.6610816425139325, 131258.62909613716)'  ()  ()  ()  ()  .  .
+         1  13  55685204     .  .  .  0  1  1  '(3.3714632222699326, 55685204.0)'          ()  ()  ()  ()  .  .
+         1  14  910911.125   .  .  .  0  1  1  '(6.410010505709121, 910911.125)'           ()  ()  ()  ()  .  .
+         1  15  153470.5     .  .  .  0  1  1  '(6.429090097409993, 153470.5)'             ()  ()  ()  ()  .  .
+         1  16  840266.75    .  .  .  0  1  1  '(6.622332115918846, 840266.75)'            ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   2-hydroxyestrone_1  1  1
+         1  2   2-hydroxyestrone_1  1  2
+         1  2   2-hydroxyestrone_1  1  3
+         1  2   2-hydroxyestrone_1  1  4
+         1  2   2-hydroxyestrone_1  1  5
+         1  2   2-hydroxyestrone_1  1  6
+         1  2   2-hydroxyestrone_1  1  7
+         1  2   2-hydroxyestrone_1  1  8
+         1  2   2-hydroxyestrone_1  1  9
+         1  2   2-hydroxyestrone_1  1  10
+         1  2   2-hydroxyestrone_1  1  11
+         1  3   2-hydroxyestrone_1  1  12
+         1  3   2-hydroxyestrone_1  1  13
+         1  4   2-hydroxyestrone_1  1  14
+         1  4   2-hydroxyestrone_1  1  15
+         1  4   2-hydroxyestrone_1  1  16
+         1  4   2-hydroxyestrone_1  1  17
+         1  4   2-hydroxyestrone_1  1  18
+         1  4   2-hydroxyestrone_1  1  19
+         1  4   2-hydroxyestrone_1  1  20
+         1  4   2-hydroxyestrone_1  1  21
+         1  4   2-hydroxyestrone_1  1  22
+         1  4   2-hydroxyestrone_1  1  23
+         1  5   2-hydroxyestrone_1  1  24
+         1  5   2-hydroxyestrone_1  1  25
+         1  5   2-hydroxyestrone_1  1  26
+         1  5   2-hydroxyestrone_1  1  27
+         1  5   2-hydroxyestrone_1  1  28
+         1  5   2-hydroxyestrone_1  1  29
+         1  5   2-hydroxyestrone_1  1  30
+         1  5   2-hydroxyestrone_1  1  31
+         1  5   2-hydroxyestrone_1  1  32
+         1  5   2-hydroxyestrone_1  1  33
+         1  5   2-hydroxyestrone_1  1  34
+         1  5   2-hydroxyestrone_1  1  35
+         1  6   2-hydroxyestrone_1  1  36
+         1  6   2-hydroxyestrone_1  1  37
+         1  6   2-hydroxyestrone_1  1  38
+         1  6   2-hydroxyestrone_1  1  39
+         1  6   2-hydroxyestrone_1  1  40
+         1  6   2-hydroxyestrone_1  1  41
+         1  7   2-hydroxyestrone_1  1  42
+         1  7   2-hydroxyestrone_1  1  43
+         1  7   2-hydroxyestrone_1  1  44
+         1  7   2-hydroxyestrone_1  1  45
+         1  7   2-hydroxyestrone_1  1  46
+         1  7   2-hydroxyestrone_1  1  47
+         1  7   2-hydroxyestrone_1  1  48
+         1  7   2-hydroxyestrone_1  1  49
+         1  7   2-hydroxyestrone_1  1  50
+         1  7   2-hydroxyestrone_1  1  51
+         1  7   2-hydroxyestrone_1  1  52
+         1  8   2-hydroxyestrone_1  1  53
+         1  8   2-hydroxyestrone_1  1  54
+         1  8   2-hydroxyestrone_1  1  55
+         1  8   2-hydroxyestrone_1  1  56
+         1  8   2-hydroxyestrone_1  1  57
+         1  9   2-hydroxyestrone_1  1  58
+         1  9   2-hydroxyestrone_1  1  59
+         1  9   2-hydroxyestrone_1  1  60
+         1  9   2-hydroxyestrone_1  1  61
+         1  9   2-hydroxyestrone_1  1  62
+         1  9   2-hydroxyestrone_1  1  63
+         1  9   2-hydroxyestrone_1  1  64
+         1  9   2-hydroxyestrone_1  1  65
+         1  9   2-hydroxyestrone_1  1  66
+         1  10  2-hydroxyestrone_1  1  67
+         1  10  2-hydroxyestrone_1  1  68
+         1  10  2-hydroxyestrone_1  1  69
+         1  10  2-hydroxyestrone_1  1  70
+         1  11  2-hydroxyestrone_1  1  71
+         1  11  2-hydroxyestrone_1  1  72
+         1  11  2-hydroxyestrone_1  1  73
+         1  11  2-hydroxyestrone_1  1  74
+         1  11  2-hydroxyestrone_1  1  75
+         1  12  2-hydroxyestrone_1  1  76
+         1  12  2-hydroxyestrone_1  1  77
+         1  12  2-hydroxyestrone_1  1  78
+         1  12  2-hydroxyestrone_1  1  79
+         1  12  2-hydroxyestrone_1  1  80
+         1  12  2-hydroxyestrone_1  1  81
+         1  12  2-hydroxyestrone_1  1  82
+         1  12  2-hydroxyestrone_1  1  83
+         1  12  2-hydroxyestrone_1  1  84
+         1  13  2-hydroxyestrone_1  1  85
+         1  14  2-hydroxyestrone_1  1  86
+         1  15  2-hydroxyestrone_1  1  87
+         1  16  2-hydroxyestrone_1  1  88
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_2-hydroxyestrone
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_2-hydroxyestrone
+      _ccpn_sample.name          pure_2-hydroxyestrone
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        35
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         2-hydroxyestrone  metabolite  Compound  35  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_2-hydroxyestrone_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_2-hydroxyestrone_1
+      _ccpn_sample.name          pure_2-hydroxyestrone_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         2-hydroxyestrone  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_2-hydroxyestrone.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_2-hydroxyestrone.metabolite
+      _ccpn_substance.name               2-hydroxyestrone
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]12CCC(=O)[C@@]1(C)CC[C@]1([H])C3=C(CC[C@@]21[H])C=C(O)C(O)=C3'
+      _ccpn_substance.inchi              InChI=1S/C18H22O3/c1-18-7-6-11-12(14(18)4-5-17(18)21)3-2-10-8-15(19)16(20)9-13(10)11/h8-9,11-12,14,19-20H,2-7H2,1H3/t11-,12+,14-,18-/m0/s1
+      _ccpn_substance.cas_number         362-06-1
+      _ccpn_substance.empirical_formula  C18H22O3
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     286.3655
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            '2-Hydroxyestrone (2-OHE1), also known as estra-1,3,5(10)-trien-2,3-diol-17-one, is an endogenous, naturally occurring catechol estrogen and a major metabolite of estrone and estradiol. 2-Hydroxyestrone belongs to the class of organic compounds known as estrogens and derivatives. These are steroids with a structure containing a 3-hydroxylated estrane. Thus, 2-Hydroxyestrone is considered to be a steroid molecule. It is formed irreversibly from estrone in the liver and to a lesser extent in other tissues via 2-hydroxylation mediated by cytochrome P450 enzymes, mainly the CYP3A and CYP1A subfamilies. 2-OHE1 is the most abundant catechol estrogen in the body. 2-Hydroxyestrone is found in all vertebrates. Vertebrates, especially mammals, metabolizes estrogen into two major pathways and one minor. The two major pathways lead to 2-hydroxyestrone and 16a-hydroxyestrone (2-OHE1 and 16a OHE1, respectively). The minor pathway leads to 4-hydroxyestrone (4-OHE1). 2a-hydroxyestrone is considered to be the good steroid metabolite (PMID: 8943806) as 2-hydroxyestrone does not stimulate cell growth and it blocks the action of stronger estrogens that may be carcinogenic. 2-hydroxyestrone is not significantly uterotrophic, whereas other hydroxylated estrogen metabolites including 2-hydroxyestradiol, 16a-hydroxyestrone, estriol, 4-hydroxyestradiol, and 4-hydroxyestrone all are. A low urinary ratio of 2-hydroxyestrone to 16-alpha-hydroxyestrone is a strong predictor of breast cancer risk among women (PMID: 19502596).'
+      _ccpn_substance.hmdb_accession     HMDB0000343
+      _ccpn_substance.bmrb_accession     bmse001140
+      _ccpn_substance.iupac_name         (1S,10R,11S,15S)-4,5-dihydroxy-15-methyltetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadeca-2(7),3,5-trien-14-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         2,3-Dihydroxyestra-1,3,5(10)-trien-17-one
+         2-OHE1
+         Catecholestrone
+         '2-Hydroxyestrone, 4-(14)C-labeled'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:2-hydroxyestrone.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:2-hydroxyestrone_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:2-hydroxyestrone.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:2-hydroxyestrone_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                           
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_2-hydroxyestrone              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_2-hydroxyestrone_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:2-hydroxyestrone                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:36:00 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:36:00 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:2-hydroxyestrone_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:36:00 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:36:00 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:2-hydroxyestrone.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:2-hydroxyestrone_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

@@ -1,0 +1,491 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:43:23.120384
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:43:23.120384-44219455
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_hydroxocobalamin`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_hydroxocobalamin`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               hydroxocobalamin
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#20B2AA'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#BDB76B'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#20B2AA'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_hydroxocobalamin
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   .
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  -1  13607.75081  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  26.5776383  1.711180848  13609.46199  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.0162  .  0.486  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.0685  .  1.266  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.0363  .  1.283  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.0218  .  1.429  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.0211  .  1.488  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.0236  .  1.911  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.0553  .  2.238  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.038   .  2.294  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.0421  .  2.617  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.0392  .  2.645  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.0042  .  2.792  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0045  .  2.808  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0046  .  2.815  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0042  .  2.831  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.0044  .  3.364  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.0043  .  3.382  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.0046  .  3.675  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.0044  .  3.699  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.0037  .  3.729  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0041  .  3.736  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.0051  .  3.75   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.0048  .  3.757  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0031  .  3.804  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.0033  .  3.813  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.0032  .  3.822  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.003   .  3.83   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.0034  .  3.876  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.0049  .  3.882  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.0028  .  3.897  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.0036  .  3.903  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.0046  .  4.047  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.0048  .  4.054  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.0052  .  4.061  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.0037  .  4.067  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.0075  .  4.107  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.0087  .  4.113  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.0045  .  4.119  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.0056  .  4.184  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.006   .  4.204  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.003   .  4.313  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.0032  .  4.32   .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.0026  .  4.622  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.0049  .  4.636  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.0046  .  4.642  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.0061  .  4.655  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.0041  .  4.67   .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.0171  .  6.157  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.0133  .  6.167  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.0121  .  6.597  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.017   .  6.723  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  0.0124  .  7.139  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.0162  .  .  .  0  1  1  '(0.48599999999791166, 0.0162)'                ()  ()  ()  ()  .  .
+         1  2   0.0685  .  .  .  0  1  1  '(1.266000000000714, 0.0685)'                  ()  ()  ()  ()  .  .
+         1  3   0.0363  .  .  .  0  1  1  '(1.2830000000007011, 0.0363)'                 ()  ()  ()  ()  .  .
+         1  4   0.0218  .  .  .  0  1  1  '(1.4289999999988154, 0.0218)'                 ()  ()  ()  ()  .  .
+         1  5   0.0211  .  .  .  0  1  1  '(1.4880000000003726, 0.0211)'                 ()  ()  ()  ()  .  .
+         1  6   0.0236  .  .  .  0  1  1  '(1.9110000000004153, 0.0236)'                 ()  ()  ()  ()  .  .
+         1  7   0.0553  .  .  .  0  1  1  '(2.237999999999463, 0.0553)'                  ()  ()  ()  ()  .  .
+         1  8   0.038   .  .  .  0  1  1  '(2.294000000001555, 0.038)'                   ()  ()  ()  ()  .  .
+         1  9   0.0421  .  .  .  0  1  1  '(2.6169999999982956, 0.0421)'                 ()  ()  ()  ()  .  .
+         1  10  0.0392  .  .  .  0  1  1  '(2.6449999999993405, 0.0392)'                 ()  ()  ()  ()  .  .
+         1  11  0.0175  .  .  .  0  1  1  '(2.8114999999998402, 0.0043749999999999995)'  ()  ()  ()  ()  .  .
+         1  12  0.0087  .  .  .  0  1  1  '(3.3729999999993376, 0.00435)'                ()  ()  ()  ()  .  .
+         1  13  0.009   .  .  .  0  1  1  '(3.686999999999194, 0.0045000000000000005)'   ()  ()  ()  ()  .  .
+         1  14  0.0177  .  .  .  0  1  1  '(3.7429999999997747, 0.004425)'               ()  ()  ()  ()  .  .
+         1  15  0.0126  .  .  .  0  1  1  '(3.8172499999993645, 0.00315)'                ()  ()  ()  ()  .  .
+         1  16  0.0147  .  .  .  0  1  1  '(3.889500000000066, 0.0036750000000000003)'   ()  ()  ()  ()  .  .
+         1  17  0.0183  .  .  .  0  1  1  '(4.057250000000343, 0.004574999999999999)'    ()  ()  ()  ()  .  .
+         1  18  0.0207  .  .  .  0  1  1  '(4.113000000000213, 0.0069)'                  ()  ()  ()  ()  .  .
+         1  19  0.0116  .  .  .  0  1  1  '(4.193999999999353, 0.0058)'                  ()  ()  ()  ()  .  .
+         1  20  0.0062  .  .  .  0  1  1  '(4.316499999998641, 0.0031000000000000003)'   ()  ()  ()  ()  .  .
+         1  21  0.0223  .  .  .  0  1  1  '(4.64500000000014, 0.00446)'                  ()  ()  ()  ()  .  .
+         1  22  0.0171  .  .  .  0  1  1  '(6.157000000001014, 0.0171)'                  ()  ()  ()  ()  .  .
+         1  23  0.0133  .  .  .  0  1  1  '(6.166999999999231, 0.0133)'                  ()  ()  ()  ()  .  .
+         1  24  0.0121  .  .  .  0  1  1  '(6.597000000001046, 0.0121)'                  ()  ()  ()  ()  .  .
+         1  25  0.017   .  .  .  0  1  1  '(6.722999999999709, 0.017)'                   ()  ()  ()  ()  .  .
+         1  26  0.0124  .  .  .  0  1  1  '(7.139000000001001, 0.0124)'                  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   hydroxocobalamin  1  1
+         1  2   hydroxocobalamin  1  2
+         1  3   hydroxocobalamin  1  3
+         1  4   hydroxocobalamin  1  4
+         1  5   hydroxocobalamin  1  5
+         1  6   hydroxocobalamin  1  6
+         1  7   hydroxocobalamin  1  7
+         1  8   hydroxocobalamin  1  8
+         1  9   hydroxocobalamin  1  9
+         1  10  hydroxocobalamin  1  10
+         1  11  hydroxocobalamin  1  11
+         1  11  hydroxocobalamin  1  12
+         1  11  hydroxocobalamin  1  13
+         1  11  hydroxocobalamin  1  14
+         1  12  hydroxocobalamin  1  15
+         1  12  hydroxocobalamin  1  16
+         1  13  hydroxocobalamin  1  17
+         1  13  hydroxocobalamin  1  18
+         1  14  hydroxocobalamin  1  19
+         1  14  hydroxocobalamin  1  20
+         1  14  hydroxocobalamin  1  21
+         1  14  hydroxocobalamin  1  22
+         1  15  hydroxocobalamin  1  23
+         1  15  hydroxocobalamin  1  24
+         1  15  hydroxocobalamin  1  25
+         1  15  hydroxocobalamin  1  26
+         1  16  hydroxocobalamin  1  27
+         1  16  hydroxocobalamin  1  28
+         1  16  hydroxocobalamin  1  29
+         1  16  hydroxocobalamin  1  30
+         1  17  hydroxocobalamin  1  31
+         1  17  hydroxocobalamin  1  32
+         1  17  hydroxocobalamin  1  33
+         1  17  hydroxocobalamin  1  34
+         1  18  hydroxocobalamin  1  35
+         1  18  hydroxocobalamin  1  36
+         1  18  hydroxocobalamin  1  37
+         1  19  hydroxocobalamin  1  38
+         1  19  hydroxocobalamin  1  39
+         1  20  hydroxocobalamin  1  40
+         1  20  hydroxocobalamin  1  41
+         1  21  hydroxocobalamin  1  42
+         1  21  hydroxocobalamin  1  43
+         1  21  hydroxocobalamin  1  44
+         1  21  hydroxocobalamin  1  45
+         1  21  hydroxocobalamin  1  46
+         1  22  hydroxocobalamin  1  47
+         1  23  hydroxocobalamin  1  48
+         1  24  hydroxocobalamin  1  49
+         1  25  hydroxocobalamin  1  50
+         1  26  hydroxocobalamin  1  51
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_hydroxocobalamin
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_hydroxocobalamin
+      _ccpn_sample.name          pure_hydroxocobalamin
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         hydroxocobalamin  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_hydroxocobalamin.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_hydroxocobalamin.metabolite
+      _ccpn_substance.name               hydroxocobalamin
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[N+]1=2[Co-3]345([N+]6=C7[C@H]([C@@](CC(=O)N)(C)[C@@]6([C@@]6(N3C(=C(C)C3=[N+]4C(C(C)(C)[C@@H]3CCC(=O)N)=CC3=[N+]5C(=C7C)[C@@](CC(=O)N)([C@@H]3CCC(=O)N)C)[C@@](C)([C@H]6CC(=O)N)CCC(NC[C@@H](C)OP(=O)(O[C@@H]3[C@H](O[C@H](N(C4=CC(=C(C=C14)C)C)C=2)[C@@H]3O)CO)[O-])=O)[H])C)CCC(=O)N)O[H]'
+      _ccpn_substance.inchi              InChI=1S/C62H90N13O14P.Co.H2O/c1-29-20-39-40(21-30(29)2)75(28-70-39)57-52(84)53(41(27-76)87-57)89-90(85,86)88-31(3)26-69-49(83)18-19-59(8)37(22-46(66)80)56-62(11)61(10,25-48(68)82)36(14-17-45(65)79)51(74-62)33(5)55-60(9,24-47(67)81)34(12-15-43(63)77)38(71-55)23-42-58(6,7)35(13-16-44(64)78)50(72-42)32(4)54(59)73-56;;/h20-21,23,28,31,34-37,41,52-53,56-57,76,84H,12-19,22,24-27H2,1-11H3,(H15,63,64,65,66,67,68,69,71,72,73,74,77,78,79,80,81,82,83,85,86);;1H2/q;+3;/p-3/t31-,34-,35-,36-,37+,41-,52-,53-,56-,57+,59-,60+,61+,62+;;/m1../s1
+      _ccpn_substance.cas_number         13422-51-0
+      _ccpn_substance.empirical_formula  C62H89CoN13O15P
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     1346.3551
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            "Hydroxocobalamin, also known as hydroxycobalamin or vitamin B12a is a member of the class of compounds known as cobalamin derivatives. These organic compounds contain a corrin ring, a cobalt atom, and a nucleotide moiety. More specifically, cobalamins are characterized by a porphyrin-like corrin nucleus that contains a single cobalt atom bound to a benzimidazolyl nucleotide and a variable residue (R) group. The variable R group gives rise to the four most commonly known cobalamins: cyanocobalamin, methylcobalamin, 5-deoxyadenosylcobalamin, and hydroxycobalamin. Hydroxocobalamin is found in all living organisms ranging from microbes to plants to animals. However, it is only synthesized in microbes and plants. As humans cannot make hydroxocobalamin, it is required in the diet, making it an essential nutrient (i.e. a vitamin).  Vitamin B12 is more abundant in animal products, especially meat, fish, eggs and dairy products although it is found in all fruits and vegetables in lower concentrations. In the serum, hydroxocobalamin and cyanocobalamin are believed to function as storage or transport forms of vitamin B12, whereas methylcobalamin and 5-deoxyadenosylcobalamin are the active forms of the coenzyme required for cell growth and replication. Hydroxocobalamin is often called vitamin B12 and is the natural form of vitamin B12, however, vitamin B12 refers to a group of cobalamins that are available in the human body in a variety of mostly interconvertible forms. Together with folate, cobalamins are essential cofactors required for DNA synthesis in cells where chromosomal replication and division are occurring. Cyanocobalamin is usually converted to hydroxocobalamin in the serum, whereas hydroxocobalamin is converted to either methylcobalamin or 5-deoxyadenosyl cobalamin. Cobalamins circulate bound to serum proteins called transcobalamins (TC) and haptocorrins. As a supplement hydroxocobalamin is used to treat vitamin B12 deficiency including pernicious anemia. It is also used in the prevention and treatment of vitamin B12 deficiency arising from alcoholism, malabsorption, tapeworm infestation, celiac disease, hyperthyroidism, hepatic-biliary tract disease, persistent diarrhea, ileal resection, pancreatic cancer, renal disease, prolonged stress, vegan diets, macrobiotic diets, and other restrictive diets. Other uses include treatment for cyanide poisoning, Leber's optic atrophy, and toxic amblyopia. Hydroxocobalamin is practically insoluble in water. Hydroxocobalamin was first isolated in 1949. It is on the World Health Organization's List of Essential Medicines, the most effective and safe medicines needed in a health system. Hydroxocobalamin is available as a generic medication. The wholesale cost in the developing world is about 0.12 To 0.84 USD per dose. Commercially, it is made from one of a number of different types of bacteria. "
+      _ccpn_substance.hmdb_accession     HMDB0002308
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         (10S,12R,13S,17R,23R,24R,25R,30S,35S,36S,40S,41S,42R,46R)-30,35,40-tris(2-carbamoylethyl)-24,36,41-tris(carbamoylmethyl)-1,46-dihydroxy-12-(hydroxymethyl)-5,6,17,23,28,31,31,36,38,41,42-undecamethyl-15,20-dioxo-11,14,16-trioxa-2lambda5,9,19,26,43lambda5,44lambda5,45lambda5-heptaaza-15lambda5-phospha-1-cobaltadodecacyclo[27.14.1.1^{1,34}.1^{2,9}.1^{10,13}.0^{1,26}.0^{3,8}.0^{23,27}.0^{25,42}.0^{32,44}.0^{39,43}.0^{37,45}]heptatetraconta-2(47),3,5,7,27,29(44),32,34(45),37,39(43)-decaene-2,43,44,45-tetrakis(ylium)-1,1,1-triuid-15-olate
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         Hydroxycobalamin
+         OH-CBL
+         'Vitamin b-12b'
+         Hydroxomin
+         Hydroxo-cobalamin
+         a-(5,6-Dimethylbenzimidazolyl)hydroxocobamide
+         'alpha Cobione'
+         alpha-(5,6-Dimethylbenzimidazolyl)hydroxocobamide
+         Axlon
+         'Ciplamin H'
+         Cobalex
+         'Cobalin H'
+         "Cobinamide hydroxide phosphate 3'-ester with 5,6-dimethyl-1-a-D-ribofuranosylbenzimidazole inner salt"
+         "Cobinamide hydroxide phosphate 3'-ester with 5,6-dimethyl-1-alpha-delta-ribofuranosylbenzimidazole inner salt"
+         Codroxomin
+         Docclan
+         Docelan
+         Docevita
+         Droxomin
+         'Ducobee hy'
+         Duradoce
+         Duralta-12
+         Hydrocobalamin
+         Hydrogrisevit
+         Hydrovit
+         Hydroxocobalamine
+         Hydroxocobalamin
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:hydroxocobalamin.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:hydroxocobalamin.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                         
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_hydroxocobalamin            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:hydroxocobalamin               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:43:22 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:43:22 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:hydroxocobalamin.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

@@ -1,0 +1,1446 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:39:44.520055
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:39:44.520055-1404527233
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_l-tryptophan`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_l-tryptophan`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               l-tryptophan
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FF8C00'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#696969'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FF8C00'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_l-tryptophan
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-721.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.9189691569
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  1.187   .  3.272  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  1.236   .  3.286  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  1.5646  .  3.298  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  1.6014  .  3.311  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  1.4532  .  3.455  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  1.5069  .  3.463  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  1.1296  .  3.481  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  1.1274  .  3.489  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  1.762   .  4.035  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  1.9391  .  4.043  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  1.8796  .  4.049  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  1.6457  .  4.057  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  1.1338  .  7.179  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  2.4265  .  7.19   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  1.4268  .  7.202  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  1.51    .  7.204  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  1.2173  .  7.26   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  1.3228  .  7.262  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  2.1674  .  7.274  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  1.0546  .  7.286  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  1.094   .  7.287  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  4       .  7.31   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  2.5683  .  7.524  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  2.301   .  7.538  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  2.3871  .  7.717  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  2.2579  .  7.73   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  5.589   .  .  .  0  1  1  '(3.29175, 1.39725)'            ()  ()  ()  ()  .  .
+         1  2  5.2171  .  .  .  0  1  1  '(3.472, 1.3042749999999999)'   ()  ()  ()  ()  .  .
+         1  3  7.2264  .  .  .  0  1  1  '(4.045999999999999, 1.8066)'   ()  ()  ()  ()  .  .
+         1  4  6.4971  .  .  .  0  1  1  '(7.19375, 1.624275)'           ()  ()  ()  ()  .  .
+         1  5  6.8561  .  .  .  0  1  1  '(7.2738, 1.3712199999999999)'  ()  ()  ()  ()  .  .
+         1  6  4       .  .  .  0  1  1  '(7.309999999999999, 4.0)'      ()  ()  ()  ()  .  .
+         1  7  4.8693  .  .  .  0  1  1  '(7.531000000000001, 2.43465)'  ()  ()  ()  ()  .  .
+         1  8  4.645   .  .  .  0  1  1  '(7.7235, 2.3225)'              ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  l-tryptophan  1  1
+         1  1  l-tryptophan  1  2
+         1  1  l-tryptophan  1  3
+         1  1  l-tryptophan  1  4
+         1  2  l-tryptophan  1  5
+         1  2  l-tryptophan  1  6
+         1  2  l-tryptophan  1  7
+         1  2  l-tryptophan  1  8
+         1  3  l-tryptophan  1  9
+         1  3  l-tryptophan  1  10
+         1  3  l-tryptophan  1  11
+         1  3  l-tryptophan  1  12
+         1  4  l-tryptophan  1  13
+         1  4  l-tryptophan  1  14
+         1  4  l-tryptophan  1  15
+         1  4  l-tryptophan  1  16
+         1  5  l-tryptophan  1  17
+         1  5  l-tryptophan  1  18
+         1  5  l-tryptophan  1  19
+         1  5  l-tryptophan  1  20
+         1  5  l-tryptophan  1  21
+         1  6  l-tryptophan  1  22
+         1  7  l-tryptophan  1  23
+         1  7  l-tryptophan  1  24
+         1  8  l-tryptophan  1  25
+         1  8  l-tryptophan  1  26
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_l-tryptophan_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_l-tryptophan_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               l-tryptophan_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#228B22'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#E9967A'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#228B22'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_l-tryptophan_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-1971.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8798968583
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  11.108  .  7.729  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  11.758  .  7.713  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  8.342   .  7.535  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  9.738   .  7.52   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  16.31   .  7.303  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  5.733   .  7.287  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  11.042  .  7.273  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  6.688   .  7.257  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  7.906   .  7.203  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  11.832  .  7.188  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  5.31    .  7.174  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  6.584   .  4.047  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  7.974   .  4.038  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  8.417   .  4.032  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  7.255   .  4.023  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  6.479   .  3.491  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  6.563   .  3.481  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  9.34    .  3.46   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  8.91    .  3.451  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  9.374   .  3.315  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  9.124   .  3.299  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  6.841   .  3.284  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  6.492   .  3.268  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  199.12  .  .  .  0  1  1  '(5.407434782608695, 8.657391304347826)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  l-tryptophan_1  1  1
+         1  1  l-tryptophan_1  1  2
+         1  1  l-tryptophan_1  1  3
+         1  1  l-tryptophan_1  1  4
+         1  1  l-tryptophan_1  1  5
+         1  1  l-tryptophan_1  1  6
+         1  1  l-tryptophan_1  1  7
+         1  1  l-tryptophan_1  1  8
+         1  1  l-tryptophan_1  1  9
+         1  1  l-tryptophan_1  1  10
+         1  1  l-tryptophan_1  1  11
+         1  1  l-tryptophan_1  1  12
+         1  1  l-tryptophan_1  1  13
+         1  1  l-tryptophan_1  1  14
+         1  1  l-tryptophan_1  1  15
+         1  1  l-tryptophan_1  1  16
+         1  1  l-tryptophan_1  1  17
+         1  1  l-tryptophan_1  1  18
+         1  1  l-tryptophan_1  1  19
+         1  1  l-tryptophan_1  1  20
+         1  1  l-tryptophan_1  1  21
+         1  1  l-tryptophan_1  1  22
+         1  1  l-tryptophan_1  1  23
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_l-tryptophan_2`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_l-tryptophan_2`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               l-tryptophan_2
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#008B8B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FFA500'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#008B8B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_l-tryptophan_2
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2631.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.9231613566
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  1.23  .  7.7268  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  1.31  .  7.7135  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  1.02  .  7.5335  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  1.16  .  7.5199  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  2.12  .  7.3023  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.62  .  7.2834  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  1.2   .  7.2714  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.72  .  7.2581  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.85  .  7.2001  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  1.31  .  7.1882  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.63  .  7.1752  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.83  .  4.0463  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.97  .  4.0383  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  1.02  .  4.0329  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.91  .  4.0248  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.73  .  3.4865  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.72  .  3.4786  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.97  .  3.461   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.92  .  3.453   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  1.03  .  3.3119  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  1.01  .  3.2985  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.8   .  3.2863  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.76  .  3.2729  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  22.84  .  .  .  0  1  1  '(5.4071043478260865, 0.9930434782608699)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  l-tryptophan_2  1  1
+         1  1  l-tryptophan_2  1  2
+         1  1  l-tryptophan_2  1  3
+         1  1  l-tryptophan_2  1  4
+         1  1  l-tryptophan_2  1  5
+         1  1  l-tryptophan_2  1  6
+         1  1  l-tryptophan_2  1  7
+         1  1  l-tryptophan_2  1  8
+         1  1  l-tryptophan_2  1  9
+         1  1  l-tryptophan_2  1  10
+         1  1  l-tryptophan_2  1  11
+         1  1  l-tryptophan_2  1  12
+         1  1  l-tryptophan_2  1  13
+         1  1  l-tryptophan_2  1  14
+         1  1  l-tryptophan_2  1  15
+         1  1  l-tryptophan_2  1  16
+         1  1  l-tryptophan_2  1  17
+         1  1  l-tryptophan_2  1  18
+         1  1  l-tryptophan_2  1  19
+         1  1  l-tryptophan_2  1  20
+         1  1  l-tryptophan_2  1  21
+         1  1  l-tryptophan_2  1  22
+         1  1  l-tryptophan_2  1  23
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_l-tryptophan_3`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_l-tryptophan_3`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               l-tryptophan_3
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#0000CD'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#2E8B57'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#0000CD'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_l-tryptophan_3
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            spin_system
+      _nef_nmr_spectrum.ccpn_origin                   GISSMO
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-3342.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.9402451916
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600.13  22.67467184  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04428646844  -7.652528605  15.02214323  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+
+      loop_
+         _ccpn_spin_system_matrix.multiplet_0
+         _ccpn_spin_system_matrix.multiplet_1
+         _ccpn_spin_system_matrix.multiplet_2
+         _ccpn_spin_system_matrix.multiplet_3
+         _ccpn_spin_system_matrix.multiplet_4
+         _ccpn_spin_system_matrix.multiplet_5
+         _ccpn_spin_system_matrix.multiplet_6
+         _ccpn_spin_system_matrix.multiplet_7
+
+         7.1888     7.2887139  8.2648009  0          0           0           0       0
+         7.2887139  7.271      0          7.9610838  0           0           0       0
+         8.2648009  0          7.5267     0.5178746  0           0           0       0
+         0          7.9610838  0.5178746  7.7201     0           0           0       0
+         0          0          0          0          3.2934      -15.734322  0       8.2272866
+         0          0          0          0          -15.734322  3.469       0       4.8725328
+         0          0          0          0          0           0           7.3025  0
+         0          0          0          0          8.2272866   4.8725328   0       4.0355
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_l-tryptophan_4`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_l-tryptophan_4`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               l-tryptophan_4
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#BA55D3'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#1E90FF'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#BA55D3'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_l-tryptophan_4
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            spin_system
+      _nef_nmr_spectrum.ccpn_origin                   GISSMO
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-3455.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.9180539623
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  499.84  27.22421337  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05317229174  -12.19762722  15.02658615  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+
+      loop_
+         _ccpn_spin_system_matrix.multiplet_0
+         _ccpn_spin_system_matrix.multiplet_1
+         _ccpn_spin_system_matrix.multiplet_2
+         _ccpn_spin_system_matrix.multiplet_3
+         _ccpn_spin_system_matrix.multiplet_4
+         _ccpn_spin_system_matrix.multiplet_5
+         _ccpn_spin_system_matrix.multiplet_6
+         _ccpn_spin_system_matrix.multiplet_7
+
+         7.2725    7.285961  7.923226  0         0       0           0           0
+         7.285961  7.19      0         7.649601  0       0           0           0
+         7.923226  0         7.5282    0         0       0           0           0
+         0         7.649601  0         7.7206    0       0           0           0
+         0         0         0         0         7.3036  0           0           0
+         0         0         0         0         0       3.2938      -15.588115  8.04989
+         0         0         0         0         0       -15.588115  3.4699      5.008202
+         0         0         0         0         0       8.04989     5.008202    4.0355
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_l-tryptophan
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_l-tryptophan
+      _ccpn_sample.name          pure_l-tryptophan
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        35.1
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         l-tryptophan  metabolite  Compound  35.1  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_l-tryptophan_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_l-tryptophan_1
+      _ccpn_sample.name          pure_l-tryptophan_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         l-tryptophan  metabolite  Compound  .  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_l-tryptophan_2
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_l-tryptophan_2
+      _ccpn_sample.name          pure_l-tryptophan_2
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         l-tryptophan  metabolite  Compound  .  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_l-tryptophan_3
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_l-tryptophan_3
+      _ccpn_sample.name          pure_l-tryptophan_3
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         l-tryptophan  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_l-tryptophan_4
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_l-tryptophan_4
+      _ccpn_sample.name          pure_l-tryptophan_4
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         l-tryptophan  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_l-tryptophan.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_l-tryptophan.metabolite
+      _ccpn_substance.name               l-tryptophan
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             N[C@@H](CC1=CNC2=C1C=CC=C2)C(O)=O
+      _ccpn_substance.inchi              InChI=1S/C11H12N2O2/c12-9(11(14)15)5-7-6-13-10-4-2-1-3-8(7)10/h1-4,6,9,13H,5,12H2,(H,14,15)/t9-/m0/s1
+      _ccpn_substance.cas_number         73-22-3
+      _ccpn_substance.empirical_formula  C11H12N2O2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     204.2252
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Tryptophan (Trp) or L-tryptophan is an alpha-amino acid. These are amino acids in which the amino group is attached to the carbon atom immediately adjacent to the carboxylate group (alpha carbon).  Amino acids are organic compounds that contain amino (‚ÄìNH2) and carboxyl (‚ÄìCOOH) functional groups, along with a side chain (R group) specific to each amino acid. L-tryptophan is one of 20 proteinogenic amino acids, i.e., the amino acids used in the biosynthesis of proteins. Tryptophan is found in all organisms ranging from bacteria to plants to animals. It is classified as a non-polar, uncharged (at physiological pH) aromatic amino acid.  Tryptophan is an essential amino acid, meaning the body cannot synthesize it, and it must be obtained from the diet.  The requirement for tryptophan and protein decreases with age. The minimum daily requirement for adults is 3 mg/kg/day or about 200 mg a day. There is 400 mg of tryptophan in a cup of wheat germ. A cup of low-fat cottage cheese contains 300 mg of tryptophan and chicken and turkey contain up to 600 mg of tryptophan per pound (http://www.dcnutrition.com). Tryptophan is particularly plentiful in chocolate, oats, dried dates, milk, yogurt, cottage cheese, red meat, eggs, fish, poultry, sesame, chickpeas, almonds, sunflower seeds, pumpkin seeds, buckwheat, spirulina, and peanuts. Tryptophan is the precursor of both serotonin and melatonin. Melatonin is a hormone that is produced by the pineal gland in animals, which regulates sleep and wakefulness. Serotonin is a brain neurotransmitter, platelet clotting factor, and neurohormone found in organs throughout the body. Metabolism of tryptophan into serotonin requires nutrients such as vitamin B6, niacin, and glutathione. Niacin (also known as vitamin B3) is an important metabolite of tryptophan. It is synthesized via kynurenine and quinolinic acids, which are products of tryptophan degradation. There are a number of conditions or diseases that are characterized by tryptophan deficiencies. For instance, fructose malabsorption causes improper absorption of tryptophan in the intestine, which reduces levels of tryptophan in the blood and leads to depression. High corn diets or other tryptophan-deficient diets can cause pellagra, which is a niacin-tryptophan deficiency disease with symptoms of dermatitis, diarrhea, and dementia. Hartnup's disease is a disorder in which tryptophan and other amino acids are not absorbed properly. Symptoms of Hartnup's disease include skin rashes, difficulty coordinating movements (cerebellar ataxia), and psychiatric symptoms such as depression or psychosis. Tryptophan supplements may be useful for treating Hartnup's disease. Assessment of tryptophan deficiency is done through studying excretion of tryptophan metabolites in the urine or blood. Blood may be the most sensitive test because the amino acid tryptophan is transported in a unique way. Increased urination of tryptophan breakdown products (such as kynurenine) correlates with increased tryptophan degradation, which occurs with oral contraception, depression, mental retardation, hypertension, and anxiety states. Tryptophan plays a role in "feast-induced" drowsiness. Ingestion of a meal rich in carbohydrates triggers the release of insulin. Insulin, in turn, stimulates the uptake of large neutral branched-chain amino acids (BCAAs) into muscle, increasing the ratio of tryptophan to BCAA in the bloodstream. The increased tryptophan ratio reduces competition at the large neutral amino acid transporter (which transports both BCAAs and tryptophan), resulting in greater uptake of tryptophan across the blood-brain barrier into the cerebrospinal fluid (CSF). Once in the CSF, tryptophan is converted into serotonin and the resulting serotonin is further metabolized into melatonin by the pineal gland, which promotes sleep. Because tryptophan is converted into 5-hydroxytryptophan (5-HTP) which is then converted into the neurotransmitter serotonin, it has been proposed that consumption of tryptophan or 5-HTP may improve depression symptoms by increasing the level of serotonin in the brain. Tryptophan is sold over the counter in the United States (after being banned to varying extents between 1989 and 2005) and the United Kingdom as a dietary supplement for use as an antidepressant, anxiolytic, and sleep aid. It is also marketed as a prescription drug in some European countries for the treatment of major depression. There is evidence that blood tryptophan levels are unlikely to be altered by changing the diet, but consuming purified tryptophan increases the serotonin level in the brain, whereas eating foods containing tryptophan does not. This is because the transport system that brings tryptophan across the blood‚Äìbrain barrier also transports other amino acids which are contained in protein food sources. Under certain situations, tryptophan can be a neurotoxin and a metabotoxin. A neurotoxin is a compound that causes damage to the brain and nerve tissues. A metabotoxin is an endogenously produced metabolite that causes adverse health effects at chronically high levels. Chronically high levels of tryptophan can be found in glutaric aciduria type I (glutaric acidemia type I or GA1). GA1 is an inherited disorder in which the body is unable to completely break down the amino acids lysine, hydroxylysine, and tryptophan due to a deficiency of mitochondrial glutaryl-CoA dehydrogenase (EC 1.3.99.7, GCDH). Excessive levels of their intermediate breakdown products (e.g. glutaric acid, glutaryl-CoA, 3-hydroxyglutaric acid, glutaconic acid) can accumulate and cause damage to the brain (and also other organs), but particularly the basal ganglia. Babies with glutaric acidemia type I are often born with unusually large heads (macrocephaly). Other symptoms include spasticity (increased muscle tone/stiffness) and dystonia (involuntary muscle contractions resulting in abnormal movement or posture), but many affected individuals are asymptomatic. High levels of tryptophan have also been implicated in eosinophilia-myalgia syndrome (EMS), an incurable and sometimes fatal flu-like neurological condition linked to the ingestion of large amounts of L-tryptophan. The risk of developing EMS increases with larger doses of tryptophan and increasing age. Some research suggests that certain genetic polymorphisms may be related to the development of EMS. The presence of eosinophilia is a core feature of EMS, along with unusually severe myalgia (muscle pain). It is thought that both tryptophan and certain unidentified tryptophan contaminants may contribute to EMS (PMID: 1763543 ). It has also been suggested that excessive tryptophan or elevation of its metabolites could play a role in amplifying some of the pathological features of EMS (PMID: 10721094 ). This pathological damage is further augmented by metabolites of the kynurenine pathway (a tryptophan degradation pathway).'
+      _ccpn_substance.hmdb_accession     HMDB0000929
+      _ccpn_substance.bmrb_accession     bmse000050
+      _ccpn_substance.iupac_name         '(2S)-2-amino-3-(1H-indol-3-yl)propanoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '(2S)-2-Amino-3-(1H-indol-3-yl)propanoic acid'
+         '(S)-alpha-Amino-1H-indole-3-propanoic acid'
+         '(S)-alpha-Amino-beta-(3-indolyl)-propionic acid'
+         (S)-Tryptophan
+         L-(-)-Tryptophan
+         L-beta-3-Indolylalanine
+         Trp
+         Tryptophan
+         W
+         (2S)-2-Amino-3-(1H-indol-3-yl)propanoate
+         (S)-a-Amino-1H-indole-3-propanoate
+         '(S)-a-Amino-1H-indole-3-propanoic acid'
+         (S)-alpha-Amino-1H-indole-3-propanoate
+         (S)-Α-amino-1H-indole-3-propanoate
+         '(S)-Α-amino-1H-indole-3-propanoic acid'
+         (S)-a-Amino-b-(3-indolyl)-propionate
+         '(S)-a-Amino-b-(3-indolyl)-propionic acid'
+         (S)-alpha-Amino-beta-(3-indolyl)-propionate
+         (S)-Α-amino-β-(3-indolyl)-propionate
+         '(S)-Α-amino-β-(3-indolyl)-propionic acid'
+         L-b-3-Indolylalanine
+         L-Β-3-indolylalanine
+         (-)-Tryptophan
+         (L)-Tryptophan
+         (S)-1H-Indole-3-alanine
+         '(S)-2-Amino-3-(3-indolyl)propionic acid'
+         (S)-a-Amino-b-indolepropionate
+         '(S)-a-Amino-b-indolepropionic acid'
+         (S)-a-Aminoindole-3-propionate
+         '(S)-a-Aminoindole-3-propionic acid'
+         (S)-alpha-Amino-beta-indolepropionate
+         '(S)-alpha-Amino-beta-indolepropionic acid'
+         (S)-alpha-Aminoindole-3-propionate
+         '(S)-alpha-Aminoindole-3-propionic acid'
+         1-beta-3-Indolylalanine
+         1beta-3-Indolylalanine
+         1H-Indole-3-alanine
+         2-Amino-3-indolylpropanoate
+         '2-Amino-3-indolylpropanoic acid'
+         3-(1H-indol-3-yl)-L-Alanine
+         3-indol-3-Ylalanine
+         "Alpha'-amino-3-indolepropionic acid"
+         'alpha-Aminoindole-3-propionic acid'
+         Ardeytropin
+         H-TRP-OH
+         Indole-3-alanine
+         Kalma
+         'L-alpha-Amino-3-indolepropionic acid'
+         'L-alpha-Aminoindole-3-propionic acid'
+         L-Tryptofan
+         L-Tryptophane
+         Lopac-T-0254
+         Lyphan
+         Optimax
+         Pacitron
+         Sedanoct
+         Triptofano
+         Trofan
+         Tryptacin
+         Tryptan
+         Tryptophane
+         Tryptophanum
+         Ardeydorm
+         'L Tryptophan'
+         L-Tryptophan-ratiopharm
+         'Merck brand OF tryptophan'
+         'Niddapharm brand OF tryptophan'
+         'ICN brand OF tryptophan'
+         Levotryptophan
+         'PMS Tryptophan'
+         PMS-Tryptophan
+         'Ratiopharm brand OF tryptophan'
+         'Esparma brand OF tryptophan'
+         Ratio-tryptophan
+         'L Tryptophan ratiopharm'
+         Naturruhe
+         'Tryptophan metabolism alterations'
+         'Ardeypharm brand OF tryptophan'
+         'Kalma brand OF tryptophan'
+         'Pharmascience brand OF tryptophan'
+         'Upsher-smith brand OF tryptophan'
+         'Ratio tryptophan'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:l-tryptophan.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:l-tryptophan_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:l-tryptophan_2.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:l-tryptophan_3.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:l-tryptophan_4.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:l-tryptophan.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:l-tryptophan_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:l-tryptophan_2.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:l-tryptophan_3.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:l-tryptophan_4.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                       
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_l-tryptophan              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_l-tryptophan_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_l-tryptophan_2            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_l-tryptophan_3            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_l-tryptophan_4            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:l-tryptophan                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:43 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:43 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:l-tryptophan_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:43 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:43 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:l-tryptophan_2               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:43 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:43 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:l-tryptophan_3               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:44 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:44 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:l-tryptophan_4               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:44 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:44 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:l-tryptophan.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:l-tryptophan_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:l-tryptophan_2.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:l-tryptophan_3.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:l-tryptophan_4.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

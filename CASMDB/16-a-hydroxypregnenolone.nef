@@ -1,0 +1,642 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:35:56.300873
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:35:56.300873-1988802399
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_16-a-hydroxypregnenolone`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_16-a-hydroxypregnenolone`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               16-a-hydroxypregnenolone
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#808080'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FFA07A'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#808080'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_16-a-hydroxypregnenolone
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-341.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.5404467851
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1    1    .  .  0.5319469256    .  0.4952691186  .  .  .  .  .  1  .  .  .  1
+         2    2    .  .  0.02033062175   .  0.9021889718  .  .  .  .  .  1  .  .  .  1
+         3    3    .  .  0.02152687161   .  0.8944904881  .  .  .  .  .  1  .  .  .  1
+         4    4    .  .  0.02961180137   .  0.8816596819  .  .  .  .  .  1  .  .  .  1
+         5    5    .  .  0.02913390915   .  0.8754275761  .  .  .  .  .  1  .  .  .  1
+         6    6    .  .  0.0200743776    .  0.8629633644  .  .  .  .  .  1  .  .  .  1
+         7    7    .  .  0.01771360609   .  0.8552648806  .  .  .  .  .  1  .  .  .  1
+         8    8    .  .  0.5089761521    .  0.9355490679  .  .  .  .  .  1  .  .  .  1
+         9    9    .  .  0.01583492245   .  1.015100066   .  .  .  .  .  1  .  .  .  1
+         10   10   .  .  0.01817366809   .  1.00886796    .  .  .  .  .  1  .  .  .  1
+         11   11   .  .  0.03545167453   .  0.9923712096  .  .  .  .  .  1  .  .  .  1
+         12   12   .  .  0.02884915639   .  0.9861391037  .  .  .  .  .  1  .  .  .  1
+         13   13   .  .  0.01836197915   .  0.9692757584  .  .  .  .  .  1  .  .  .  1
+         14   14   .  .  0.01630801147   .  0.9630436526  .  .  .  .  .  1  .  .  .  1
+         15   15   .  .  0.009594540713  .  1.16577039    .  .  .  .  .  1  .  .  .  1
+         16   16   .  .  0.01004581267   .  1.155505745   .  .  .  .  .  1  .  .  .  1
+         17   17   .  .  0.02594640253   .  1.145974289   .  .  .  .  .  1  .  .  .  1
+         18   18   .  .  0.02464956221   .  1.13534305    .  .  .  .  .  1  .  .  .  1
+         19   19   .  .  0.02457232228   .  1.126178188   .  .  .  .  .  1  .  .  .  1
+         20   20   .  .  0.02148022986   .  1.115546949   .  .  .  .  .  1  .  .  .  1
+         21   21   .  .  0.00824541278   .  1.106015493   .  .  .  .  .  1  .  .  .  1
+         22   22   .  .  0.006488216957  .  1.095750848   .  .  .  .  .  1  .  .  .  1
+         23   23   .  .  0.02226666114   .  1.456846393   .  .  .  .  .  1  .  .  .  1
+         24   24   .  .  0.03404102097   .  1.449514504   .  .  .  .  .  1  .  .  .  1
+         25   25   .  .  0.02203344739   .  1.444748776   .  .  .  .  .  1  .  .  .  1
+         26   26   .  .  0.02671766801   .  1.439616454   .  .  .  .  .  1  .  .  .  1
+         27   27   .  .  0.0208642179    .  1.43521732    .  .  .  .  .  1  .  .  .  1
+         28   28   .  .  0.04142798574   .  1.430818186   .  .  .  .  .  1  .  .  .  1
+         29   29   .  .  0.02659352512   .  1.422386514   .  .  .  .  .  1  .  .  .  1
+         30   30   .  .  0.01744749675   .  1.412855058   .  .  .  .  .  1  .  .  .  1
+         31   31   .  .  0.004056328882  .  1.403690196   .  .  .  .  .  1  .  .  .  1
+         32   32   .  .  0.00933789126   .  1.393792146   .  .  .  .  .  1  .  .  .  1
+         33   33   .  .  0.02445017175   .  1.382794312   .  .  .  .  .  1  .  .  .  1
+         34   34   .  .  0.0153125459    .  1.377295395   .  .  .  .  .  1  .  .  .  1
+         35   35   .  .  0.03912518093   .  1.371796478   .  .  .  .  .  1  .  .  .  1
+         36   36   .  .  0.03916909178   .  1.366297561   .  .  .  .  .  1  .  .  .  1
+         37   37   .  .  0.03702920193   .  1.362631616   .  .  .  .  .  1  .  .  .  1
+         38   38   .  .  0.04702146721   .  1.357865889   .  .  .  .  .  1  .  .  .  1
+         39   39   .  .  0.04660163683   .  1.347967838   .  .  .  .  .  1  .  .  .  1
+         40   40   .  .  0.05063005811   .  1.342102327   .  .  .  .  .  1  .  .  .  1
+         41   41   .  .  0.02758862158   .  1.332570871   .  .  .  .  .  1  .  .  .  1
+         42   42   .  .  0.01227854577   .  1.326705359   .  .  .  .  .  1  .  .  .  1
+         43   43   .  .  0.01651610384   .  1.320473253   .  .  .  .  .  1  .  .  .  1
+         44   44   .  .  0.01102608593   .  1.314607742   .  .  .  .  .  1  .  .  .  1
+         45   45   .  .  0.008439892859  .  1.632811735   .  .  .  .  .  1  .  .  .  1
+         46   46   .  .  0.009722435053  .  1.627679413   .  .  .  .  .  1  .  .  .  1
+         47   47   .  .  0.01757469531   .  1.616681579   .  .  .  .  .  1  .  .  .  1
+         48   48   .  .  0.02187064323   .  1.612282445   .  .  .  .  .  1  .  .  .  1
+         49   49   .  .  0.01627986086   .  1.607150123   .  .  .  .  .  1  .  .  .  1
+         50   50   .  .  0.01537129946   .  1.604583962   .  .  .  .  .  1  .  .  .  1
+         51   51   .  .  0.02194597243   .  1.599085045   .  .  .  .  .  1  .  .  .  1
+         52   52   .  .  0.02352091634   .  1.595052506   .  .  .  .  .  1  .  .  .  1
+         53   53   .  .  0.021110112     .  1.591019967   .  .  .  .  .  1  .  .  .  1
+         54   54   .  .  0.02512595981   .  1.582588294   .  .  .  .  .  1  .  .  .  1
+         55   55   .  .  0.02366892025   .  1.579655538   .  .  .  .  .  1  .  .  .  1
+         56   56   .  .  0.02358087699   .  1.574156621   .  .  .  .  .  1  .  .  .  1
+         57   57   .  .  0.02696219527   .  1.570490677   .  .  .  .  .  1  .  .  .  1
+         58   58   .  .  0.03040239493   .  1.564625165   .  .  .  .  .  1  .  .  .  1
+         59   59   .  .  0.02894435946   .  1.557293276   .  .  .  .  .  1  .  .  .  1
+         60   60   .  .  0.02816741184   .  1.552894143   .  .  .  .  .  1  .  .  .  1
+         61   61   .  .  0.0184151014    .  1.54776182    .  .  .  .  .  1  .  .  .  1
+         62   62   .  .  0.01348833196   .  1.540796525   .  .  .  .  .  1  .  .  .  1
+         63   63   .  .  0.009922695531  .  1.536397392   .  .  .  .  .  1  .  .  .  1
+         64   64   .  .  0.005447058831  .  1.532364853   .  .  .  .  .  1  .  .  .  1
+         65   65   .  .  0.01382428838   .  1.527599125   .  .  .  .  .  1  .  .  .  1
+         66   66   .  .  0.0169706631    .  1.523357116   .  .  .  .  .  1  .  .  .  1
+         67   67   .  .  0.01183047679   .  1.519167452   .  .  .  .  .  1  .  .  .  1
+         68   68   .  .  0.01411094876   .  1.744256452   .  .  .  .  .  1  .  .  .  1
+         69   69   .  .  0.01784088832   .  1.73179224    .  .  .  .  .  1  .  .  .  1
+         70   70   .  .  0.02409722812   .  1.724826945   .  .  .  .  .  1  .  .  .  1
+         71   71   .  .  0.03003146369   .  1.713095922   .  .  .  .  .  1  .  .  .  1
+         72   72   .  .  0.0177976273    .  1.705764033   .  .  .  .  .  1  .  .  .  1
+         73   73   .  .  0.02683996264   .  1.692933227   .  .  .  .  .  1  .  .  .  1
+         74   74   .  .  0.01649733928   .  1.686334527   .  .  .  .  .  1  .  .  .  1
+         75   75   .  .  0.01621698206   .  1.683768366   .  .  .  .  .  1  .  .  .  1
+         76   76   .  .  0.01306078725   .  1.680102421   .  .  .  .  .  1  .  .  .  1
+         77   77   .  .  0.01042448042   .  1.673956997   .  .  .  .  .  1  .  .  .  1
+         78   78   .  .  0.01622800639   .  1.668004804   .  .  .  .  .  1  .  .  .  1
+         79   79   .  .  0.0184995048    .  1.665072048   .  .  .  .  .  1  .  .  .  1
+         80   80   .  .  0.01797476441   .  1.662450029   .  .  .  .  .  1  .  .  .  1
+         81   81   .  .  0.01432978153   .  1.658839942   .  .  .  .  .  1  .  .  .  1
+         82   82   .  .  0.01536969678   .  1.786048221   .  .  .  .  .  1  .  .  .  1
+         83   83   .  .  0.03104717541   .  1.780549304   .  .  .  .  .  1  .  .  .  1
+         84   84   .  .  0.01830463438   .  1.774683792   .  .  .  .  .  1  .  .  .  1
+         85   85   .  .  0.01772272789   .  1.764052553   .  .  .  .  .  1  .  .  .  1
+         86   86   .  .  0.03175679983   .  1.758553636   .  .  .  .  .  1  .  .  .  1
+         87   87   .  .  0.01593052578   .  1.753054719   .  .  .  .  .  1  .  .  .  1
+         88   88   .  .  0.0125403727    .  1.848369279   .  .  .  .  .  1  .  .  .  1
+         89   89   .  .  0.01503027299   .  1.841403984   .  .  .  .  .  1  .  .  .  1
+         90   90   .  .  0.02610334779   .  1.826740206   .  .  .  .  .  1  .  .  .  1
+         91   91   .  .  0.02552371872   .  1.819774911   .  .  .  .  .  1  .  .  .  1
+         92   92   .  .  0.01746668893   .  1.805111133   .  .  .  .  .  1  .  .  .  1
+         93   93   .  .  0.01531006205   .  1.798145838   .  .  .  .  .  1  .  .  .  1
+         94   94   .  .  0.01084196148   .  1.962746751   .  .  .  .  .  1  .  .  .  1
+         95   95   .  .  0.01277482195   .  1.957981023   .  .  .  .  .  1  .  .  .  1
+         96   96   .  .  0.02022276962   .  1.954315079   .  .  .  .  .  1  .  .  .  1
+         97   97   .  .  0.01933648813   .  1.949915945   .  .  .  .  .  1  .  .  .  1
+         98   98   .  .  0.01405126366   .  1.945516812   .  .  .  .  .  1  .  .  .  1
+         99   99   .  .  0.01213317399   .  1.941117678   .  .  .  .  .  1  .  .  .  1
+         100  100  .  .  0.01355970681   .  1.933785789   .  .  .  .  .  1  .  .  .  1
+         101  101  .  .  0.01526429434   .  1.929386655   .  .  .  .  .  1  .  .  .  1
+         102  102  .  .  0.02306099523   .  1.924987522   .  .  .  .  .  1  .  .  .  1
+         103  103  .  .  0.02181608783   .  1.920588388   .  .  .  .  .  1  .  .  .  1
+         104  104  .  .  0.01422871917   .  1.916555849   .  .  .  .  .  1  .  .  .  1
+         105  105  .  .  0.01138643712   .  1.912156716   .  .  .  .  .  1  .  .  .  1
+         106  106  .  .  1               .  2.091788002   .  .  .  .  .  1  .  .  .  1
+         107  107  .  .  0.01460722415   .  2.165840084   .  .  .  .  .  1  .  .  .  1
+         108  108  .  .  0.01566513819   .  2.162540733   .  .  .  .  .  1  .  .  .  1
+         109  109  .  .  0.01709710715   .  2.1581416     .  .  .  .  .  1  .  .  .  1
+         110  110  .  .  0.01610547447   .  2.154475655   .  .  .  .  .  1  .  .  .  1
+         111  111  .  .  0.02918264876   .  2.14421101    .  .  .  .  .  1  .  .  .  1
+         112  112  .  .  0.03089643976   .  2.14091166    .  .  .  .  .  1  .  .  .  1
+         113  113  .  .  0.02972136664   .  2.136145932   .  .  .  .  .  1  .  .  .  1
+         114  114  .  .  0.0264844252    .  2.132846582   .  .  .  .  .  1  .  .  .  1
+         115  115  .  .  0.01671578436   .  2.570193775   .  .  .  .  .  1  .  .  .  1
+         116  116  .  .  0.01886984728   .  2.565061453   .  .  .  .  .  1  .  .  .  1
+         117  117  .  .  0.02381062231   .  2.551130863   .  .  .  .  .  1  .  .  .  1
+         118  118  .  .  0.03957741201   .  2.545998541   .  .  .  .  .  1  .  .  .  1
+         119  119  .  .  0.02362226805   .  2.540866218   .  .  .  .  .  1  .  .  .  1
+         120  120  .  .  0.02044343843   .  2.526935629   .  .  .  .  .  1  .  .  .  1
+         121  121  .  .  0.01893783129   .  2.521803307   .  .  .  .  .  1  .  .  .  1
+         122  122  .  .  0.00568138613   .  3.292384866   .  .  .  .  .  1  .  .  .  1
+         123  123  .  .  0.01438403316   .  3.284686383   .  .  .  .  .  1  .  .  .  1
+         124  124  .  .  0.01749015715   .  3.276621304   .  .  .  .  .  1  .  .  .  1
+         125  125  .  .  0.0175352683    .  3.274055143   .  .  .  .  .  1  .  .  .  1
+         126  126  .  .  0.03230989502   .  3.26635666    .  .  .  .  .  1  .  .  .  1
+         127  127  .  .  0.03195056674   .  3.258291581   .  .  .  .  .  1  .  .  .  1
+         128  128  .  .  0.01788322328   .  3.250593098   .  .  .  .  .  1  .  .  .  1
+         129  129  .  .  0.01951894073   .  3.247660342   .  .  .  .  .  1  .  .  .  1
+         130  130  .  .  0.01631631208   .  3.239961858   .  .  .  .  .  1  .  .  .  1
+         131  131  .  .  0.007233820589  .  3.232263374   .  .  .  .  .  1  .  .  .  1
+         132  132  .  .  0.05196394639   .  5.274561124   .  .  .  .  .  1  .  .  .  1
+         133  133  .  .  0.04284351307   .  5.27089518    .  .  .  .  .  1  .  .  .  1
+         134  134  .  .  0.04272123028   .  5.269795396   .  .  .  .  .  1  .  .  .  1
+         135  135  .  .  0.04848772406   .  5.265762857   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.5319469256  .  .  .  0  1  1  '(0.4952691185999978, 0.531946925567853)'     ()  ()  ()  ()  .  .
+         1  2   0.1383911876  .  .  .  0  1  1  '(0.8786658271499999, 0.023065197929193468)'  ()  ()  ()  ()  .  .
+         1  3   0.5089761521  .  .  .  0  1  1  '(0.9355490678999985, 0.508976152098036)'     ()  ()  ()  ()  .  .
+         1  4   0.1329794121  .  .  .  0  1  1  '(0.9891329584833333, 0.02216323534501273)'   ()  ()  ()  ()  .  .
+         1  5   0.1310225     .  .  .  0  1  1  '(1.1307606190999997, 0.016377812499769436)'  ()  ()  ()  ()  .  .
+         1  6   0.5915349547  .  .  .  0  1  1  '(1.3860270085818176, 0.026887952487675334)'  ()  ()  ()  ()  .  .
+         1  7   0.4325865621  .  .  .  0  1  1  '(1.5737171638943273, 0.018808111395723515)'  ()  ()  ()  ()  .  .
+         1  8   0.253949765   .  .  .  0  1  1  '(1.6922284252473787, 0.018139268926113204)'  ()  ()  ()  ()  .  .
+         1  9   0.1301315601  .  .  .  0  1  1  '(1.76949037065, 0.02168859334655175)'        ()  ()  ()  ()  .  .
+         1  10  0.1119744632  .  .  .  0  1  1  '(1.823257558483334, 0.018662410531101747)'   ()  ()  ()  ()  .  .
+         1  11  0.1886767193  .  .  .  0  1  1  '(1.9374211839583335, 0.01572305994317084)'   ()  ()  ()  ()  .  .
+         1  12  1             .  .  .  0  1  1  '(2.0917880021000013, 1.0)'                   ()  ()  ()  ()  .  .
+         1  13  0.1797598243  .  .  .  0  1  1  '(2.1493891570250008, 0.022469978040865035)'  ()  ()  ()  ()  .  .
+         1  14  0.1619772037  .  .  .  0  1  1  '(2.545998540971429, 0.023139600533712716)'   ()  ()  ()  ()  .  .
+         1  15  0.1803036032  .  .  .  0  1  1  '(3.26228746095, 0.01803036031722749)'        ()  ()  ()  ()  .  .
+         1  16  0.1860164138  .  .  .  0  1  1  '(5.2702536392749995, 0.04650410345120197)'   ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   16-a-hydroxypregnenolone  1  1
+         1  2   16-a-hydroxypregnenolone  1  2
+         1  2   16-a-hydroxypregnenolone  1  3
+         1  2   16-a-hydroxypregnenolone  1  4
+         1  2   16-a-hydroxypregnenolone  1  5
+         1  2   16-a-hydroxypregnenolone  1  6
+         1  2   16-a-hydroxypregnenolone  1  7
+         1  3   16-a-hydroxypregnenolone  1  8
+         1  4   16-a-hydroxypregnenolone  1  9
+         1  4   16-a-hydroxypregnenolone  1  10
+         1  4   16-a-hydroxypregnenolone  1  11
+         1  4   16-a-hydroxypregnenolone  1  12
+         1  4   16-a-hydroxypregnenolone  1  13
+         1  4   16-a-hydroxypregnenolone  1  14
+         1  5   16-a-hydroxypregnenolone  1  15
+         1  5   16-a-hydroxypregnenolone  1  16
+         1  5   16-a-hydroxypregnenolone  1  17
+         1  5   16-a-hydroxypregnenolone  1  18
+         1  5   16-a-hydroxypregnenolone  1  19
+         1  5   16-a-hydroxypregnenolone  1  20
+         1  5   16-a-hydroxypregnenolone  1  21
+         1  5   16-a-hydroxypregnenolone  1  22
+         1  6   16-a-hydroxypregnenolone  1  23
+         1  6   16-a-hydroxypregnenolone  1  24
+         1  6   16-a-hydroxypregnenolone  1  25
+         1  6   16-a-hydroxypregnenolone  1  26
+         1  6   16-a-hydroxypregnenolone  1  27
+         1  6   16-a-hydroxypregnenolone  1  28
+         1  6   16-a-hydroxypregnenolone  1  29
+         1  6   16-a-hydroxypregnenolone  1  30
+         1  6   16-a-hydroxypregnenolone  1  31
+         1  6   16-a-hydroxypregnenolone  1  32
+         1  6   16-a-hydroxypregnenolone  1  33
+         1  6   16-a-hydroxypregnenolone  1  34
+         1  6   16-a-hydroxypregnenolone  1  35
+         1  6   16-a-hydroxypregnenolone  1  36
+         1  6   16-a-hydroxypregnenolone  1  37
+         1  6   16-a-hydroxypregnenolone  1  38
+         1  6   16-a-hydroxypregnenolone  1  39
+         1  6   16-a-hydroxypregnenolone  1  40
+         1  6   16-a-hydroxypregnenolone  1  41
+         1  6   16-a-hydroxypregnenolone  1  42
+         1  6   16-a-hydroxypregnenolone  1  43
+         1  6   16-a-hydroxypregnenolone  1  44
+         1  7   16-a-hydroxypregnenolone  1  45
+         1  7   16-a-hydroxypregnenolone  1  46
+         1  7   16-a-hydroxypregnenolone  1  47
+         1  7   16-a-hydroxypregnenolone  1  48
+         1  7   16-a-hydroxypregnenolone  1  49
+         1  7   16-a-hydroxypregnenolone  1  50
+         1  7   16-a-hydroxypregnenolone  1  51
+         1  7   16-a-hydroxypregnenolone  1  52
+         1  7   16-a-hydroxypregnenolone  1  53
+         1  7   16-a-hydroxypregnenolone  1  54
+         1  7   16-a-hydroxypregnenolone  1  55
+         1  7   16-a-hydroxypregnenolone  1  56
+         1  7   16-a-hydroxypregnenolone  1  57
+         1  7   16-a-hydroxypregnenolone  1  58
+         1  7   16-a-hydroxypregnenolone  1  59
+         1  7   16-a-hydroxypregnenolone  1  60
+         1  7   16-a-hydroxypregnenolone  1  61
+         1  7   16-a-hydroxypregnenolone  1  62
+         1  7   16-a-hydroxypregnenolone  1  63
+         1  7   16-a-hydroxypregnenolone  1  64
+         1  7   16-a-hydroxypregnenolone  1  65
+         1  7   16-a-hydroxypregnenolone  1  66
+         1  7   16-a-hydroxypregnenolone  1  67
+         1  8   16-a-hydroxypregnenolone  1  68
+         1  8   16-a-hydroxypregnenolone  1  69
+         1  8   16-a-hydroxypregnenolone  1  70
+         1  8   16-a-hydroxypregnenolone  1  71
+         1  8   16-a-hydroxypregnenolone  1  72
+         1  8   16-a-hydroxypregnenolone  1  73
+         1  8   16-a-hydroxypregnenolone  1  74
+         1  8   16-a-hydroxypregnenolone  1  75
+         1  8   16-a-hydroxypregnenolone  1  76
+         1  8   16-a-hydroxypregnenolone  1  77
+         1  8   16-a-hydroxypregnenolone  1  78
+         1  8   16-a-hydroxypregnenolone  1  79
+         1  8   16-a-hydroxypregnenolone  1  80
+         1  8   16-a-hydroxypregnenolone  1  81
+         1  9   16-a-hydroxypregnenolone  1  82
+         1  9   16-a-hydroxypregnenolone  1  83
+         1  9   16-a-hydroxypregnenolone  1  84
+         1  9   16-a-hydroxypregnenolone  1  85
+         1  9   16-a-hydroxypregnenolone  1  86
+         1  9   16-a-hydroxypregnenolone  1  87
+         1  10  16-a-hydroxypregnenolone  1  88
+         1  10  16-a-hydroxypregnenolone  1  89
+         1  10  16-a-hydroxypregnenolone  1  90
+         1  10  16-a-hydroxypregnenolone  1  91
+         1  10  16-a-hydroxypregnenolone  1  92
+         1  10  16-a-hydroxypregnenolone  1  93
+         1  11  16-a-hydroxypregnenolone  1  94
+         1  11  16-a-hydroxypregnenolone  1  95
+         1  11  16-a-hydroxypregnenolone  1  96
+         1  11  16-a-hydroxypregnenolone  1  97
+         1  11  16-a-hydroxypregnenolone  1  98
+         1  11  16-a-hydroxypregnenolone  1  99
+         1  11  16-a-hydroxypregnenolone  1  100
+         1  11  16-a-hydroxypregnenolone  1  101
+         1  11  16-a-hydroxypregnenolone  1  102
+         1  11  16-a-hydroxypregnenolone  1  103
+         1  11  16-a-hydroxypregnenolone  1  104
+         1  11  16-a-hydroxypregnenolone  1  105
+         1  12  16-a-hydroxypregnenolone  1  106
+         1  13  16-a-hydroxypregnenolone  1  107
+         1  13  16-a-hydroxypregnenolone  1  108
+         1  13  16-a-hydroxypregnenolone  1  109
+         1  13  16-a-hydroxypregnenolone  1  110
+         1  13  16-a-hydroxypregnenolone  1  111
+         1  13  16-a-hydroxypregnenolone  1  112
+         1  13  16-a-hydroxypregnenolone  1  113
+         1  13  16-a-hydroxypregnenolone  1  114
+         1  14  16-a-hydroxypregnenolone  1  115
+         1  14  16-a-hydroxypregnenolone  1  116
+         1  14  16-a-hydroxypregnenolone  1  117
+         1  14  16-a-hydroxypregnenolone  1  118
+         1  14  16-a-hydroxypregnenolone  1  119
+         1  14  16-a-hydroxypregnenolone  1  120
+         1  14  16-a-hydroxypregnenolone  1  121
+         1  15  16-a-hydroxypregnenolone  1  122
+         1  15  16-a-hydroxypregnenolone  1  123
+         1  15  16-a-hydroxypregnenolone  1  124
+         1  15  16-a-hydroxypregnenolone  1  125
+         1  15  16-a-hydroxypregnenolone  1  126
+         1  15  16-a-hydroxypregnenolone  1  127
+         1  15  16-a-hydroxypregnenolone  1  128
+         1  15  16-a-hydroxypregnenolone  1  129
+         1  15  16-a-hydroxypregnenolone  1  130
+         1  15  16-a-hydroxypregnenolone  1  131
+         1  16  16-a-hydroxypregnenolone  1  132
+         1  16  16-a-hydroxypregnenolone  1  133
+         1  16  16-a-hydroxypregnenolone  1  134
+         1  16  16-a-hydroxypregnenolone  1  135
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_16-a-hydroxypregnenolone
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_16-a-hydroxypregnenolone
+      _ccpn_sample.name          pure_16-a-hydroxypregnenolone
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        23
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         16-a-hydroxypregnenolone  metabolite  Compound  23  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_16-a-hydroxypregnenolone.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_16-a-hydroxypregnenolone.metabolite
+      _ccpn_substance.name               16-a-hydroxypregnenolone
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]12C[C@@H](O)[C@H](C(C)=O)[C@@]1(C)CC[C@@]1([H])[C@@]2([H])CC=C2C[C@@H](O)CC[C@]12C'
+      _ccpn_substance.inchi              InChI=1S/C21H32O3/c1-12(22)19-18(24)11-17-15-5-4-13-10-14(23)6-8-20(13,2)16(15)7-9-21(17,19)3/h4,14-19,23-24H,5-11H2,1-3H3/t14-,15+,16-,17-,18+,19-,20-,21-/m0/s1
+      _ccpn_substance.cas_number         520-88-7
+      _ccpn_substance.empirical_formula  C21H32O3
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     332.477
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            '16-alpha-hydroxypregnenolone, also known as 16A OH-Preg or (3beta,16alpha)-3,16-dihydroxypregn-5-en-20-one, is classified as a gluco/mineralocorticoid, a progestogin or aprogestogin derivative. Gluco/mineralocorticoids are steroids with a structure based on a hydroxylated prostane moiety. Thus, 16-alpha-hydroxypregnenolone is a steroid or more correctly a 16alpha-hydroxy steroid. 16-alpha-hydroxypregnenolone is also classified as a hydroxypregnenolone. A hydroxypregnenolone is a pregnenolone substituted by an alpha-hydroxy group at position 16. It is a steroid molecule that is produced by all vertebrates. In humans, 16-alpha-hydroxypregnenolone can be found primarily in blood, urine and in human umbilical cord tissue. 16-alpha-Hydroxypregnenolone is a normal urinary metabolite with increased total excretion in newborn infants with congenital adrenal hyperplasia due to 21-hydroxylase deficiency (PMID 6980322). It is therefore an important urinary marker for the occurrence of an adrenal 21-hydroxylase-deficiency. Its levels are an indication for the effectiveness of medication (cortisol supplement) against this disease. (PMID: 10399855).'
+      _ccpn_substance.hmdb_accession     HMDB0000315
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         1-[(1S,2R,5S,10S,11S,13R,14R,15S)-5,13-dihydroxy-2,15-dimethyltetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadec-7-en-14-yl]ethan-1-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (3beta,16alpha)-3,16-Dihydroxypregn-5-en-20-one
+         16-alpha-Hydroxypregnenolone
+         (3b,16a)-3,16-Dihydroxypregn-5-en-20-one
+         (3Β,16α)-3,16-dihydroxypregn-5-en-20-one
+         16-Α-hydroxypregnenolone
+         '16 alpha-Hydroxypregnenolone'
+         16-a-Hydroxy-pregnenolone
+         16-alpha-Hydroxy-pregnenolone
+         16alpha-Hydroxypregnenolone
+         3b,16a-Dihydroxypreg-5-en-20-one
+         3b,16a-Dihydroxypregn-5-en-20-one
+         3b,16a-Dihydroxypregnen-5-en-20-one
+         5-Pregnene-3b,16a-diol-20-one
+         Pregn-5-en-3b,16a-diol-20-one
+         '3 alpha,16 alpha-Dihydroxypregn-5-en-20-one'
+         '3 beta,16 alpha-Dihydroxypregn-5-en-20-one'
+         '3 beta,16 beta-Dihydroxypregn-5-en-20-one'
+         16a-Hydroxypregnenolone
+         16Α-hydroxypregnenolone
+         16-a-Hydroxypregnenolone
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:16-a-hydroxypregnenolone.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:16-a-hydroxypregnenolone.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                 
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_16-a-hydroxypregnenolone            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:16-a-hydroxypregnenolone               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:35:56 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:35:56 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:16-a-hydroxypregnenolone.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

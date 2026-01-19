@@ -1,0 +1,469 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:46:27.066396
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:46:27.066396-1739741148
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_1-pentanol`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_1-pentanol`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               1-pentanol
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#D2691E'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#F08080'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#D2691E'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_1-pentanol
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  400  34.01937703  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.06644409576  -18.98615498  15.03322205  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  30    .  3.629  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  551   .  3.614  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  956   .  3.597  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  563   .  3.58   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  779   .  3.046  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  74    .  1.594  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  59    .  1.589  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  78    .  1.582  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  211   .  1.576  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  152   .  1.572  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  136   .  1.569  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  140   .  1.565  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  297   .  1.559  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  206   .  1.554  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  181   .  1.552  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  134   .  1.548  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  240   .  1.541  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  89    .  1.524  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  35    .  1.383  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  45    .  1.377  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  51    .  1.374  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  84    .  1.367  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  90    .  1.364  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  98    .  1.361  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  546   .  1.345  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  290   .  1.341  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  454   .  1.336  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  384   .  1.332  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  708   .  1.326  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  393   .  1.318  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  297   .  1.309  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  112   .  1.301  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  68    .  1.294  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  52    .  1.288  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  30    .  1.279  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  30    .  0.95   .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  48    .  0.94   .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  78    .  0.933  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  93    .  0.93   .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  379   .  0.925  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  235   .  0.92   .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  340   .  0.913  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  1000  .  0.908  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  233   .  0.895  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  394   .  0.89   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  54    .  0.876  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  11497  .  .  .  0  1  1  '(1.5340434782608696, 249.93478260869566)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  1-pentanol  1  1
+         1  1  1-pentanol  1  2
+         1  1  1-pentanol  1  3
+         1  1  1-pentanol  1  4
+         1  1  1-pentanol  1  5
+         1  1  1-pentanol  1  6
+         1  1  1-pentanol  1  7
+         1  1  1-pentanol  1  8
+         1  1  1-pentanol  1  9
+         1  1  1-pentanol  1  10
+         1  1  1-pentanol  1  11
+         1  1  1-pentanol  1  12
+         1  1  1-pentanol  1  13
+         1  1  1-pentanol  1  14
+         1  1  1-pentanol  1  15
+         1  1  1-pentanol  1  16
+         1  1  1-pentanol  1  17
+         1  1  1-pentanol  1  18
+         1  1  1-pentanol  1  19
+         1  1  1-pentanol  1  20
+         1  1  1-pentanol  1  21
+         1  1  1-pentanol  1  22
+         1  1  1-pentanol  1  23
+         1  1  1-pentanol  1  24
+         1  1  1-pentanol  1  25
+         1  1  1-pentanol  1  26
+         1  1  1-pentanol  1  27
+         1  1  1-pentanol  1  28
+         1  1  1-pentanol  1  29
+         1  1  1-pentanol  1  30
+         1  1  1-pentanol  1  31
+         1  1  1-pentanol  1  32
+         1  1  1-pentanol  1  33
+         1  1  1-pentanol  1  34
+         1  1  1-pentanol  1  35
+         1  1  1-pentanol  1  36
+         1  1  1-pentanol  1  37
+         1  1  1-pentanol  1  38
+         1  1  1-pentanol  1  39
+         1  1  1-pentanol  1  40
+         1  1  1-pentanol  1  41
+         1  1  1-pentanol  1  42
+         1  1  1-pentanol  1  43
+         1  1  1-pentanol  1  44
+         1  1  1-pentanol  1  45
+         1  1  1-pentanol  1  46
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_1-pentanol
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_1-pentanol
+      _ccpn_sample.name          pure_1-pentanol
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         1-pentanol  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_1-pentanol.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_1-pentanol.metabolite
+      _ccpn_substance.name               1-pentanol
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCCCCO
+      _ccpn_substance.inchi              InChI=1S/C5H12O/c1-2-3-4-5-6/h6H,2-5H2,1H3
+      _ccpn_substance.cas_number         71-41-0
+      _ccpn_substance.empirical_formula  C5H12O
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     88.1482
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            '1-Pentanol, also known as butylcarbinol or 1-pentyl alcohol, belongs to the class of organic compounds known as primary alcohols. Primary alcohols are compounds comprising the primary alcohol functional group, with the general structure RCOH (R=alkyl, aryl). Thus, 1-pentanol is considered to be a fatty alcohol lipid molecule. 1-Pentanol is an organic compound with the formula C5H12O. 1-Pentanol is a very hydrophobic molecule, practically insoluble in water, and relatively neutral. All eight isomers of 1-Pentanol are known:; It is a colourless liquid of density 0.8247 g/cm3 (0 oC), boiling at 131.6 oC, slightly soluble in water, easily soluble in organic solvents. 1-Pentanol exists in all eukaryotes, ranging from yeast to humans. 1-Pentanol is a sweet, balsamic, and fusel tasting compound. 1-Pentanol can be found in a few different foods, such as black walnuts, common thymes, and tea and in a lower concentration in safflowers, highbush blueberries, and kohlrabis. 1-Pentanol has also been detected, but not quantified, in several different foods, such as corns, garden tomato (var.), allspices, cherry tomato, and evergreen blackberries. It possesses a characteristic strong smell and a sharp burning taste. The other amyl alcohols may be obtained synthetically. It is a solid that melts at 48 to 50 °C and boils at 112.3 °C. On passing its vapour through a red-hot tube, it decomposes with production of acetylene, ethylene, propylene, and other compounds. Of these, tertiary 1-Pentanol has been the most difficult to obtain, its synthesis having first been reported in 1891, by L. Tissier (Comptes Rendus, 1891, 112, p. 1065) by the reduction of a mixture of trimethyl acetic acid and trimethylacetyl chloride with sodium amalgam. It is oxidized by chromic acid to isovaleraldehyde, and it forms crystalline addition compounds with calcium chloride and tin(IV) chloride. When pure, it is nontoxic, while the impure product is toxic.'
+      _ccpn_substance.hmdb_accession     HMDB0013036
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         pentan-1-ol
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         1-Pentol
+         '1-Pentyl alcohol'
+         'Alcool amylique'
+         'Amyl alcohol, normal'
+         Amylalkohol
+         Amylol
+         Butylcarbinol
+         'N-Amyl alcohol'
+         N-Amylalkohol
+         N-Butylcarbinol
+         N-C5H11OH
+         N-Pentan-1-ol
+         'N-Pentyl alcohol'
+         Pentanol-1
+         'Pentyl alcohol'
+         Pentylalkohol
+         'Primary amyl alcohol'
+         N-Pentanol
+         'N-Pentanol, 1-(13)C-labeled CPD'
+         'N-Pentanol, aluminum salt'
+         'N-Pentanol, barium salt'
+         'N-Pentanol, calcium salt'
+         'N-Pentanol, magnesium salt'
+         'N-Pentanol, potassium salt'
+         'N-Pentanol, sodium salt'
+         'N-Pentanol, titanium (4+) salt'
+         'Amyl alcohol'
+         'Amyl alcohol (natural)'
+         'Amyl alcohol normal'
+         'Butyl carbinol'
+         'C5 Alcohol'
+         N-Pentyl-alcohol
+         Pentan-1-ol
+         Pentanol
+         Pentanols
+         Pentasol
+         Pentyl-alcohol
+         Petan-1-ol
+         'Primary-N-amyl alcohol'
+         1-Pentanol
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:1-pentanol.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:1-pentanol.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                   
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_1-pentanol            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:1-pentanol               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:46:26 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:46:26 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:1-pentanol.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

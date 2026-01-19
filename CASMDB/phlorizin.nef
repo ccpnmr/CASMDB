@@ -1,0 +1,455 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:49:30.131803
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:49:30.131803-1160431572
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_phlorizin`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_phlorizin`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               phlorizin
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#006400'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#191970'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#006400'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_phlorizin
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  400  34.01937703  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.06644409576  -18.98615498  15.03322205  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  1000  .  13.533  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  123   .  10.617  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  324   .  9.131   .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  44    .  9.115   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  30    .  9.109   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  655   .  7.058   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  746   .  7.037   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  868   .  6.665   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  330   .  6.66    .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  292   .  6.649   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  823   .  6.643   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  493   .  6.146   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  529   .  6.14    .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  672   .  5.948   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  646   .  5.943   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  318   .  5.334   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  338   .  5.322   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  304   .  5.189   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  311   .  5.178   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  323   .  5.093   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  330   .  5.079   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  295   .  4.96    .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  303   .  4.941   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  318   .  4.635   .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  86    .  3.744   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  99    .  3.74    .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  100   .  3.731   .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  111   .  3.727   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  138   .  3.714   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  133   .  3.711   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  129   .  3.701   .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  118   .  3.698   .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  159   .  3.534   .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  175   .  3.519   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  525   .  3.441   .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  289   .  3.424   .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  300   .  3.404   .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  162   .  3.385   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  161   .  3.371   .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  174   .  3.366   .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  180   .  3.36    .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  367   .  3.353   .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  313   .  3.336   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  266   .  3.328   .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  211   .  3.324   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  214   .  3.318   .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  276   .  3.305   .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  344   .  3.291   .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  359   .  3.287   .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  187   .  3.272   .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  279   .  2.813   .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  518   .  2.795   .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  251   .  2.777   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  17039  .  .  .  0  1  1  '(4.922528301886794, 321.49056603773585)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  phlorizin  1  1
+         1  1  phlorizin  1  2
+         1  1  phlorizin  1  3
+         1  1  phlorizin  1  4
+         1  1  phlorizin  1  5
+         1  1  phlorizin  1  6
+         1  1  phlorizin  1  7
+         1  1  phlorizin  1  8
+         1  1  phlorizin  1  9
+         1  1  phlorizin  1  10
+         1  1  phlorizin  1  11
+         1  1  phlorizin  1  12
+         1  1  phlorizin  1  13
+         1  1  phlorizin  1  14
+         1  1  phlorizin  1  15
+         1  1  phlorizin  1  16
+         1  1  phlorizin  1  17
+         1  1  phlorizin  1  18
+         1  1  phlorizin  1  19
+         1  1  phlorizin  1  20
+         1  1  phlorizin  1  21
+         1  1  phlorizin  1  22
+         1  1  phlorizin  1  23
+         1  1  phlorizin  1  24
+         1  1  phlorizin  1  25
+         1  1  phlorizin  1  26
+         1  1  phlorizin  1  27
+         1  1  phlorizin  1  28
+         1  1  phlorizin  1  29
+         1  1  phlorizin  1  30
+         1  1  phlorizin  1  31
+         1  1  phlorizin  1  32
+         1  1  phlorizin  1  33
+         1  1  phlorizin  1  34
+         1  1  phlorizin  1  35
+         1  1  phlorizin  1  36
+         1  1  phlorizin  1  37
+         1  1  phlorizin  1  38
+         1  1  phlorizin  1  39
+         1  1  phlorizin  1  40
+         1  1  phlorizin  1  41
+         1  1  phlorizin  1  42
+         1  1  phlorizin  1  43
+         1  1  phlorizin  1  44
+         1  1  phlorizin  1  45
+         1  1  phlorizin  1  46
+         1  1  phlorizin  1  47
+         1  1  phlorizin  1  48
+         1  1  phlorizin  1  49
+         1  1  phlorizin  1  50
+         1  1  phlorizin  1  51
+         1  1  phlorizin  1  52
+         1  1  phlorizin  1  53
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_phlorizin
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_phlorizin
+      _ccpn_sample.name          pure_phlorizin
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         phlorizin  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_phlorizin.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_phlorizin.metabolite
+      _ccpn_substance.name               phlorizin
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             OC[C@H]1O[C@@H](OC2=CC(O)=CC(O)=C2C(=O)CCC2=CC=C(O)C=C2)[C@H](O)[C@@H](O)[C@@H]1O
+      _ccpn_substance.inchi              InChI=1S/C21H24O10/c22-9-16-18(27)19(28)20(29)21(31-16)30-15-8-12(24)7-14(26)17(15)13(25)6-3-10-1-4-11(23)5-2-10/h1-2,4-5,7-8,16,18-24,26-29H,3,6,9H2/t16-,18-,19+,20-,21-/m1/s1
+      _ccpn_substance.cas_number         60-81-1
+      _ccpn_substance.empirical_formula  C21H24O10
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     436.4093
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            "Phlorizin, also known as phlorizoside or phlorrhizen, belongs to the class of organic compounds known as flavonoid o-glycosides. Flavonoid O-glycosides are compounds containing a carbohydrate moiety which is O-glycosidically linked to the 2-phenylchromen-4-one flavonoid backbone. Phlorizin (also referred to as phloridzin; chemical name phloretin-2'-‚âà√≠‚Äö√¢¬ß-D-glucopyranoside) is a glucoside of phloretin, a dihydrochalcone, a family of bicyclic flavonoids, which in turn is a subgroup in the diverse phenylpropanoid synthesis pathway in plants. In humans, phlorizin is involved in lactose degradation. Phlorizin is a bitter tasting compound. phlorizin is found, on average, in the highest concentration in a few different foods, such as mexican oregano, european plums, and apples and in a lower concentration in pomegranates and apricots. phlorizin has also been detected, but not quantified, in several different foods, such as epazotes, durians, chinese broccoli, sesames, and sweet potato. This could make phlorizin a potential biomarker for the consumption of these foods. It is of sweet taste and contains four molecules of water in the crystal. Phlorizin is found primarily in unripe Malus (apple), root bark of apple, trace amounts have been found in strawberry. It is poorly soluble in ether and cold water, but soluble in ethanol and hot water. Closely related species, such as pear (Pyrus communis), cherry, and other fruit trees in the Rosaceae do not contain phloridzin. Phlorizin was studied as a potential pharmaceutical treatment for type 2 diabetes, but has since been superseded by more selective and more promising synthetic analogs, such as empagliflozin, canagliflozin and dapagliflozin. Phlorizin is a competitive inhibitor of SGLT1 and SGLT2 because it competes with D-glucose for binding to the carrier; this reduces renal glucose transport, lowering the amount of glucose in the blood. Phlorizin is not an effective drug because when orally consumed, it is nearly entirely converted into phloretin by hydrolytic enzymes in the small intestine. Above 200 °C, it decomposes."
+      _ccpn_substance.hmdb_accession     HMDB0036634
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         1-(2,4-dihydroxy-6-{[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}phenyl)-3-(4-hydroxyphenyl)propan-1-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         Floridzin
+         "Phloretin 2'-glucoside"
+         Phlorhizin
+         Phloridzin
+         Phlorizoside
+         Phloretin-2'-beta-glucoside
+         Phloretin-2'-O-beta-glucoside
+         Phloridzinum
+         Phloridzosid
+         Phlorizine
+         Phlorrhizen
+         Phlorrhizin
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:phlorizin.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:phlorizin.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_phlorizin            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:phlorizin               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:49:29 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:49:29 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:phlorizin.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

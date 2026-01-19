@@ -1,0 +1,641 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:36:41.723951
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:36:41.723951-884748354
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_5alpha-androstane-3beta,17beta-diol`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_5alpha-androstane-3beta,17beta-diol`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               5alpha-androstane-3beta,17beta-diol
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FF4500'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#EE82EE'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FF4500'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_5alpha-androstane-3beta,17beta-diol
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1    1    .  .  0.0365  .  0.63  .  .  .  .  .  1  .  .  .  1
+         2    2    .  .  0.0402  .  0.63  .  .  .  .  .  1  .  .  .  1
+         3    3    .  .  0.0554  .  0.65  .  .  .  .  .  1  .  .  .  1
+         4    4    .  .  0.0576  .  0.65  .  .  .  .  .  1  .  .  .  1
+         5    5    .  .  0.0553  .  0.65  .  .  .  .  .  1  .  .  .  1
+         6    6    .  .  0.0493  .  0.67  .  .  .  .  .  1  .  .  .  1
+         7    7    .  .  0.0488  .  0.67  .  .  .  .  .  1  .  .  .  1
+         8    8    .  .  0.641   .  0.72  .  .  .  .  .  1  .  .  .  1
+         9    9    .  .  0.6385  .  0.84  .  .  .  .  .  1  .  .  .  1
+         10   10   .  .  0.0549  .  0.87  .  .  .  .  .  1  .  .  .  1
+         11   11   .  .  0.057   .  0.87  .  .  .  .  .  1  .  .  .  1
+         12   12   .  .  0.0626  .  0.88  .  .  .  .  .  1  .  .  .  1
+         13   13   .  .  0.0611  .  0.89  .  .  .  .  .  1  .  .  .  1
+         14   14   .  .  0.0635  .  0.9   .  .  .  .  .  1  .  .  .  1
+         15   15   .  .  0.062   .  0.9   .  .  .  .  .  1  .  .  .  1
+         16   16   .  .  0.0622  .  0.91  .  .  .  .  .  1  .  .  .  1
+         17   17   .  .  0.0549  .  0.92  .  .  .  .  .  1  .  .  .  1
+         18   18   .  .  0.0607  .  0.92  .  .  .  .  .  1  .  .  .  1
+         19   19   .  .  0.0538  .  0.93  .  .  .  .  .  1  .  .  .  1
+         20   20   .  .  0.0619  .  0.93  .  .  .  .  .  1  .  .  .  1
+         21   21   .  .  0.0745  .  0.94  .  .  .  .  .  1  .  .  .  1
+         22   22   .  .  0.0784  .  0.96  .  .  .  .  .  1  .  .  .  1
+         23   23   .  .  0.0796  .  0.96  .  .  .  .  .  1  .  .  .  1
+         24   24   .  .  0.0676  .  0.97  .  .  .  .  .  1  .  .  .  1
+         25   25   .  .  0.0747  .  0.98  .  .  .  .  .  1  .  .  .  1
+         26   26   .  .  0.0796  .  0.99  .  .  .  .  .  1  .  .  .  1
+         27   27   .  .  0.0621  .  1     .  .  .  .  .  1  .  .  .  1
+         28   28   .  .  0.0784  .  1     .  .  .  .  .  1  .  .  .  1
+         29   29   .  .  0.0582  .  1.01  .  .  .  .  .  1  .  .  .  1
+         30   30   .  .  0.0758  .  1.02  .  .  .  .  .  1  .  .  .  1
+         31   31   .  .  0.0774  .  1.03  .  .  .  .  .  1  .  .  .  1
+         32   32   .  .  0.0506  .  1.03  .  .  .  .  .  1  .  .  .  1
+         33   33   .  .  0.0582  .  1.04  .  .  .  .  .  1  .  .  .  1
+         34   34   .  .  0.0561  .  1.05  .  .  .  .  .  1  .  .  .  1
+         35   35   .  .  0.0393  .  1.09  .  .  .  .  .  1  .  .  .  1
+         36   36   .  .  0.0401  .  1.09  .  .  .  .  .  1  .  .  .  1
+         37   37   .  .  0.0443  .  1.1   .  .  .  .  .  1  .  .  .  1
+         38   38   .  .  0.0474  .  1.11  .  .  .  .  .  1  .  .  .  1
+         39   39   .  .  0.0521  .  1.11  .  .  .  .  .  1  .  .  .  1
+         40   40   .  .  0.0573  .  1.11  .  .  .  .  .  1  .  .  .  1
+         41   41   .  .  0.0535  .  1.12  .  .  .  .  .  1  .  .  .  1
+         42   42   .  .  0.053   .  1.13  .  .  .  .  .  1  .  .  .  1
+         43   43   .  .  0.0467  .  1.13  .  .  .  .  .  1  .  .  .  1
+         44   44   .  .  0.0466  .  1.13  .  .  .  .  .  1  .  .  .  1
+         45   45   .  .  0.05    .  1.14  .  .  .  .  .  1  .  .  .  1
+         46   46   .  .  0.0484  .  1.14  .  .  .  .  .  1  .  .  .  1
+         47   47   .  .  0.0364  .  1.2   .  .  .  .  .  1  .  .  .  1
+         48   48   .  .  0.0395  .  1.21  .  .  .  .  .  1  .  .  .  1
+         49   49   .  .  0.0622  .  1.22  .  .  .  .  .  1  .  .  .  1
+         50   50   .  .  0.0667  .  1.23  .  .  .  .  .  1  .  .  .  1
+         51   51   .  .  0.0964  .  1.24  .  .  .  .  .  1  .  .  .  1
+         52   52   .  .  0.0774  .  1.25  .  .  .  .  .  1  .  .  .  1
+         53   53   .  .  0.1234  .  1.26  .  .  .  .  .  1  .  .  .  1
+         54   54   .  .  0.1123  .  1.27  .  .  .  .  .  1  .  .  .  1
+         55   55   .  .  0.1269  .  1.27  .  .  .  .  .  1  .  .  .  1
+         56   56   .  .  0.2008  .  1.28  .  .  .  .  .  1  .  .  .  1
+         57   57   .  .  0.1167  .  1.3   .  .  .  .  .  1  .  .  .  1
+         58   58   .  .  0.0915  .  1.31  .  .  .  .  .  1  .  .  .  1
+         59   59   .  .  0.0807  .  1.33  .  .  .  .  .  1  .  .  .  1
+         60   60   .  .  0.0781  .  1.33  .  .  .  .  .  1  .  .  .  1
+         61   61   .  .  0.0549  .  1.35  .  .  .  .  .  1  .  .  .  1
+         62   62   .  .  0.0548  .  1.36  .  .  .  .  .  1  .  .  .  1
+         63   63   .  .  0.0543  .  1.36  .  .  .  .  .  1  .  .  .  1
+         64   64   .  .  0.0542  .  1.37  .  .  .  .  .  1  .  .  .  1
+         65   65   .  .  0.0773  .  1.39  .  .  .  .  .  1  .  .  .  1
+         66   66   .  .  0.075   .  1.39  .  .  .  .  .  1  .  .  .  1
+         67   67   .  .  0.0994  .  1.4   .  .  .  .  .  1  .  .  .  1
+         68   68   .  .  0.1023  .  1.41  .  .  .  .  .  1  .  .  .  1
+         69   69   .  .  0.0722  .  1.42  .  .  .  .  .  1  .  .  .  1
+         70   70   .  .  0.0993  .  1.42  .  .  .  .  .  1  .  .  .  1
+         71   71   .  .  0.1024  .  1.43  .  .  .  .  .  1  .  .  .  1
+         72   72   .  .  0.0817  .  1.44  .  .  .  .  .  1  .  .  .  1
+         73   73   .  .  0.0785  .  1.44  .  .  .  .  .  1  .  .  .  1
+         74   74   .  .  0.0788  .  1.44  .  .  .  .  .  1  .  .  .  1
+         75   75   .  .  0.0755  .  1.44  .  .  .  .  .  1  .  .  .  1
+         76   76   .  .  0.0696  .  1.45  .  .  .  .  .  1  .  .  .  1
+         77   77   .  .  0.0699  .  1.45  .  .  .  .  .  1  .  .  .  1
+         78   78   .  .  0.0765  .  1.46  .  .  .  .  .  1  .  .  .  1
+         79   79   .  .  0.0578  .  1.46  .  .  .  .  .  1  .  .  .  1
+         80   80   .  .  0.054   .  1.47  .  .  .  .  .  1  .  .  .  1
+         81   81   .  .  0.0535  .  1.48  .  .  .  .  .  1  .  .  .  1
+         82   82   .  .  0.0559  .  1.5   .  .  .  .  .  1  .  .  .  1
+         83   83   .  .  0.0672  .  1.5   .  .  .  .  .  1  .  .  .  1
+         84   84   .  .  0.0742  .  1.5   .  .  .  .  .  1  .  .  .  1
+         85   85   .  .  0.069   .  1.51  .  .  .  .  .  1  .  .  .  1
+         86   86   .  .  0.0618  .  1.51  .  .  .  .  .  1  .  .  .  1
+         87   87   .  .  0.0589  .  1.52  .  .  .  .  .  1  .  .  .  1
+         88   88   .  .  0.0668  .  1.52  .  .  .  .  .  1  .  .  .  1
+         89   89   .  .  0.0694  .  1.52  .  .  .  .  .  1  .  .  .  1
+         90   90   .  .  0.065   .  1.53  .  .  .  .  .  1  .  .  .  1
+         91   91   .  .  0.0513  .  1.55  .  .  .  .  .  1  .  .  .  1
+         92   92   .  .  0.0525  .  1.55  .  .  .  .  .  1  .  .  .  1
+         93   93   .  .  0.0931  .  1.56  .  .  .  .  .  1  .  .  .  1
+         94   94   .  .  0.097   .  1.57  .  .  .  .  .  1  .  .  .  1
+         95   95   .  .  0.0822  .  1.57  .  .  .  .  .  1  .  .  .  1
+         96   96   .  .  0.0836  .  1.58  .  .  .  .  .  1  .  .  .  1
+         97   97   .  .  0.0865  .  1.58  .  .  .  .  .  1  .  .  .  1
+         98   98   .  .  0.077   .  1.59  .  .  .  .  .  1  .  .  .  1
+         99   99   .  .  0.0716  .  1.59  .  .  .  .  .  1  .  .  .  1
+         100  100  .  .  0.0577  .  1.6   .  .  .  .  .  1  .  .  .  1
+         101  101  .  .  0.0414  .  1.67  .  .  .  .  .  1  .  .  .  1
+         102  102  .  .  0.0619  .  1.67  .  .  .  .  .  1  .  .  .  1
+         103  103  .  .  0.0627  .  1.68  .  .  .  .  .  1  .  .  .  1
+         104  104  .  .  0.0486  .  1.68  .  .  .  .  .  1  .  .  .  1
+         105  105  .  .  0.0485  .  1.69  .  .  .  .  .  1  .  .  .  1
+         106  106  .  .  0.0653  .  1.7   .  .  .  .  .  1  .  .  .  1
+         107  107  .  .  0.0653  .  1.7   .  .  .  .  .  1  .  .  .  1
+         108  108  .  .  0.0504  .  1.71  .  .  .  .  .  1  .  .  .  1
+         109  109  .  .  0.0576  .  1.71  .  .  .  .  .  1  .  .  .  1
+         110  110  .  .  0.0744  .  1.72  .  .  .  .  .  1  .  .  .  1
+         111  111  .  .  0.0664  .  1.72  .  .  .  .  .  1  .  .  .  1
+         112  112  .  .  0.1106  .  1.74  .  .  .  .  .  1  .  .  .  1
+         113  113  .  .  0.0612  .  1.76  .  .  .  .  .  1  .  .  .  1
+         114  114  .  .  0.069   .  1.8   .  .  .  .  .  1  .  .  .  1
+         115  115  .  .  0.058   .  1.81  .  .  .  .  .  1  .  .  .  1
+         116  116  .  .  0.0562  .  1.82  .  .  .  .  .  1  .  .  .  1
+         117  117  .  .  0.067   .  1.82  .  .  .  .  .  1  .  .  .  1
+         118  118  .  .  0.0534  .  1.83  .  .  .  .  .  1  .  .  .  1
+         119  119  .  .  0.0293  .  1.93  .  .  .  .  .  1  .  .  .  1
+         120  120  .  .  0.0318  .  1.94  .  .  .  .  .  1  .  .  .  1
+         121  121  .  .  0.0432  .  1.94  .  .  .  .  .  1  .  .  .  1
+         122  122  .  .  0.0477  .  1.95  .  .  .  .  .  1  .  .  .  1
+         123  123  .  .  0.0452  .  1.96  .  .  .  .  .  1  .  .  .  1
+         124  124  .  .  0.0471  .  1.96  .  .  .  .  .  1  .  .  .  1
+         125  125  .  .  0.0421  .  1.97  .  .  .  .  .  1  .  .  .  1
+         126  126  .  .  0.0432  .  1.97  .  .  .  .  .  1  .  .  .  1
+         127  127  .  .  0.0311  .  1.98  .  .  .  .  .  1  .  .  .  1
+         128  128  .  .  0.0283  .  1.99  .  .  .  .  .  1  .  .  .  1
+         129  129  .  .  0.0194  .  3.47  .  .  .  .  .  1  .  .  .  1
+         130  130  .  .  0.0344  .  3.48  .  .  .  .  .  1  .  .  .  1
+         131  131  .  .  0.0386  .  3.49  .  .  .  .  .  1  .  .  .  1
+         132  132  .  .  0.0584  .  3.5   .  .  .  .  .  1  .  .  .  1
+         133  133  .  .  0.042   .  3.51  .  .  .  .  .  1  .  .  .  1
+         134  134  .  .  0.0359  .  3.52  .  .  .  .  .  1  .  .  .  1
+         135  135  .  .  0.0274  .  3.53  .  .  .  .  .  1  .  .  .  1
+         136  136  .  .  0.0622  .  3.53  .  .  .  .  .  1  .  .  .  1
+         137  137  .  .  0.1027  .  3.55  .  .  .  .  .  1  .  .  .  1
+         138  138  .  .  0.0602  .  3.56  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.3431  .  .  .  0  1  1  '(0.6500000000000011, 0.04901428571428572)'   ()  ()  ()  ()  .  .
+         1  2   0.641   .  .  .  0  1  1  '(0.7199999999999989, 0.641)'                 ()  ()  ()  ()  .  .
+         1  3   0.6385  .  .  .  0  1  1  '(0.8399999999999999, 0.6385)'                ()  ()  ()  ()  .  .
+         1  4   1.6258  .  .  .  0  1  1  '(0.9560000000000001, 0.065032)'              ()  ()  ()  ()  .  .
+         1  5   0.5787  .  .  .  0  1  1  '(1.1166666666666665, 0.04822500000000001)'   ()  ()  ()  ()  .  .
+         1  6   2.8509  .  .  .  0  1  1  '(1.358, 0.0814542857142857)'                 ()  ()  ()  ()  .  .
+         1  7   1.3407  .  .  .  0  1  1  '(1.5447368421052636, 0.07056315789473684)'   ()  ()  ()  ()  .  .
+         1  8   0.8143  .  .  .  0  1  1  '(1.7038461538461545, 0.06263846153846155)'   ()  ()  ()  ()  .  .
+         1  9   0.3036  .  .  .  0  1  1  '(1.816, 0.060719999999999996)'               ()  ()  ()  ()  .  .
+         1  10  0.389   .  .  .  0  1  1  '(1.959, 0.038900000000000004)'               ()  ()  ()  ()  .  .
+         1  11  0.4812  .  .  .  0  1  1  '(3.5140000000000002, 0.048119999999999996)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   5alpha-androstane-3beta,17beta-diol  1  1
+         1  1   5alpha-androstane-3beta,17beta-diol  1  2
+         1  1   5alpha-androstane-3beta,17beta-diol  1  3
+         1  1   5alpha-androstane-3beta,17beta-diol  1  4
+         1  1   5alpha-androstane-3beta,17beta-diol  1  5
+         1  1   5alpha-androstane-3beta,17beta-diol  1  6
+         1  1   5alpha-androstane-3beta,17beta-diol  1  7
+         1  2   5alpha-androstane-3beta,17beta-diol  1  8
+         1  3   5alpha-androstane-3beta,17beta-diol  1  9
+         1  4   5alpha-androstane-3beta,17beta-diol  1  10
+         1  4   5alpha-androstane-3beta,17beta-diol  1  11
+         1  4   5alpha-androstane-3beta,17beta-diol  1  12
+         1  4   5alpha-androstane-3beta,17beta-diol  1  13
+         1  4   5alpha-androstane-3beta,17beta-diol  1  14
+         1  4   5alpha-androstane-3beta,17beta-diol  1  15
+         1  4   5alpha-androstane-3beta,17beta-diol  1  16
+         1  4   5alpha-androstane-3beta,17beta-diol  1  17
+         1  4   5alpha-androstane-3beta,17beta-diol  1  18
+         1  4   5alpha-androstane-3beta,17beta-diol  1  19
+         1  4   5alpha-androstane-3beta,17beta-diol  1  20
+         1  4   5alpha-androstane-3beta,17beta-diol  1  21
+         1  4   5alpha-androstane-3beta,17beta-diol  1  22
+         1  4   5alpha-androstane-3beta,17beta-diol  1  23
+         1  4   5alpha-androstane-3beta,17beta-diol  1  24
+         1  4   5alpha-androstane-3beta,17beta-diol  1  25
+         1  4   5alpha-androstane-3beta,17beta-diol  1  26
+         1  4   5alpha-androstane-3beta,17beta-diol  1  27
+         1  4   5alpha-androstane-3beta,17beta-diol  1  28
+         1  4   5alpha-androstane-3beta,17beta-diol  1  29
+         1  4   5alpha-androstane-3beta,17beta-diol  1  30
+         1  4   5alpha-androstane-3beta,17beta-diol  1  31
+         1  4   5alpha-androstane-3beta,17beta-diol  1  32
+         1  4   5alpha-androstane-3beta,17beta-diol  1  33
+         1  4   5alpha-androstane-3beta,17beta-diol  1  34
+         1  5   5alpha-androstane-3beta,17beta-diol  1  35
+         1  5   5alpha-androstane-3beta,17beta-diol  1  36
+         1  5   5alpha-androstane-3beta,17beta-diol  1  37
+         1  5   5alpha-androstane-3beta,17beta-diol  1  38
+         1  5   5alpha-androstane-3beta,17beta-diol  1  39
+         1  5   5alpha-androstane-3beta,17beta-diol  1  40
+         1  5   5alpha-androstane-3beta,17beta-diol  1  41
+         1  5   5alpha-androstane-3beta,17beta-diol  1  42
+         1  5   5alpha-androstane-3beta,17beta-diol  1  43
+         1  5   5alpha-androstane-3beta,17beta-diol  1  44
+         1  5   5alpha-androstane-3beta,17beta-diol  1  45
+         1  5   5alpha-androstane-3beta,17beta-diol  1  46
+         1  6   5alpha-androstane-3beta,17beta-diol  1  47
+         1  6   5alpha-androstane-3beta,17beta-diol  1  48
+         1  6   5alpha-androstane-3beta,17beta-diol  1  49
+         1  6   5alpha-androstane-3beta,17beta-diol  1  50
+         1  6   5alpha-androstane-3beta,17beta-diol  1  51
+         1  6   5alpha-androstane-3beta,17beta-diol  1  52
+         1  6   5alpha-androstane-3beta,17beta-diol  1  53
+         1  6   5alpha-androstane-3beta,17beta-diol  1  54
+         1  6   5alpha-androstane-3beta,17beta-diol  1  55
+         1  6   5alpha-androstane-3beta,17beta-diol  1  56
+         1  6   5alpha-androstane-3beta,17beta-diol  1  57
+         1  6   5alpha-androstane-3beta,17beta-diol  1  58
+         1  6   5alpha-androstane-3beta,17beta-diol  1  59
+         1  6   5alpha-androstane-3beta,17beta-diol  1  60
+         1  6   5alpha-androstane-3beta,17beta-diol  1  61
+         1  6   5alpha-androstane-3beta,17beta-diol  1  62
+         1  6   5alpha-androstane-3beta,17beta-diol  1  63
+         1  6   5alpha-androstane-3beta,17beta-diol  1  64
+         1  6   5alpha-androstane-3beta,17beta-diol  1  65
+         1  6   5alpha-androstane-3beta,17beta-diol  1  66
+         1  6   5alpha-androstane-3beta,17beta-diol  1  67
+         1  6   5alpha-androstane-3beta,17beta-diol  1  68
+         1  6   5alpha-androstane-3beta,17beta-diol  1  69
+         1  6   5alpha-androstane-3beta,17beta-diol  1  70
+         1  6   5alpha-androstane-3beta,17beta-diol  1  71
+         1  6   5alpha-androstane-3beta,17beta-diol  1  72
+         1  6   5alpha-androstane-3beta,17beta-diol  1  73
+         1  6   5alpha-androstane-3beta,17beta-diol  1  74
+         1  6   5alpha-androstane-3beta,17beta-diol  1  75
+         1  6   5alpha-androstane-3beta,17beta-diol  1  76
+         1  6   5alpha-androstane-3beta,17beta-diol  1  77
+         1  6   5alpha-androstane-3beta,17beta-diol  1  78
+         1  6   5alpha-androstane-3beta,17beta-diol  1  79
+         1  6   5alpha-androstane-3beta,17beta-diol  1  80
+         1  6   5alpha-androstane-3beta,17beta-diol  1  81
+         1  7   5alpha-androstane-3beta,17beta-diol  1  82
+         1  7   5alpha-androstane-3beta,17beta-diol  1  83
+         1  7   5alpha-androstane-3beta,17beta-diol  1  84
+         1  7   5alpha-androstane-3beta,17beta-diol  1  85
+         1  7   5alpha-androstane-3beta,17beta-diol  1  86
+         1  7   5alpha-androstane-3beta,17beta-diol  1  87
+         1  7   5alpha-androstane-3beta,17beta-diol  1  88
+         1  7   5alpha-androstane-3beta,17beta-diol  1  89
+         1  7   5alpha-androstane-3beta,17beta-diol  1  90
+         1  7   5alpha-androstane-3beta,17beta-diol  1  91
+         1  7   5alpha-androstane-3beta,17beta-diol  1  92
+         1  7   5alpha-androstane-3beta,17beta-diol  1  93
+         1  7   5alpha-androstane-3beta,17beta-diol  1  94
+         1  7   5alpha-androstane-3beta,17beta-diol  1  95
+         1  7   5alpha-androstane-3beta,17beta-diol  1  96
+         1  7   5alpha-androstane-3beta,17beta-diol  1  97
+         1  7   5alpha-androstane-3beta,17beta-diol  1  98
+         1  7   5alpha-androstane-3beta,17beta-diol  1  99
+         1  7   5alpha-androstane-3beta,17beta-diol  1  100
+         1  8   5alpha-androstane-3beta,17beta-diol  1  101
+         1  8   5alpha-androstane-3beta,17beta-diol  1  102
+         1  8   5alpha-androstane-3beta,17beta-diol  1  103
+         1  8   5alpha-androstane-3beta,17beta-diol  1  104
+         1  8   5alpha-androstane-3beta,17beta-diol  1  105
+         1  8   5alpha-androstane-3beta,17beta-diol  1  106
+         1  8   5alpha-androstane-3beta,17beta-diol  1  107
+         1  8   5alpha-androstane-3beta,17beta-diol  1  108
+         1  8   5alpha-androstane-3beta,17beta-diol  1  109
+         1  8   5alpha-androstane-3beta,17beta-diol  1  110
+         1  8   5alpha-androstane-3beta,17beta-diol  1  111
+         1  8   5alpha-androstane-3beta,17beta-diol  1  112
+         1  8   5alpha-androstane-3beta,17beta-diol  1  113
+         1  9   5alpha-androstane-3beta,17beta-diol  1  114
+         1  9   5alpha-androstane-3beta,17beta-diol  1  115
+         1  9   5alpha-androstane-3beta,17beta-diol  1  116
+         1  9   5alpha-androstane-3beta,17beta-diol  1  117
+         1  9   5alpha-androstane-3beta,17beta-diol  1  118
+         1  10  5alpha-androstane-3beta,17beta-diol  1  119
+         1  10  5alpha-androstane-3beta,17beta-diol  1  120
+         1  10  5alpha-androstane-3beta,17beta-diol  1  121
+         1  10  5alpha-androstane-3beta,17beta-diol  1  122
+         1  10  5alpha-androstane-3beta,17beta-diol  1  123
+         1  10  5alpha-androstane-3beta,17beta-diol  1  124
+         1  10  5alpha-androstane-3beta,17beta-diol  1  125
+         1  10  5alpha-androstane-3beta,17beta-diol  1  126
+         1  10  5alpha-androstane-3beta,17beta-diol  1  127
+         1  10  5alpha-androstane-3beta,17beta-diol  1  128
+         1  11  5alpha-androstane-3beta,17beta-diol  1  129
+         1  11  5alpha-androstane-3beta,17beta-diol  1  130
+         1  11  5alpha-androstane-3beta,17beta-diol  1  131
+         1  11  5alpha-androstane-3beta,17beta-diol  1  132
+         1  11  5alpha-androstane-3beta,17beta-diol  1  133
+         1  11  5alpha-androstane-3beta,17beta-diol  1  134
+         1  11  5alpha-androstane-3beta,17beta-diol  1  135
+         1  11  5alpha-androstane-3beta,17beta-diol  1  136
+         1  11  5alpha-androstane-3beta,17beta-diol  1  137
+         1  11  5alpha-androstane-3beta,17beta-diol  1  138
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_5alpha-androstane-3beta,17beta-diol
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_5alpha-androstane-3beta,17beta-diol
+      _ccpn_sample.name          pure_5alpha-androstane-3beta,17beta-diol
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        30
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         5alpha-androstane-3beta,17beta-diol  metabolite  Compound  30  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_5alpha-androstane-3beta,17beta-diol.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_5alpha-androstane-3beta,17beta-diol.metabolite
+      _ccpn_substance.name               5alpha-androstane-3beta,17beta-diol
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]12CC[C@H](O)[C@@]1(C)CC[C@@]1([H])[C@@]2([H])CC[C@@]2([H])C[C@@H](O)CC[C@]12C'
+      _ccpn_substance.inchi              InChI=1S/C19H32O2/c1-18-9-7-13(20)11-12(18)3-4-14-15-5-6-17(21)19(15,2)10-8-16(14)18/h12-17,20-21H,3-11H2,1-2H3/t12-,13-,14-,15-,16-,17-,18-,19-/m0/s1
+      _ccpn_substance.cas_number         571-20-0
+      _ccpn_substance.empirical_formula  C19H32O2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     292.4562
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            "Androstane-3,17-diol is a metabolite of dihydrotestosterone. It doesn't bind androgen receptors, but efficiently binds the estrogen receptor beta and inhibits prostate cancer cell migration through the activation of estrogen receptor beta (PMID: 15958594)."
+      _ccpn_substance.hmdb_accession     HMDB0000493
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         (1S,2S,5S,7S,10R,11S,14S,15S)-2,15-dimethyltetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadecane-5,14-diol
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (3beta,5alpha,17beta)-Androstane-3,17-diol
+         3beta,17beta-Dihydroxy-5alpha-androstane
+         5-ALPHA-ANDROSTANE-3-BETA,17BETA-diol
+         5alpha-Androstan-3beta,17beta-diol
+         (3b,5a,17b)-Androstane-3,17-diol
+         (3Β,5α,17β)-androstane-3,17-diol
+         3b,17b-Dihydroxy-5a-androstane
+         3Β,17β-dihydroxy-5α-androstane
+         5-a-ANDROSTANE-3-b,17b-diol
+         5-Α-androstane-3-β,17β-diol
+         5a-Androstan-3b,17b-diol
+         5Α-androstan-3β,17β-diol
+         5a-Androstane-3b,17b-diol
+         5Α-androstane-3β,17β-diol
+         3b,17b-Androstanediol
+         3b-Androstanediol
+         3Β-androstanediol
+         5alpha-Androstane-3beta,17beta-diol
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:5alpha-androstane-3beta,17beta-diol.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:5alpha-androstane-3beta,17beta-diol.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                            
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_5alpha-androstane-3beta,17beta-diol            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:5alpha-androstane-3beta,17beta-diol               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:36:41 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:36:41 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:5alpha-androstane-3beta,17beta-diol.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

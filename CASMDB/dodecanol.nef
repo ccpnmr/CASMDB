@@ -1,0 +1,150 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:46:11.200116
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:46:11.200116-1880170907
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_ccpn_substance_dodecanol.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_dodecanol.metabolite
+      _ccpn_substance.name               dodecanol
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCCCCCCCCCCCO
+      _ccpn_substance.inchi              InChI=1S/C12H26O/c1-2-3-4-5-6-7-8-9-10-11-12-13/h13H,2-12H2,1H3
+      _ccpn_substance.cas_number         112-53-8
+      _ccpn_substance.empirical_formula  C12H26O
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     186.3342
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Dodecanol, also known by its IUPAC name 1-dodecanol or dodecan-1-ol, and by its trivial name dodecyl alcohol and lauryl alcohol, is a fatty alcohol. Dodecanol is a colourless, water insoluble solid with a melting point of 24 °C and boiling point of 259 °C. It has a floral odor. Dodecanol can be obtained from palm kernel or coconut oil fatty acids and methyl esters by reduction.'
+      _ccpn_substance.hmdb_accession     HMDB0011626
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         dodecan-1-ol
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         1-Dodecanol
+         1-Hydroxydodecane
+         'Dodecyl alcohol'
+         Dodecylalcohol
+         'Lauroyl alcohol'
+         'Lauryl alcohol'
+         N-Dodecan-1-ol
+         'N-Lauryl alcohol'
+         'Undecyl carbinol'
+         '1-Dodecanol (acd/name 4.0)'
+         '1-Dodecyl alcohol'
+         'Alcohol C-12'
+         'Alfol 12'
+         CO-1214S1-Dodecanol
+         Dodecan-1-ol
+         Dodecanol-1
+         'Duodecyl alcohol'
+         'Dytol J-68'
+         'Epal 12'
+         'Exxal 12'
+         'Fatty alcohol'
+         Hydroxydodecane
+         'Karukoru 20'
+         'Lauric alcohol'
+         'Laurinic alcohol'
+         'Lauryl 24'
+         'Lipocol L'
+         Lorol
+         'Lorol 11'
+         'Lorol 5'
+         'Lorol 7'
+         'Lorol C12'
+         'Lorol C12-C14'
+         'Lorol C8-C10 special'
+         'Lorol special'
+         N-Dodecanol
+         'N-Dodecyl alcohol'
+         'Philcohol 1200'
+         Pisol
+         'Sipol L12'
+         'Siponol 25'
+         'Siponol L5'
+         'Alcohol, lauryl'
+         'Alcohol, N-dodecyl'
+         'N Dodecyl alcohol'
+         '1 Dodecanol'
+         'Alcohol, dodecyl'
+         Dodecanol
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         Project:default  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

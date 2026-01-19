@@ -1,0 +1,405 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:39:38.847183
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:39:38.847183-69320077
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_vanillactic_acid`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_vanillactic_acid`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               vanillactic_acid
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#48D1CC'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#B22222'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#48D1CC'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_vanillactic_acid
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-713.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.4529497008
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.05347206516  .  2.860903184  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.05361937199  .  2.848072378  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.04294166959  .  2.837807733  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.03959490606  .  2.824610332  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.04011200901  .  3.036501932  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.03854185582  .  3.029536637  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.05104034936  .  3.013039886  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.04711201529  .  3.006441186  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  1              .  3.814781975  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.06651468492  .  4.337912273  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.07250795916  .  4.330946978  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.07326969583  .  4.325081467  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.06312286641  .  4.317749577  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.1950403378   .  6.846518179  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.1796210024   .  6.843585423  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.1228521866   .  6.727374979  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.3181093596   .  6.714177578  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.1590804371   .  6.701713366  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.142280959    .  6.69878061   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.05527112354  .  6.688149371  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.05391676817  .  6.685216615  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  0.1896280128  .  .  .  0  1  1  '(2.84284840685, 0.047407003198328204)'    ()  ()  ()  ()  .  .
+         1  2  0.1768062295  .  .  .  0  1  1  '(3.021379910025, 0.044201557370525196)'   ()  ()  ()  ()  .  .
+         1  3  1             .  .  .  0  1  1  '(3.8147819751000007, 1.0)'                ()  ()  ()  ()  .  .
+         1  4  0.2754152063  .  .  .  0  1  1  '(4.3279225738, 0.06885380157730718)'      ()  ()  ()  ()  .  .
+         1  5  0.3746613401  .  .  .  0  1  1  '(6.84505180085, 0.1873306700727515)'      ()  ()  ()  ()  .  .
+         1  6  0.4409615462  .  .  .  0  1  1  '(6.720776278150001, 0.2204807730937365)'  ()  ()  ()  ()  .  .
+         1  7  0.4105492878  .  .  .  0  1  1  '(6.6934649907, 0.10263732196050618)'      ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  vanillactic_acid  1  1
+         1  1  vanillactic_acid  1  2
+         1  1  vanillactic_acid  1  3
+         1  1  vanillactic_acid  1  4
+         1  2  vanillactic_acid  1  5
+         1  2  vanillactic_acid  1  6
+         1  2  vanillactic_acid  1  7
+         1  2  vanillactic_acid  1  8
+         1  3  vanillactic_acid  1  9
+         1  4  vanillactic_acid  1  10
+         1  4  vanillactic_acid  1  11
+         1  4  vanillactic_acid  1  12
+         1  4  vanillactic_acid  1  13
+         1  5  vanillactic_acid  1  14
+         1  5  vanillactic_acid  1  15
+         1  6  vanillactic_acid  1  16
+         1  6  vanillactic_acid  1  17
+         1  7  vanillactic_acid  1  18
+         1  7  vanillactic_acid  1  19
+         1  7  vanillactic_acid  1  20
+         1  7  vanillactic_acid  1  21
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_vanillactic_acid
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_vanillactic_acid
+      _ccpn_sample.name          pure_vanillactic_acid
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        47
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         vanillactic_acid  metabolite  Compound  47  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_vanillactic_acid.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_vanillactic_acid.metabolite
+      _ccpn_substance.name               vanillactic_acid
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             COC1=CC(CC(O)C(O)=O)=CC=C1O
+      _ccpn_substance.inchi              InChI=1S/C10H12O5/c1-15-9-5-6(2-3-7(9)11)4-8(12)10(13)14/h2-3,5,8,11-12H,4H2,1H3,(H,13,14)
+      _ccpn_substance.cas_number         2475-56-1
+      _ccpn_substance.empirical_formula  C10H12O5
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     212.1993
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Vanillactic acid, also known as vanillactate or VLA, belongs to the class of organic compounds known as phenylpropanoic acids. Phenylpropanoic acids are compounds with a structure containing a benzene ring conjugated to a propanoic acid. Vanillactic acid is a potentially toxic compound. Vanillactic acid has been linked to the inborn metabolic disorders including aromatic l-amino acid decarboxylase deficiency. Vanillactic acid is an acidic catecholamine metabolite present in normal human urine (PMID 7524950), in normal human CSF (PMID 7914240), and increased in the CSF of newborns with neonatal epileptic encephalopathy mimicking aromatic L-amino acid decarboxylase deficiency (PMID 12200739).'
+      _ccpn_substance.hmdb_accession     HMDB0000913
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '2-hydroxy-3-(4-hydroxy-3-methoxyphenyl)propanoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         Vanillactate
+         3-(3-Methoxy-4-hydroxyphenyl)lactate
+         '3-(3-Methoxy-4-hydroxyphenyl)lactic acid'
+         3-(4-Hydroxy-3-methoxyphenyl)-lactate
+         '3-(4-Hydroxy-3-methoxyphenyl)-lactic acid'
+         3-(4-Hydroxy-3-methoxyphenyl)lactate
+         '3-(4-Hydroxy-3-methoxyphenyl)lactic acid'
+         3-Methoxy-4-hydroxyphenyllactate
+         '3-Methoxy-4-hydroxyphenyllactic acid'
+         '4-Hydroxy-3-methoxyphenyllactic acid'
+         b-(4-Hydroxy-3-methoxyphenyl)lactate
+         'b-(4-Hydroxy-3-methoxyphenyl)lactic acid'
+         beta-(4-Hydroxy-3-methoxyphenyl)lactate
+         'beta-(4-Hydroxy-3-methoxyphenyl)lactic acid'
+         Vanillyllactate
+         'Vanillyllactic acid'
+         VLA
+         'Vanillylactic acid'
+         2-Hydroxy-3-(4-hydroxy-3-methoxyphenyl)propanoate
+         'Vanillactic acid'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:vanillactic_acid.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:vanillactic_acid.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                         
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_vanillactic_acid            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:vanillactic_acid               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:38 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:38 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:vanillactic_acid.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

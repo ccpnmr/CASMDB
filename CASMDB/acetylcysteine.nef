@@ -1,0 +1,557 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:42:23.592403
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:42:23.592403-1426741648
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_acetylcysteine`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_acetylcysteine`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               acetylcysteine
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FFA500'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#8B4513'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FFA500'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_acetylcysteine
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  1       .  2.064  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.0227  .  2.887  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.0199  .  2.898  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.1428  .  2.911  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.1757  .  2.919  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.1679  .  2.926  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.0226  .  2.942  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.0186  .  2.95   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.032   .  4.357  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.0434  .  4.367  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.0465  .  4.37   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0457  .  4.378  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0296  .  4.387  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  1       .  .  .  0  1  1  '(2.064000000000002, 1.0)'                   ()  ()  ()  ()  .  .
+         1  2  0.5702  .  .  .  0  1  1  '(2.9189999999999996, 0.08145714285714283)'  ()  ()  ()  ()  .  .
+         1  3  0.1972  .  .  .  0  1  1  '(4.3718, 0.039439999999999996)'             ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  acetylcysteine  1  1
+         1  2  acetylcysteine  1  2
+         1  2  acetylcysteine  1  3
+         1  2  acetylcysteine  1  4
+         1  2  acetylcysteine  1  5
+         1  2  acetylcysteine  1  6
+         1  2  acetylcysteine  1  7
+         1  2  acetylcysteine  1  8
+         1  3  acetylcysteine  1  9
+         1  3  acetylcysteine  1  10
+         1  3  acetylcysteine  1  11
+         1  3  acetylcysteine  1  12
+         1  3  acetylcysteine  1  13
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_acetylcysteine
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_acetylcysteine
+      _ccpn_sample.name          pure_acetylcysteine
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        25
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         acetylcysteine  metabolite  Compound  25  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_acetylcysteine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_acetylcysteine.metabolite
+      _ccpn_substance.name               acetylcysteine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CC(=O)N[C@@H](CS)C(O)=O
+      _ccpn_substance.inchi              InChI=1S/C5H9NO3S/c1-3(7)6-4(2-10)5(8)9/h4,10H,2H2,1H3,(H,6,7)(H,8,9)/t4-/m0/s1
+      _ccpn_substance.cas_number         616-91-1
+      _ccpn_substance.empirical_formula  C5H9NO3S
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     163.195
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            "N-Acetyl-L-cysteine (NAC) or N-Acetylcysteine is the N-acetyl derivative of the amino acid L-cysteine and is a precursor in the formation of the antioxidant glutathione in the body. N-Acetylcysteine, belongs to the class of organic compounds known as N-acyl-alpha amino acids. N-acyl-alpha amino acids are compounds containing an alpha amino acid which bears an acyl group at its terminal nitrogen atom. N-Acetyl-L-cysteine can also be classified as an alpha amino acid or a derivatized alpha amino acid. Technically, N-Acetyl-L-cysteine is a biologically available N-terminal capped form of the proteinogenic alpha amino acid L-cysteine. N-acetyl amino acids can be produced either via direct synthesis of specific N-acetyltransferases or via the proteolytic degradation of N-acetylated proteins by specific hydrolases. N-terminal acetylation of proteins is a widespread and highly conserved process in eukaryotes that is involved in protection and stability of proteins (PMID: 16465618).  About 85% of all human proteins and 68% of all yeast proteins are acetylated at their N-terminus (PMID: 21750686). Several proteins from prokaryotes and archaea are also modified by N-terminal acetylation. The majority of eukaryotic N-terminal-acetylation reactions occur through N-acetyltransferase enzymes or NAT‚Äôs (PMID: 30054468).  These enzymes consist of three main oligomeric complexes NatA, NatB, and NatC, which are composed of at least a unique catalytic subunit and one unique ribosomal anchor. The substrate specificities of different NAT enzymes are mainly determined by the identities of the first two N-terminal residues of the target protein. The human NatA complex co-translationally acetylates N-termini that bear a small amino acid (A, S, T, C, and occasionally V and G) (PMID: 30054468). NatA also exists in a monomeric state and can post-translationally acetylate acidic N-termini residues (D-, E-). NatB and NatC acetylate N-terminal methionine with further specificity determined by the identity of the second amino acid. . N-acetylated amino acids, such as N-acetylcysteine can be released by an N-acylpeptide hydrolase from peptides generated by proteolytic degradation (PMID: 16465618). In addition to the NAT enzymes and protein-based acetylation, N-acetylation of free cysteine can also occur. The enzyme known as cysteine-S-conjugate N-acetyltransferase (EC 2.3.1.80) catalyzes the transfer of the acetyl group of acetyl CoA to the amino group of cysteine. This enzyme is an important participant in glutathione metabolism and the production of glutathione. The thiol (sulfhydryl) group in N-Acetylcysteine confers antioxidant effects and is able to reduce free radicals. N-Acetylcysteine is a pharmacological agent used in the management of paracetamol (acetaminophen) overdoses. When acetaminophen is taken in large quantities, a minor metabolite called N-acetyl-p-benzoquinone imine (NAPQI) accumulates within the body. NAPQI is normally conjugated by glutathione, but when taken in excess, the body's glutathione reserves are not sufficient to deactivate the toxic NAPQI. In the treatment of acetaminophen overdose, N-acetylcysteine acts to maintain or replenish depleted glutathione reserves in the liver and enhance non-toxic metabolism of acetaminophen. These actions serve to protect liver cells from NAPQI toxicity. For this particular indication, N-acetylcysteine is available under the trade names Mucomyst (Bristol-Myers Squibb) and Parvolex (GSK). N-Acetylcysteine is also used as a mucolytic agent to reduce the viscosity of mucous secretions. It has also been shown to have antiviral effects in patients with HIV due to inhibition of viral stimulation by reactive oxygen intermediates. Acetylcysteine has been studied for a number of psychiatric disorders. There is tentative evidence for N-acetylcysteine being useful in the treatment of Alzheimer's disease, autism, bipolar disorder, drug-induced neuropathy, major depressive disorder, obsessive-compulsive disorder, and schizophrenia (PMID: 21118657). Many N-acetylamino acids, including N-acetylcysteine, can act as uremic toxins if present in high abundance in the serum or plasma (PMID: 21970774; PMID: 20613759). Uremic toxins are a diverse group of endogenously produced molecules that, if not properly cleared or eliminated by the kidneys, can cause kidney damage, cardiovascular disease and neurological deficits (PMID: 18287557)."
+      _ccpn_substance.hmdb_accession     HMDB0001890
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '(2R)-2-acetamido-3-sulfanylpropanoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '(2R)-2-Acetylamino-3-sulfanylpropanoic acid'
+         '(R)-2-Acetylamino-3-mercaptopropanoic acid'
+         '(R)-Mercapturic acid'
+         Acetilcisteina
+         Acetylcysteinum
+         L-Acetylcysteine
+         'L-alpha-Acetamido-beta-mercaptopropionic acid'
+         'Mercapturic acid'
+         N-Acetyl-L-(+)-cysteine
+         N-Acetylcysteine
+         NAC
+         (2R)-2-Acetylamino-3-sulfanylpropanoate
+         (2R)-2-Acetylamino-3-sulphanylpropanoate
+         '(2R)-2-Acetylamino-3-sulphanylpropanoic acid'
+         (R)-2-Acetylamino-3-mercaptopropanoate
+         (R)-Mercaptate
+         '(R)-Mercaptic acid'
+         L-a-Acetamido-b-mercaptopropionate
+         'L-a-Acetamido-b-mercaptopropionic acid'
+         L-alpha-Acetamido-beta-mercaptopropionate
+         L-Α-acetamido-β-mercaptopropionate
+         'L-Α-acetamido-β-mercaptopropionic acid'
+         Mercaptate
+         'Mercaptic acid'
+         Acetadote
+         Flumucetin
+         2-acetylamino-3-mercapto-Propionate
+         '2-acetylamino-3-mercapto-Propionic acid'
+         'Fluimicil infantil'
+         Fluimucetin
+         Fluprowit
+         N-Acety-L-cysteine
+         N-Acetyl-3-mercaptoalanine
+         'Sodium 2-acetamido-3-mercaptopropionate'
+         Acemuc
+         'Acetylcysteine alcon brand'
+         'Acetylcysteine betapharm brand'
+         'Acetylcysteine bouchara brand'
+         'Acetylcysteine farmasan brand'
+         'Acetylcysteine fresenius brand'
+         'Acetylcysteine inpharzam brand'
+         'Acetylcysteine klinge brand'
+         'Acetylcysteine lindopharm brand'
+         'Acetylcysteine pharbita brand'
+         'Acetylcysteine whitehall brand'
+         'Acetylcysteine, monosodium salt'
+         'Acétylcystéine GNR'
+         'Allen and hanburys brand OF acetylcysteine'
+         'Bioiberica brand OF acetylcysteine'
+         'Bristol myers squibb brand OF acetylcysteine'
+         Bromuc
+         'Dey brand OF acetylcysteine sodium salt'
+         Eurespiran
+         Exomuc
+         'Fresenius brand OF acetylcysteine'
+         'GNR Pharma brand OF acetylcysteine'
+         'GNR-Pharma brand OF acetylcysteine'
+         Genac
+         'Génévrier brand OF acetylcysteine'
+         'Hermes brand OF acetylcysteine'
+         'Heumann brand OF acetylcysteine'
+         'Monosodium salt acetylcysteine'
+         Mucosil
+         'NAC al'
+         'NAC, bisolvon'
+         'Oberlin brand OF acetylcysteine'
+         'Pfleger brand OF acetylcysteine'
+         'Produpharm lappe brand OF acetylcysteine'
+         'Roberts brand OF acetylcysteine'
+         'Roche nicholas brand OF acetylcysteine'
+         Siran
+         'Sodium, acetylcysteine'
+         'Temmler brand OF acetylcysteine'
+         'Teva brand OF acetylcysteine'
+         'Zambon brand OF acetylcysteine'
+         'Zambon, nac'
+         'Acetylcystein atid'
+         'Acetylcystein, mentopin'
+         'Acetylcysteine azupharma brand'
+         'Acetylcysteine centrafarm brand'
+         'Acetylcysteine hermes brand'
+         'Acetylcysteine krewel brand'
+         'Acetylcysteine temmler brand'
+         'Acetylcysteine teva brand'
+         'Acetylcysteine upsa brand'
+         'Acetylcysteine zyma brand'
+         'Acetylcysteine, (DL)-isomer'
+         'Betapharm brand OF acetylcysteine'
+         'Bristol myers squibb brand OF acetylcysteine sodium salt'
+         'Disphar brand OF acetylcysteine'
+         'Farmasan brand OF acetylcysteine'
+         Fluimucil
+         Jenapharm
+         'Klinge brand OF acetylcysteine'
+         'Lindopharm brand OF acetylcysteine'
+         MPectil
+         'Merck brand OF acetylcysteine'
+         Mucosol
+         'NAC zambon'
+         Siccoral
+         'Trommsdorff brand OF acetylcysteine'
+         'Zyma brand OF acetylcysteine'
+         'Mentopin acetylcystein'
+         'Acetylcystein al'
+         'Acetylcystein heumann'
+         'Acetylcystein trom'
+         'Acetylcysteine aluid brand'
+         'Acetylcysteine disphar brand'
+         'Acetylcysteine GNR-pharma brand'
+         'Acetylcysteine lichtenstein brand'
+         'Acetylcysteine merck brand'
+         'Acetylcysteine oberlin brand'
+         'Acetylcysteine roberts brand'
+         'Acetylcysteine sodium'
+         'Acetylcysteine thiemann brand'
+         'Acetylcysteine zinc'
+         'Acetylcysteine, monoammonium salt'
+         Acetyst
+         'Acid, mercapturic'
+         Airbron
+         'Alcon brand OF acetylcysteine'
+         'Aluid brand OF acetylcysteine'
+         Alveolex
+         'Atid brand OF acetylcysteine'
+         Azubronchin
+         'Boehringer ingelheim brand OF acetylcysteine'
+         'Bristol-myers squibb brand OF acetylcysteine sodium salt'
+         'broncho Fips'
+         Broncholysin
+         'Centrafarm brand OF acetylcysteine'
+         Codotussyl
+         Cystamucil
+         'dampo Mucopect'
+         Hoestil
+         'Hustengetränk, optipect'
+         'Inpharzam brand OF acetylcysteine'
+         'Intra brand OF acetylcysteine'
+         'Larylin nac'
+         Lindocetyl
+         'm Pectil'
+         'Mucopect, dampo'
+         Mucosolvin
+         'Optipect hustengetränk'
+         'Sanigen, muco'
+         Solmucol
+         'Thiemann brand OF acetylcysteine'
+         'Whitehall brand OF acetylcysteine'
+         'Zinc, acetylcysteine'
+         Acebraus
+         Durabronchal
+         Acetabs
+         'Acetylcysteine atid brand'
+         'Acetylcysteine bioiberica brand'
+         'Acetylcysteine guerbet brand'
+         'Acetylcysteine génévrier brand'
+         'Acetylcysteine heumann brand'
+         'Acetylcysteine hydrochloride'
+         'Acetylcysteine intra brand'
+         'Acetylcysteine pfleger brand'
+         'Acetylcysteine trommsdorff brand'
+         'Acetylcysteine zambon brand'
+         'Acetylcysteine ac-pharma brand'
+         'Acetylcysteine, (D)-isomer'
+         Acetylin
+         'Azupharma brand OF acetylcysteine'
+         'Bisolvon nac'
+         'Bouchara brand OF acetylcysteine'
+         'Bristol-myers squibb brand OF acetylcysteine'
+         broncho-Fips
+         BronchoFips
+         Broncoclar
+         Fabrol
+         Frekatuss
+         'Guerbet brand OF acetylcysteine'
+         'Hydrochloride, acetylcysteine'
+         Ilube
+         Jenacystein
+         'Krewel brand OF acetylcysteine'
+         Lantamed
+         'Lichtenstein brand OF acetylcysteine'
+         m-Pectil
+         'Monoammonium salt acetylcysteine'
+         Muciteran
+         'muco Sanigen'
+         Mucomyst
+         'N Acetyl L cysteine'
+         'N Acetylcysteine'
+         'Pharbita brand OF acetylcysteine'
+         'UPSA brand OF acetylcysteine'
+         'Ac pharma brand OF acetylcysteine'
+         'Ac-pharma brand OF acetylcysteine'
+         Acetylcysteine
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:acetylcysteine.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:acetylcysteine.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                       
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_acetylcysteine            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:acetylcysteine               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:42:23 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:42:23 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:acetylcysteine.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

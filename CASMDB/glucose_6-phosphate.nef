@@ -1,0 +1,462 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:41:06.778116
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:41:06.778116-1685412937
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_glucose_6-phosphate`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_glucose_6-phosphate`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               glucose_6-phosphate
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#DAA520'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#483D8B'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#DAA520'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_glucose_6-phosphate
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-859.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.4908035586
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.4009  .  3.25565816   .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.4901  .  3.268830861  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.527   .  3.270998521  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.4776  .  3.284337965  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.4162  .  3.474091562  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.1257  .  3.484763118  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.9626  .  3.489598667  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.1367  .  3.495267931  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.199   .  3.500770451  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.754   .  3.505105771  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.2063  .  3.511275264  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.7093  .  3.546124562  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.2935  .  3.550626625  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.2647  .  3.554628458  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.3184  .  3.557129604  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.5715  .  3.561631667  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.3763  .  3.566967444  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.4637  .  3.570635792  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.3941  .  3.573303681  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.2927  .  3.577472257  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.3025  .  3.586809868  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.3069  .  3.697027028  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.4413  .  3.712867618  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.199   .  3.728874951  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.1089  .  3.866271229  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.099   .  3.86960609   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.0953  .  3.881111361  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.0986  .  3.903288187  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.0839  .  3.906789792  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.0978  .  3.91162534   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.0851  .  3.915126944  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.1337  .  3.923130611  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.1158  .  3.926632215  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.1323  .  3.931634507  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.1101  .  3.934969368  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.4562  .  3.980323479  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.5912  .  3.985492514  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.5732  .  3.990494806  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.5906  .  3.995830583  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.1185  .  4.016673465  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.1158  .  4.023343187  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.1221  .  4.028178736  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.1353  .  4.035015201  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.0808  .  4.043185611  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.0894  .  4.047854417  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.0777  .  4.054690882  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.7257  .  4.629454194  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.7267  .  4.642793639  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.4271  .  5.216723236  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.41    .  5.223059472  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   1.8956  .  .  .  0  1  1  '(3.2699563767138904, 0.47390000000000004)'  ()  ()  ()  ()  .  .
+         1  2   2.8005  .  .  .  0  1  1  '(3.494410394817521, 0.40007142857142863)'   ()  ()  ()  ()  .  .
+         1  3   3.9867  .  .  .  0  1  1  '(3.5645329958091083, 0.39866999999999997)'  ()  ()  ()  ()  .  .
+         1  4   0.9472  .  .  .  0  1  1  '(3.71292319904884, 0.31573333333333337)'    ()  ()  ()  ()  .  .
+         1  5   0.3032  .  .  .  0  1  1  '(3.872329560158867, 0.10106666666666668)'   ()  ()  ()  ()  .  .
+         1  6   0.8573  .  .  .  0  1  1  '(3.919149620633086, 0.1071625)'             ()  ()  ()  ()  .  .
+         1  7   2.2112  .  .  .  0  1  1  '(3.988035345459005, 0.5528)'                ()  ()  ()  ()  .  .
+         1  8   0.7396  .  .  .  0  1  1  '(4.035563071401145, 0.10565714285714287)'   ()  ()  ()  ()  .  .
+         1  9   1.4524  .  .  .  0  1  1  '(4.636123916635159, 0.7262)'                ()  ()  ()  ()  .  .
+         1  10  0.8371  .  .  .  0  1  1  '(5.21989135413119, 0.41855)'                ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   glucose_6-phosphate  1  1
+         1  1   glucose_6-phosphate  1  2
+         1  1   glucose_6-phosphate  1  3
+         1  1   glucose_6-phosphate  1  4
+         1  2   glucose_6-phosphate  1  5
+         1  2   glucose_6-phosphate  1  6
+         1  2   glucose_6-phosphate  1  7
+         1  2   glucose_6-phosphate  1  8
+         1  2   glucose_6-phosphate  1  9
+         1  2   glucose_6-phosphate  1  10
+         1  2   glucose_6-phosphate  1  11
+         1  3   glucose_6-phosphate  1  12
+         1  3   glucose_6-phosphate  1  13
+         1  3   glucose_6-phosphate  1  14
+         1  3   glucose_6-phosphate  1  15
+         1  3   glucose_6-phosphate  1  16
+         1  3   glucose_6-phosphate  1  17
+         1  3   glucose_6-phosphate  1  18
+         1  3   glucose_6-phosphate  1  19
+         1  3   glucose_6-phosphate  1  20
+         1  3   glucose_6-phosphate  1  21
+         1  4   glucose_6-phosphate  1  22
+         1  4   glucose_6-phosphate  1  23
+         1  4   glucose_6-phosphate  1  24
+         1  5   glucose_6-phosphate  1  25
+         1  5   glucose_6-phosphate  1  26
+         1  5   glucose_6-phosphate  1  27
+         1  6   glucose_6-phosphate  1  28
+         1  6   glucose_6-phosphate  1  29
+         1  6   glucose_6-phosphate  1  30
+         1  6   glucose_6-phosphate  1  31
+         1  6   glucose_6-phosphate  1  32
+         1  6   glucose_6-phosphate  1  33
+         1  6   glucose_6-phosphate  1  34
+         1  6   glucose_6-phosphate  1  35
+         1  7   glucose_6-phosphate  1  36
+         1  7   glucose_6-phosphate  1  37
+         1  7   glucose_6-phosphate  1  38
+         1  7   glucose_6-phosphate  1  39
+         1  8   glucose_6-phosphate  1  40
+         1  8   glucose_6-phosphate  1  41
+         1  8   glucose_6-phosphate  1  42
+         1  8   glucose_6-phosphate  1  43
+         1  8   glucose_6-phosphate  1  44
+         1  8   glucose_6-phosphate  1  45
+         1  8   glucose_6-phosphate  1  46
+         1  9   glucose_6-phosphate  1  47
+         1  9   glucose_6-phosphate  1  48
+         1  10  glucose_6-phosphate  1  49
+         1  10  glucose_6-phosphate  1  50
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_glucose_6-phosphate
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_glucose_6-phosphate
+      _ccpn_sample.name          pure_glucose_6-phosphate
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        9
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         glucose_6-phosphate  metabolite  Compound  9  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_glucose_6-phosphate.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_glucose_6-phosphate.metabolite
+      _ccpn_substance.name               glucose_6-phosphate
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             OC1O[C@H](COP(O)(O)=O)[C@@H](O)[C@H](O)[C@H]1O
+      _ccpn_substance.inchi              InChI=1S/C6H13O9P/c7-3-2(1-14-16(11,12)13)15-6(10)5(9)4(3)8/h2-10H,1H2,(H2,11,12,13)/t2-,3-,4+,5-,6?/m1/s1
+      _ccpn_substance.cas_number         56-73-5
+      _ccpn_substance.empirical_formula  C6H13O9P
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     260.1358
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Glucose 6-phosphate (G6P, sometimes called the Robison ester) is a glucose sugar phosphorylated at the hydroxy group on carbon 6. Glucose 6-phosphate (G6P) has two anomers: the alpha anomer and the beta anomer. Glucose 6-phosphate is an ester of glucose with phosphoric acid, made in the course of glucose metabolism by mammalian and other cells. It is a normal constituent of resting muscle and probably is in constant equilibrium with fructose 6-phosphate (Stedman, 26th ed). When glucose enters a cell, it is immediately phosphorylated to G6P. This is catalyzed with hexokinase enzymes, thus consuming one ATP. A major reason for immediate phosphorylation of the glucose is so that it cannot diffuse out of the cell. The phosphorylation adds a charged group so the G6P cannot easily cross cell membranes. G6P can travel down two metabolic pathways: glycolysis and the pentose phosphate pathway. In addition to the metabolic pathways, G6P can also be stored as glycogen in the liver if blood glucose levels are high. If the body needs energy or carbon skeletons for syntheses, G6P can be isomerized to fructose 6-phosphate and then phosphorylated to fructose 1,6-bisphosphate. Note, the molecule now has 2 phosphoryl groups attached. The addition of the 2nd phosphoryl group is an irreversible step, so once this happens G6P will enter glycolysis and be turned into pyruvate (ATP production occurs). If blood glucose levels are high, the body needs a way to store the excess glucose. After being converted to G6P, phosphoglucose mutase (an isomerase) can turn the molecule into glucose 1-phosphate. Glucose 1-phosphate can then be combined with uridine triphosphate (UTP) to form UDP-glucose. This reaction is driven by the hydrolysis of pyrophosphate that is released in the reaction. Now, the activated UDP-glucose can add to a growing glycogen molecule with the help of glycogen synthase. This is a very efficient storage mechanism for glucose since it costs the body only 1 ATP to store the 1 glucose molecule and virtually no energy to remove it from storage. It is important to note that glucose 6-phosphate is an allosteric activator of glycogen synthase, which makes sense because when the level of glucose is high the body should store the excess glucose as glycogen. On the other hand, glycogen synthase is inhibited when it is phosphorylated by protein kinase during times of high stress or low blood glucose levels.'
+      _ccpn_substance.hmdb_accession     HMDB0001401
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '{[(2R,3S,4S,5R)-3,4,5,6-tetrahydroxyoxan-2-yl]methoxy}phosphonic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         6-O-Phosphono-D-glucopyranose
+         'D-Glucose 6-phosphate'
+         GLC6p
+         'Robison ester'
+         'D-Glucose 6-phosphoric acid'
+         'Glucose 6-phosphoric acid'
+         'a-D-Glucose 6- phosphate'
+         'alpha-D-Glucose 6- phosphate'
+         'alpha-D-Glucose 6-phosphate'
+         'alpha-D-Hexose 6-phosphate'
+         'D(+)-Glucopyranose 6-phosphate'
+         'D-Glucose-6-dihydrogen phosphate'
+         'D-Hexose 6-phosphate'
+         Glucose-6-phosphate
+         'Glucose 6-phosphate'
+         'D-Glucopyranose 6-phosphoric acid'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:glucose_6-phosphate.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:glucose_6-phosphate.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                            
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_glucose_6-phosphate            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:glucose_6-phosphate               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:06 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:06 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:glucose_6-phosphate.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

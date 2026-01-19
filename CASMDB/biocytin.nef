@@ -1,0 +1,513 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:44:11.117014
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:44:11.117014-1598573909
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_biocytin`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_biocytin`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               biocytin
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#9370DB'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#E9967A'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#9370DB'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_biocytin
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.1291  .  4.62  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.1545  .  4.61  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.1699  .  4.61  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.1564  .  4.6   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.2358  .  4.43  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.2649  .  4.42  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.1934  .  4.41  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.3777  .  3.73  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.5889  .  3.72  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.3695  .  3.71  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.1794  .  3.36  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.2887  .  3.35  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.324   .  3.34  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.29    .  3.33  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.167   .  3.32  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.2491  .  3.21  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.6199  .  3.2   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.6084  .  3.18  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.2418  .  3.17  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.3223  .  3.01  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.3236  .  3     .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.4161  .  2.99  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.3938  .  2.98  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.6301  .  2.79  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.4996  .  2.77  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.4609  .  2.26  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  1       .  2.25  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.4943  .  2.23  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.0304  .  1.92  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.0589  .  1.91  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.0644  .  1.9   .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.1273  .  1.89  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.1952  .  1.88  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.2106  .  1.87  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.2395  .  1.86  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.2257  .  1.86  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.218   .  1.85  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.1611  .  1.84  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.1784  .  1.84  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.1317  .  1.82  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.0467  .  1.82  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.0579  .  1.81  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.0358  .  1.8   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.0247  .  1.77  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.0617  .  1.76  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.1085  .  1.74  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.0928  .  1.74  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.1474  .  1.73  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.1591  .  1.72  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.1301  .  1.71  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  0.1048  .  1.71  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  0.1549  .  1.7   .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  0.1179  .  1.69  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  0.1613  .  1.66  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  0.1969  .  1.64  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  0.214   .  1.64  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  0.2516  .  1.62  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  0.2437  .  1.61  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  0.1972  .  1.6   .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  0.3949  .  1.57  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  0.5324  .  1.55  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  0.4242  .  1.54  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  0.1448  .  1.52  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  0.0698  .  1.45  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  0.0634  .  1.44  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  0.1602  .  1.43  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  0.385   .  1.42  .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  0.4972  .  1.4   .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  0.4021  .  1.4   .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  0.4027  .  1.39  .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  0.3066  .  1.38  .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  0.2481  .  1.38  .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  0.1616  .  1.37  .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  0.1484  .  1.36  .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  0.0768  .  1.35  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.6099  .  .  .  0  1  1  '(4.609999999999999, 0.152475)'              ()  ()  ()  ()  .  .
+         1  2   0.6941  .  .  .  0  1  1  '(4.42, 0.2313666666666667)'                 ()  ()  ()  ()  .  .
+         1  3   1.3361  .  .  .  0  1  1  '(3.7200000000000006, 0.44536666666666663)'  ()  ()  ()  ()  .  .
+         1  4   1.2491  .  .  .  0  1  1  '(3.34, 0.24982000000000001)'                ()  ()  ()  ()  .  .
+         1  5   1.7192  .  .  .  0  1  1  '(3.19, 0.4298)'                             ()  ()  ()  ()  .  .
+         1  6   1.4558  .  .  .  0  1  1  '(2.995, 0.36394999999999994)'               ()  ()  ()  ()  .  .
+         1  7   1.1297  .  .  .  0  1  1  '(2.7799999999999994, 0.56485)'              ()  ()  ()  ()  .  .
+         1  8   1.9552  .  .  .  0  1  1  '(2.2466666666666666, 0.6517333333333334)'   ()  ()  ()  ()  .  .
+         1  9   1.9816  .  .  .  0  1  1  '(1.858, 0.13210666666666668)'               ()  ()  ()  ()  .  .
+         1  10  1.1019  .  .  .  0  1  1  '(1.7270000000000003, 0.11019000000000001)'  ()  ()  ()  ()  .  .
+         1  11  1.2647  .  .  .  0  1  1  '(1.6283333333333336, 0.21078333333333332)'  ()  ()  ()  ()  .  .
+         1  12  1.4963  .  .  .  0  1  1  '(1.545, 0.37407500000000005)'               ()  ()  ()  ()  .  .
+         1  13  2.9219  .  .  .  0  1  1  '(1.3974999999999997, 0.24349166666666666)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   biocytin  1  1
+         1  1   biocytin  1  2
+         1  1   biocytin  1  3
+         1  1   biocytin  1  4
+         1  2   biocytin  1  5
+         1  2   biocytin  1  6
+         1  2   biocytin  1  7
+         1  3   biocytin  1  8
+         1  3   biocytin  1  9
+         1  3   biocytin  1  10
+         1  4   biocytin  1  11
+         1  4   biocytin  1  12
+         1  4   biocytin  1  13
+         1  4   biocytin  1  14
+         1  4   biocytin  1  15
+         1  5   biocytin  1  16
+         1  5   biocytin  1  17
+         1  5   biocytin  1  18
+         1  5   biocytin  1  19
+         1  6   biocytin  1  20
+         1  6   biocytin  1  21
+         1  6   biocytin  1  22
+         1  6   biocytin  1  23
+         1  7   biocytin  1  24
+         1  7   biocytin  1  25
+         1  8   biocytin  1  26
+         1  8   biocytin  1  27
+         1  8   biocytin  1  28
+         1  9   biocytin  1  29
+         1  9   biocytin  1  30
+         1  9   biocytin  1  31
+         1  9   biocytin  1  32
+         1  9   biocytin  1  33
+         1  9   biocytin  1  34
+         1  9   biocytin  1  35
+         1  9   biocytin  1  36
+         1  9   biocytin  1  37
+         1  9   biocytin  1  38
+         1  9   biocytin  1  39
+         1  9   biocytin  1  40
+         1  9   biocytin  1  41
+         1  9   biocytin  1  42
+         1  9   biocytin  1  43
+         1  10  biocytin  1  44
+         1  10  biocytin  1  45
+         1  10  biocytin  1  46
+         1  10  biocytin  1  47
+         1  10  biocytin  1  48
+         1  10  biocytin  1  49
+         1  10  biocytin  1  50
+         1  10  biocytin  1  51
+         1  10  biocytin  1  52
+         1  10  biocytin  1  53
+         1  11  biocytin  1  54
+         1  11  biocytin  1  55
+         1  11  biocytin  1  56
+         1  11  biocytin  1  57
+         1  11  biocytin  1  58
+         1  11  biocytin  1  59
+         1  12  biocytin  1  60
+         1  12  biocytin  1  61
+         1  12  biocytin  1  62
+         1  12  biocytin  1  63
+         1  13  biocytin  1  64
+         1  13  biocytin  1  65
+         1  13  biocytin  1  66
+         1  13  biocytin  1  67
+         1  13  biocytin  1  68
+         1  13  biocytin  1  69
+         1  13  biocytin  1  70
+         1  13  biocytin  1  71
+         1  13  biocytin  1  72
+         1  13  biocytin  1  73
+         1  13  biocytin  1  74
+         1  13  biocytin  1  75
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_biocytin
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_biocytin
+      _ccpn_sample.name          pure_biocytin
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        30
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         biocytin  metabolite  Compound  30  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_biocytin.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_biocytin.metabolite
+      _ccpn_substance.name               biocytin
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@]12CS[C@@H](CCCCC(=O)NCCCC[C@H](N)C(O)=O)[C@@]1([H])NC(=O)N2'
+      _ccpn_substance.inchi              InChI=1S/C16H28N4O4S/c17-10(15(22)23)5-3-4-8-18-13(21)7-2-1-6-12-14-11(9-25-12)19-16(24)20-14/h10-12,14H,1-9,17H2,(H,18,21)(H,22,23)(H2,19,20,24)/t10-,11-,12-,14-/m0/s1
+      _ccpn_substance.cas_number         576-19-2
+      _ccpn_substance.empirical_formula  C16H28N4O4S
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     372.483
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Biocytin is a naturally occurring low molecular weight analog of biotin, and a primary source of this essential metabolite for mammals. Biotinidase acts as a hydrolase by cleaving biocytin and biotinyl-peptides, thereby liberating biotin for reutilization. Mammals cannot synthesize biotin and, therefore, derive the vitamin from dietary sources or from the endogenous turnover of the carboxylases. Free biotin can readily enter the biotin pool, whereas holocarboxylases or other biotin-containing proteins must first be degraded proteolytically to biocytin (biotinyl-e-lysine) or biotinyl-peptides. Biocytin is also an especially versatile marker for neuroanatomical investigations, shown that may have multiple applications, especially for labeling neurons. (PMID:8930409, 1384763, 2479450).'
+      _ccpn_substance.hmdb_accession     HMDB0003134
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '(2S)-6-{5-[(3aS,4S,6aR)-2-oxo-hexahydro-1H-thieno[3,4-d]imidazol-4-yl]pentanamido}-2-aminohexanoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (3AS-(3aalpha,4beta,6aalpha))-N(6)-(5-(hexahydro-2-oxo-1H-thieno(3,4-D)imidazol-4-yl)-1-oxopentyl)-L-lysine
+         Biotinyl-L-lysine
+         epsilon-N-Biotinyl-L-lysine
+         epsilon-N-Biotinyllysine
+         N(epsilon)-Biotinyl-L-lysine
+         N-Biotinyl-L-lysine
+         N6-D-Biotinyl-L-lysine
+         N(6)-D-Biotinyl-L-lysine
+         (3AS-(3aalpha,4b,6aalpha))-N(6)-(5-(hexahydro-2-oxo-1H-thieno(3,4-D)imidazol-4-yl)-1-oxopentyl)-L-lysine
+         (3AS-(3aalpha,4β,6aalpha))-N(6)-(5-(hexahydro-2-oxo-1H-thieno(3,4-D)imidazol-4-yl)-1-oxopentyl)-L-lysine
+         H-Lys(biotinyl)-OH
+         N-epsilon-Biotin-L-lysine
+         N6-delta-Biotinyl-L-lysine
+         Ne-biotynyl-L-lysine
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:biocytin.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:biocytin.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                 
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_biocytin            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:biocytin               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:44:10 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:44:10 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:biocytin.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

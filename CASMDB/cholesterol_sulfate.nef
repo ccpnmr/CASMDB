@@ -1,0 +1,1010 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:37:36.847961
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:37:36.847961-483344491
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_cholesterol_sulfate`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_cholesterol_sulfate`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               cholesterol_sulfate
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#32CD32'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FF1493'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#32CD32'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_cholesterol_sulfate
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-505.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.4302315147
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1    1    .  .  0.1348779771    .  0.651         .  .  .  .  .  1  .  .  .  1
+         2    2    .  .  0.1061118354    .  0.8535362432  .  .  .  .  .  1  .  .  .  1
+         3    3    .  .  0.1049061487    .  0.8486440634  .  .  .  .  .  1  .  .  .  1
+         4    4    .  .  0.1063563411    .  0.8408165758  .  .  .  .  .  1  .  .  .  1
+         5    5    .  .  0.113272718     .  0.835924396   .  .  .  .  .  1  .  .  .  1
+         6    6    .  .  0.002108631678  .  3.872011173   .  .  .  .  .  1  .  .  .  1
+         7    7    .  .  0.004566102863  .  3.862226813   .  .  .  .  .  1  .  .  .  1
+         8    8    .  .  0.003297557796  .  3.853420889   .  .  .  .  .  1  .  .  .  1
+         9    9    .  .  0.005737013256  .  3.84852871    .  .  .  .  .  1  .  .  .  1
+         10   10   .  .  0.009938688155  .  3.839722786   .  .  .  .  .  1  .  .  .  1
+         11   11   .  .  0.00603642731   .  3.829938426   .  .  .  .  .  1  .  .  .  1
+         12   12   .  .  0.004483563397  .  3.826024683   .  .  .  .  .  1  .  .  .  1
+         13   13   .  .  0.005615153249  .  3.816240323   .  .  .  .  .  1  .  .  .  1
+         14   14   .  .  0.00307888262   .  3.807434399   .  .  .  .  .  1  .  .  .  1
+         15   15   .  .  0.01184646377   .  5.284872695   .  .  .  .  .  1  .  .  .  1
+         16   16   .  .  0.01078657461   .  5.27900208    .  .  .  .  .  1  .  .  .  1
+         17   17   .  .  0.01216255264   .  5.2741099     .  .  .  .  .  1  .  .  .  1
+         18   18   .  .  0.005089603514  .  2.391637569   .  .  .  .  .  1  .  .  .  1
+         19   19   .  .  0.00606701253   .  2.387723825   .  .  .  .  .  1  .  .  .  1
+         20   20   .  .  0.005989833081  .  2.382831645   .  .  .  .  .  1  .  .  .  1
+         21   21   .  .  0.0058467226    .  2.377939465   .  .  .  .  .  1  .  .  .  1
+         22   22   .  .  0.00673450452   .  2.365219798   .  .  .  .  .  1  .  .  .  1
+         23   23   .  .  0.007614371674  .  2.361306054   .  .  .  .  .  1  .  .  .  1
+         24   24   .  .  0.007629502455  .  2.355435438   .  .  .  .  .  1  .  .  .  1
+         25   25   .  .  0.007354211619  .  2.351521694   .  .  .  .  .  1  .  .  .  1
+         26   26   .  .  0.003748215391  .  2.162683555   .  .  .  .  .  1  .  .  .  1
+         27   27   .  .  0.004082980914  .  2.158769811   .  .  .  .  .  1  .  .  .  1
+         28   28   .  .  0.006898180541  .  2.136265784   .  .  .  .  .  1  .  .  .  1
+         29   29   .  .  0.002000024259  .  2.119632372   .  .  .  .  .  1  .  .  .  1
+         30   30   .  .  0.003500618785  .  2.113761757   .  .  .  .  .  1  .  .  .  1
+         31   31   .  .  0.003568122124  .  2.108869577   .  .  .  .  .  1  .  .  .  1
+         32   32   .  .  0.007303404855  .  1.969931671   .  .  .  .  .  1  .  .  .  1
+         33   33   .  .  0.005160906114  .  1.964061055   .  .  .  .  .  1  .  .  .  1
+         34   34   .  .  0.005259595294  .  1.951341388   .  .  .  .  .  1  .  .  .  1
+         35   35   .  .  0.009663635176  .  1.944492336   .  .  .  .  .  1  .  .  .  1
+         36   36   .  .  0.007454239316  .  1.93862172    .  .  .  .  .  1  .  .  .  1
+         37   37   .  .  0.00637245356   .  1.932751104   .  .  .  .  .  1  .  .  .  1
+         38   38   .  .  0.005563798253  .  1.926880489   .  .  .  .  .  1  .  .  .  1
+         39   39   .  .  0.004242896166  .  1.922966745   .  .  .  .  .  1  .  .  .  1
+         40   40   .  .  0.003524863706  .  1.917096129   .  .  .  .  .  1  .  .  .  1
+         41   41   .  .  0.00379153106   .  1.908290206   .  .  .  .  .  1  .  .  .  1
+         42   42   .  .  0.01008096851   .  1.891656794   .  .  .  .  .  1  .  .  .  1
+         43   43   .  .  0.009502585052  .  1.88774305    .  .  .  .  .  1  .  .  .  1
+         44   44   .  .  0.008198854032  .  1.882850871   .  .  .  .  .  1  .  .  .  1
+         45   45   .  .  0.006313786026  .  1.864260588   .  .  .  .  .  1  .  .  .  1
+         46   46   .  .  0.006477115167  .  1.86132528    .  .  .  .  .  1  .  .  .  1
+         47   47   .  .  0.005699451873  .  1.8564331     .  .  .  .  .  1  .  .  .  1
+         48   48   .  .  0.00778913666   .  1.804575994   .  .  .  .  .  1  .  .  .  1
+         49   49   .  .  0.01076326384   .  1.799683814   .  .  .  .  .  1  .  .  .  1
+         50   50   .  .  0.009403649907  .  1.792834763   .  .  .  .  .  1  .  .  .  1
+         51   51   .  .  0.007100633929  .  1.785985711   .  .  .  .  .  1  .  .  .  1
+         52   52   .  .  0.01035728453   .  1.779136659   .  .  .  .  .  1  .  .  .  1
+         53   53   .  .  0.01320893663   .  1.773266043   .  .  .  .  .  1  .  .  .  1
+         54   54   .  .  0.009355193278  .  1.766416992   .  .  .  .  .  1  .  .  .  1
+         55   55   .  .  0.003120908725  .  1.747826708   .  .  .  .  .  1  .  .  .  1
+         56   56   .  .  0.002277308108  .  1.560945441   .  .  .  .  .  1  .  .  .  1
+         57   57   .  .  0.002973885433  .  1.555074825   .  .  .  .  .  1  .  .  .  1
+         58   58   .  .  0.004937039623  .  1.549204209   .  .  .  .  .  1  .  .  .  1
+         59   59   .  .  0.005023095768  .  1.546268901   .  .  .  .  .  1  .  .  .  1
+         60   60   .  .  0.007835709482  .  1.540398286   .  .  .  .  .  1  .  .  .  1
+         61   61   .  .  0.008347239216  .  1.535506106   .  .  .  .  .  1  .  .  .  1
+         62   62   .  .  0.01235984875   .  1.528657054   .  .  .  .  .  1  .  .  .  1
+         63   63   .  .  0.01585922319   .  1.514958951   .  .  .  .  .  1  .  .  .  1
+         64   64   .  .  0.01083335955   .  1.508109899   .  .  .  .  .  1  .  .  .  1
+         65   65   .  .  0.01677513871   .  1.502239283   .  .  .  .  .  1  .  .  .  1
+         66   66   .  .  0.01366992894   .  1.48854118    .  .  .  .  .  1  .  .  .  1
+         67   67   .  .  0.01573197975   .  1.475821512   .  .  .  .  .  1  .  .  .  1
+         68   68   .  .  0.006410998336  .  1.462123409   .  .  .  .  .  1  .  .  .  1
+         69   69   .  .  0.004048086427  .  1.451360613   .  .  .  .  .  1  .  .  .  1
+         70   70   .  .  0.004480937735  .  1.443533126   .  .  .  .  .  1  .  .  .  1
+         71   71   .  .  0.004001808866  .  1.436684074   .  .  .  .  .  1  .  .  .  1
+         72   72   .  .  0.009658057973  .  1.422007535   .  .  .  .  .  1  .  .  .  1
+         73   73   .  .  0.009659477342  .  1.411244739   .  .  .  .  .  1  .  .  .  1
+         74   74   .  .  0.01597320093   .  1.401460379   .  .  .  .  .  1  .  .  .  1
+         75   75   .  .  0.01334772229   .  1.39167602    .  .  .  .  .  1  .  .  .  1
+         76   76   .  .  0.012827214     .  1.376999481   .  .  .  .  .  1  .  .  .  1
+         77   77   .  .  0.01276694678   .  1.375042609   .  .  .  .  .  1  .  .  .  1
+         78   78   .  .  0.0118089523    .  1.370150429   .  .  .  .  .  1  .  .  .  1
+         79   79   .  .  0.01106838314   .  1.358409197   .  .  .  .  .  1  .  .  .  1
+         80   80   .  .  0.01007283371   .  1.348624838   .  .  .  .  .  1  .  .  .  1
+         81   81   .  .  0.009969943045  .  1.338840478   .  .  .  .  .  1  .  .  .  1
+         82   82   .  .  0.01532849273   .  1.325142375   .  .  .  .  .  1  .  .  .  1
+         83   83   .  .  0.01284458165   .  1.319271759   .  .  .  .  .  1  .  .  .  1
+         84   84   .  .  0.01744706912   .  1.3094874     .  .  .  .  .  1  .  .  .  1
+         85   85   .  .  0.004273933264  .  1.282091193   .  .  .  .  .  1  .  .  .  1
+         86   86   .  .  0.002866593004  .  1.271328397   .  .  .  .  .  1  .  .  .  1
+         87   87   .  .  0.003956004557  .  1.259587166   .  .  .  .  .  1  .  .  .  1
+         88   88   .  .  0.006445526558  .  1.238061575   .  .  .  .  .  1  .  .  .  1
+         89   89   .  .  0.0047266664    .  1.223385035   .  .  .  .  .  1  .  .  .  1
+         90   90   .  .  0.007937258061  .  1.21751442    .  .  .  .  .  1  .  .  .  1
+         91   91   .  .  0.004205802025  .  1.1979457     .  .  .  .  .  1  .  .  .  1
+         92   92   .  .  0.004236696656  .  1.191096649   .  .  .  .  .  1  .  .  .  1
+         93   93   .  .  0.005919026855  .  1.172506365   .  .  .  .  .  1  .  .  .  1
+         94   94   .  .  0.007902246374  .  1.163700442   .  .  .  .  .  1  .  .  .  1
+         95   95   .  .  0.01390426866   .  1.146088595   .  .  .  .  .  1  .  .  .  1
+         96   96   .  .  0.01619786172   .  1.138261107   .  .  .  .  .  1  .  .  .  1
+         97   97   .  .  0.01385004662   .  1.119670824   .  .  .  .  .  1  .  .  .  1
+         98   98   .  .  0.01382787646   .  1.11575708    .  .  .  .  .  1  .  .  .  1
+         99   99   .  .  0.01683679954   .  1.111843336   .  .  .  .  .  1  .  .  .  1
+         100  100  .  .  0.01662446662   .  1.102058977   .  .  .  .  .  1  .  .  .  1
+         101  101  .  .  0.009244016647  .  1.093253053   .  .  .  .  .  1  .  .  .  1
+         102  102  .  .  0.01865105056   .  1.084447129   .  .  .  .  .  1  .  .  .  1
+         103  103  .  .  0.01017459898   .  1.073684334   .  .  .  .  .  1  .  .  .  1
+         104  104  .  .  0.0169427644    .  1.062921538   .  .  .  .  .  1  .  .  .  1
+         105  105  .  .  0.009223390036  .  1.049223435   .  .  .  .  .  1  .  .  .  1
+         106  106  .  .  0.009889003169  .  1.037482203   .  .  .  .  .  1  .  .  .  1
+         107  107  .  .  0.01013633068   .  1.025740972   .  .  .  .  .  1  .  .  .  1
+         108  108  .  .  0.01427613093   .  1.00910756    .  .  .  .  .  1  .  .  .  1
+         109  109  .  .  0.01522489968   .  0.997366329   .  .  .  .  .  1  .  .  .  1
+         110  110  .  .  0.01921178799   .  0.9914957133  .  .  .  .  .  1  .  .  .  1
+         111  111  .  .  0.02170312214   .  0.973883866   .  .  .  .  .  1  .  .  .  1
+         112  112  .  .  0.01586484925   .  0.9660563784  .  .  .  .  .  1  .  .  .  1
+         113  113  .  .  0.1435610075    .  0.9464876592  .  .  .  .  .  1  .  .  .  1
+         114  114  .  .  0.0100670478    .  0.9220267603  .  .  .  .  .  1  .  .  .  1
+         115  115  .  .  0.01063961073   .  0.9122424007  .  .  .  .  .  1  .  .  .  1
+         116  116  .  .  0.06635731094   .  0.9024580411  .  .  .  .  .  1  .  .  .  1
+         117  117  .  .  0.06841971362   .  0.8897383737  .  .  .  .  .  1  .  .  .  1
+         118  118  .  .  0.01090857134   .  0.8760402703  .  .  .  .  .  1  .  .  .  1
+         119  119  .  .  0.009188918142  .  0.8662559107  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.1348779771   .  .  .  0  1  1  '(0.6509999999999998, 0.134877977083809)'     ()  ()  ()  ()  .  .
+         1  2   0.4306470432   .  .  .  0  1  1  '(0.8447303196, 0.1076617607998585)'          ()  ()  ()  ()  .  .
+         1  3   0.04486202033  .  .  .  0  1  1  '(3.8395053557777783, 0.004984668925044299)'  ()  ()  ()  ()  .  .
+         1  4   0.03479559102  .  .  .  0  1  1  '(5.279328225033333, 0.0115985303404005)'     ()  ()  ()  ()  .  .
+         1  5   0.05232576199  .  .  .  0  1  1  '(2.3717019360375, 0.006540720249079887)'     ()  ()  ()  ()  .  .
+         1  6   0.02379814202  .  .  .  0  1  1  '(2.13333047585, 0.003966357002673633)'       ()  ()  ()  ()  .  .
+         1  7   0.1046100842   .  .  .  0  1  1  '(1.9137939078499997, 0.006538130259950201)'  ()  ()  ()  ()  .  .
+         1  8   0.0710990075   .  .  .  0  1  1  '(1.7812158355875005, 0.008887375938000437)'  ()  ()  ()  ()  .  .
+         1  9   0.1230347549   .  .  .  0  1  1  '(1.5206037734461535, 0.009464211911567785)'  ()  ()  ()  ()  .  .
+         1  10  0.175303708    .  .  .  0  1  1  '(1.3799959406999998, 0.010956481753020114)'  ()  ()  ()  ()  .  .
+         1  11  0.05246975375  .  .  .  0  1  1  '(1.2217216941, 0.0052469753753439895)'       ()  ()  ()  ()  .  .
+         1  12  0.2617832641   .  .  .  0  1  1  '(1.061019023822222, 0.014543514672609552)'   ()  ()  ()  ()  .  .
+         1  13  0.1435610075   .  .  .  0  1  1  '(0.9464876592000024, 0.143561007516429)'     ()  ()  ()  ()  .  .
+         1  14  0.1755811726   .  .  .  0  1  1  '(0.8947936261333336, 0.029263528762785904)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   cholesterol_sulfate  1  1
+         1  2   cholesterol_sulfate  1  2
+         1  2   cholesterol_sulfate  1  3
+         1  2   cholesterol_sulfate  1  4
+         1  2   cholesterol_sulfate  1  5
+         1  3   cholesterol_sulfate  1  6
+         1  3   cholesterol_sulfate  1  7
+         1  3   cholesterol_sulfate  1  8
+         1  3   cholesterol_sulfate  1  9
+         1  3   cholesterol_sulfate  1  10
+         1  3   cholesterol_sulfate  1  11
+         1  3   cholesterol_sulfate  1  12
+         1  3   cholesterol_sulfate  1  13
+         1  3   cholesterol_sulfate  1  14
+         1  4   cholesterol_sulfate  1  15
+         1  4   cholesterol_sulfate  1  16
+         1  4   cholesterol_sulfate  1  17
+         1  5   cholesterol_sulfate  1  18
+         1  5   cholesterol_sulfate  1  19
+         1  5   cholesterol_sulfate  1  20
+         1  5   cholesterol_sulfate  1  21
+         1  5   cholesterol_sulfate  1  22
+         1  5   cholesterol_sulfate  1  23
+         1  5   cholesterol_sulfate  1  24
+         1  5   cholesterol_sulfate  1  25
+         1  6   cholesterol_sulfate  1  26
+         1  6   cholesterol_sulfate  1  27
+         1  6   cholesterol_sulfate  1  28
+         1  6   cholesterol_sulfate  1  29
+         1  6   cholesterol_sulfate  1  30
+         1  6   cholesterol_sulfate  1  31
+         1  7   cholesterol_sulfate  1  32
+         1  7   cholesterol_sulfate  1  33
+         1  7   cholesterol_sulfate  1  34
+         1  7   cholesterol_sulfate  1  35
+         1  7   cholesterol_sulfate  1  36
+         1  7   cholesterol_sulfate  1  37
+         1  7   cholesterol_sulfate  1  38
+         1  7   cholesterol_sulfate  1  39
+         1  7   cholesterol_sulfate  1  40
+         1  7   cholesterol_sulfate  1  41
+         1  7   cholesterol_sulfate  1  42
+         1  7   cholesterol_sulfate  1  43
+         1  7   cholesterol_sulfate  1  44
+         1  7   cholesterol_sulfate  1  45
+         1  7   cholesterol_sulfate  1  46
+         1  7   cholesterol_sulfate  1  47
+         1  8   cholesterol_sulfate  1  48
+         1  8   cholesterol_sulfate  1  49
+         1  8   cholesterol_sulfate  1  50
+         1  8   cholesterol_sulfate  1  51
+         1  8   cholesterol_sulfate  1  52
+         1  8   cholesterol_sulfate  1  53
+         1  8   cholesterol_sulfate  1  54
+         1  8   cholesterol_sulfate  1  55
+         1  9   cholesterol_sulfate  1  56
+         1  9   cholesterol_sulfate  1  57
+         1  9   cholesterol_sulfate  1  58
+         1  9   cholesterol_sulfate  1  59
+         1  9   cholesterol_sulfate  1  60
+         1  9   cholesterol_sulfate  1  61
+         1  9   cholesterol_sulfate  1  62
+         1  9   cholesterol_sulfate  1  63
+         1  9   cholesterol_sulfate  1  64
+         1  9   cholesterol_sulfate  1  65
+         1  9   cholesterol_sulfate  1  66
+         1  9   cholesterol_sulfate  1  67
+         1  9   cholesterol_sulfate  1  68
+         1  10  cholesterol_sulfate  1  69
+         1  10  cholesterol_sulfate  1  70
+         1  10  cholesterol_sulfate  1  71
+         1  10  cholesterol_sulfate  1  72
+         1  10  cholesterol_sulfate  1  73
+         1  10  cholesterol_sulfate  1  74
+         1  10  cholesterol_sulfate  1  75
+         1  10  cholesterol_sulfate  1  76
+         1  10  cholesterol_sulfate  1  77
+         1  10  cholesterol_sulfate  1  78
+         1  10  cholesterol_sulfate  1  79
+         1  10  cholesterol_sulfate  1  80
+         1  10  cholesterol_sulfate  1  81
+         1  10  cholesterol_sulfate  1  82
+         1  10  cholesterol_sulfate  1  83
+         1  10  cholesterol_sulfate  1  84
+         1  11  cholesterol_sulfate  1  85
+         1  11  cholesterol_sulfate  1  86
+         1  11  cholesterol_sulfate  1  87
+         1  11  cholesterol_sulfate  1  88
+         1  11  cholesterol_sulfate  1  89
+         1  11  cholesterol_sulfate  1  90
+         1  11  cholesterol_sulfate  1  91
+         1  11  cholesterol_sulfate  1  92
+         1  11  cholesterol_sulfate  1  93
+         1  11  cholesterol_sulfate  1  94
+         1  12  cholesterol_sulfate  1  95
+         1  12  cholesterol_sulfate  1  96
+         1  12  cholesterol_sulfate  1  97
+         1  12  cholesterol_sulfate  1  98
+         1  12  cholesterol_sulfate  1  99
+         1  12  cholesterol_sulfate  1  100
+         1  12  cholesterol_sulfate  1  101
+         1  12  cholesterol_sulfate  1  102
+         1  12  cholesterol_sulfate  1  103
+         1  12  cholesterol_sulfate  1  104
+         1  12  cholesterol_sulfate  1  105
+         1  12  cholesterol_sulfate  1  106
+         1  12  cholesterol_sulfate  1  107
+         1  12  cholesterol_sulfate  1  108
+         1  12  cholesterol_sulfate  1  109
+         1  12  cholesterol_sulfate  1  110
+         1  12  cholesterol_sulfate  1  111
+         1  12  cholesterol_sulfate  1  112
+         1  13  cholesterol_sulfate  1  113
+         1  14  cholesterol_sulfate  1  114
+         1  14  cholesterol_sulfate  1  115
+         1  14  cholesterol_sulfate  1  116
+         1  14  cholesterol_sulfate  1  117
+         1  14  cholesterol_sulfate  1  118
+         1  14  cholesterol_sulfate  1  119
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_cholesterol_sulfate_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_cholesterol_sulfate_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               cholesterol_sulfate_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#00CED1'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#F08080'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#00CED1'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_cholesterol_sulfate_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2312.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8362821863
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.18  .  5.2848  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.15  .  5.2801  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.17  .  5.2745  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.03  .  3.8719  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.07  .  3.8626  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.08  .  3.8489  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.15  .  3.8395  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.08  .  3.8303  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.07  .  3.8166  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.03  .  3.8075  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  15    .  3.3211  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.1   .  2.5094  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.2   .  2.5058  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.26  .  2.5022  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.18  .  2.4986  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.08  .  2.3921  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.09  .  2.3879  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.09  .  2.3825  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.08  .  2.3784  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.1   .  2.3655  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.1   .  2.3613  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.1   .  2.3558  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.09  .  2.3518  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.06  .  2.1589  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.1   .  2.1366  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.05  .  2.1139  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.11  .  1.9704  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.08  .  1.9637  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.14  .  1.9446  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.1   .  1.9384  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.09  .  1.9331  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.08  .  1.9274  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.14  .  1.8923  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.08  .  1.8613  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.16  .  1.7993  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.13  .  1.7925  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.1   .  1.7855  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.15  .  1.7788  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.18  .  1.7732  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.12  .  1.7665  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.18  .  1.5287  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.23  .  1.515   .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.24  .  1.502   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.19  .  1.4887  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.21  .  1.4759  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.13  .  1.422   .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.13  .  1.4112  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.22  .  1.4015  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.18  .  1.3913  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.17  .  1.3774  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  0.14  .  1.3586  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  0.13  .  1.3491  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  0.13  .  1.3391  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  0.21  .  1.3257  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  0.17  .  1.3189  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  0.23  .  1.3093  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  0.08  .  1.238   .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  0.1   .  1.2176  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  0.08  .  1.1722  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  0.1   .  1.1642  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  0.19  .  1.1459  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  0.22  .  1.1381  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  0.22  .  1.1119  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  0.22  .  1.1019  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  0.24  .  1.0845  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  0.21  .  1.0635  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  0.1   .  1.0376  .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  0.11  .  1.0255  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  0.17  .  1.0095  .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  0.24  .  0.9914  .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  0.28  .  0.9739  .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  0.19  .  0.9666  .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  2.11  .  0.9468  .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  0.95  .  0.9027  .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  0.94  .  0.8897  .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  1.61  .  0.8538  .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  1.65  .  0.8491  .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  1.56  .  0.8405  .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  1.56  .  0.8358  .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  1.98  .  0.651   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  37.35  .  .  .  0  1  1  '(1.9286450000000006, 0.46687500000000004)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  cholesterol_sulfate_1  1  1
+         1  1  cholesterol_sulfate_1  1  2
+         1  1  cholesterol_sulfate_1  1  3
+         1  1  cholesterol_sulfate_1  1  4
+         1  1  cholesterol_sulfate_1  1  5
+         1  1  cholesterol_sulfate_1  1  6
+         1  1  cholesterol_sulfate_1  1  7
+         1  1  cholesterol_sulfate_1  1  8
+         1  1  cholesterol_sulfate_1  1  9
+         1  1  cholesterol_sulfate_1  1  10
+         1  1  cholesterol_sulfate_1  1  11
+         1  1  cholesterol_sulfate_1  1  12
+         1  1  cholesterol_sulfate_1  1  13
+         1  1  cholesterol_sulfate_1  1  14
+         1  1  cholesterol_sulfate_1  1  15
+         1  1  cholesterol_sulfate_1  1  16
+         1  1  cholesterol_sulfate_1  1  17
+         1  1  cholesterol_sulfate_1  1  18
+         1  1  cholesterol_sulfate_1  1  19
+         1  1  cholesterol_sulfate_1  1  20
+         1  1  cholesterol_sulfate_1  1  21
+         1  1  cholesterol_sulfate_1  1  22
+         1  1  cholesterol_sulfate_1  1  23
+         1  1  cholesterol_sulfate_1  1  24
+         1  1  cholesterol_sulfate_1  1  25
+         1  1  cholesterol_sulfate_1  1  26
+         1  1  cholesterol_sulfate_1  1  27
+         1  1  cholesterol_sulfate_1  1  28
+         1  1  cholesterol_sulfate_1  1  29
+         1  1  cholesterol_sulfate_1  1  30
+         1  1  cholesterol_sulfate_1  1  31
+         1  1  cholesterol_sulfate_1  1  32
+         1  1  cholesterol_sulfate_1  1  33
+         1  1  cholesterol_sulfate_1  1  34
+         1  1  cholesterol_sulfate_1  1  35
+         1  1  cholesterol_sulfate_1  1  36
+         1  1  cholesterol_sulfate_1  1  37
+         1  1  cholesterol_sulfate_1  1  38
+         1  1  cholesterol_sulfate_1  1  39
+         1  1  cholesterol_sulfate_1  1  40
+         1  1  cholesterol_sulfate_1  1  41
+         1  1  cholesterol_sulfate_1  1  42
+         1  1  cholesterol_sulfate_1  1  43
+         1  1  cholesterol_sulfate_1  1  44
+         1  1  cholesterol_sulfate_1  1  45
+         1  1  cholesterol_sulfate_1  1  46
+         1  1  cholesterol_sulfate_1  1  47
+         1  1  cholesterol_sulfate_1  1  48
+         1  1  cholesterol_sulfate_1  1  49
+         1  1  cholesterol_sulfate_1  1  50
+         1  1  cholesterol_sulfate_1  1  51
+         1  1  cholesterol_sulfate_1  1  52
+         1  1  cholesterol_sulfate_1  1  53
+         1  1  cholesterol_sulfate_1  1  54
+         1  1  cholesterol_sulfate_1  1  55
+         1  1  cholesterol_sulfate_1  1  56
+         1  1  cholesterol_sulfate_1  1  57
+         1  1  cholesterol_sulfate_1  1  58
+         1  1  cholesterol_sulfate_1  1  59
+         1  1  cholesterol_sulfate_1  1  60
+         1  1  cholesterol_sulfate_1  1  61
+         1  1  cholesterol_sulfate_1  1  62
+         1  1  cholesterol_sulfate_1  1  63
+         1  1  cholesterol_sulfate_1  1  64
+         1  1  cholesterol_sulfate_1  1  65
+         1  1  cholesterol_sulfate_1  1  66
+         1  1  cholesterol_sulfate_1  1  67
+         1  1  cholesterol_sulfate_1  1  68
+         1  1  cholesterol_sulfate_1  1  69
+         1  1  cholesterol_sulfate_1  1  70
+         1  1  cholesterol_sulfate_1  1  71
+         1  1  cholesterol_sulfate_1  1  72
+         1  1  cholesterol_sulfate_1  1  73
+         1  1  cholesterol_sulfate_1  1  74
+         1  1  cholesterol_sulfate_1  1  75
+         1  1  cholesterol_sulfate_1  1  76
+         1  1  cholesterol_sulfate_1  1  77
+         1  1  cholesterol_sulfate_1  1  78
+         1  1  cholesterol_sulfate_1  1  79
+         1  1  cholesterol_sulfate_1  1  80
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_cholesterol_sulfate
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_cholesterol_sulfate
+      _ccpn_sample.name          pure_cholesterol_sulfate
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        18
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         cholesterol_sulfate  metabolite  Compound  18  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_cholesterol_sulfate_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_cholesterol_sulfate_1
+      _ccpn_sample.name          pure_cholesterol_sulfate_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        50
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         cholesterol_sulfate  metabolite  Compound  50  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_cholesterol_sulfate.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_cholesterol_sulfate.metabolite
+      _ccpn_substance.name               cholesterol_sulfate
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]12CC[C@H]([C@H](C)CCCC(C)C)[C@@]1(C)CC[C@@]1([H])[C@@]2([H])CC=C2C[C@H](CC[C@]12C)OS(O)(=O)=O'
+      _ccpn_substance.inchi              InChI=1S/C27H46O4S/c1-18(2)7-6-8-19(3)23-11-12-24-22-10-9-20-17-21(31-32(28,29)30)13-15-26(20,4)25(22)14-16-27(23,24)5/h9,18-19,21-25H,6-8,10-17H2,1-5H3,(H,28,29,30)/t19-,21+,22+,23-,24+,25+,26+,27-/m1/s1
+      _ccpn_substance.cas_number         1256-86-6
+      _ccpn_substance.empirical_formula  C27H46O4S
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     466.717
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Cholesterol sulfate, or cholest-5-en-3beta-ol sulfate, is an endogenous steroid and the C3beta sulfate ester of cholesterol. It is formed from cholesterol by steroid sulfotransferases (SSTs) such as SULT2B1b (also known as cholesterol sulfotransferase) and is converted back into cholesterol by steroid sulfatase (STS). Accumulation of cholesterol sulfate in the skin is implicated in the pathophysiology of X-linked ichthyosis, a congenital disorder in which STS is non-functional and the body cannot convert cholesterol sulfate back into cholesterol. Cholesterol sulfate is quantitatively the most important known sterol sulfate in human plasma, where it is present in a concentration that overlaps that of the other abundant circulating steroid sulfate, dehydroepiandrosterone (DHEA) sulfate (PMID 12730293). Cholesterol sulfate has a stabilizing function on the membrane, supports platelet adhesion and is involved in signal transduction (PMID 12730293). It plays a role in protecting erythrocytes from osmotic lysis and regulating sperm capacitation. Cholesterol sulfate can regulate the activity of serine proteases, e.g., those involved in blood clotting, fibrinolysis, and epidermal cell adhesion (PMID 12730293). As a result of its ability to regulate the activity of selective protein kinase C isoforms and modulate the specificity of phosphatidylinositol 3-kinase, cholesterol sulfate is involved in signal transduction (PMID 12730293). Cholesterol sulfate functions in keratinocyte differentiation, inducing genes that encode for key components involved in development of the barrier (PMID 12730293). '
+      _ccpn_substance.hmdb_accession     HMDB0000653
+      _ccpn_substance.bmrb_accession     bmse000961
+      _ccpn_substance.iupac_name         '[(1S,2R,5S,10S,11S,14R,15R)-2,15-dimethyl-14-[(2R)-6-methylheptan-2-yl]tetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadec-7-en-5-yl]oxidanesulfonic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         'CHOLEST-5-en-3-yl hydrogen sulfATE'
+         'Cholest-5-en-3beta-ol sulfate'
+         'Cholesterol 3-sulfate'
+         'Cholesterol 3-sulphate'
+         'Cholesterol hydrogen sulfate'
+         'Cholesterol hydrogen sulphate'
+         'Cholesterol sulphate'
+         'Cholesteryl sulfate'
+         'Cholesteryl sulphate'
+         'CHOLEST-5-en-3-yl hydrogen sulfuric acid'
+         'CHOLEST-5-en-3-yl hydrogen sulphate'
+         'CHOLEST-5-en-3-yl hydrogen sulphuric acid'
+         'Cholest-5-en-3b-ol sulfate'
+         'Cholest-5-en-3b-ol sulfuric acid'
+         'Cholest-5-en-3b-ol sulphate'
+         'Cholest-5-en-3b-ol sulphuric acid'
+         'Cholest-5-en-3beta-ol sulfuric acid'
+         'Cholest-5-en-3beta-ol sulphate'
+         'Cholest-5-en-3beta-ol sulphuric acid'
+         'Cholest-5-en-3β-ol sulfate'
+         'Cholest-5-en-3β-ol sulfuric acid'
+         'Cholest-5-en-3β-ol sulphate'
+         'Cholest-5-en-3β-ol sulphuric acid'
+         'Cholesterol 3-sulfuric acid'
+         'Cholesterol 3-sulphuric acid'
+         'Cholesterol hydrogen sulfuric acid'
+         'Cholesterol hydrogen sulphuric acid'
+         'Cholesterol sulfuric acid'
+         'Cholesterol sulphuric acid'
+         'Cholesteryl sulfuric acid'
+         'Cholesteryl sulphuric acid'
+         '5-Cholesten-3b-yl sulfate'
+         '5-Cholesten-3b-yl sulphate'
+         'Cholesteryl sulfate, sodium salt, (3beta)-isomer'
+         'Cholesteryl sulfate, ammonium salt, (3beta)-isomer'
+         'Cholesteryl sulfate, sodium salt, 26-(14)C-labeled'
+         'Cholesteryl sulfate, 3H-labeled, (3beta)-isomer'
+         'Cholesteryl sulfate, potassium salt, (3beta)-isomer'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:cholesterol_sulfate.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:cholesterol_sulfate_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:cholesterol_sulfate.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:cholesterol_sulfate_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                              
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_cholesterol_sulfate              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_cholesterol_sulfate_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:cholesterol_sulfate                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:37:36 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:37:36 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:cholesterol_sulfate_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:37:36 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:37:36 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:cholesterol_sulfate.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:cholesterol_sulfate_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

@@ -1,0 +1,449 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:47:33.960540
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:47:33.960540-1003388190
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_ethyl_pentyl_ketone`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_ethyl_pentyl_ketone`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               ethyl_pentyl_ketone
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#808000'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FFA07A'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#808000'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_ethyl_pentyl_ketone
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  90  151.1972312  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.2953070923  -136.0495777  15.14765355  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  75    .  2.548  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  77    .  2.543  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  306   .  2.462  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  38    .  2.434  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  244   .  2.398  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  361   .  2.38   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  189   .  2.317  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  63    .  1.667  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  55    .  1.65   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  41    .  1.632  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  41    .  1.612  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  42    .  1.608  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  76    .  1.592  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  83    .  1.576  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  43    .  1.534  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  63    .  1.516  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  65    .  1.502  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  66    .  1.493  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  65    .  1.489  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  36    .  1.467  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  39    .  1.459  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  38    .  1.453  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  38    .  1.444  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  65    .  1.428  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  52    .  1.409  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  52    .  1.407  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  59    .  1.381  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  174   .  1.346  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  177   .  1.32   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  171   .  1.31   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  171   .  1.303  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  164   .  1.296  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  190   .  1.273  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  167   .  1.264  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  118   .  1.239  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  131   .  1.229  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  76    .  1.191  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  39    .  1.171  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  42    .  1.165  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  406   .  1.131  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  32    .  1.076  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  1000  .  1.051  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  57    .  1.025  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  362   .  0.966  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  76    .  0.923  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  460   .  0.89   .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  44    .  0.848  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  105   .  0.822  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  83    .  0.81   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  6617  .  .  .  0  1  1  '(1.4704081632653063, 135.0408163265306)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  ethyl_pentyl_ketone  1  1
+         1  1  ethyl_pentyl_ketone  1  2
+         1  1  ethyl_pentyl_ketone  1  3
+         1  1  ethyl_pentyl_ketone  1  4
+         1  1  ethyl_pentyl_ketone  1  5
+         1  1  ethyl_pentyl_ketone  1  6
+         1  1  ethyl_pentyl_ketone  1  7
+         1  1  ethyl_pentyl_ketone  1  8
+         1  1  ethyl_pentyl_ketone  1  9
+         1  1  ethyl_pentyl_ketone  1  10
+         1  1  ethyl_pentyl_ketone  1  11
+         1  1  ethyl_pentyl_ketone  1  12
+         1  1  ethyl_pentyl_ketone  1  13
+         1  1  ethyl_pentyl_ketone  1  14
+         1  1  ethyl_pentyl_ketone  1  15
+         1  1  ethyl_pentyl_ketone  1  16
+         1  1  ethyl_pentyl_ketone  1  17
+         1  1  ethyl_pentyl_ketone  1  18
+         1  1  ethyl_pentyl_ketone  1  19
+         1  1  ethyl_pentyl_ketone  1  20
+         1  1  ethyl_pentyl_ketone  1  21
+         1  1  ethyl_pentyl_ketone  1  22
+         1  1  ethyl_pentyl_ketone  1  23
+         1  1  ethyl_pentyl_ketone  1  24
+         1  1  ethyl_pentyl_ketone  1  25
+         1  1  ethyl_pentyl_ketone  1  26
+         1  1  ethyl_pentyl_ketone  1  27
+         1  1  ethyl_pentyl_ketone  1  28
+         1  1  ethyl_pentyl_ketone  1  29
+         1  1  ethyl_pentyl_ketone  1  30
+         1  1  ethyl_pentyl_ketone  1  31
+         1  1  ethyl_pentyl_ketone  1  32
+         1  1  ethyl_pentyl_ketone  1  33
+         1  1  ethyl_pentyl_ketone  1  34
+         1  1  ethyl_pentyl_ketone  1  35
+         1  1  ethyl_pentyl_ketone  1  36
+         1  1  ethyl_pentyl_ketone  1  37
+         1  1  ethyl_pentyl_ketone  1  38
+         1  1  ethyl_pentyl_ketone  1  39
+         1  1  ethyl_pentyl_ketone  1  40
+         1  1  ethyl_pentyl_ketone  1  41
+         1  1  ethyl_pentyl_ketone  1  42
+         1  1  ethyl_pentyl_ketone  1  43
+         1  1  ethyl_pentyl_ketone  1  44
+         1  1  ethyl_pentyl_ketone  1  45
+         1  1  ethyl_pentyl_ketone  1  46
+         1  1  ethyl_pentyl_ketone  1  47
+         1  1  ethyl_pentyl_ketone  1  48
+         1  1  ethyl_pentyl_ketone  1  49
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_ethyl_pentyl_ketone
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_ethyl_pentyl_ketone
+      _ccpn_sample.name          pure_ethyl_pentyl_ketone
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         ethyl_pentyl_ketone  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_ethyl_pentyl_ketone.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_ethyl_pentyl_ketone.metabolite
+      _ccpn_substance.name               ethyl_pentyl_ketone
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCCCCC(=O)CC
+      _ccpn_substance.inchi              InChI=1S/C8H16O/c1-3-5-6-7-8(9)4-2/h3-7H2,1-2H3
+      _ccpn_substance.cas_number         106-68-3
+      _ccpn_substance.empirical_formula  C8H16O
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     128.212
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Ethyl pentyl ketone, also known as 3-oxooctane or EAK, belongs to the class of organic compounds known as ketones. These are organic compounds in which a carbonyl group is bonded to two carbon atoms R2C=O (neither R may be a hydrogen atom). Ketones that have one or more alpha-hydrogen atoms undergo keto-enol tautomerization, the tautomer being an enol. Thus, ethyl pentyl ketone is considered to be an oxygenated hydrocarbon lipid molecule. A dialkyl ketone that is octane in which the two methylene protons at position 3 have been replaced by an oxo group. Ethyl pentyl ketone is a very hydrophobic molecule, practically insoluble in water, and relatively neutral. Ethyl pentyl ketone has been detected, but not quantified, in cardamoms and lemons. This could make ethyl pentyl ketone a potential biomarker for the consumption of these foods. Ethyl pentyl ketone, with regard to humans, has been linked to the inborn metabolic disorder celiac disease.'
+      _ccpn_substance.hmdb_accession     HMDB0031295
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         octan-3-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         3-Oxooctane
+         'Amyl ethyl ketone'
+         EAK
+         'Ethyl amyl ketone'
+         'Ethyl N-amyl ketone'
+         'Ethyl N-pentyl ketone'
+         'N-Amyl ethyl ketone'
+         Octan-3-one
+         3-Octanon
+         3-Octanone
+         'Ethyl N-amylketone'
+         'FEMA 2803'
+         N-Octanone-3
+         'Ethyl pentyl ketone'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:ethyl_pentyl_ketone.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:ethyl_pentyl_ketone.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                            
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_ethyl_pentyl_ketone            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:ethyl_pentyl_ketone               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:47:33 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:47:33 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:ethyl_pentyl_ketone.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

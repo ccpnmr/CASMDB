@@ -1,0 +1,614 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:36:05.382184
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:36:05.382184-1444215897
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_epiandrosterone`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_epiandrosterone`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               epiandrosterone
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#696969'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#2E8B57'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#696969'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_epiandrosterone
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-360.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.296336945
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1    1    .  .  0.0334  .  0.6740309187  .  .  .  .  .  1  .  .  .  1
+         2    2    .  .  0.0342  .  0.6824337975  .  .  .  .  .  1  .  .  .  1
+         3    3    .  .  0.0539  .  0.6982392123  .  .  .  .  .  1  .  .  .  1
+         4    4    .  .  0.0558  .  0.7048414742  .  .  .  .  .  1  .  .  .  1
+         5    5    .  .  0.0415  .  0.7194464778  .  .  .  .  .  1  .  .  .  1
+         6    6    .  .  0.0389  .  0.7272491509  .  .  .  .  .  1  .  .  .  1
+         7    7    .  .  0.9523  .  0.8418884256  .  .  .  .  .  1  .  .  .  1
+         8    8    .  .  0.9998  .  0.8664968563  .  .  .  .  .  1  .  .  .  1
+         9    9    .  .  0.0161  .  0.9367209146  .  .  .  .  .  1  .  .  .  1
+         10   10   .  .  0.0188  .  0.9475246159  .  .  .  .  .  1  .  .  .  1
+         11   11   .  .  0.0485  .  0.9617294824  .  .  .  .  .  1  .  .  .  1
+         12   12   .  .  0.0725  .  0.971532841   .  .  .  .  .  1  .  .  .  1
+         13   13   .  .  0.0541  .  0.9861378446  .  .  .  .  .  1  .  .  .  1
+         14   14   .  .  0.12    .  0.9963413402  .  .  .  .  .  1  .  .  .  1
+         15   15   .  .  0.0709  .  1.003743876   .  .  .  .  .  1  .  .  .  1
+         16   16   .  .  0.0277  .  1.009946001   .  .  .  .  .  1  .  .  .  1
+         17   17   .  .  0.0545  .  1.022150182   .  .  .  .  .  1  .  .  .  1
+         18   18   .  .  0.0373  .  1.030753129   .  .  .  .  .  1  .  .  .  1
+         19   19   .  .  0.0158  .  1.044957996   .  .  .  .  .  1  .  .  .  1
+         20   20   .  .  0.0179  .  1.109980272   .  .  .  .  .  1  .  .  .  1
+         21   21   .  .  0.0264  .  1.11718274    .  .  .  .  .  1  .  .  .  1
+         22   22   .  .  0.0198  .  1.124185139   .  .  .  .  .  1  .  .  .  1
+         23   23   .  .  0.0582  .  1.141190965   .  .  .  .  .  1  .  .  .  1
+         24   24   .  .  0.0376  .  1.146592815   .  .  .  .  .  1  .  .  .  1
+         25   25   .  .  0.027   .  1.158596928   .  .  .  .  .  1  .  .  .  1
+         26   26   .  .  0.0447  .  1.165599327   .  .  .  .  .  1  .  .  .  1
+         27   27   .  .  0.0321  .  1.17200152    .  .  .  .  .  1  .  .  .  1
+         28   28   .  .  0.0265  .  1.207413652   .  .  .  .  .  1  .  .  .  1
+         29   29   .  .  0.0267  .  1.215216325   .  .  .  .  .  1  .  .  .  1
+         30   30   .  .  0.0697  .  1.233622631   .  .  .  .  .  1  .  .  .  1
+         31   31   .  .  0.09    .  1.24062503    .  .  .  .  .  1  .  .  .  1
+         32   32   .  .  0.0433  .  1.251828869   .  .  .  .  .  1  .  .  .  1
+         33   33   .  .  0.0887  .  1.261432159   .  .  .  .  .  1  .  .  .  1
+         34   34   .  .  0.1239  .  1.265633598   .  .  .  .  .  1  .  .  .  1
+         35   35   .  .  0.1089  .  1.276437299   .  .  .  .  .  1  .  .  .  1
+         36   36   .  .  0.0571  .  1.282239287   .  .  .  .  .  1  .  .  .  1
+         37   37   .  .  0.0929  .  1.288041275   .  .  .  .  .  1  .  .  .  1
+         38   38   .  .  0.1745  .  1.29964525    .  .  .  .  .  1  .  .  .  1
+         39   39   .  .  0.0687  .  1.307047786   .  .  .  .  .  1  .  .  .  1
+         40   40   .  .  0.1089  .  1.315650734   .  .  .  .  .  1  .  .  .  1
+         41   41   .  .  0.1585  .  1.323653475   .  .  .  .  .  1  .  .  .  1
+         42   42   .  .  0.1004  .  1.334657245   .  .  .  .  .  1  .  .  .  1
+         43   43   .  .  0.1459  .  1.339859027   .  .  .  .  .  1  .  .  .  1
+         44   44   .  .  0.1173  .  1.347461632   .  .  .  .  .  1  .  .  .  1
+         45   45   .  .  0.052   .  1.35326362    .  .  .  .  .  1  .  .  .  1
+         46   46   .  .  0.0372  .  1.366468143   .  .  .  .  .  1  .  .  .  1
+         47   47   .  .  0.0314  .  1.374470885   .  .  .  .  .  1  .  .  .  1
+         48   48   .  .  0.0271  .  1.382473627   .  .  .  .  .  1  .  .  .  1
+         49   49   .  .  0.049   .  1.401080001   .  .  .  .  .  1  .  .  .  1
+         50   50   .  .  0.1543  .  1.41088336    .  .  .  .  .  1  .  .  .  1
+         51   51   .  .  0.1499  .  1.420086513   .  .  .  .  .  1  .  .  .  1
+         52   52   .  .  0.0491  .  1.430890214   .  .  .  .  .  1  .  .  .  1
+         53   53   .  .  0.0268  .  1.458299604   .  .  .  .  .  1  .  .  .  1
+         54   54   .  .  0.0273  .  1.462701112   .  .  .  .  .  1  .  .  .  1
+         55   55   .  .  0.0524  .  1.481107418   .  .  .  .  .  1  .  .  .  1
+         56   56   .  .  0.0443  .  1.48770968    .  .  .  .  .  1  .  .  .  1
+         57   57   .  .  0.0339  .  1.499313655   .  .  .  .  .  1  .  .  .  1
+         58   58   .  .  0.0902  .  1.506115986   .  .  .  .  .  1  .  .  .  1
+         59   59   .  .  0.0289  .  1.512718248   .  .  .  .  .  1  .  .  .  1
+         60   60   .  .  0.059   .  1.524322223   .  .  .  .  .  1  .  .  .  1
+         61   61   .  .  0.0563  .  1.530924485   .  .  .  .  .  1  .  .  .  1
+         62   62   .  .  0.0544  .  1.541728186   .  .  .  .  .  1  .  .  .  1
+         63   63   .  .  0.0805  .  1.549330791   .  .  .  .  .  1  .  .  .  1
+         64   64   .  .  0.0515  .  1.564335932   .  .  .  .  .  1  .  .  .  1
+         65   65   .  .  0.0804  .  1.572338673   .  .  .  .  .  1  .  .  .  1
+         66   66   .  .  0.0594  .  1.577540455   .  .  .  .  .  1  .  .  .  1
+         67   67   .  .  0.0667  .  1.582542169   .  .  .  .  .  1  .  .  .  1
+         68   68   .  .  0.0696  .  1.58654354    .  .  .  .  .  1  .  .  .  1
+         69   69   .  .  0.1204  .  1.594346213   .  .  .  .  .  1  .  .  .  1
+         70   70   .  .  0.0455  .  1.602348955   .  .  .  .  .  1  .  .  .  1
+         71   71   .  .  0.0502  .  1.606950531   .  .  .  .  .  1  .  .  .  1
+         72   72   .  .  0.0429  .  1.611552108   .  .  .  .  .  1  .  .  .  1
+         73   73   .  .  0.0244  .  1.61675389    .  .  .  .  .  1  .  .  .  1
+         74   74   .  .  0.0555  .  1.647564445   .  .  .  .  .  1  .  .  .  1
+         75   75   .  .  0.0578  .  1.652966296   .  .  .  .  .  1  .  .  .  1
+         76   76   .  .  0.0306  .  1.661169106   .  .  .  .  .  1  .  .  .  1
+         77   77   .  .  0.0272  .  1.666370888   .  .  .  .  .  1  .  .  .  1
+         78   78   .  .  0.05    .  1.67297315    .  .  .  .  .  1  .  .  .  1
+         79   79   .  .  0.0497  .  1.680175618   .  .  .  .  .  1  .  .  .  1
+         80   80   .  .  0.0226  .  1.688178359   .  .  .  .  .  1  .  .  .  1
+         81   81   .  .  0.0431  .  1.709385625   .  .  .  .  .  1  .  .  .  1
+         82   82   .  .  0.075   .  1.716388024   .  .  .  .  .  1  .  .  .  1
+         83   83   .  .  0.0467  .  1.723590491   .  .  .  .  .  1  .  .  .  1
+         84   84   .  .  0.0419  .  1.735794672   .  .  .  .  .  1  .  .  .  1
+         85   85   .  .  0.0692  .  1.742797071   .  .  .  .  .  1  .  .  .  1
+         86   86   .  .  0.0429  .  1.749999539   .  .  .  .  .  1  .  .  .  1
+         87   87   .  .  0.1312  .  1.792214001   .  .  .  .  .  1  .  .  .  1
+         88   88   .  .  0.1448  .  1.814621678   .  .  .  .  .  1  .  .  .  1
+         89   89   .  .  0.0318  .  1.907853619   .  .  .  .  .  1  .  .  .  1
+         90   90   .  .  0.0371  .  1.920257868   .  .  .  .  .  1  .  .  .  1
+         91   91   .  .  0.0458  .  1.925059513   .  .  .  .  .  1  .  .  .  1
+         92   92   .  .  0.048   .  1.936263352   .  .  .  .  .  1  .  .  .  1
+         93   93   .  .  0.0352  .  1.944466162   .  .  .  .  .  1  .  .  .  1
+         94   94   .  .  0.0416  .  1.949667944   .  .  .  .  .  1  .  .  .  1
+         95   95   .  .  0.0385  .  1.961471988   .  .  .  .  .  1  .  .  .  1
+         96   96   .  .  0.052   .  2.03249632    .  .  .  .  .  1  .  .  .  1
+         97   97   .  .  0.0865  .  2.050702558   .  .  .  .  .  1  .  .  .  1
+         98   98   .  .  0.0765  .  2.070709412   .  .  .  .  .  1  .  .  .  1
+         99   99   .  .  0.1036  .  2.089315786   .  .  .  .  .  1  .  .  .  1
+         100  100  .  .  0.0452  .  2.107321955   .  .  .  .  .  1  .  .  .  1
+         101  101  .  .  0.0772  .  2.413826962   .  .  .  .  .  1  .  .  .  1
+         102  102  .  .  0.0747  .  2.431232925   .  .  .  .  .  1  .  .  .  1
+         103  103  .  .  0.0641  .  2.45244019    .  .  .  .  .  1  .  .  .  1
+         104  104  .  .  0.0597  .  2.469846154   .  .  .  .  .  1  .  .  .  1
+         105  105  .  .  0.0085  .  3.569422862   .  .  .  .  .  1  .  .  .  1
+         106  106  .  .  0.0233  .  3.578626015   .  .  .  .  .  1  .  .  .  1
+         107  107  .  .  0.0291  .  3.588429373   .  .  .  .  .  1  .  .  .  1
+         108  108  .  .  0.0482  .  3.600633554   .  .  .  .  .  1  .  .  .  1
+         109  109  .  .  0.0474  .  3.610236844   .  .  .  .  .  1  .  .  .  1
+         110  110  .  .  0.0287  .  3.622441025   .  .  .  .  .  1  .  .  .  1
+         111  111  .  .  0.0223  .  3.632244384   .  .  .  .  .  1  .  .  .  1
+         112  112  .  .  0.0084  .  3.641447537   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.2577  .  .  .  0  1  1  '(0.701040171919708, 0.04295000000000001)'    ()  ()  ()  ()  .  .
+         1  2   0.9523  .  .  .  0  1  1  '(0.8418884256387358, 0.9523)'                ()  ()  ()  ()  .  .
+         1  3   0.9998  .  .  .  0  1  1  '(0.8664968563311195, 0.9998)'                ()  ()  ()  ()  .  .
+         1  4   0.5362  .  .  .  0  1  1  '(0.991958020348923, 0.04874545454545454)'    ()  ()  ()  ()  .  .
+         1  5   0.2637  .  .  .  0  1  1  '(1.1419162132571958, 0.0329625)'             ()  ()  ()  ()  .  .
+         1  6   1.7496  .  .  .  0  1  1  '(1.2984353118988508, 0.08331428571428572)'   ()  ()  ()  ()  .  .
+         1  7   0.4023  .  .  .  0  1  1  '(1.4157350218455549, 0.10057499999999998)'   ()  ()  ()  ()  .  .
+         1  8   0.6055  .  .  .  0  1  1  '(1.5098839433360098, 0.050458333333333334)'  ()  ()  ()  ()  .  .
+         1  9   0.5595  .  .  .  0  1  1  '(1.5945462814497922, 0.06216666666666667)'   ()  ()  ()  ()  .  .
+         1  10  0.2934  .  .  .  0  1  1  '(1.6670568373924002, 0.04191428571428572)'   ()  ()  ()  ()  .  .
+         1  11  0.3188  .  .  .  0  1  1  '(1.72965923695867, 0.05313333333333333)'     ()  ()  ()  ()  .  .
+         1  12  0.276   .  .  .  0  1  1  '(1.8034178395217548, 0.138)'                 ()  ()  ()  ()  .  .
+         1  13  0.278   .  .  .  0  1  1  '(1.9350057778582843, 0.039714285714285716)'  ()  ()  ()  ()  .  .
+         1  14  0.3638  .  .  .  0  1  1  '(2.0701092062937243, 0.07276)'               ()  ()  ()  ()  .  .
+         1  15  0.2757  .  .  .  0  1  1  '(2.441836557728318, 0.06892500000000001)'    ()  ()  ()  ()  .  .
+         1  16  0.2159  .  .  .  0  1  1  '(3.605435199248015, 0.0269875)'              ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   epiandrosterone  1  1
+         1  1   epiandrosterone  1  2
+         1  1   epiandrosterone  1  3
+         1  1   epiandrosterone  1  4
+         1  1   epiandrosterone  1  5
+         1  1   epiandrosterone  1  6
+         1  2   epiandrosterone  1  7
+         1  3   epiandrosterone  1  8
+         1  4   epiandrosterone  1  9
+         1  4   epiandrosterone  1  10
+         1  4   epiandrosterone  1  11
+         1  4   epiandrosterone  1  12
+         1  4   epiandrosterone  1  13
+         1  4   epiandrosterone  1  14
+         1  4   epiandrosterone  1  15
+         1  4   epiandrosterone  1  16
+         1  4   epiandrosterone  1  17
+         1  4   epiandrosterone  1  18
+         1  4   epiandrosterone  1  19
+         1  5   epiandrosterone  1  20
+         1  5   epiandrosterone  1  21
+         1  5   epiandrosterone  1  22
+         1  5   epiandrosterone  1  23
+         1  5   epiandrosterone  1  24
+         1  5   epiandrosterone  1  25
+         1  5   epiandrosterone  1  26
+         1  5   epiandrosterone  1  27
+         1  6   epiandrosterone  1  28
+         1  6   epiandrosterone  1  29
+         1  6   epiandrosterone  1  30
+         1  6   epiandrosterone  1  31
+         1  6   epiandrosterone  1  32
+         1  6   epiandrosterone  1  33
+         1  6   epiandrosterone  1  34
+         1  6   epiandrosterone  1  35
+         1  6   epiandrosterone  1  36
+         1  6   epiandrosterone  1  37
+         1  6   epiandrosterone  1  38
+         1  6   epiandrosterone  1  39
+         1  6   epiandrosterone  1  40
+         1  6   epiandrosterone  1  41
+         1  6   epiandrosterone  1  42
+         1  6   epiandrosterone  1  43
+         1  6   epiandrosterone  1  44
+         1  6   epiandrosterone  1  45
+         1  6   epiandrosterone  1  46
+         1  6   epiandrosterone  1  47
+         1  6   epiandrosterone  1  48
+         1  7   epiandrosterone  1  49
+         1  7   epiandrosterone  1  50
+         1  7   epiandrosterone  1  51
+         1  7   epiandrosterone  1  52
+         1  8   epiandrosterone  1  53
+         1  8   epiandrosterone  1  54
+         1  8   epiandrosterone  1  55
+         1  8   epiandrosterone  1  56
+         1  8   epiandrosterone  1  57
+         1  8   epiandrosterone  1  58
+         1  8   epiandrosterone  1  59
+         1  8   epiandrosterone  1  60
+         1  8   epiandrosterone  1  61
+         1  8   epiandrosterone  1  62
+         1  8   epiandrosterone  1  63
+         1  8   epiandrosterone  1  64
+         1  9   epiandrosterone  1  65
+         1  9   epiandrosterone  1  66
+         1  9   epiandrosterone  1  67
+         1  9   epiandrosterone  1  68
+         1  9   epiandrosterone  1  69
+         1  9   epiandrosterone  1  70
+         1  9   epiandrosterone  1  71
+         1  9   epiandrosterone  1  72
+         1  9   epiandrosterone  1  73
+         1  10  epiandrosterone  1  74
+         1  10  epiandrosterone  1  75
+         1  10  epiandrosterone  1  76
+         1  10  epiandrosterone  1  77
+         1  10  epiandrosterone  1  78
+         1  10  epiandrosterone  1  79
+         1  10  epiandrosterone  1  80
+         1  11  epiandrosterone  1  81
+         1  11  epiandrosterone  1  82
+         1  11  epiandrosterone  1  83
+         1  11  epiandrosterone  1  84
+         1  11  epiandrosterone  1  85
+         1  11  epiandrosterone  1  86
+         1  12  epiandrosterone  1  87
+         1  12  epiandrosterone  1  88
+         1  13  epiandrosterone  1  89
+         1  13  epiandrosterone  1  90
+         1  13  epiandrosterone  1  91
+         1  13  epiandrosterone  1  92
+         1  13  epiandrosterone  1  93
+         1  13  epiandrosterone  1  94
+         1  13  epiandrosterone  1  95
+         1  14  epiandrosterone  1  96
+         1  14  epiandrosterone  1  97
+         1  14  epiandrosterone  1  98
+         1  14  epiandrosterone  1  99
+         1  14  epiandrosterone  1  100
+         1  15  epiandrosterone  1  101
+         1  15  epiandrosterone  1  102
+         1  15  epiandrosterone  1  103
+         1  15  epiandrosterone  1  104
+         1  16  epiandrosterone  1  105
+         1  16  epiandrosterone  1  106
+         1  16  epiandrosterone  1  107
+         1  16  epiandrosterone  1  108
+         1  16  epiandrosterone  1  109
+         1  16  epiandrosterone  1  110
+         1  16  epiandrosterone  1  111
+         1  16  epiandrosterone  1  112
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_epiandrosterone
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_epiandrosterone
+      _ccpn_sample.name          pure_epiandrosterone
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        22
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         epiandrosterone  metabolite  Compound  22  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_epiandrosterone.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_epiandrosterone.metabolite
+      _ccpn_substance.name               epiandrosterone
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]12CCC(=O)[C@@]1(C)CC[C@@]1([H])[C@@]2([H])CCC2C[C@@H](O)CC[C@]12C'
+      _ccpn_substance.inchi              InChI=1S/C19H30O2/c1-18-9-7-13(20)11-12(18)3-4-14-15-5-6-17(21)19(15,2)10-8-16(14)18/h12-16,20H,3-11H2,1-2H3/t12?,13-,14-,15-,16-,18-,19-/m0/s1
+      _ccpn_substance.cas_number         481-29-8
+      _ccpn_substance.empirical_formula  C19H30O2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     290.4403
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Epiandrosterone is a naturally occurring steroid synthesized in the adrenal cortex, gonads, brain, and gastrointestinal tract. It is less active than androsterone and excreted in small amounts in normal human urine. Epiandrosterone is a metabolite of the most abundant adrenal androgenic steroid dehydroepiandrosterone (DHEA) in young adult humans, but is not completely inactive and is considered an effector as well. Epiandrosterone is a precursor or substrate for cytochrome P450 species and enzymes (EC 1.14.13.100, 25-hydroxycholesterol 7alpha-hydroxylase) that produce 7alpha- and 7beta-hydroxylated metabolites in the human brain and other organs. These 7-hydroxylated derivatives exert anti-glucocorticoid and neuroprotective effects (PMID: 17017935, 12475725, 15650074, 15784286).'
+      _ccpn_substance.hmdb_accession     HMDB0000365
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         (1S,2S,5S,10R,11S,15S)-5-hydroxy-2,15-dimethyltetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadecan-14-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         3-Epiandrosterone
+         3b-Androsterone
+         3b-Hydroxy-17-oxo-5a-androstane
+         3b-Hydroxy-5a-androstan-17-one
+         3b-Hydroxy-5a-androstane-17-one
+         3b-Hydroxyandrostan-17-one
+         3b-Hydroxyetioallocholan-17-one
+         3b-OH-5a-Androstane-17-one
+         5a-Androstan-3b-ol-17-one
+         5a-Androstane-3b-ol-17-one
+         D-Epiandrosterone
+         Epi-andosterone
+         Epi-androsterone
+         Iso-androsterone
+         Isoandrosterone
+         trans-Androsterone
+         (3Β,5α)-3-hydroxyandrostan-17-one
+         3Β-androsterone
+         3Β-hydroxy-17-oxo-5α-androstane
+         3Β-hydroxy-5α-androstan-17-one
+         3Β-hydroxy-5α-androstane-17-one
+         3Β-hydroxyandrostan-17-one
+         3Β-hydroxyetioallocholan-17-one
+         3Β-OH-5α-androstane-17-one
+         5Α-androstan-17-one-3β-ol
+         5Α-androstan-3β-ol-17-one
+         5Α-androstane-3β-ol-17-one
+         (3beta,5alpha)-3-Hydroxyandrostan-17-one
+         3beta-Androsterone
+         3beta-Hydroxy-17-oxo-5alpha-androstane
+         3beta-Hydroxy-5alpha-androstan-17-one
+         3beta-Hydroxy-5alpha-androstane-17-one
+         3beta-Hydroxyandrostan-17-one
+         3beta-Hydroxyetioallocholan-17-one
+         3beta-OH-5alpha-Androstane-17-one
+         5alpha-Androstan-17-one-3beta-ol
+         5alpha-Androstan-3beta-ol-17-one
+         5alpha-Androstane-3beta-ol-17-one
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:epiandrosterone.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:epiandrosterone.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                        
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_epiandrosterone            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:epiandrosterone               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:36:05 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:36:05 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:epiandrosterone.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

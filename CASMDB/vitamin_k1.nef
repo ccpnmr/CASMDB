@@ -1,0 +1,479 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:45:01.996840
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:45:01.996840-1161927490
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_vitamin_k1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_vitamin_k1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               vitamin_k1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#A52A2A'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#E9967A'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#A52A2A'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_vitamin_k1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  90  151.1972312  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.2953070923  -136.0495777  15.14765355  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  109   .  8.098  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  57    .  8.087  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  116   .  8.064  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  115   .  8.056  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  66    .  8.05   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  63    .  8.043  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  192   .  8.031  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  75    .  8.023  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  170   .  7.998  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  176   .  7.991  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  35    .  7.944  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  42    .  7.74   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  256   .  7.694  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  212   .  7.657  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  173   .  7.63   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  179   .  7.593  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  49    .  5.024  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  48    .  5.01   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  30    .  4.997  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  108   .  3.395  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  100   .  3.317  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  823   .  2.177  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  30    .  2.142  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  37    .  2.019  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  33    .  2.011  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  33    .  2.004  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  63    .  1.95   .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  34    .  1.908  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  52    .  1.88   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  52    .  1.876  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  330   .  1.787  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  339   .  1.774  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  31    .  1.551  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  47    .  1.521  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  45    .  1.514  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  51    .  1.497  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  72    .  1.457  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  70    .  1.45   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  72    .  1.442  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  75    .  1.425  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  74    .  1.421  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  115   .  1.377  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  116   .  1.373  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  116   .  1.362  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  187   .  1.31   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  178   .  1.286  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  412   .  1.194  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  110   .  1.049  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  78    .  1.014  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  69    .  0.993  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  68    .  0.985  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  51    .  0.957  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  51    .  0.956  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  52    .  0.945  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  1000  .  0.892  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  431   .  0.851  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  789   .  0.823  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  309   .  0.788  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  8866  .  .  .  0  1  1  '(3.472465517241379, 152.86206896551724)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  vitamin_k1  1  1
+         1  1  vitamin_k1  1  2
+         1  1  vitamin_k1  1  3
+         1  1  vitamin_k1  1  4
+         1  1  vitamin_k1  1  5
+         1  1  vitamin_k1  1  6
+         1  1  vitamin_k1  1  7
+         1  1  vitamin_k1  1  8
+         1  1  vitamin_k1  1  9
+         1  1  vitamin_k1  1  10
+         1  1  vitamin_k1  1  11
+         1  1  vitamin_k1  1  12
+         1  1  vitamin_k1  1  13
+         1  1  vitamin_k1  1  14
+         1  1  vitamin_k1  1  15
+         1  1  vitamin_k1  1  16
+         1  1  vitamin_k1  1  17
+         1  1  vitamin_k1  1  18
+         1  1  vitamin_k1  1  19
+         1  1  vitamin_k1  1  20
+         1  1  vitamin_k1  1  21
+         1  1  vitamin_k1  1  22
+         1  1  vitamin_k1  1  23
+         1  1  vitamin_k1  1  24
+         1  1  vitamin_k1  1  25
+         1  1  vitamin_k1  1  26
+         1  1  vitamin_k1  1  27
+         1  1  vitamin_k1  1  28
+         1  1  vitamin_k1  1  29
+         1  1  vitamin_k1  1  30
+         1  1  vitamin_k1  1  31
+         1  1  vitamin_k1  1  32
+         1  1  vitamin_k1  1  33
+         1  1  vitamin_k1  1  34
+         1  1  vitamin_k1  1  35
+         1  1  vitamin_k1  1  36
+         1  1  vitamin_k1  1  37
+         1  1  vitamin_k1  1  38
+         1  1  vitamin_k1  1  39
+         1  1  vitamin_k1  1  40
+         1  1  vitamin_k1  1  41
+         1  1  vitamin_k1  1  42
+         1  1  vitamin_k1  1  43
+         1  1  vitamin_k1  1  44
+         1  1  vitamin_k1  1  45
+         1  1  vitamin_k1  1  46
+         1  1  vitamin_k1  1  47
+         1  1  vitamin_k1  1  48
+         1  1  vitamin_k1  1  49
+         1  1  vitamin_k1  1  50
+         1  1  vitamin_k1  1  51
+         1  1  vitamin_k1  1  52
+         1  1  vitamin_k1  1  53
+         1  1  vitamin_k1  1  54
+         1  1  vitamin_k1  1  55
+         1  1  vitamin_k1  1  56
+         1  1  vitamin_k1  1  57
+         1  1  vitamin_k1  1  58
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_vitamin_k1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_vitamin_k1
+      _ccpn_sample.name          pure_vitamin_k1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         vitamin_k1  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_vitamin_k1.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_vitamin_k1.metabolite
+      _ccpn_substance.name               vitamin_k1
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CC(C)CCC[C@@H](C)CCC[C@@H](C)CCC\C(C)=C\CC1=C(C)C(=O)C2=C(C=CC=C2)C1=O
+      _ccpn_substance.inchi              InChI=1S/C31H46O2/c1-22(2)12-9-13-23(3)14-10-15-24(4)16-11-17-25(5)20-21-27-26(6)30(32)28-18-7-8-19-29(28)31(27)33/h7-8,18-20,22-24H,9-17,21H2,1-6H3/b25-20+/t23-,24-/m1/s1
+      _ccpn_substance.cas_number         84-80-0
+      _ccpn_substance.empirical_formula  C31H46O2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     450.6957
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Vitamin K1, also known as phylloquinone or phytonadione, is a polycyclic aromatic ketone, based on 1,4-naphthoquinone, with 2-methyl and 3-phytyl substituents. Vitamin K is a family of phylloquinones that contain a ring of 2-methyl-1,4-naphthoquinone and an isoprenoid side chain. Several forms of vitamin K have been identified: vitamin K1 derived from plants, vitamin K2 (menaquinone) from bacteria and synthetic naphthoquinone provitamins, and vitamin K3 (menadione). Vitamin K1 has only one double bond on the proximal isoprene unit. Vitamin K1 possesses the same type and degree of activity as does naturally-occurring vitamin K, which is necessary for the production via the liver of active prothrombin (factor II), proconvertin (factor VII), plasma thromboplastin component (factor IX), and Stuart factor (factor X). Rich sources of vitamin K1 include green plants, algae, and photosynthetic bacteria. Vitamin K1 has antihemorrhagic and prothrombogenic activity. Vitamin K1 is a fat-soluble vitamin that is stable to air and moisture but decomposes in sunlight. Vitamin K1 is an antidote for coumatetralyl.'
+      _ccpn_substance.hmdb_accession     HMDB0003555
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         2-methyl-3-[(2E,7R,11R)-3,7,11,15-tetramethylhexadec-2-en-1-yl]-1,4-dihydronaphthalene-1,4-dione
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         2-Methyl-3-(3,7,11,15-tetramethyl-2-hexadecenyl)-1,4-naphthalenedione
+         2-Methyl-3-[(2E)-3,7,11,15-tetramethyl-2-hexadecenyl]naphthoquinone
+         2-Methyl-3-phytyl-1,4-naphthochinon
+         2-Methyl-3-phytyl-1,4-naphthoquinone
+         3-Phytylmenadione
+         alpha-Phylloquinone
+         Fitomenadiona
+         Phyllochinon
+         Phyllochinonum
+         Phytomenadione
+         Phytomenadionum
+         Phytonadione
+         Phytonadionum
+         Phytylmenadione
+         trans-Phylloquinone
+         a-Phylloquinone
+         Α-phylloquinone
+         'Vitamin K hydroquinone (phylloquinone)'
+         Phyllohydroquinone
+         Phylloquinone
+         Aquamephyton
+         Konakion
+         'Vitamin K 1'
+         "2',3'-trans-Vitamin K1"
+         '2’,3’-trans-vitamin K1'
+         'Vitamin K1'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:vitamin_k1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:vitamin_k1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                   
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_vitamin_k1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:vitamin_k1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:01 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:01 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:vitamin_k1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

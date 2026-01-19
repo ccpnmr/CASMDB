@@ -1,0 +1,613 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:36:40.507412
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:36:40.507412-1795587400
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_etiocholanolone`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_etiocholanolone`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               etiocholanolone
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#4B0082'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#9ACD32'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#4B0082'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_etiocholanolone
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1    1    .  .  0.8428  .  0.86  .  .  .  .  .  1  .  .  .  1
+         2    2    .  .  0.9483  .  0.98  .  .  .  .  .  1  .  .  .  1
+         3    3    .  .  0.0351  .  1     .  .  .  .  .  1  .  .  .  1
+         4    4    .  .  0.0627  .  1.01  .  .  .  .  .  1  .  .  .  1
+         5    5    .  .  0.0645  .  1.02  .  .  .  .  .  1  .  .  .  1
+         6    6    .  .  0.0361  .  1.04  .  .  .  .  .  1  .  .  .  1
+         7    7    .  .  0.0345  .  1.04  .  .  .  .  .  1  .  .  .  1
+         8    8    .  .  0.0107  .  1.21  .  .  .  .  .  1  .  .  .  1
+         9    9    .  .  0.013   .  1.21  .  .  .  .  .  1  .  .  .  1
+         10   10   .  .  0.0273  .  1.23  .  .  .  .  .  1  .  .  .  1
+         11   11   .  .  0.0443  .  1.23  .  .  .  .  .  1  .  .  .  1
+         12   12   .  .  0.023   .  1.24  .  .  .  .  .  1  .  .  .  1
+         13   13   .  .  0.0307  .  1.25  .  .  .  .  .  1  .  .  .  1
+         14   14   .  .  0.0788  .  1.26  .  .  .  .  .  1  .  .  .  1
+         15   15   .  .  0.0477  .  1.26  .  .  .  .  .  1  .  .  .  1
+         16   16   .  .  0.03    .  1.27  .  .  .  .  .  1  .  .  .  1
+         17   17   .  .  0.0573  .  1.28  .  .  .  .  .  1  .  .  .  1
+         18   18   .  .  0.0453  .  1.28  .  .  .  .  .  1  .  .  .  1
+         19   19   .  .  0.0521  .  1.29  .  .  .  .  .  1  .  .  .  1
+         20   20   .  .  0.061   .  1.29  .  .  .  .  .  1  .  .  .  1
+         21   21   .  .  0.073   .  1.31  .  .  .  .  .  1  .  .  .  1
+         22   22   .  .  0.11    .  1.31  .  .  .  .  .  1  .  .  .  1
+         23   23   .  .  0.0257  .  1.32  .  .  .  .  .  1  .  .  .  1
+         24   24   .  .  0.0445  .  1.33  .  .  .  .  .  1  .  .  .  1
+         25   25   .  .  0.054   .  1.33  .  .  .  .  .  1  .  .  .  1
+         26   26   .  .  0.0817  .  1.34  .  .  .  .  .  1  .  .  .  1
+         27   27   .  .  0.0383  .  1.34  .  .  .  .  .  1  .  .  .  1
+         28   28   .  .  0.0229  .  1.35  .  .  .  .  .  1  .  .  .  1
+         29   29   .  .  0.019   .  1.35  .  .  .  .  .  1  .  .  .  1
+         30   30   .  .  0.0163  .  1.36  .  .  .  .  .  1  .  .  .  1
+         31   31   .  .  0.0246  .  1.38  .  .  .  .  .  1  .  .  .  1
+         32   32   .  .  0.0269  .  1.39  .  .  .  .  .  1  .  .  .  1
+         33   33   .  .  0.0335  .  1.39  .  .  .  .  .  1  .  .  .  1
+         34   34   .  .  0.0385  .  1.4   .  .  .  .  .  1  .  .  .  1
+         35   35   .  .  0.0412  .  1.4   .  .  .  .  .  1  .  .  .  1
+         36   36   .  .  0.0525  .  1.41  .  .  .  .  .  1  .  .  .  1
+         37   37   .  .  0.0703  .  1.41  .  .  .  .  .  1  .  .  .  1
+         38   38   .  .  0.0314  .  1.42  .  .  .  .  .  1  .  .  .  1
+         39   39   .  .  0.0598  .  1.42  .  .  .  .  .  1  .  .  .  1
+         40   40   .  .  0.036   .  1.44  .  .  .  .  .  1  .  .  .  1
+         41   41   .  .  0.0271  .  1.44  .  .  .  .  .  1  .  .  .  1
+         42   42   .  .  0.0206  .  1.45  .  .  .  .  .  1  .  .  .  1
+         43   43   .  .  0.0187  .  1.47  .  .  .  .  .  1  .  .  .  1
+         44   44   .  .  0.0234  .  1.48  .  .  .  .  .  1  .  .  .  1
+         45   45   .  .  0.0308  .  1.48  .  .  .  .  .  1  .  .  .  1
+         46   46   .  .  0.0329  .  1.49  .  .  .  .  .  1  .  .  .  1
+         47   47   .  .  0.038   .  1.49  .  .  .  .  .  1  .  .  .  1
+         48   48   .  .  0.0438  .  1.5   .  .  .  .  .  1  .  .  .  1
+         49   49   .  .  0.0448  .  1.5   .  .  .  .  .  1  .  .  .  1
+         50   50   .  .  0.0421  .  1.5   .  .  .  .  .  1  .  .  .  1
+         51   51   .  .  0.0669  .  1.51  .  .  .  .  .  1  .  .  .  1
+         52   52   .  .  0.076   .  1.51  .  .  .  .  .  1  .  .  .  1
+         53   53   .  .  0.0596  .  1.53  .  .  .  .  .  1  .  .  .  1
+         54   54   .  .  0.0654  .  1.53  .  .  .  .  .  1  .  .  .  1
+         55   55   .  .  0.0262  .  1.54  .  .  .  .  .  1  .  .  .  1
+         56   56   .  .  0.0835  .  1.55  .  .  .  .  .  1  .  .  .  1
+         57   57   .  .  0.0592  .  1.56  .  .  .  .  .  1  .  .  .  1
+         58   58   .  .  0.0443  .  1.56  .  .  .  .  .  1  .  .  .  1
+         59   59   .  .  0.0616  .  1.56  .  .  .  .  .  1  .  .  .  1
+         60   60   .  .  0.0831  .  1.57  .  .  .  .  .  1  .  .  .  1
+         61   61   .  .  0.0716  .  1.58  .  .  .  .  .  1  .  .  .  1
+         62   62   .  .  0.0552  .  1.58  .  .  .  .  .  1  .  .  .  1
+         63   63   .  .  0.0443  .  1.58  .  .  .  .  .  1  .  .  .  1
+         64   64   .  .  0.0351  .  1.59  .  .  .  .  .  1  .  .  .  1
+         65   65   .  .  0.0341  .  1.6   .  .  .  .  .  1  .  .  .  1
+         66   66   .  .  0.0194  .  1.6   .  .  .  .  .  1  .  .  .  1
+         67   67   .  .  0.0127  .  1.61  .  .  .  .  .  1  .  .  .  1
+         68   68   .  .  0.0281  .  1.62  .  .  .  .  .  1  .  .  .  1
+         69   69   .  .  0.0332  .  1.62  .  .  .  .  .  1  .  .  .  1
+         70   70   .  .  0.0488  .  1.62  .  .  .  .  .  1  .  .  .  1
+         71   71   .  .  0.0364  .  1.63  .  .  .  .  .  1  .  .  .  1
+         72   72   .  .  0.0301  .  1.64  .  .  .  .  .  1  .  .  .  1
+         73   73   .  .  0.0698  .  1.64  .  .  .  .  .  1  .  .  .  1
+         74   74   .  .  0.0568  .  1.65  .  .  .  .  .  1  .  .  .  1
+         75   75   .  .  0.0385  .  1.66  .  .  .  .  .  1  .  .  .  1
+         76   76   .  .  0.0309  .  1.67  .  .  .  .  .  1  .  .  .  1
+         77   77   .  .  0.0138  .  1.68  .  .  .  .  .  1  .  .  .  1
+         78   78   .  .  0.0113  .  1.69  .  .  .  .  .  1  .  .  .  1
+         79   79   .  .  0.0333  .  1.73  .  .  .  .  .  1  .  .  .  1
+         80   80   .  .  0.1111  .  1.75  .  .  .  .  .  1  .  .  .  1
+         81   81   .  .  0.0414  .  1.76  .  .  .  .  .  1  .  .  .  1
+         82   82   .  .  0.0943  .  1.77  .  .  .  .  .  1  .  .  .  1
+         83   83   .  .  0.0262  .  1.79  .  .  .  .  .  1  .  .  .  1
+         84   84   .  .  0.0561  .  1.81  .  .  .  .  .  1  .  .  .  1
+         85   85   .  .  0.0295  .  1.82  .  .  .  .  .  1  .  .  .  1
+         86   86   .  .  0.0297  .  1.83  .  .  .  .  .  1  .  .  .  1
+         87   87   .  .  0.0534  .  1.83  .  .  .  .  .  1  .  .  .  1
+         88   88   .  .  0.0271  .  1.84  .  .  .  .  .  1  .  .  .  1
+         89   89   .  .  0.0162  .  1.92  .  .  .  .  .  1  .  .  .  1
+         90   90   .  .  0.031   .  1.93  .  .  .  .  .  1  .  .  .  1
+         91   91   .  .  0.0402  .  1.93  .  .  .  .  .  1  .  .  .  1
+         92   92   .  .  0.0544  .  1.94  .  .  .  .  .  1  .  .  .  1
+         93   93   .  .  0.0816  .  1.95  .  .  .  .  .  1  .  .  .  1
+         94   94   .  .  0.0631  .  1.96  .  .  .  .  .  1  .  .  .  1
+         95   95   .  .  0.0373  .  1.96  .  .  .  .  .  1  .  .  .  1
+         96   96   .  .  0.0357  .  1.97  .  .  .  .  .  1  .  .  .  1
+         97   97   .  .  0.0331  .  1.97  .  .  .  .  .  1  .  .  .  1
+         98   98   .  .  0.0327  .  1.98  .  .  .  .  .  1  .  .  .  1
+         99   99   .  .  0.0401  .  2.05  .  .  .  .  .  1  .  .  .  1
+         100  100  .  .  0.0688  .  2.06  .  .  .  .  .  1  .  .  .  1
+         101  101  .  .  0.0542  .  2.08  .  .  .  .  .  1  .  .  .  1
+         102  102  .  .  0.0815  .  2.09  .  .  .  .  .  1  .  .  .  1
+         103  103  .  .  0.0348  .  2.11  .  .  .  .  .  1  .  .  .  1
+         104  104  .  .  0.0532  .  2.41  .  .  .  .  .  1  .  .  .  1
+         105  105  .  .  0.0534  .  2.41  .  .  .  .  .  1  .  .  .  1
+         106  106  .  .  0.0541  .  2.42  .  .  .  .  .  1  .  .  .  1
+         107  107  .  .  0.0457  .  2.44  .  .  .  .  .  1  .  .  .  1
+         108  108  .  .  0.0438  .  2.45  .  .  .  .  .  1  .  .  .  1
+         109  109  .  .  0.0151  .  3.52  .  .  .  .  .  1  .  .  .  1
+         110  110  .  .  0.0315  .  3.53  .  .  .  .  .  1  .  .  .  1
+         111  111  .  .  0.0233  .  3.53  .  .  .  .  .  1  .  .  .  1
+         112  112  .  .  0.035   .  3.54  .  .  .  .  .  1  .  .  .  1
+         113  113  .  .  0.0633  .  3.54  .  .  .  .  .  1  .  .  .  1
+         114  114  .  .  0.0355  .  3.55  .  .  .  .  .  1  .  .  .  1
+         115  115  .  .  0.0224  .  3.56  .  .  .  .  .  1  .  .  .  1
+         116  116  .  .  0.0311  .  3.56  .  .  .  .  .  1  .  .  .  1
+         117  117  .  .  0.0152  .  3.57  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.8428  .  .  .  0  1  1  '(0.8599999999999994, 0.8428)'                ()  ()  ()  ()  .  .
+         1  2   0.9483  .  .  .  0  1  1  '(0.9799999999999986, 0.9483)'                ()  ()  ()  ()  .  .
+         1  3   0.2329  .  .  .  0  1  1  '(1.0219999999999998, 0.046579999999999996)'  ()  ()  ()  ()  .  .
+         1  4   1.0066  .  .  .  0  1  1  '(1.2886956521739124, 0.04376521739130435)'   ()  ()  ()  ()  .  .
+         1  5   0.4624  .  .  .  0  1  1  '(1.4124999999999996, 0.03853333333333333)'   ()  ()  ()  ()  .  .
+         1  6   1.5704  .  .  .  0  1  1  '(1.571944444444445, 0.043622222222222215)'   ()  ()  ()  ()  .  .
+         1  7   0.3063  .  .  .  0  1  1  '(1.7599999999999998, 0.06126)'               ()  ()  ()  ()  .  .
+         1  8   0.1958  .  .  .  0  1  1  '(1.8259999999999994, 0.03916000000000001)'   ()  ()  ()  ()  .  .
+         1  9   0.4253  .  .  .  0  1  1  '(1.951, 0.042530000000000005)'               ()  ()  ()  ()  .  .
+         1  10  0.2794  .  .  .  0  1  1  '(2.0780000000000003, 0.05588)'               ()  ()  ()  ()  .  .
+         1  11  0.2502  .  .  .  0  1  1  '(2.426, 0.050039999999999994)'               ()  ()  ()  ()  .  .
+         1  12  0.2724  .  .  .  0  1  1  '(3.5444444444444443, 0.03026666666666667)'   ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   etiocholanolone  1  1
+         1  2   etiocholanolone  1  2
+         1  3   etiocholanolone  1  3
+         1  3   etiocholanolone  1  4
+         1  3   etiocholanolone  1  5
+         1  3   etiocholanolone  1  6
+         1  3   etiocholanolone  1  7
+         1  4   etiocholanolone  1  8
+         1  4   etiocholanolone  1  9
+         1  4   etiocholanolone  1  10
+         1  4   etiocholanolone  1  11
+         1  4   etiocholanolone  1  12
+         1  4   etiocholanolone  1  13
+         1  4   etiocholanolone  1  14
+         1  4   etiocholanolone  1  15
+         1  4   etiocholanolone  1  16
+         1  4   etiocholanolone  1  17
+         1  4   etiocholanolone  1  18
+         1  4   etiocholanolone  1  19
+         1  4   etiocholanolone  1  20
+         1  4   etiocholanolone  1  21
+         1  4   etiocholanolone  1  22
+         1  4   etiocholanolone  1  23
+         1  4   etiocholanolone  1  24
+         1  4   etiocholanolone  1  25
+         1  4   etiocholanolone  1  26
+         1  4   etiocholanolone  1  27
+         1  4   etiocholanolone  1  28
+         1  4   etiocholanolone  1  29
+         1  4   etiocholanolone  1  30
+         1  5   etiocholanolone  1  31
+         1  5   etiocholanolone  1  32
+         1  5   etiocholanolone  1  33
+         1  5   etiocholanolone  1  34
+         1  5   etiocholanolone  1  35
+         1  5   etiocholanolone  1  36
+         1  5   etiocholanolone  1  37
+         1  5   etiocholanolone  1  38
+         1  5   etiocholanolone  1  39
+         1  5   etiocholanolone  1  40
+         1  5   etiocholanolone  1  41
+         1  5   etiocholanolone  1  42
+         1  6   etiocholanolone  1  43
+         1  6   etiocholanolone  1  44
+         1  6   etiocholanolone  1  45
+         1  6   etiocholanolone  1  46
+         1  6   etiocholanolone  1  47
+         1  6   etiocholanolone  1  48
+         1  6   etiocholanolone  1  49
+         1  6   etiocholanolone  1  50
+         1  6   etiocholanolone  1  51
+         1  6   etiocholanolone  1  52
+         1  6   etiocholanolone  1  53
+         1  6   etiocholanolone  1  54
+         1  6   etiocholanolone  1  55
+         1  6   etiocholanolone  1  56
+         1  6   etiocholanolone  1  57
+         1  6   etiocholanolone  1  58
+         1  6   etiocholanolone  1  59
+         1  6   etiocholanolone  1  60
+         1  6   etiocholanolone  1  61
+         1  6   etiocholanolone  1  62
+         1  6   etiocholanolone  1  63
+         1  6   etiocholanolone  1  64
+         1  6   etiocholanolone  1  65
+         1  6   etiocholanolone  1  66
+         1  6   etiocholanolone  1  67
+         1  6   etiocholanolone  1  68
+         1  6   etiocholanolone  1  69
+         1  6   etiocholanolone  1  70
+         1  6   etiocholanolone  1  71
+         1  6   etiocholanolone  1  72
+         1  6   etiocholanolone  1  73
+         1  6   etiocholanolone  1  74
+         1  6   etiocholanolone  1  75
+         1  6   etiocholanolone  1  76
+         1  6   etiocholanolone  1  77
+         1  6   etiocholanolone  1  78
+         1  7   etiocholanolone  1  79
+         1  7   etiocholanolone  1  80
+         1  7   etiocholanolone  1  81
+         1  7   etiocholanolone  1  82
+         1  7   etiocholanolone  1  83
+         1  8   etiocholanolone  1  84
+         1  8   etiocholanolone  1  85
+         1  8   etiocholanolone  1  86
+         1  8   etiocholanolone  1  87
+         1  8   etiocholanolone  1  88
+         1  9   etiocholanolone  1  89
+         1  9   etiocholanolone  1  90
+         1  9   etiocholanolone  1  91
+         1  9   etiocholanolone  1  92
+         1  9   etiocholanolone  1  93
+         1  9   etiocholanolone  1  94
+         1  9   etiocholanolone  1  95
+         1  9   etiocholanolone  1  96
+         1  9   etiocholanolone  1  97
+         1  9   etiocholanolone  1  98
+         1  10  etiocholanolone  1  99
+         1  10  etiocholanolone  1  100
+         1  10  etiocholanolone  1  101
+         1  10  etiocholanolone  1  102
+         1  10  etiocholanolone  1  103
+         1  11  etiocholanolone  1  104
+         1  11  etiocholanolone  1  105
+         1  11  etiocholanolone  1  106
+         1  11  etiocholanolone  1  107
+         1  11  etiocholanolone  1  108
+         1  12  etiocholanolone  1  109
+         1  12  etiocholanolone  1  110
+         1  12  etiocholanolone  1  111
+         1  12  etiocholanolone  1  112
+         1  12  etiocholanolone  1  113
+         1  12  etiocholanolone  1  114
+         1  12  etiocholanolone  1  115
+         1  12  etiocholanolone  1  116
+         1  12  etiocholanolone  1  117
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_etiocholanolone
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_etiocholanolone
+      _ccpn_sample.name          pure_etiocholanolone
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        33
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         etiocholanolone  metabolite  Compound  33  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_etiocholanolone.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_etiocholanolone.metabolite
+      _ccpn_substance.name               etiocholanolone
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]12CCC(=O)[C@@]1(C)CC[C@@]1([H])[C@@]2([H])CC[C@]2([H])C[C@]([H])(O)CC[C@]12C'
+      _ccpn_substance.inchi              InChI=1S/C19H30O2/c1-18-9-7-13(20)11-12(18)3-4-14-15-5-6-17(21)19(15,2)10-8-16(14)18/h12-16,20H,3-11H2,1-2H3/t12-,13-,14+,15+,16+,18+,19+/m1/s1
+      _ccpn_substance.cas_number         53-42-9
+      _ccpn_substance.empirical_formula  C19H30O2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     290.4403
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Etiocholanolone is the 5-beta-reduced isomer of androsterone. Etiocholanolone is a major metabolite of testosterone and androstenedione in many mammalian species including humans. It is excreted in the urine and is androgenically inactive. Classified a ketosteroid, it causes fever (it is a pyrogen), immunostimulation and leukocytosis. The pyrogenic effect of Etiocholanolone has been shown to be due to the release of interleukin-1 (IL-1) from the leukocytes that are mobilized in response to its production or injection. Etiocholanolone has anticonvulsant activity and may be an endogenous modulator of seizure susceptibility. Significantly increased values of etiocholanolone (along with testoterone and androsterone) an be detected in the urine of men with androgenic alopecia (male pattern baldness).'
+      _ccpn_substance.hmdb_accession     HMDB0000490
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         (1S,2S,5R,7R,10R,11S,15S)-5-hydroxy-2,15-dimethyltetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadecan-14-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (3alpha,5beta)-3-Hydroxyandrostan-17-one
+         3alpha-Etiocholanolone
+         3alpha-Hydroxyetiocholan-17-one
+         5-Isoandrosterone
+         5beta-Androstan-3alpha-ol-17-one
+         5beta-Androsterone
+         AETIOCHOLANOLONE
+         Etiocholan-3alpha-ol-17-one
+         3alpha-Hydroxy-5beta-androstan-17-one
+         (3a,5b)-3-Hydroxyandrostan-17-one
+         (3Α,5β)-3-hydroxyandrostan-17-one
+         3a-Etiocholanolone
+         3Α-etiocholanolone
+         3a-Hydroxyetiocholan-17-one
+         3Α-hydroxyetiocholan-17-one
+         5b-Androstan-3a-ol-17-one
+         5Β-androstan-3α-ol-17-one
+         5b-Androsterone
+         5Β-androsterone
+         Etiocholan-3a-ol-17-one
+         Etiocholan-3α-ol-17-one
+         3a-Hydroxy-5b-androstan-17-one
+         3Α-hydroxy-5β-androstan-17-one
+         3a-Hydroxy-5b-androstane-17-one
+         '5 beta Androsterone'
+         5b-Androstane-3a-ol-17-one
+         a-Etiocholanolone
+         alpha-Etiocholanolone
+         3-alpha-Hydroxy-5-beta-androstan-17-one
+         5-beta-Androsterone
+         '3 alpha Hydroxy 5 beta androstan 17 one'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:etiocholanolone.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:etiocholanolone.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                        
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_etiocholanolone            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:etiocholanolone               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:36:40 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:36:40 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:etiocholanolone.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

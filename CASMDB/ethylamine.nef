@@ -1,0 +1,114 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:46:27.359934
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:46:27.359934-735734404
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_ccpn_substance_ethylamine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_ethylamine.metabolite
+      _ccpn_substance.name               ethylamine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCN
+      _ccpn_substance.inchi              InChI=1S/C2H7N/c1-2-3/h2-3H2,1H3
+      _ccpn_substance.cas_number         75-04-7
+      _ccpn_substance.empirical_formula  C2H7N
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     45.0837
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Ethylamine, also known as 1-aminoethane or ethanamine, belongs to the class of organic compounds known as monoalkylamines. These are organic compounds containing an primary aliphatic amine group. Ethylamine exists in all living organisms, ranging from bacteria to humans. Ethylamine is an ammonia and fishy tasting compound. Ethylamine can be found found in a few different foods, such as barley, apples, and corns and in a lower concentration in white cabbages, wild carrots, and cabbages. Ethylamine has also been detected, but not quantified, in several different foods, such as black elderberries, common grapes, french plantains, soy beans, and spinachs. Ethylamine is a uremic toxin. Most uremic toxins are metabolic waste products and are normally excreted in the urine or feces. Uremic syndrome may affect any part of the body and can cause nausea, vomiting, loss of appetite, and weight loss. Ethylamine is component of normal human urine it has been suggested that this short aliphatic chain may play a significant role in the central nervous system disturbances observe during hepatic and renal disease especially when the blood brain barrier is compromised.'
+      _ccpn_substance.hmdb_accession     HMDB0013231
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         ethanamine
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         1-Aminoethane
+         Aminoethane
+         ETHANAMINE
+         Aethylamine
+         'Ethyl amine'
+         'Ethylamine solution'
+         Etilamina
+         Etyloamina
+         Monoethylamine
+         'Ethylamine hydrochloride'
+         'Ethylamine hydrobromide'
+         'Ethylamine, 14C-labeled'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         Project:default  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

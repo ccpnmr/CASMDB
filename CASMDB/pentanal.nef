@@ -1,0 +1,558 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:47:27.205665
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:47:27.205665-417184829
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_pentanal`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_pentanal`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               pentanal
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FF4500'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#EE82EE'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FF4500'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_pentanal
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  90  151.1972312  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.2953070923  -136.0495777  15.14765355  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  456   .  9.785  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  921   .  9.765  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  514   .  9.744  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  125   .  2.526  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  125   .  2.515  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  167   .  2.505  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  133   .  2.494  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  66    .  2.484  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  45    .  2.472  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  53    .  2.466  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  63    .  2.461  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  144   .  2.451  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  347   .  2.441  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  266   .  2.433  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  345   .  2.42   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  43    .  2.393  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  37    .  2.387  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  61    .  2.376  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  242   .  2.364  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  229   .  2.359  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  254   .  2.343  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  242   .  2.338  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  38    .  1.8    .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  41    .  1.796  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  43    .  1.786  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  53    .  1.781  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  55    .  1.776  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  31    .  1.748  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  60    .  1.732  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  106   .  1.721  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  161   .  1.71   .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  49    .  1.696  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  131   .  1.683  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  81    .  1.677  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  65    .  1.668  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  76    .  1.652  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  168   .  1.643  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  189   .  1.636  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  216   .  1.625  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  174   .  1.619  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  145   .  1.605  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  118   .  1.595  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  78    .  1.578  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  156   .  1.567  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  199   .  1.557  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  278   .  1.55   .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  269   .  1.545  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  189   .  1.537  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  158   .  1.52   .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  158   .  1.516  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  86    .  1.505  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  216   .  1.49   .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  183   .  1.485  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  317   .  1.477  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  244   .  1.47   .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  192   .  1.464  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  147   .  1.459  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  89    .  1.45   .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  166   .  1.424  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  179   .  1.417  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  257   .  1.41   .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  200   .  1.402  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  249   .  1.39   .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  104   .  1.375  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  112   .  1.365  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  112   .  1.36   .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  123   .  1.352  .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  198   .  1.343  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  152   .  1.336  .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  235   .  1.314  .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  119   .  1.296  .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  84    .  1.281  .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  114   .  1.275  .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  202   .  1.244  .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  96    .  1.228  .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  41    .  1.18   .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  117   .  1.169  .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  35    .  1.028  .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  422   .  1.012  .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  525   .  1      .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  521   .  0.992  .  .  .  .  .  1  .  .  .  1
+         82  82  .  .  300   .  0.984  .  .  .  .  .  1  .  .  .  1
+         83  83  .  .  111   .  0.967  .  .  .  .  .  1  .  .  .  1
+         84  84  .  .  103   .  0.962  .  .  .  .  .  1  .  .  .  1
+         85  85  .  .  80    .  0.952  .  .  .  .  .  1  .  .  .  1
+         86  86  .  .  89    .  0.947  .  .  .  .  .  1  .  .  .  1
+         87  87  .  .  1000  .  0.928  .  .  .  .  .  1  .  .  .  1
+         88  88  .  .  405   .  0.912  .  .  .  .  .  1  .  .  .  1
+         89  89  .  .  253   .  0.9    .  .  .  .  .  1  .  .  .  1
+         90  90  .  .  179   .  0.89   .  .  .  .  .  1  .  .  .  1
+         91  91  .  .  130   .  0.88   .  .  .  .  .  1  .  .  .  1
+         92  92  .  .  94    .  0.875  .  .  .  .  .  1  .  .  .  1
+         93  93  .  .  118   .  0.868  .  .  .  .  .  1  .  .  .  1
+         94  94  .  .  191   .  0.862  .  .  .  .  .  1  .  .  .  1
+         95  95  .  .  280   .  0.846  .  .  .  .  .  1  .  .  .  1
+         96  96  .  .  209   .  0.841  .  .  .  .  .  1  .  .  .  1
+         97  97  .  .  92    .  0.83   .  .  .  .  .  1  .  .  .  1
+         98  98  .  .  150   .  0.823  .  .  .  .  .  1  .  .  .  1
+         99  99  .  .  118   .  0.819  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  18102  .  .  .  0  1  1  '(1.807272727272728, 182.84848484848484)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  pentanal  1  1
+         1  1  pentanal  1  2
+         1  1  pentanal  1  3
+         1  1  pentanal  1  4
+         1  1  pentanal  1  5
+         1  1  pentanal  1  6
+         1  1  pentanal  1  7
+         1  1  pentanal  1  8
+         1  1  pentanal  1  9
+         1  1  pentanal  1  10
+         1  1  pentanal  1  11
+         1  1  pentanal  1  12
+         1  1  pentanal  1  13
+         1  1  pentanal  1  14
+         1  1  pentanal  1  15
+         1  1  pentanal  1  16
+         1  1  pentanal  1  17
+         1  1  pentanal  1  18
+         1  1  pentanal  1  19
+         1  1  pentanal  1  20
+         1  1  pentanal  1  21
+         1  1  pentanal  1  22
+         1  1  pentanal  1  23
+         1  1  pentanal  1  24
+         1  1  pentanal  1  25
+         1  1  pentanal  1  26
+         1  1  pentanal  1  27
+         1  1  pentanal  1  28
+         1  1  pentanal  1  29
+         1  1  pentanal  1  30
+         1  1  pentanal  1  31
+         1  1  pentanal  1  32
+         1  1  pentanal  1  33
+         1  1  pentanal  1  34
+         1  1  pentanal  1  35
+         1  1  pentanal  1  36
+         1  1  pentanal  1  37
+         1  1  pentanal  1  38
+         1  1  pentanal  1  39
+         1  1  pentanal  1  40
+         1  1  pentanal  1  41
+         1  1  pentanal  1  42
+         1  1  pentanal  1  43
+         1  1  pentanal  1  44
+         1  1  pentanal  1  45
+         1  1  pentanal  1  46
+         1  1  pentanal  1  47
+         1  1  pentanal  1  48
+         1  1  pentanal  1  49
+         1  1  pentanal  1  50
+         1  1  pentanal  1  51
+         1  1  pentanal  1  52
+         1  1  pentanal  1  53
+         1  1  pentanal  1  54
+         1  1  pentanal  1  55
+         1  1  pentanal  1  56
+         1  1  pentanal  1  57
+         1  1  pentanal  1  58
+         1  1  pentanal  1  59
+         1  1  pentanal  1  60
+         1  1  pentanal  1  61
+         1  1  pentanal  1  62
+         1  1  pentanal  1  63
+         1  1  pentanal  1  64
+         1  1  pentanal  1  65
+         1  1  pentanal  1  66
+         1  1  pentanal  1  67
+         1  1  pentanal  1  68
+         1  1  pentanal  1  69
+         1  1  pentanal  1  70
+         1  1  pentanal  1  71
+         1  1  pentanal  1  72
+         1  1  pentanal  1  73
+         1  1  pentanal  1  74
+         1  1  pentanal  1  75
+         1  1  pentanal  1  76
+         1  1  pentanal  1  77
+         1  1  pentanal  1  78
+         1  1  pentanal  1  79
+         1  1  pentanal  1  80
+         1  1  pentanal  1  81
+         1  1  pentanal  1  82
+         1  1  pentanal  1  83
+         1  1  pentanal  1  84
+         1  1  pentanal  1  85
+         1  1  pentanal  1  86
+         1  1  pentanal  1  87
+         1  1  pentanal  1  88
+         1  1  pentanal  1  89
+         1  1  pentanal  1  90
+         1  1  pentanal  1  91
+         1  1  pentanal  1  92
+         1  1  pentanal  1  93
+         1  1  pentanal  1  94
+         1  1  pentanal  1  95
+         1  1  pentanal  1  96
+         1  1  pentanal  1  97
+         1  1  pentanal  1  98
+         1  1  pentanal  1  99
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_pentanal
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_pentanal
+      _ccpn_sample.name          pure_pentanal
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         pentanal  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_pentanal.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_pentanal.metabolite
+      _ccpn_substance.name               pentanal
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCCCC=O
+      _ccpn_substance.inchi              InChI=1S/C5H10O/c1-2-3-4-5-6/h5H,2-4H2,1H3
+      _ccpn_substance.cas_number         110-62-3
+      _ccpn_substance.empirical_formula  C5H10O
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     86.1323
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Pentanal, also known as N-valeraldehyde or amyl aldehyde, belongs to the class of organic compounds known as alpha-hydro gen aldehydes. These are aldehydes with the general formula HC(H)(R)C(=O)H, where R is an organyl group. Pentanal is a saturated fatty aldehyde composed from five carbons in a straight chain. Thus, pentanal is considered to be a fatty aldehyde lipid molecule. Pentanal is a very hydrophobic molecule, practically insoluble in water, and relatively neutral. Pentanal is an almond, berry, and bready tasting compound. Pentanal is found, on average, in the highest concentration within a few different foods, such as black walnuts, milk (cow), and carrots and in a lower concentration in corns, tortilla, and safflowers. Pentanal has also been detected, but not quantified, in several different foods, such as crustaceans, garden tomato, herbs and spices, and guava. This could make pentanal a potential biomarker for the consumption of these foods. '
+      _ccpn_substance.hmdb_accession     HMDB0031206
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         pentanal
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         'Amyl aldehyde'
+         Amylaldehyde
+         N-Pentanal
+         N-Valeraldehyde
+         'Pentyl aldehyde'
+         Valeral
+         'Valeric aldehyde'
+         'Valeryl aldehyde'
+         Valerylaldehyde
+         'Valeric acid aldehyde'
+         1-Pentanal
+         'Butyl formal'
+         'FEMA 3098'
+         N-C4H9CHO
+         'N-Valeraldehyde, 8ci'
+         'N-Valeric aldehyde'
+         Pentan-1-al
+         'Pentanal (valeraldehyde)'
+         PNO
+         Valeraldehyde
+         'Valerianic aldehyde'
+         Pentanal
+         Pentylaldehyde
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:pentanal.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:pentanal.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                 
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_pentanal            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:pentanal               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:47:26 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:47:26 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:pentanal.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

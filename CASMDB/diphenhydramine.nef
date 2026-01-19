@@ -1,0 +1,432 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:42:37.212137
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:42:37.212137-1810087636
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_diphenhydramine`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_diphenhydramine`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               diphenhydramine
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#CD5C5C'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#32CD32'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#CD5C5C'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_diphenhydramine
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-1024.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.3426427705
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  1              .  2.87672701   .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.07480019074  .  3.403363985  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.03015316837  .  3.399701697  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.05621848977  .  3.396405638  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.08049859884  .  3.394574494  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.02888318351  .  3.390179749  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.06811637203  .  3.386151233  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.06618854395  .  3.822329701  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.02886161234  .  3.818301184  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.07758699817  .  3.813906439  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.02878377405  .  3.809145465  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.06869825291  .  3.805116948  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.09124693083  .  5.60696251   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.03444462142  .  7.372185195  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.05433482638  .  7.369987822  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.03268894268  .  7.367790449  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.02999036401  .  7.361198331  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.06943321411  .  7.357902272  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.02114761554  .  7.354606213  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0178583474   .  7.348014096  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.02598439053  .  7.345816723  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.01301278113  .  7.343537734  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.09811319726  .  7.437007687  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.04032797154  .  7.433711628  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  1              .  .  .  0  1  1  '(2.8767270095999997, 1.0)'                  ()  ()  ()  ()  .  .
+         1  2  0.3386700033   .  .  .  0  1  1  '(3.3950627992833335, 0.05644500054392029)'  ()  ()  ()  ()  .  .
+         1  3  0.2701191814   .  .  .  0  1  1  '(3.8137599474800004, 0.05402383628426066)'  ()  ()  ()  ()  .  .
+         1  4  0.09124693083  .  .  .  0  1  1  '(5.606962510199999, 0.0912469308280956)'    ()  ()  ()  ()  .  .
+         1  5  0.2988951032   .  .  .  0  1  1  '(7.35789320398779, 0.033210567020551585)'   ()  ()  ()  ()  .  .
+         1  6  0.1384411688   .  .  .  0  1  1  '(7.4353596579, 0.0692205843977959)'         ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  diphenhydramine  1  1
+         1  2  diphenhydramine  1  2
+         1  2  diphenhydramine  1  3
+         1  2  diphenhydramine  1  4
+         1  2  diphenhydramine  1  5
+         1  2  diphenhydramine  1  6
+         1  2  diphenhydramine  1  7
+         1  3  diphenhydramine  1  8
+         1  3  diphenhydramine  1  9
+         1  3  diphenhydramine  1  10
+         1  3  diphenhydramine  1  11
+         1  3  diphenhydramine  1  12
+         1  4  diphenhydramine  1  13
+         1  5  diphenhydramine  1  14
+         1  5  diphenhydramine  1  15
+         1  5  diphenhydramine  1  16
+         1  5  diphenhydramine  1  17
+         1  5  diphenhydramine  1  18
+         1  5  diphenhydramine  1  19
+         1  5  diphenhydramine  1  20
+         1  5  diphenhydramine  1  21
+         1  5  diphenhydramine  1  22
+         1  6  diphenhydramine  1  23
+         1  6  diphenhydramine  1  24
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_diphenhydramine
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_diphenhydramine
+      _ccpn_sample.name          pure_diphenhydramine
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        10
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         diphenhydramine  metabolite  Compound  10  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_diphenhydramine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_diphenhydramine.metabolite
+      _ccpn_substance.name               diphenhydramine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CN(C)CCOC(C1=CC=CC=C1)C1=CC=CC=C1
+      _ccpn_substance.inchi              InChI=1S/C17H21NO/c1-18(2)13-14-19-17(15-9-5-3-6-10-15)16-11-7-4-8-12-16/h3-12,17H,13-14H2,1-2H3
+      _ccpn_substance.cas_number         147-24-0
+      _ccpn_substance.empirical_formula  C17H21NO
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     255.3547
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Diphenhydramine is a histamine H1 antagonist used as an antiemetic, antitussive, for dermatoses and pruritus, for hypersensitivity reactions, as a hypnotic, an antiparkinson, and as an ingredient in common cold preparations. It has some undesired antimuscarinic and sedative effects. -- Pubchem; Pseudoephedrine is a phenethylamine, and an isomer of ephedrine. Pseudoephedrine is the International Nonproprietary Name (INN) of the (1S,2S)- diastereomer of ephedrine (which has 1R,2S- configuration). Other names are (+)-pseudoephedrine and D-pseudoephedrine (Reynolds, 1989). The enantiomer (-)-(1R,2R)-Pseudoephedrine has fewer side-effects, fewer central nervous system (CNS) stimulatory effects, does not reduce to d-methamphetamine, yet retains its efficacy as a decongestant.[citation needed] However, the patent holder for (-)-Pseudoephedrine (Pfizer/Warner-Lambert) has not yet sought or received government approval for its sale to the public.(US Patent 6,495,529); Treatment for urinary incontinence is an unlabeled use for these medications. Unlabeled use means doctors can use the medication to treat a condition other than that for which it was first approved by the U.S. Food and Drug Administration (FDA). These medications are approved by the FDA for the treatment of nasal congestion caused by colds or allergies. However it has also been successful in treating stress incontinence by increasing the pressure (tension) exerted by the muscles of the bladder neck and the urethra, which helps retain the urine within the bladder. Despite being one of the oldest antihistamines on the market, it is by and large the most effective antihistamine available, either by prescription or over-the-counter, and has been shown to exceed the effectiveness of even the latest prescription drugs. Consequently, it is frequently used when an allergic reaction requires fast, effective reversal of the (often dangerous) effects of a massive histamine release. However, it is not always the drug of choice for treating allergies. Like many other first generation antihistamines, is also a potent anticholinergic agent. This leads to profound drowsiness as a very common side-effect, along with the possibilities of motor impairment (ataxia), dry mouth and throat, flushed skin, rapid or irregular heartbeat (tachycardia), blurred vision at near point due to lack of accommodation (cycloplegia), abnormal sensitivity to bright light (photophobia), pupil dilatation, urinary retention, constipation, difficulty concentrating, short-term memory loss, visual disturbances, hallucinations, confusion, erectile dysfunction, and delirium. -- Wikipedia;.'
+      _ccpn_substance.hmdb_accession     HMDB0001927
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '[2-(diphenylmethoxy)ethyl]dimethylamine'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         2-(Benzhydryloxy)-N,N-dimethylethylamine
+         2-Diphenylmethoxy-N,N-demthylethanamine
+         alpha-(2-Dimethylaminoethoxy)diphenylmethane
+         'beta-Dimethylaminoethanol diphenylmethyl ether'
+         'beta-Dimethylaminoethyl benzhydryl ether'
+         Difenhidramina
+         Diphenhydraminum
+         N-(2-(Diphenylmethoxy)ethyl)-N,N-dimethylamine
+         O-Benzhydryldimethylaminoethanol
+         Restamin
+         a-(2-Dimethylaminoethoxy)diphenylmethane
+         Α-(2-dimethylaminoethoxy)diphenylmethane
+         'b-Dimethylaminoethanol diphenylmethyl ether'
+         'Β-dimethylaminoethanol diphenylmethyl ether'
+         'b-Dimethylaminoethyl benzhydryl ether'
+         'Β-dimethylaminoethyl benzhydryl ether'
+         Benadryl
+         Dobacen
+         Bendylate
+         Dimedrolum
+         Alledryl
+         Allergan
+         Allergina
+         Benzantin
+         Difenhydramine
+         Dimedrol
+         'Dimethylamine benzhydryl ester'
+         Diphamine
+         Diphantine
+         Allerdryl
+         Benzhydramine
+         Benhydramin
+         'Diphenhydramine citrate (1:1)'
+         Diphenylhydramine
+         2-Diphenylmethoxy-N,N-dimethylethylamine
+         Benylin
+         Diphenylhydramin
+         'Citrate, diphenhydramine'
+         'Diphenhydramine citrate'
+         'Diphenhydramine hydrochloride'
+         Dormin
+         'Hydrochloride, diphenhydramine'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:diphenhydramine.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:diphenhydramine.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                        
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_diphenhydramine            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:diphenhydramine               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:42:37 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:42:37 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:diphenhydramine.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

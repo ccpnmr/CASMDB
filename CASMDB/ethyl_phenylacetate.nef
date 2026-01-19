@@ -1,0 +1,123 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:48:24.221171
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:48:24.221171-552033616
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_ccpn_substance_ethyl_phenylacetate.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_ethyl_phenylacetate.metabolite
+      _ccpn_substance.name               ethyl_phenylacetate
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCOC(=O)CC1=CC=CC=C1
+      _ccpn_substance.inchi              InChI=1S/C10H12O2/c1-2-12-10(11)8-9-6-4-3-5-7-9/h3-7H,2,8H2,1H3
+      _ccpn_substance.cas_number         101-97-3
+      _ccpn_substance.empirical_formula  C10H12O2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     164.2011
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Ethyl phenylacetate, also known as ethyl alpha -toluate or ethyl benzeneacetate, belongs to the class of organic compounds known as benzene and substituted derivatives. These are aromatic compounds containing one monocyclic ring system consisting of benzene. Ethyl phenylacetate is a sweet, anise, and balsam tasting compound. Ethyl phenylacetate is found, on average, in the highest concentration within corns. Ethyl phenylacetate has also been detected, but not quantified, in several different foods, such as citrus, pulses, german camomiles, alcoholic beverages, and cereals and cereal products. '
+      _ccpn_substance.hmdb_accession     HMDB0032618
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         'ethyl 2-phenylacetate'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         'Ethyl phenylacetic acid'
+         'Acetic acid, phenyl-, ethyl ester'
+         'alpha -Toluic acid, ethyl ester'
+         'alpha-Toluic acid, ethyl ester'
+         'Benzeneacetic acid, ethyl ester'
+         'Ethyl 2-phenylacetate'
+         'Ethyl 2-phenylethanoate'
+         'Ethyl alpha -toluate'
+         'Ethyl alpha-toluate'
+         'Ethyl benzeneacetate'
+         'Ethyl phenacetate'
+         'Ethyl phenylethanoate'
+         'FEMA 2452'
+         'Phenyl-acetic acid ethyl ester'
+         'Phenyl-acetic acid, ethyl ester'
+         'Phenyl-acetic acid,ethyl ester'
+         'Phenylacetic acid ethyl ester'
+         'Phenylacetic acid, ethyl ester'
+         'Ethyl 2-phenylacetic acid'
+         'EPhA ester'
+         'Ethyl phenylacetate'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         Project:default  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

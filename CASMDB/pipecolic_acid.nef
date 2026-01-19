@@ -1,0 +1,475 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:32:34.431262
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:32:34.431262-1483808266
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_pipecolic_acid`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_pipecolic_acid`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               pipecolic_acid
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#5F9EA0'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#9932CC'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#5F9EA0'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_pipecolic_acid
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-68.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.2676945253
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.5311  .  3.552834319  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.5257  .  3.559836752  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.6048  .  3.576242451  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.4842  .  3.582844745  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.5826  .  3.386776627  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.5576  .  3.412185455  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.5437  .  2.196363056  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.5     .  2.220371397  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.4804  .  2.224972996  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.3587  .  2.964429897  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.4272  .  2.970632051  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.6882  .  2.989238515  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.6876  .  2.99544067   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.4786  .  3.014047134  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.3834  .  3.020249289  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.6511  .  1.832636691  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.6334  .  1.839038915  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  1       .  1.864247673  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.5845  .  1.882854138  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.5751  .  1.890656848  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.4786  .  1.554540075  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.4089  .  1.5609423    .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.5406  .  1.57314654   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.6983  .  1.578548416  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.5578  .  1.584150362  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.8496  .  1.603156966  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.7236  .  1.612160094  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.6833  .  1.61756197   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.7198  .  1.628565793  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.8936  .  1.634968017  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.9695  .  1.640369894  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.7435  .  1.645571701  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.6691  .  1.649573092  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.7551  .  1.657775941  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.8165  .  1.663377888  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.7047  .  1.668979834  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.365   .  1.682184421  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.3593  .  1.686385881  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.3284  .  1.692187897  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  2.1458   .  .  .  0  1  1  '(3.56793956668527, 0.53645)'               ()  ()  ()  ()  .  .
+         1  2  1.1402   .  .  .  0  1  1  '(3.399481041149115, 0.5701)'               ()  ()  ()  ()  .  .
+         1  3  1.5241   .  .  .  0  1  1  '(2.2139024830655933, 0.5080333333333332)'  ()  ()  ()  ()  .  .
+         1  4  3.0237   .  .  .  0  1  1  '(2.99233959285212, 0.50395)'               ()  ()  ()  ()  .  .
+         1  5  3.4441   .  .  .  0  1  1  '(1.8618868531408022, 0.68882)'             ()  ()  ()  ()  .  .
+         1  6  12.2652  .  .  .  0  1  1  '(1.6281130043020056, 0.6455368421052632)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  pipecolic_acid  1  1
+         1  1  pipecolic_acid  1  2
+         1  1  pipecolic_acid  1  3
+         1  1  pipecolic_acid  1  4
+         1  2  pipecolic_acid  1  5
+         1  2  pipecolic_acid  1  6
+         1  3  pipecolic_acid  1  7
+         1  3  pipecolic_acid  1  8
+         1  3  pipecolic_acid  1  9
+         1  4  pipecolic_acid  1  10
+         1  4  pipecolic_acid  1  11
+         1  4  pipecolic_acid  1  12
+         1  4  pipecolic_acid  1  13
+         1  4  pipecolic_acid  1  14
+         1  4  pipecolic_acid  1  15
+         1  5  pipecolic_acid  1  16
+         1  5  pipecolic_acid  1  17
+         1  5  pipecolic_acid  1  18
+         1  5  pipecolic_acid  1  19
+         1  5  pipecolic_acid  1  20
+         1  6  pipecolic_acid  1  21
+         1  6  pipecolic_acid  1  22
+         1  6  pipecolic_acid  1  23
+         1  6  pipecolic_acid  1  24
+         1  6  pipecolic_acid  1  25
+         1  6  pipecolic_acid  1  26
+         1  6  pipecolic_acid  1  27
+         1  6  pipecolic_acid  1  28
+         1  6  pipecolic_acid  1  29
+         1  6  pipecolic_acid  1  30
+         1  6  pipecolic_acid  1  31
+         1  6  pipecolic_acid  1  32
+         1  6  pipecolic_acid  1  33
+         1  6  pipecolic_acid  1  34
+         1  6  pipecolic_acid  1  35
+         1  6  pipecolic_acid  1  36
+         1  6  pipecolic_acid  1  37
+         1  6  pipecolic_acid  1  38
+         1  6  pipecolic_acid  1  39
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_pipecolic_acid
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_pipecolic_acid
+      _ccpn_sample.name          pure_pipecolic_acid
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         pipecolic_acid  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_pipecolic_acid.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_pipecolic_acid.metabolite
+      _ccpn_substance.name               pipecolic_acid
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             OC(=O)C1CCCCN1
+      _ccpn_substance.inchi              InChI=1S/C6H11NO2/c8-6(9)5-3-1-2-4-7-5/h5,7H,1-4H2,(H,8,9)
+      _ccpn_substance.cas_number         535-75-1
+      _ccpn_substance.empirical_formula  C6H11NO2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     129.157
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Pipecolic acid is a metabolite of lysine found in human physiological fluids such as urine, plasma and CSF. However, it is uncertain if pipecolic acid originates directly from food intake or from mammalian or intestinal bacterial enzyme metabolism. Recent studies suggest that plasma pipecolic acid, particularly the D-isomer, originates mainly from the catabolism of dietary lysine by intestinal bacteria rather than by direct food intake. In classic Zellweger syndrome (a cerebro-hepato-renal genetic disorder, OMIM 214100) pipecolic acid accumulate in the plasma of the patients. It is known that plasma pipecolic acid levels are also elevated in patients with chronic liver diseases. Pipecolic acid is moderately elevated in patients with pyridoxine-dependent seizures and might therefore be a possible biochemical marker for selecting candidates for pyridoxine therapy (Plecko et al 2000). Pipecolic acid was also elevated in CSF in these vitamin B6-responsive patients (PMID 12705501). Pipecolic acid is found to be associated with adrenoleukodystrophy, infantile Refsum disease, and peroxisomal biogenesis defect, which are also inborn errors of metabolism. Pipecolic acid is a biomarker for the consumption of dried and cooked beans.'
+      _ccpn_substance.hmdb_accession     HMDB0000070
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         'piperidine-2-carboxylic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '2-Piperidinecarboxylic acid'
+         Homoproline
+         'Pipecolinic acid'
+         2-Piperidinecarboxylate
+         Pipecolinate
+         Pipecolate
+         '()-Piperidine-2-carboxylic acid'
+         (+/-)-2-piperidinecarboxylate
+         '(+/-)-2-piperidinecarboxylic acid'
+         (+/-)-pipecolate
+         '(+/-)-pipecolic acid'
+         (+/-)-pipecolinate
+         '(+/-)-pipecolinic acid'
+         '(.+/-.)-2-piperidinecarboxylic acid'
+         (RS)-2-Piperidinecarboxylate
+         '(RS)-2-Piperidinecarboxylic acid'
+         '.alpha.-pipecolinic acid'
+         2-Carboxypiperidine
+         '2-Pipecolinic acid'
+         '2-Piperidinylcarboxylic acid'
+         a-Pipecolinate
+         'a-Pipecolinic acid'
+         'Acide pipecolique'
+         'Acide piperidine-carboxylique-2'
+         alpha-Pipecolinate
+         'alpha-Pipecolinic acid'
+         Dihydrobaikiane
+         DL-2-Piperidinecarboxylate
+         'DL-2-Piperidinecarboxylic acid'
+         DL-Homoproline
+         DL-Pipecolate
+         'DL-Pipecolic acid'
+         DL-Pipecolinate
+         'DL-Pipecolinic acid'
+         hexahydro-2-Picolinate
+         'hexahydro-2-Picolinic acid'
+         Hexahydropicolinate
+         'Hexahydropicolinic acid'
+         'Pipecolic acid free base'
+         'Piperidine-2-carboxylic acid'
+         Piperolinate
+         'Piperolinic acid'
+         'L-Pipecolic acid'
+         'Pipecolic acid, (R)-isomer'
+         'Pipecolic acid, ion (1-)'
+         'Pipecolic acid, monopotassium salt'
+         'Pipecolic acid hydrochloride, (+-)-isomer'
+         'Pipecolic acid, (S)-isomer'
+         'Pipecolic acid, 14C-labeled CPD, (+,-)-isomer'
+         'Homopipecolic acid'
+         'Pipecolic acid, (+,-)-isomer'
+         'Pipecolic acid, ion(1-), (+,-)-isomer'
+         'Pipecolic acid, ion(1-), (S)-isomer'
+         Piperidine-2-carboxylate
+         'Pipecolic acid'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:pipecolic_acid.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:pipecolic_acid.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                       
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_pipecolic_acid            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:pipecolic_acid               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:32:34 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:32:34 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:pipecolic_acid.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

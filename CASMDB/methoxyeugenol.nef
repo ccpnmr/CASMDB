@@ -1,0 +1,450 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:49:48.630008
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:49:48.630008-181538415
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_methoxyeugenol`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_methoxyeugenol`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               methoxyeugenol
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FF8C00'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#696969'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FF8C00'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_methoxyeugenol
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  400  34.01937703  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.06644409576  -18.98615498  15.03322205  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  167   .  6.41   .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  11    .  6      .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  25    .  5.983  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  12    .  5.975  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  12    .  5.967  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  32    .  5.958  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  34    .  5.941  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  13    .  5.932  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  13    .  5.924  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  29    .  5.916  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  13    .  5.899  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  113   .  5.382  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  11    .  5.114  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  28    .  5.111  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  23    .  5.11   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  36    .  5.106  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  15    .  5.102  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  16    .  5.082  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  35    .  5.079  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  16    .  5.077  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  19    .  5.076  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  26    .  5.074  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  14    .  5.071  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  23    .  5.068  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  21    .  5.067  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  36    .  5.063  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  17    .  5.059  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  17    .  5.057  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  36    .  5.054  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  14    .  5.052  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  19    .  5.051  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  21    .  5.049  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  9     .  5.046  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  1000  .  3.869  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  16    .  3.328  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  28    .  3.326  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  32    .  3.325  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  42    .  3.322  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  31    .  3.321  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  27    .  3.319  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  16    .  3.318  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  17    .  3.311  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  28    .  3.31   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  32    .  3.308  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  42    .  3.306  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  31    .  3.304  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  27    .  3.302  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  15    .  3.301  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  2310  .  .  .  0  1  1  '(4.752604166666665, 48.125)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  methoxyeugenol  1  1
+         1  1  methoxyeugenol  1  2
+         1  1  methoxyeugenol  1  3
+         1  1  methoxyeugenol  1  4
+         1  1  methoxyeugenol  1  5
+         1  1  methoxyeugenol  1  6
+         1  1  methoxyeugenol  1  7
+         1  1  methoxyeugenol  1  8
+         1  1  methoxyeugenol  1  9
+         1  1  methoxyeugenol  1  10
+         1  1  methoxyeugenol  1  11
+         1  1  methoxyeugenol  1  12
+         1  1  methoxyeugenol  1  13
+         1  1  methoxyeugenol  1  14
+         1  1  methoxyeugenol  1  15
+         1  1  methoxyeugenol  1  16
+         1  1  methoxyeugenol  1  17
+         1  1  methoxyeugenol  1  18
+         1  1  methoxyeugenol  1  19
+         1  1  methoxyeugenol  1  20
+         1  1  methoxyeugenol  1  21
+         1  1  methoxyeugenol  1  22
+         1  1  methoxyeugenol  1  23
+         1  1  methoxyeugenol  1  24
+         1  1  methoxyeugenol  1  25
+         1  1  methoxyeugenol  1  26
+         1  1  methoxyeugenol  1  27
+         1  1  methoxyeugenol  1  28
+         1  1  methoxyeugenol  1  29
+         1  1  methoxyeugenol  1  30
+         1  1  methoxyeugenol  1  31
+         1  1  methoxyeugenol  1  32
+         1  1  methoxyeugenol  1  33
+         1  1  methoxyeugenol  1  34
+         1  1  methoxyeugenol  1  35
+         1  1  methoxyeugenol  1  36
+         1  1  methoxyeugenol  1  37
+         1  1  methoxyeugenol  1  38
+         1  1  methoxyeugenol  1  39
+         1  1  methoxyeugenol  1  40
+         1  1  methoxyeugenol  1  41
+         1  1  methoxyeugenol  1  42
+         1  1  methoxyeugenol  1  43
+         1  1  methoxyeugenol  1  44
+         1  1  methoxyeugenol  1  45
+         1  1  methoxyeugenol  1  46
+         1  1  methoxyeugenol  1  47
+         1  1  methoxyeugenol  1  48
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_methoxyeugenol
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_methoxyeugenol
+      _ccpn_sample.name          pure_methoxyeugenol
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         methoxyeugenol  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_methoxyeugenol.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_methoxyeugenol.metabolite
+      _ccpn_substance.name               methoxyeugenol
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             COC1=CC(CC=C)=CC(OC)=C1O
+      _ccpn_substance.inchi              InChI=1S/C11H14O3/c1-4-5-8-6-9(13-2)11(12)10(7-8)14-3/h4,6-7,12H,1,5H2,2-3H3
+      _ccpn_substance.cas_number         6627-88-9
+      _ccpn_substance.empirical_formula  C11H14O3
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     194.2271
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Methoxyeugenol, also known as 4-allylsyringol, belongs to the class of organic compounds known as methoxyphenols. Methoxyphenols are compounds containing a methoxy group attached to the benzene ring of a phenol moiety. Methoxyeugenol is a sweet, bacon, and burnt tasting compound. Methoxyeugenol has been detected, but not quantified, in herbs and spices. This could make methoxyeugenol a potential biomarker for the consumption of these foods.'
+      _ccpn_substance.hmdb_accession     HMDB0041194
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         2,6-dimethoxy-4-(prop-2-en-1-yl)phenol
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         2,6-Dimethoxy-4-(2-propenyl)-phenol
+         '2,6-Dimethoxy-4-(2-propenyl)phenol, 9ci'
+         2,6-Dimethoxy-4-allylphenol
+         2,6-Dimethoxychavicol
+         4-(2-Propenyl)-2,6-dimethoxyphenol
+         4-Allyl-2,6-dimethoxy-phenol
+         4-Allyl-2,6-dimethoxyphenol
+         '4-Allyl-2,6-dimethoxyphenol, 8ci'
+         4-Allyl-2,6-dimetoxyphenol
+         4-Allylsyringol
+         4-Hydroxy-3,5-dimethoxyallylbenzene
+         N-Allylcyclohexylamine
+         'Phenol, 2,6-dimethoxy-4-(2-propenyl)- (9ci)'
+         'Phenol, 4-(2-propenyl)-2,6-dimethoxy'
+         'Phenol, 4-allyl-2,6-dimethoxy- (8ci)'
+         2,6-Dimethoxy-4-(2-propenyl)phenol
+         6-Methoxyeugenol
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:methoxyeugenol.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:methoxyeugenol.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                       
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_methoxyeugenol            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:methoxyeugenol               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:49:48 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:49:48 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:methoxyeugenol.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

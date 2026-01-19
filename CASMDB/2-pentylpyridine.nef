@@ -1,0 +1,567 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:49:13.955811
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:49:13.955811-1570598256
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_2-pentylpyridine`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_2-pentylpyridine`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               2-pentylpyridine
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FA8072'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FF00FF'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FA8072'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_2-pentylpyridine
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  400  34.01937703  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.06644409576  -18.98615498  15.03322205  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1    1    .  .  123   .  8.527  .  .  .  .  .  1  .  .  .  1
+         2    2    .  .  134   .  8.524  .  .  .  .  .  1  .  .  .  1
+         3    3    .  .  137   .  8.522  .  .  .  .  .  1  .  .  .  1
+         4    4    .  .  128   .  8.519  .  .  .  .  .  1  .  .  .  1
+         5    5    .  .  128   .  8.514  .  .  .  .  .  1  .  .  .  1
+         6    6    .  .  138   .  8.512  .  .  .  .  .  1  .  .  .  1
+         7    7    .  .  136   .  8.51   .  .  .  .  .  1  .  .  .  1
+         8    8    .  .  124   .  8.507  .  .  .  .  .  1  .  .  .  1
+         9    9    .  .  144   .  7.594  .  .  .  .  .  1  .  .  .  1
+         10   10   .  .  144   .  7.59   .  .  .  .  .  1  .  .  .  1
+         11   11   .  .  241   .  7.575  .  .  .  .  .  1  .  .  .  1
+         12   12   .  .  239   .  7.575  .  .  .  .  .  1  .  .  .  1
+         13   13   .  .  236   .  7.571  .  .  .  .  .  1  .  .  .  1
+         14   14   .  .  238   .  7.57   .  .  .  .  .  1  .  .  .  1
+         15   15   .  .  171   .  7.556  .  .  .  .  .  1  .  .  .  1
+         16   16   .  .  166   .  7.551  .  .  .  .  .  1  .  .  .  1
+         17   17   .  .  140   .  7.147  .  .  .  .  .  1  .  .  .  1
+         18   18   .  .  232   .  7.144  .  .  .  .  .  1  .  .  .  1
+         19   19   .  .  225   .  7.144  .  .  .  .  .  1  .  .  .  1
+         20   20   .  .  153   .  7.141  .  .  .  .  .  1  .  .  .  1
+         21   21   .  .  133   .  7.127  .  .  .  .  .  1  .  .  .  1
+         22   22   .  .  208   .  7.125  .  .  .  .  .  1  .  .  .  1
+         23   23   .  .  211   .  7.124  .  .  .  .  .  1  .  .  .  1
+         24   24   .  .  138   .  7.122  .  .  .  .  .  1  .  .  .  1
+         25   25   .  .  78    .  7.1    .  .  .  .  .  1  .  .  .  1
+         26   26   .  .  146   .  7.099  .  .  .  .  .  1  .  .  .  1
+         27   27   .  .  95    .  7.098  .  .  .  .  .  1  .  .  .  1
+         28   28   .  .  87    .  7.097  .  .  .  .  .  1  .  .  .  1
+         29   29   .  .  127   .  7.096  .  .  .  .  .  1  .  .  .  1
+         30   30   .  .  73    .  7.095  .  .  .  .  .  1  .  .  .  1
+         31   31   .  .  81    .  7.087  .  .  .  .  .  1  .  .  .  1
+         32   32   .  .  141   .  7.086  .  .  .  .  .  1  .  .  .  1
+         33   33   .  .  95    .  7.085  .  .  .  .  .  1  .  .  .  1
+         34   34   .  .  89    .  7.084  .  .  .  .  .  1  .  .  .  1
+         35   35   .  .  133   .  7.083  .  .  .  .  .  1  .  .  .  1
+         36   36   .  .  79    .  7.082  .  .  .  .  .  1  .  .  .  1
+         37   37   .  .  81    .  7.081  .  .  .  .  .  1  .  .  .  1
+         38   38   .  .  139   .  7.08   .  .  .  .  .  1  .  .  .  1
+         39   39   .  .  91    .  7.079  .  .  .  .  .  1  .  .  .  1
+         40   40   .  .  83    .  7.078  .  .  .  .  .  1  .  .  .  1
+         41   41   .  .  121   .  7.077  .  .  .  .  .  1  .  .  .  1
+         42   42   .  .  68    .  7.076  .  .  .  .  .  1  .  .  .  1
+         43   43   .  .  74    .  7.069  .  .  .  .  .  1  .  .  .  1
+         44   44   .  .  133   .  7.068  .  .  .  .  .  1  .  .  .  1
+         45   45   .  .  86    .  7.067  .  .  .  .  .  1  .  .  .  1
+         46   46   .  .  79    .  7.066  .  .  .  .  .  1  .  .  .  1
+         47   47   .  .  118   .  7.065  .  .  .  .  .  1  .  .  .  1
+         48   48   .  .  66    .  7.064  .  .  .  .  .  1  .  .  .  1
+         49   49   .  .  305   .  2.798  .  .  .  .  .  1  .  .  .  1
+         50   50   .  .  162   .  2.782  .  .  .  .  .  1  .  .  .  1
+         51   51   .  .  308   .  2.778  .  .  .  .  .  1  .  .  .  1
+         52   52   .  .  147   .  2.774  .  .  .  .  .  1  .  .  .  1
+         53   53   .  .  325   .  2.758  .  .  .  .  .  1  .  .  .  1
+         54   54   .  .  4     .  1.78   .  .  .  .  .  1  .  .  .  1
+         55   55   .  .  10    .  1.774  .  .  .  .  .  1  .  .  .  1
+         56   56   .  .  48    .  1.769  .  .  .  .  .  1  .  .  .  1
+         57   57   .  .  25    .  1.762  .  .  .  .  .  1  .  .  .  1
+         58   58   .  .  38    .  1.756  .  .  .  .  .  1  .  .  .  1
+         59   59   .  .  54    .  1.753  .  .  .  .  .  1  .  .  .  1
+         60   60   .  .  112   .  1.75   .  .  .  .  .  1  .  .  .  1
+         61   61   .  .  80    .  1.748  .  .  .  .  .  1  .  .  .  1
+         62   62   .  .  80    .  1.744  .  .  .  .  .  1  .  .  .  1
+         63   63   .  .  80    .  1.738  .  .  .  .  .  1  .  .  .  1
+         64   64   .  .  89    .  1.735  .  .  .  .  .  1  .  .  .  1
+         65   65   .  .  135   .  1.731  .  .  .  .  .  1  .  .  .  1
+         66   66   .  .  109   .  1.727  .  .  .  .  .  1  .  .  .  1
+         67   67   .  .  87    .  1.724  .  .  .  .  .  1  .  .  .  1
+         68   68   .  .  69    .  1.719  .  .  .  .  .  1  .  .  .  1
+         69   69   .  .  69    .  1.717  .  .  .  .  .  1  .  .  .  1
+         70   70   .  .  75    .  1.716  .  .  .  .  .  1  .  .  .  1
+         71   71   .  .  115   .  1.712  .  .  .  .  .  1  .  .  .  1
+         72   72   .  .  67    .  1.709  .  .  .  .  .  1  .  .  .  1
+         73   73   .  .  51    .  1.705  .  .  .  .  .  1  .  .  .  1
+         74   74   .  .  28    .  1.7    .  .  .  .  .  1  .  .  .  1
+         75   75   .  .  29    .  1.695  .  .  .  .  .  1  .  .  .  1
+         76   76   .  .  51    .  1.693  .  .  .  .  .  1  .  .  .  1
+         77   77   .  .  13    .  1.687  .  .  .  .  .  1  .  .  .  1
+         78   78   .  .  6     .  1.682  .  .  .  .  .  1  .  .  .  1
+         79   79   .  .  8     .  1.408  .  .  .  .  .  1  .  .  .  1
+         80   80   .  .  11    .  1.399  .  .  .  .  .  1  .  .  .  1
+         81   81   .  .  16    .  1.391  .  .  .  .  .  1  .  .  .  1
+         82   82   .  .  18    .  1.387  .  .  .  .  .  1  .  .  .  1
+         83   83   .  .  21    .  1.385  .  .  .  .  .  1  .  .  .  1
+         84   84   .  .  45    .  1.38   .  .  .  .  .  1  .  .  .  1
+         85   85   .  .  50    .  1.374  .  .  .  .  .  1  .  .  .  1
+         86   86   .  .  110   .  1.369  .  .  .  .  .  1  .  .  .  1
+         87   87   .  .  489   .  1.363  .  .  .  .  .  1  .  .  .  1
+         88   88   .  .  300   .  1.355  .  .  .  .  .  1  .  .  .  1
+         89   89   .  .  273   .  1.353  .  .  .  .  .  1  .  .  .  1
+         90   90   .  .  239   .  1.351  .  .  .  .  .  1  .  .  .  1
+         91   91   .  .  671   .  1.345  .  .  .  .  .  1  .  .  .  1
+         92   92   .  .  190   .  1.338  .  .  .  .  .  1  .  .  .  1
+         93   93   .  .  218   .  1.337  .  .  .  .  .  1  .  .  .  1
+         94   94   .  .  158   .  1.335  .  .  .  .  .  1  .  .  .  1
+         95   95   .  .  200   .  1.327  .  .  .  .  .  1  .  .  .  1
+         96   96   .  .  52    .  1.321  .  .  .  .  .  1  .  .  .  1
+         97   97   .  .  17    .  1.315  .  .  .  .  .  1  .  .  .  1
+         98   98   .  .  21    .  1.31   .  .  .  .  .  1  .  .  .  1
+         99   99   .  .  23    .  1.308  .  .  .  .  .  1  .  .  .  1
+         100  100  .  .  12    .  1.3    .  .  .  .  .  1  .  .  .  1
+         101  101  .  .  38    .  0.918  .  .  .  .  .  1  .  .  .  1
+         102  102  .  .  280   .  0.913  .  .  .  .  .  1  .  .  .  1
+         103  103  .  .  146   .  0.91   .  .  .  .  .  1  .  .  .  1
+         104  104  .  .  129   .  0.906  .  .  .  .  .  1  .  .  .  1
+         105  105  .  .  199   .  0.901  .  .  .  .  .  1  .  .  .  1
+         106  106  .  .  239   .  0.897  .  .  .  .  .  1  .  .  .  1
+         107  107  .  .  1000  .  0.895  .  .  .  .  .  1  .  .  .  1
+         108  108  .  .  147   .  0.888  .  .  .  .  .  1  .  .  .  1
+         109  109  .  .  114   .  0.883  .  .  .  .  .  1  .  .  .  1
+         110  110  .  .  177   .  0.879  .  .  .  .  .  1  .  .  .  1
+         111  111  .  .  231   .  0.877  .  .  .  .  .  1  .  .  .  1
+         112  112  .  .  38    .  0.872  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  15081  .  .  .  0  1  1  '(4.0478482142857155, 134.65178571428572)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  2-pentylpyridine  1  1
+         1  1  2-pentylpyridine  1  2
+         1  1  2-pentylpyridine  1  3
+         1  1  2-pentylpyridine  1  4
+         1  1  2-pentylpyridine  1  5
+         1  1  2-pentylpyridine  1  6
+         1  1  2-pentylpyridine  1  7
+         1  1  2-pentylpyridine  1  8
+         1  1  2-pentylpyridine  1  9
+         1  1  2-pentylpyridine  1  10
+         1  1  2-pentylpyridine  1  11
+         1  1  2-pentylpyridine  1  12
+         1  1  2-pentylpyridine  1  13
+         1  1  2-pentylpyridine  1  14
+         1  1  2-pentylpyridine  1  15
+         1  1  2-pentylpyridine  1  16
+         1  1  2-pentylpyridine  1  17
+         1  1  2-pentylpyridine  1  18
+         1  1  2-pentylpyridine  1  19
+         1  1  2-pentylpyridine  1  20
+         1  1  2-pentylpyridine  1  21
+         1  1  2-pentylpyridine  1  22
+         1  1  2-pentylpyridine  1  23
+         1  1  2-pentylpyridine  1  24
+         1  1  2-pentylpyridine  1  25
+         1  1  2-pentylpyridine  1  26
+         1  1  2-pentylpyridine  1  27
+         1  1  2-pentylpyridine  1  28
+         1  1  2-pentylpyridine  1  29
+         1  1  2-pentylpyridine  1  30
+         1  1  2-pentylpyridine  1  31
+         1  1  2-pentylpyridine  1  32
+         1  1  2-pentylpyridine  1  33
+         1  1  2-pentylpyridine  1  34
+         1  1  2-pentylpyridine  1  35
+         1  1  2-pentylpyridine  1  36
+         1  1  2-pentylpyridine  1  37
+         1  1  2-pentylpyridine  1  38
+         1  1  2-pentylpyridine  1  39
+         1  1  2-pentylpyridine  1  40
+         1  1  2-pentylpyridine  1  41
+         1  1  2-pentylpyridine  1  42
+         1  1  2-pentylpyridine  1  43
+         1  1  2-pentylpyridine  1  44
+         1  1  2-pentylpyridine  1  45
+         1  1  2-pentylpyridine  1  46
+         1  1  2-pentylpyridine  1  47
+         1  1  2-pentylpyridine  1  48
+         1  1  2-pentylpyridine  1  49
+         1  1  2-pentylpyridine  1  50
+         1  1  2-pentylpyridine  1  51
+         1  1  2-pentylpyridine  1  52
+         1  1  2-pentylpyridine  1  53
+         1  1  2-pentylpyridine  1  54
+         1  1  2-pentylpyridine  1  55
+         1  1  2-pentylpyridine  1  56
+         1  1  2-pentylpyridine  1  57
+         1  1  2-pentylpyridine  1  58
+         1  1  2-pentylpyridine  1  59
+         1  1  2-pentylpyridine  1  60
+         1  1  2-pentylpyridine  1  61
+         1  1  2-pentylpyridine  1  62
+         1  1  2-pentylpyridine  1  63
+         1  1  2-pentylpyridine  1  64
+         1  1  2-pentylpyridine  1  65
+         1  1  2-pentylpyridine  1  66
+         1  1  2-pentylpyridine  1  67
+         1  1  2-pentylpyridine  1  68
+         1  1  2-pentylpyridine  1  69
+         1  1  2-pentylpyridine  1  70
+         1  1  2-pentylpyridine  1  71
+         1  1  2-pentylpyridine  1  72
+         1  1  2-pentylpyridine  1  73
+         1  1  2-pentylpyridine  1  74
+         1  1  2-pentylpyridine  1  75
+         1  1  2-pentylpyridine  1  76
+         1  1  2-pentylpyridine  1  77
+         1  1  2-pentylpyridine  1  78
+         1  1  2-pentylpyridine  1  79
+         1  1  2-pentylpyridine  1  80
+         1  1  2-pentylpyridine  1  81
+         1  1  2-pentylpyridine  1  82
+         1  1  2-pentylpyridine  1  83
+         1  1  2-pentylpyridine  1  84
+         1  1  2-pentylpyridine  1  85
+         1  1  2-pentylpyridine  1  86
+         1  1  2-pentylpyridine  1  87
+         1  1  2-pentylpyridine  1  88
+         1  1  2-pentylpyridine  1  89
+         1  1  2-pentylpyridine  1  90
+         1  1  2-pentylpyridine  1  91
+         1  1  2-pentylpyridine  1  92
+         1  1  2-pentylpyridine  1  93
+         1  1  2-pentylpyridine  1  94
+         1  1  2-pentylpyridine  1  95
+         1  1  2-pentylpyridine  1  96
+         1  1  2-pentylpyridine  1  97
+         1  1  2-pentylpyridine  1  98
+         1  1  2-pentylpyridine  1  99
+         1  1  2-pentylpyridine  1  100
+         1  1  2-pentylpyridine  1  101
+         1  1  2-pentylpyridine  1  102
+         1  1  2-pentylpyridine  1  103
+         1  1  2-pentylpyridine  1  104
+         1  1  2-pentylpyridine  1  105
+         1  1  2-pentylpyridine  1  106
+         1  1  2-pentylpyridine  1  107
+         1  1  2-pentylpyridine  1  108
+         1  1  2-pentylpyridine  1  109
+         1  1  2-pentylpyridine  1  110
+         1  1  2-pentylpyridine  1  111
+         1  1  2-pentylpyridine  1  112
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_2-pentylpyridine
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_2-pentylpyridine
+      _ccpn_sample.name          pure_2-pentylpyridine
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         2-pentylpyridine  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_2-pentylpyridine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_2-pentylpyridine.metabolite
+      _ccpn_substance.name               2-pentylpyridine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCCCCC1=NC=CC=C1
+      _ccpn_substance.inchi              InChI=1S/C10H15N/c1-2-3-4-7-10-8-5-6-9-11-10/h5-6,8-9H,2-4,7H2,1H3
+      _ccpn_substance.cas_number         2294-76-0
+      _ccpn_substance.empirical_formula  C10H15N
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     149.2328
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            '2-Pentylpyridine is found in animal foods. 2-Pentylpyridine is maillard produced formed by thermal interaction of KCX33-O and aminoacids. 2-Pentylpyridine is a major contributor to the unpalatable taste of soy flour and protein isolates. The major odour active basic compound in roast lamb fat. Also present in aroma of grilled/fried chicken, pork and beef, roasted sesame seeds, roasted peanuts roasted filbert, ambrette seed oil, bell pepper and coriander oil. 2-Pentylpyridine is a flavouring ingredient'
+      _ccpn_substance.hmdb_accession     HMDB0034893
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         2-pentylpyridine
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '2-Amyl pyridine'
+         2-Amylpyridine
+         2-N-Amylpyridine
+         2-N-Pentylpyridine
+         2-Pentyl-pyridine
+         'FEMA 3383'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:2-pentylpyridine.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:2-pentylpyridine.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                         
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_2-pentylpyridine            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:2-pentylpyridine               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:49:13 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:49:13 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:2-pentylpyridine.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

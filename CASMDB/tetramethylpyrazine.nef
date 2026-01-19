@@ -1,0 +1,119 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:49:28.712671
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:49:28.712671-1517996326
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_ccpn_substance_tetramethylpyrazine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_tetramethylpyrazine.metabolite
+      _ccpn_substance.name               tetramethylpyrazine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CC1=NC(C)=C(C)N=C1C
+      _ccpn_substance.inchi              InChI=1S/C8H12N2/c1-5-6(2)10-8(4)7(3)9-5/h1-4H3
+      _ccpn_substance.cas_number         1124-11-4
+      _ccpn_substance.empirical_formula  C8H12N2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     136.1943
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Tetramethylpyrazine, or 2,3,5,6-tetramethylpyrazine, or TMP  and also known as FEMA 3237, is an alkylpyrazine and belongs to the class of organic compounds known as pyrazines. Pyrazines are compounds containing a pyrazine ring, which is a six-member aromatic heterocycle, that consists of two nitrogen atoms (at positions 1 and 4) and four carbon atoms. Tetramethylpyrazine is a moderately basic compound with white crystals that are soluble in alcohol, fixed oils, propylene glycol and water. Its odor is described as nutty, musty and vanilla with dry, brown cocoa nuances and it taste is described as nutty, musty, cocoa, drying, peanut-like with raw coffee notes. Tetramethylpyrazine has been detected in roasted beef, cheddar cheese, dairy products, red and yellow bell peppers (c. annuum), potato, filberts, boiled egg, coconut endosperm, cocoa products, green tea, tea leaf, soybean products, soybean seed, macadamia nut, peanut, meat, guava fruit, shrimp, rum and whiskey. This could make tetramethylpyrazine a potential biomarker for the consumption of these foods. It has been used as a perfuming agent in soaps, detergents, toiletries, fabric softeners, bleach, alcoholic beverages, and fine fragrances. Its biosynthesis in Bacillus involves the amination of acetoin, the latter being derived from pyruvate (doi:10.1038/1951103a0). It exhibits potential nootropic (improved executive function PMID:23916742) and anti-inflammatory activities against induced cerebral ischemic in rats (PMID:23644042). '
+      _ccpn_substance.hmdb_accession     HMDB0036584
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         tetramethylpyrazine
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         2,3,5,6,-Tetramethyl-1,4-pyrazine
+         2,3,5,6-Tetramethylpyrazine
+         'FEMA 3237'
+         'FEMA no. 3237'
+         Liqustrazine
+         TMP
+         TMPZ
+         Chuanxiongzine
+         Ligustrazine
+         'Tetramethyl pyrazine'
+         'Tetramethylpyrazine hydrochloride'
+         2356-Tetramethyl-pyrazine
+         2356-Tetramethylpyrazine
+         Ligustizine
+         Tetramethylpyrazin
+         Tetrapyrazine
+         TMP?
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         Project:default  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

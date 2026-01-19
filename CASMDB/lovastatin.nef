@@ -1,0 +1,538 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:52:32.059250
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:52:32.059250-400380858
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_lovastatin`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_lovastatin`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               lovastatin
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FA8072'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FF00FF'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FA8072'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_lovastatin
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2361.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8779548018
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1    1    .  .  0.5729345   .  5.96613   .  .  .  .  .  1  .  .  .  1
+         2    2    .  .  0.7004208   .  5.946791  .  .  .  .  .  1  .  .  .  1
+         3    3    .  .  0.3462647   .  5.797401  .  .  .  .  .  1  .  .  .  1
+         4    4    .  .  0.3587099   .  5.785295  .  .  .  .  .  1  .  .  .  1
+         5    5    .  .  0.2883371   .  5.778319  .  .  .  .  .  1  .  .  .  1
+         6    6    .  .  0.2749819   .  5.76618   .  .  .  .  .  1  .  .  .  1
+         7    7    .  .  0.4691191   .  5.502678  .  .  .  .  .  1  .  .  .  1
+         8    8    .  .  0.4543052   .  5.231381  .  .  .  .  .  1  .  .  .  1
+         9    9    .  .  0.4290165   .  5.22608   .  .  .  .  .  1  .  .  .  1
+         10   10   .  .  0.8704095   .  5.198478  .  .  .  .  .  1  .  .  .  1
+         11   11   .  .  0.8440265   .  5.192017  .  .  .  .  .  1  .  .  .  1
+         12   12   .  .  0.1125513   .  4.479985  .  .  .  .  .  1  .  .  .  1
+         13   13   .  .  0.1297996   .  4.472474  .  .  .  .  .  1  .  .  .  1
+         14   14   .  .  0.1826541   .  4.464912  .  .  .  .  .  1  .  .  .  1
+         15   15   .  .  0.1694245   .  4.45745   .  .  .  .  .  1  .  .  .  1
+         16   16   .  .  0.1247559   .  4.449673  .  .  .  .  .  1  .  .  .  1
+         17   17   .  .  0.1111699   .  4.442005  .  .  .  .  .  1  .  .  .  1
+         18   18   .  .  0.2298137   .  4.105571  .  .  .  .  .  1  .  .  .  1
+         19   19   .  .  0.3828827   .  4.098355  .  .  .  .  .  1  .  .  .  1
+         20   20   .  .  0.3763076   .  4.091299  .  .  .  .  .  1  .  .  .  1
+         21   21   .  .  0.2092177   .  4.083962  .  .  .  .  .  1  .  .  .  1
+         22   22   .  .  0.4126555   .  2.645026  .  .  .  .  .  1  .  .  .  1
+         23   23   .  .  0.4234814   .  2.63599   .  .  .  .  .  1  .  .  .  1
+         24   24   .  .  0.5561303   .  2.610429  .  .  .  .  .  1  .  .  .  1
+         25   25   .  .  0.5154621   .  2.601415  .  .  .  .  .  1  .  .  .  1
+         26   26   .  .  0.1164453   .  2.510995  .  .  .  .  .  1  .  .  .  1
+         27   27   .  .  0.22207     .  2.507468  .  .  .  .  .  1  .  .  .  1
+         28   28   .  .  0.2845381   .  2.503837  .  .  .  .  .  1  .  .  .  1
+         29   29   .  .  0.1955107   .  2.500233  .  .  .  .  .  1  .  .  .  1
+         30   30   .  .  0.4945702   .  2.400131  .  .  .  .  .  1  .  .  .  1
+         31   31   .  .  0.5387609   .  2.396819  .  .  .  .  .  1  .  .  .  1
+         32   32   .  .  0.5391288   .  2.393578  .  .  .  .  .  1  .  .  .  1
+         33   33   .  .  0.485626    .  2.390205  .  .  .  .  .  1  .  .  .  1
+         34   34   .  .  0.4413435   .  2.36554   .  .  .  .  .  1  .  .  .  1
+         35   35   .  .  0.4343773   .  2.362345  .  .  .  .  .  1  .  .  .  1
+         36   36   .  .  0.412719    .  2.358839  .  .  .  .  .  1  .  .  .  1
+         37   37   .  .  0.4504425   .  2.35535   .  .  .  .  .  1  .  .  .  1
+         38   38   .  .  0.2623844   .  2.341345  .  .  .  .  .  1  .  .  .  1
+         39   39   .  .  0.4785219   .  2.319394  .  .  .  .  .  1  .  .  .  1
+         40   40   .  .  0.5108168   .  2.305995  .  .  .  .  .  1  .  .  .  1
+         41   41   .  .  0.6583164   .  2.29261   .  .  .  .  .  1  .  .  .  1
+         42   42   .  .  0.2693438   .  2.27856   .  .  .  .  .  1  .  .  .  1
+         43   43   .  .  0.06285348  .  2.264691  .  .  .  .  .  1  .  .  .  1
+         44   44   .  .  0.1401556   .  1.959629  .  .  .  .  .  1  .  .  .  1
+         45   45   .  .  0.1517501   .  1.955358  .  .  .  .  .  1  .  .  .  1
+         46   46   .  .  0.1465153   .  1.943601  .  .  .  .  .  1  .  .  .  1
+         47   47   .  .  0.1603384   .  1.939166  .  .  .  .  .  1  .  .  .  1
+         48   48   .  .  0.2623483   .  1.929835  .  .  .  .  .  1  .  .  .  1
+         49   49   .  .  0.2440245   .  1.925699  .  .  .  .  .  1  .  .  .  1
+         50   50   .  .  0.2291542   .  1.913839  .  .  .  .  .  1  .  .  .  1
+         51   51   .  .  0.2113306   .  1.909854  .  .  .  .  .  1  .  .  .  1
+         52   52   .  .  0.3133667   .  1.843458  .  .  .  .  .  1  .  .  .  1
+         53   53   .  .  0.3210575   .  1.83635   .  .  .  .  .  1  .  .  .  1
+         54   54   .  .  0.2056228   .  1.813745  .  .  .  .  .  1  .  .  .  1
+         55   55   .  .  0.1921131   .  1.806704  .  .  .  .  .  1  .  .  .  1
+         56   56   .  .  0.1964053   .  1.770772  .  .  .  .  .  1  .  .  .  1
+         57   57   .  .  0.1271545   .  1.763296  .  .  .  .  .  1  .  .  .  1
+         58   58   .  .  0.1814228   .  1.752777  .  .  .  .  .  1  .  .  .  1
+         59   59   .  .  0.2920664   .  1.745761  .  .  .  .  .  1  .  .  .  1
+         60   60   .  .  0.09556967  .  1.720197  .  .  .  .  .  1  .  .  .  1
+         61   61   .  .  0.2213499   .  1.70383   .  .  .  .  .  1  .  .  .  1
+         62   62   .  .  0.1962139   .  1.680837  .  .  .  .  .  1  .  .  .  1
+         63   63   .  .  0.1075863   .  1.664379  .  .  .  .  .  1  .  .  .  1
+         64   64   .  .  0.2391391   .  1.6481    .  .  .  .  .  1  .  .  .  1
+         65   65   .  .  0.2446184   .  1.642249  .  .  .  .  .  1  .  .  .  1
+         66   66   .  .  0.4821237   .  1.619806  .  .  .  .  .  1  .  .  .  1
+         67   67   .  .  0.2812177   .  1.614283  .  .  .  .  .  1  .  .  .  1
+         68   68   .  .  0.3854796   .  1.597545  .  .  .  .  .  1  .  .  .  1
+         69   69   .  .  0.3507571   .  1.591337  .  .  .  .  .  1  .  .  .  1
+         70   70   .  .  0.330355    .  1.576691  .  .  .  .  .  1  .  .  .  1
+         71   71   .  .  0.3766034   .  1.561909  .  .  .  .  .  1  .  .  .  1
+         72   72   .  .  0.3433493   .  1.549773  .  .  .  .  .  1  .  .  .  1
+         73   73   .  .  0.2900968   .  1.54714   .  .  .  .  .  1  .  .  .  1
+         74   74   .  .  0.4620523   .  1.534957  .  .  .  .  .  1  .  .  .  1
+         75   75   .  .  0.2904932   .  1.520125  .  .  .  .  .  1  .  .  .  1
+         76   76   .  .  0.07350634  .  1.505339  .  .  .  .  .  1  .  .  .  1
+         77   77   .  .  0.06850595  .  1.432446  .  .  .  .  .  1  .  .  .  1
+         78   78   .  .  0.2422396   .  1.417554  .  .  .  .  .  1  .  .  .  1
+         79   79   .  .  0.3228806   .  1.404891  .  .  .  .  .  1  .  .  .  1
+         80   80   .  .  0.2955382   .  1.402826  .  .  .  .  .  1  .  .  .  1
+         81   81   .  .  0.4453594   .  1.390259  .  .  .  .  .  1  .  .  .  1
+         82   82   .  .  0.3556444   .  1.375674  .  .  .  .  .  1  .  .  .  1
+         83   83   .  .  0.2758762   .  1.363037  .  .  .  .  .  1  .  .  .  1
+         84   84   .  .  0.2360331   .  1.348973  .  .  .  .  .  1  .  .  .  1
+         85   85   .  .  0.2270714   .  1.330534  .  .  .  .  .  1  .  .  .  1
+         86   86   .  .  0.2362603   .  1.310083  .  .  .  .  .  1  .  .  .  1
+         87   87   .  .  0.2142393   .  1.302649  .  .  .  .  .  1  .  .  .  1
+         88   88   .  .  0.2577609   .  1.279732  .  .  .  .  .  1  .  .  .  1
+         89   89   .  .  0.3316675   .  1.262425  .  .  .  .  .  1  .  .  .  1
+         90   90   .  .  0.1700331   .  1.2538    .  .  .  .  .  1  .  .  .  1
+         91   91   .  .  0.2259678   .  1.245303  .  .  .  .  .  1  .  .  .  1
+         92   92   .  .  0.2350647   .  1.23376   .  .  .  .  .  1  .  .  .  1
+         93   93   .  .  0.1014354   .  1.22258   .  .  .  .  .  1  .  .  .  1
+         94   94   .  .  3.684708    .  1.029202  .  .  .  .  .  1  .  .  .  1
+         95   95   .  .  2.49445     .  1.022498  .  .  .  .  .  1  .  .  .  1
+         96   96   .  .  3.707298    .  1.015381  .  .  .  .  .  1  .  .  .  1
+         97   97   .  .  2.26764     .  1.007738  .  .  .  .  .  1  .  .  .  1
+         98   98   .  .  2.191832    .  0.843069  .  .  .  .  .  1  .  .  .  1
+         99   99   .  .  2.148181    .  0.832121  .  .  .  .  .  1  .  .  .  1
+         100  100  .  .  2.375404    .  0.829204  .  .  .  .  .  1  .  .  .  1
+         101  101  .  .  3.304496    .  0.817488  .  .  .  .  .  1  .  .  .  1
+         102  102  .  .  1.396485    .  0.802592  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  52.36001074  .  .  .  0  1  1  '(2.409229323529412, 0.5133334386274511)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  lovastatin  1  1
+         1  1  lovastatin  1  2
+         1  1  lovastatin  1  3
+         1  1  lovastatin  1  4
+         1  1  lovastatin  1  5
+         1  1  lovastatin  1  6
+         1  1  lovastatin  1  7
+         1  1  lovastatin  1  8
+         1  1  lovastatin  1  9
+         1  1  lovastatin  1  10
+         1  1  lovastatin  1  11
+         1  1  lovastatin  1  12
+         1  1  lovastatin  1  13
+         1  1  lovastatin  1  14
+         1  1  lovastatin  1  15
+         1  1  lovastatin  1  16
+         1  1  lovastatin  1  17
+         1  1  lovastatin  1  18
+         1  1  lovastatin  1  19
+         1  1  lovastatin  1  20
+         1  1  lovastatin  1  21
+         1  1  lovastatin  1  22
+         1  1  lovastatin  1  23
+         1  1  lovastatin  1  24
+         1  1  lovastatin  1  25
+         1  1  lovastatin  1  26
+         1  1  lovastatin  1  27
+         1  1  lovastatin  1  28
+         1  1  lovastatin  1  29
+         1  1  lovastatin  1  30
+         1  1  lovastatin  1  31
+         1  1  lovastatin  1  32
+         1  1  lovastatin  1  33
+         1  1  lovastatin  1  34
+         1  1  lovastatin  1  35
+         1  1  lovastatin  1  36
+         1  1  lovastatin  1  37
+         1  1  lovastatin  1  38
+         1  1  lovastatin  1  39
+         1  1  lovastatin  1  40
+         1  1  lovastatin  1  41
+         1  1  lovastatin  1  42
+         1  1  lovastatin  1  43
+         1  1  lovastatin  1  44
+         1  1  lovastatin  1  45
+         1  1  lovastatin  1  46
+         1  1  lovastatin  1  47
+         1  1  lovastatin  1  48
+         1  1  lovastatin  1  49
+         1  1  lovastatin  1  50
+         1  1  lovastatin  1  51
+         1  1  lovastatin  1  52
+         1  1  lovastatin  1  53
+         1  1  lovastatin  1  54
+         1  1  lovastatin  1  55
+         1  1  lovastatin  1  56
+         1  1  lovastatin  1  57
+         1  1  lovastatin  1  58
+         1  1  lovastatin  1  59
+         1  1  lovastatin  1  60
+         1  1  lovastatin  1  61
+         1  1  lovastatin  1  62
+         1  1  lovastatin  1  63
+         1  1  lovastatin  1  64
+         1  1  lovastatin  1  65
+         1  1  lovastatin  1  66
+         1  1  lovastatin  1  67
+         1  1  lovastatin  1  68
+         1  1  lovastatin  1  69
+         1  1  lovastatin  1  70
+         1  1  lovastatin  1  71
+         1  1  lovastatin  1  72
+         1  1  lovastatin  1  73
+         1  1  lovastatin  1  74
+         1  1  lovastatin  1  75
+         1  1  lovastatin  1  76
+         1  1  lovastatin  1  77
+         1  1  lovastatin  1  78
+         1  1  lovastatin  1  79
+         1  1  lovastatin  1  80
+         1  1  lovastatin  1  81
+         1  1  lovastatin  1  82
+         1  1  lovastatin  1  83
+         1  1  lovastatin  1  84
+         1  1  lovastatin  1  85
+         1  1  lovastatin  1  86
+         1  1  lovastatin  1  87
+         1  1  lovastatin  1  88
+         1  1  lovastatin  1  89
+         1  1  lovastatin  1  90
+         1  1  lovastatin  1  91
+         1  1  lovastatin  1  92
+         1  1  lovastatin  1  93
+         1  1  lovastatin  1  94
+         1  1  lovastatin  1  95
+         1  1  lovastatin  1  96
+         1  1  lovastatin  1  97
+         1  1  lovastatin  1  98
+         1  1  lovastatin  1  99
+         1  1  lovastatin  1  100
+         1  1  lovastatin  1  101
+         1  1  lovastatin  1  102
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_lovastatin
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_lovastatin
+      _ccpn_sample.name          pure_lovastatin
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         lovastatin  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_lovastatin.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_lovastatin.metabolite
+      _ccpn_substance.name               lovastatin
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCC(C)C(=O)OC1CC(C)C=C2C=CC(C)C(CCC3CC(O)CC(=O)O3)C21
+      _ccpn_substance.inchi              
+;InChI=1S/C24H36O5/c1-5-15(3)24(27)29-21-11-14(2)10-17-7-6-16(4)20(23(17)21)9-8-19-12-18(25)13-22(26)28-19/h6-7,10,14-16,18-21,23,25H,5,8-9,11-13H2,1-4H3/t14-,15-,16-,18+,19+,20-,21-,23-/m0/s1
+; 
+      _ccpn_substance.cas_number         .
+      _ccpn_substance.empirical_formula  C24H36O5
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     404.53964
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            ''
+      _ccpn_substance.hmdb_accession     .
+      _ccpn_substance.bmrb_accession     bmse001335
+      _ccpn_substance.iupac_name         .
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:lovastatin.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:lovastatin.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                   
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_lovastatin            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:lovastatin               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:52:31 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:52:31 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:lovastatin.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

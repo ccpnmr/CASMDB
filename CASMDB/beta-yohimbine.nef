@@ -1,0 +1,530 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:52:03.654976
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:52:03.654976-84918469
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_beta-yohimbine`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_beta-yohimbine`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               beta-yohimbine
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#4169E1'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#20B2AA'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#4169E1'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_beta-yohimbine
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2273.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8458221838
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  1.45   .  10.7236  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  7.32   .  7.3726   .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.16   .  7.3675   .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.17   .  7.3664   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.17   .  7.3655   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.17   .  7.3646   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.16   .  7.3637   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.15   .  7.3626   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  1.09   .  7.3543   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  1.14   .  7.3389   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  1.2    .  7.2779   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  1.33   .  7.2619   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.6    .  7.024    .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.57   .  7.0223   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  1.14   .  7.0081   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.75   .  6.994    .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.9    .  6.9505   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  1.27   .  6.9349   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.57   .  6.9208   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.56   .  4.9218   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.53   .  4.9165   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.96   .  3.9838   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  10.34  .  3.5438   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.24   .  3.394    .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  15     .  3.3593   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.9    .  3.337    .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.6    .  3.2225   .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.59   .  3.2012   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.44   .  2.9851   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.49   .  2.9748   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.5    .  2.963    .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.47   .  2.9526   .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.52   .  2.8735   .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.68   .  2.8678   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.7    .  2.8531   .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.54   .  2.8476   .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.17   .  2.7907   .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.18   .  2.7867   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.19   .  2.7797   .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.2    .  2.775    .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.25   .  2.7678   .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.36   .  2.7614   .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.42   .  2.7567   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.34   .  2.7516   .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.26   .  2.7456   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.33   .  2.7383   .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.31   .  2.7339   .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.28   .  2.7269   .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.26   .  2.7231   .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.87   .  2.7009   .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  0.59   .  2.594    .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  0.42   .  2.5716   .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  0.42   .  2.5677   .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  1.64   .  2.5115   .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  2.06   .  2.5081   .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  1.42   .  2.5046   .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  0.35   .  2.4868   .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  0.39   .  2.4787   .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  0.65   .  2.4642   .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  0.56   .  2.4561   .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  0.33   .  2.4416   .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  0.23   .  2.4336   .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  0.59   .  2.1419   .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  0.42   .  2.1362   .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  0.44   .  2.1224   .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  0.62   .  2.117    .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  0.4    .  2.0228   .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  0.95   .  2.0021   .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  0.88   .  1.9816   .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  0.31   .  1.9672   .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  0.4    .  1.9607   .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  0.3    .  1.9535   .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  0.27   .  1.9461   .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  0.37   .  1.9394   .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  0.27   .  1.932    .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  0.2    .  1.9184   .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  0.33   .  1.9066   .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  0.48   .  1.8975   .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  0.42   .  1.8899   .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  0.54   .  1.8815   .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  0.68   .  1.8719   .  .  .  .  .  1  .  .  .  1
+         82  82  .  .  0.63   .  1.8662   .  .  .  .  .  1  .  .  .  1
+         83  83  .  .  0.57   .  1.8604   .  .  .  .  .  1  .  .  .  1
+         84  84  .  .  0.33   .  1.8439   .  .  .  .  .  1  .  .  .  1
+         85  85  .  .  0.24   .  1.8347   .  .  .  .  .  1  .  .  .  1
+         86  86  .  .  0.49   .  1.6184   .  .  .  .  .  1  .  .  .  1
+         87  87  .  .  0.4    .  1.5951   .  .  .  .  .  1  .  .  .  1
+         88  88  .  .  0.12   .  1.3945   .  .  .  .  .  1  .  .  .  1
+         89  89  .  .  0.32   .  1.376    .  .  .  .  .  1  .  .  .  1
+         90  90  .  .  0.3    .  1.3697   .  .  .  .  .  1  .  .  .  1
+         91  91  .  .  0.46   .  1.3488   .  .  .  .  .  1  .  .  .  1
+         92  92  .  .  0.48   .  1.3412   .  .  .  .  .  1  .  .  .  1
+         93  93  .  .  0.77   .  1.3303   .  .  .  .  .  1  .  .  .  1
+         94  94  .  .  0.41   .  1.3167   .  .  .  .  .  1  .  .  .  1
+         95  95  .  .  0.33   .  1.2747   .  .  .  .  .  1  .  .  .  1
+         96  96  .  .  0.77   .  1.2505   .  .  .  .  .  1  .  .  .  1
+         97  97  .  .  0.76   .  1.2271   .  .  .  .  .  1  .  .  .  1
+         98  98  .  .  0.28   .  1.203    .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  84.38  .  .  .  0  1  1  '(3.3547775510204083, 0.8610204081632655)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  beta-yohimbine  1  1
+         1  1  beta-yohimbine  1  2
+         1  1  beta-yohimbine  1  3
+         1  1  beta-yohimbine  1  4
+         1  1  beta-yohimbine  1  5
+         1  1  beta-yohimbine  1  6
+         1  1  beta-yohimbine  1  7
+         1  1  beta-yohimbine  1  8
+         1  1  beta-yohimbine  1  9
+         1  1  beta-yohimbine  1  10
+         1  1  beta-yohimbine  1  11
+         1  1  beta-yohimbine  1  12
+         1  1  beta-yohimbine  1  13
+         1  1  beta-yohimbine  1  14
+         1  1  beta-yohimbine  1  15
+         1  1  beta-yohimbine  1  16
+         1  1  beta-yohimbine  1  17
+         1  1  beta-yohimbine  1  18
+         1  1  beta-yohimbine  1  19
+         1  1  beta-yohimbine  1  20
+         1  1  beta-yohimbine  1  21
+         1  1  beta-yohimbine  1  22
+         1  1  beta-yohimbine  1  23
+         1  1  beta-yohimbine  1  24
+         1  1  beta-yohimbine  1  25
+         1  1  beta-yohimbine  1  26
+         1  1  beta-yohimbine  1  27
+         1  1  beta-yohimbine  1  28
+         1  1  beta-yohimbine  1  29
+         1  1  beta-yohimbine  1  30
+         1  1  beta-yohimbine  1  31
+         1  1  beta-yohimbine  1  32
+         1  1  beta-yohimbine  1  33
+         1  1  beta-yohimbine  1  34
+         1  1  beta-yohimbine  1  35
+         1  1  beta-yohimbine  1  36
+         1  1  beta-yohimbine  1  37
+         1  1  beta-yohimbine  1  38
+         1  1  beta-yohimbine  1  39
+         1  1  beta-yohimbine  1  40
+         1  1  beta-yohimbine  1  41
+         1  1  beta-yohimbine  1  42
+         1  1  beta-yohimbine  1  43
+         1  1  beta-yohimbine  1  44
+         1  1  beta-yohimbine  1  45
+         1  1  beta-yohimbine  1  46
+         1  1  beta-yohimbine  1  47
+         1  1  beta-yohimbine  1  48
+         1  1  beta-yohimbine  1  49
+         1  1  beta-yohimbine  1  50
+         1  1  beta-yohimbine  1  51
+         1  1  beta-yohimbine  1  52
+         1  1  beta-yohimbine  1  53
+         1  1  beta-yohimbine  1  54
+         1  1  beta-yohimbine  1  55
+         1  1  beta-yohimbine  1  56
+         1  1  beta-yohimbine  1  57
+         1  1  beta-yohimbine  1  58
+         1  1  beta-yohimbine  1  59
+         1  1  beta-yohimbine  1  60
+         1  1  beta-yohimbine  1  61
+         1  1  beta-yohimbine  1  62
+         1  1  beta-yohimbine  1  63
+         1  1  beta-yohimbine  1  64
+         1  1  beta-yohimbine  1  65
+         1  1  beta-yohimbine  1  66
+         1  1  beta-yohimbine  1  67
+         1  1  beta-yohimbine  1  68
+         1  1  beta-yohimbine  1  69
+         1  1  beta-yohimbine  1  70
+         1  1  beta-yohimbine  1  71
+         1  1  beta-yohimbine  1  72
+         1  1  beta-yohimbine  1  73
+         1  1  beta-yohimbine  1  74
+         1  1  beta-yohimbine  1  75
+         1  1  beta-yohimbine  1  76
+         1  1  beta-yohimbine  1  77
+         1  1  beta-yohimbine  1  78
+         1  1  beta-yohimbine  1  79
+         1  1  beta-yohimbine  1  80
+         1  1  beta-yohimbine  1  81
+         1  1  beta-yohimbine  1  82
+         1  1  beta-yohimbine  1  83
+         1  1  beta-yohimbine  1  84
+         1  1  beta-yohimbine  1  85
+         1  1  beta-yohimbine  1  86
+         1  1  beta-yohimbine  1  87
+         1  1  beta-yohimbine  1  88
+         1  1  beta-yohimbine  1  89
+         1  1  beta-yohimbine  1  90
+         1  1  beta-yohimbine  1  91
+         1  1  beta-yohimbine  1  92
+         1  1  beta-yohimbine  1  93
+         1  1  beta-yohimbine  1  94
+         1  1  beta-yohimbine  1  95
+         1  1  beta-yohimbine  1  96
+         1  1  beta-yohimbine  1  97
+         1  1  beta-yohimbine  1  98
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_beta-yohimbine
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_beta-yohimbine
+      _ccpn_sample.name          pure_beta-yohimbine
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         beta-yohimbine  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_beta-yohimbine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_beta-yohimbine.metabolite
+      _ccpn_substance.name               beta-yohimbine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             COC(=O)C1C(O)CCC2CN3CCc4c([nH]c5ccccc45)C3CC21
+      _ccpn_substance.inchi              
+;InChI=1S/C21H26N2O3/c1-26-21(25)19-15-10-17-20-14(13-4-2-3-5-16(13)22-20)8-9-23(17)11-12(15)6-7-18(19)24/h2-5,12,15,17-19,22,24H,6-11H2,1H3/t12-,15-,17-,18-,19+/m0/s1
+; 
+      _ccpn_substance.cas_number         .
+      _ccpn_substance.empirical_formula  C21H26N2O3
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     354.44274
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            ''
+      _ccpn_substance.hmdb_accession     .
+      _ccpn_substance.bmrb_accession     bmse001214
+      _ccpn_substance.iupac_name         .
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:beta-yohimbine.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:beta-yohimbine.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                       
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_beta-yohimbine            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:beta-yohimbine               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:52:03 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:52:03 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:beta-yohimbine.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

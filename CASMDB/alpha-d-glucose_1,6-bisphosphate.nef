@@ -1,0 +1,696 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:44:58.097881
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:44:58.097881-1779547915
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_alpha-d-glucose_1,6-bisphosphate`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_alpha-d-glucose_1,6-bisphosphate`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               alpha-d-glucose_1,6-bisphosphate
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#00BFFF'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#008080'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#00BFFF'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_alpha-d-glucose_1,6-bisphosphate
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  -1  13607.75081  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  26.5776383  1.711180848  13609.46199  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.611  .  5.456  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.654  .  5.447  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.654  .  5.437  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.613  .  5.429  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.179  .  4.105  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.258  .  4.096  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.198  .  4.086  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.51   .  4.076  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.331  .  4.065  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.349  .  4.055  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.274  .  4.047  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.9    .  3.953  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.965  .  3.943  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  1.001  .  3.927  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.445  .  3.797  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  1.159  .  3.773  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.727  .  3.75   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.647  .  3.628  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  1.031  .  3.604  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.41   .  3.581  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.562  .  3.528  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.542  .  3.525  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.41   .  3.508  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.468  .  3.504  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.443  .  3.5    .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  14.341  .  .  .  0  1  1  '(4.072799999999894, 0.57364)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  1
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  2
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  3
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  4
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  5
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  6
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  7
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  8
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  9
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  10
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  11
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  12
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  13
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  14
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  15
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  16
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  17
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  18
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  19
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  20
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  21
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  22
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  23
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  24
+         1  1  alpha-d-glucose_1,6-bisphosphate  1  25
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_alpha-d-glucose_1,6-bisphosphate_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_alpha-d-glucose_1,6-bisphosphate_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               alpha-d-glucose_1,6-bisphosphate_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#483D8B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#0000CD'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#483D8B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_alpha-d-glucose_1,6-bisphosphate_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2464.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8648655132
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  400  34.01937703  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.06644409576  -18.98615498  15.03322205  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.611  .  5.456  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.654  .  5.447  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.654  .  5.437  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.613  .  5.429  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.179  .  4.105  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.258  .  4.096  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.198  .  4.086  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.51   .  4.076  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.331  .  4.065  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.349  .  4.055  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.274  .  4.047  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.9    .  3.953  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.965  .  3.943  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  1.001  .  3.927  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.445  .  3.797  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  1.159  .  3.773  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.727  .  3.75   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.647  .  3.628  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  1.031  .  3.604  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.41   .  3.581  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.562  .  3.528  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.542  .  3.525  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.41   .  3.508  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.468  .  3.504  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.443  .  3.5    .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  14.341  .  .  .  0  1  1  '(4.072800000000001, 0.57364)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  1
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  2
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  3
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  4
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  5
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  6
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  7
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  8
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  9
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  10
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  11
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  12
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  13
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  14
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  15
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  16
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  17
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  18
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  19
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  20
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  21
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  22
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  23
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  24
+         1  1  alpha-d-glucose_1,6-bisphosphate_1  1  25
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_alpha-d-glucose_1,6-bisphosphate
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_alpha-d-glucose_1,6-bisphosphate
+      _ccpn_sample.name          pure_alpha-d-glucose_1,6-bisphosphate
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         alpha-d-glucose_1,6-bisphosphate  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_alpha-d-glucose_1,6-bisphosphate_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_alpha-d-glucose_1,6-bisphosphate_1
+      _ccpn_sample.name          pure_alpha-d-glucose_1,6-bisphosphate_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         alpha-d-glucose_1,6-bisphosphate  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_alpha-d-glucose_1,6-bisphosphate.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_alpha-d-glucose_1,6-bisphosphate.metabolite
+      _ccpn_substance.name               alpha-d-glucose_1,6-bisphosphate
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             O[C@H]1[C@H](O)[C@@H](COP(O)(O)=O)O[C@H](OP(O)(O)=O)[C@@H]1O
+      _ccpn_substance.inchi              InChI=1S/C6H14O12P2/c7-3-2(1-16-19(10,11)12)17-6(5(9)4(3)8)18-20(13,14)15/h2-9H,1H2,(H2,10,11,12)(H2,13,14,15)/t2-,3-,4+,5-,6-/m1/s1
+      _ccpn_substance.cas_number         10139-18-1
+      _ccpn_substance.empirical_formula  C6H14O12P2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     340.1157
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Glucose 1,6-diphosphate (G-1,6-P2) is considered to be a major regulator of carbohydrate metabolism. It has been demonstrated that G-1,6-P2 is a potent activator (deinhibitor) of skeletal muscle phosphofructokinase (PFK) and phosphoglucomutase, while being an inhibitor of hexokinase (see Ref. 2). In addition, G-1,6-P2 has been shown to inhibit 6-phosphogluconate dehydrogenase in various rat tissues and fructose 1,6-bisphosphatase in bovine liver. Various factors and conditions affect the tissue content of G-1,6-P2. Specifically, anoxia induces a rapid fall in the content of G-l,6-P2 in the brain. Glucose 1,6-diphosphate has been recognized as a regulatory signal implicated in the control of metabolism, oxygen affinity of red cells, and other cellular functions. The levels of G 1,6-P2 are reduced in the liver and in the muscle of rats with experimentally induced diabetes. In muscle of genetically dystrophic mice, a decrease in the levels of G 1,6-P2 has been found, probably resulting from enhancement of glucose 1,6-P2 phosphatase activity. G 1,6-P2 is an inhibitor of hexokinase and its level is increased significantly after 5 min of exercise (~25%) and then decreased continuously. G 1,6-P2 is a potent allosteric activator of phosphofructokinase, and is markedly decreased in muscles of patients with glycogenosis type VII (muscle phosphofructokinase deficiency) and type V (muscle phosphorylase deficiency). Chronic alcohol intake produces an increase in the concentration of G 1,6-P2 in human muscle before the first sign of myopathy appears. When myopathy is present the level decreases to be similar to healthy humans. These changes could contribute to the decline in skeletal muscle performance (PMID:1449560, 2018547, 2003594, 3407759).'
+      _ccpn_substance.hmdb_accession     HMDB0003514
+      _ccpn_substance.bmrb_accession     bmse000087
+      _ccpn_substance.iupac_name         '{[(2R,3R,4S,5S,6R)-3,4,5-trihydroxy-6-[(phosphonooxy)methyl]oxan-2-yl]oxy}phosphonic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         'alpha-D-Glucose 1,6-biphosphate'
+         'D-Glucose 1,6-biphosphate'
+         'D-Glucose 1,6-bisphosphate'
+         'a-D-Glucose 1,6-biphosphate'
+         'a-D-Glucose 1,6-biphosphoric acid'
+         'alpha-D-Glucose 1,6-biphosphoric acid'
+         'Α-D-glucose 1,6-biphosphate'
+         'Α-D-glucose 1,6-biphosphoric acid'
+         'D-Glucose 1,6-biphosphoric acid'
+         'D-Glucose 1,6-bisphosphoric acid'
+         'a-D-Glucose 1,6-bisphosphate'
+         'a-D-Glucose 1,6-bisphosphoric acid'
+         'alpha-D-Glucose 1,6-bisphosphoric acid'
+         'Α-D-glucose 1,6-bisphosphate'
+         'Α-D-glucose 1,6-bisphosphoric acid'
+         'a-D-Glucose 1,6-bis(dihydrogen phosphate)'
+         'a-D-Glucose 1,6-diphosphate'
+         'alpha-D-1,6-Bis(dihydrogen phosphate) glucopyranose'
+         'alpha-D-Glucose 1,6-bis(dihydrogen phosphate)'
+         'alpha-D-Glucose 1,6-diphosphate'
+         'alpha-delta-1,6-Bis(dihydrogen phosphate) glucopyranose'
+         'alpha-delta-Glucose 1,6-bis(dihydrogen phosphate)'
+         'alpha-delta-Glucose 1,6-bisphosphate'
+         'alpha-delta-Glucose 1,6-diphosphate'
+         'D-Glucose 1,6-diphosphate'
+         'delta-Glucose 1,6-diphosphate'
+         'Glucose 1,6-bisphosphate'
+         'Glucose 1,6-diphosphate'
+         'beta-D-Glucose 1,6-(bis)phosphate'
+         Glucose-1,6-diphosphate
+         Glucose-1,6-bisphosphate
+         'alpha-Glucose 1,6-diphosphate'
+         'Α-D-glucose 1,6-diphosphate'
+         'Α-glucose 1,6-diphosphate'
+         'alpha-D-Glucose 1,6-bisphosphate'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:alpha-d-glucose_1,6-bisphosphate.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:alpha-d-glucose_1,6-bisphosphate_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:alpha-d-glucose_1,6-bisphosphate.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:alpha-d-glucose_1,6-bisphosphate_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                           
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_alpha-d-glucose_1,6-bisphosphate              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_alpha-d-glucose_1,6-bisphosphate_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:alpha-d-glucose_1,6-bisphosphate                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:44:57 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:44:57 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:alpha-d-glucose_1,6-bisphosphate_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:44:57 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:44:57 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:alpha-d-glucose_1,6-bisphosphate.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:alpha-d-glucose_1,6-bisphosphate_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

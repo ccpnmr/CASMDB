@@ -1,0 +1,485 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:46:49.946688
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:46:49.946688-84491332
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_cytarabine`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_cytarabine`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               cytarabine
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#00CED1'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#F08080'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#00CED1'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_cytarabine
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   .
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-1493.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.5202368713
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.9704  .  7.836727166  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  1       .  7.821521875  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.9277  .  6.0529064    .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.922   .  6.037901178  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.7805  .  5.893650979  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.7927  .  5.885648194  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.322   .  4.30849935   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.507   .  4.298295799  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.3986  .  4.289692805  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.3402  .  4.207664259  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.6181  .  4.196060221  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.3819  .  4.184856322  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.1969  .  4.129437036  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.3112  .  4.120633973  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.2608  .  4.112231049  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.2216  .  4.109029935  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.1687  .  4.102827776  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.262   .  3.93616978   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.2574  .  3.930367761  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.4188  .  3.910560868  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.3916  .  3.904958918  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.3928  .  3.822530233  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.3822  .  3.8135271    .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.269   .  3.796921321  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.2519  .  3.787918188  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  1.9704  .  .  .  0  1  1  '(7.829124520598755, 0.9852000000000001)'   ()  ()  ()  ()  .  .
+         1  2  1.8497  .  .  .  0  1  1  '(6.04540378914117, 0.92485)'               ()  ()  ()  ()  .  .
+         1  3  1.5732  .  .  .  0  1  1  '(5.889649586971945, 0.7866)'               ()  ()  ()  ()  .  .
+         1  4  1.2276  .  .  .  0  1  1  '(4.29882931784555, 0.4092)'                ()  ()  ()  ()  .  .
+         1  5  1.3402  .  .  .  0  1  1  '(4.196193600809178, 0.44673333333333326)'  ()  ()  ()  ()  .  .
+         1  6  1.1592  .  .  .  0  1  1  '(4.114831953775802, 0.23184)'              ()  ()  ()  ()  .  .
+         1  7  1.3298  .  .  .  0  1  1  '(3.920514331608992, 0.33245)'              ()  ()  ()  ()  .  .
+         1  8  1.2959  .  .  .  0  1  1  '(3.8052242108639494, 0.323975)'            ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  cytarabine  1  1
+         1  1  cytarabine  1  2
+         1  2  cytarabine  1  3
+         1  2  cytarabine  1  4
+         1  3  cytarabine  1  5
+         1  3  cytarabine  1  6
+         1  4  cytarabine  1  7
+         1  4  cytarabine  1  8
+         1  4  cytarabine  1  9
+         1  5  cytarabine  1  10
+         1  5  cytarabine  1  11
+         1  5  cytarabine  1  12
+         1  6  cytarabine  1  13
+         1  6  cytarabine  1  14
+         1  6  cytarabine  1  15
+         1  6  cytarabine  1  16
+         1  6  cytarabine  1  17
+         1  7  cytarabine  1  18
+         1  7  cytarabine  1  19
+         1  7  cytarabine  1  20
+         1  7  cytarabine  1  21
+         1  8  cytarabine  1  22
+         1  8  cytarabine  1  23
+         1  8  cytarabine  1  24
+         1  8  cytarabine  1  25
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_cytarabine
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_cytarabine
+      _ccpn_sample.name          pure_cytarabine
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        20
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         cytarabine  metabolite  Compound  20  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_cytarabine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_cytarabine.metabolite
+      _ccpn_substance.name               cytarabine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             NC1=NC(=O)N(C=C1)[C@@H]1O[C@H](CO)[C@@H](O)[C@@H]1O
+      _ccpn_substance.inchi              InChI=1S/C9H13N3O5/c10-5-1-2-12(9(16)11-5)8-7(15)6(14)4(3-13)17-8/h1-2,4,6-8,13-15H,3H2,(H2,10,11,16)/t4-,6-,7+,8-/m1/s1
+      _ccpn_substance.cas_number         147-94-4
+      _ccpn_substance.empirical_formula  C9H13N3O5
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     243.2166
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Cytarabine, or cytosine arabinoside, a pyrimidine nucleoside analog, is found in mushrooms. Cytarabine is isolated from the mushroom Xerocomus nigromaculatus of unknown palatability. Cytarabine is an antineoplastic anti-metabolite used in the treatment of several forms of leukemia including acute myelogenous leukemia and meningeal leukemia. Cytarabine is an antimetabolite antineoplastic agent that inhibits the synthesis of DNA. Its actions are specific for the S phase of the cell cycle to stop normal cell development and division. Cytarabine is metabolized intracellularly into its active triphosphate form (cytosine arabinoside triphosphate). This metabolite then damages DNA by multiple mechanisms, including the inhibition of alpha-DNA polymerase, inhibition of DNA repair through an effect on beta-DNA polymerase, and incorporation into DNA. The latter mechanism is probably the most important. Cytotoxicity is highly specific for the S phase of the cell cycle. Cytarabine is a chemotherapy agent used mainly in the treatment of hematological malignancies such as acute myeloid leukemia (AML) and non-Hodgkin lymphoma. It is also known as ara C. Cytosine arabinoside is an antimetabolic agent with the chemical name of 1 -arabinofuranosylcytosine. Its mode of action is due to its rapid conversion into cytosine arabinoside triphosphate, which damages DNA when the cell cycle holds in the S phase (synthesis of DNA). Rapidly dividing cells, which require DNA replication for mitosis, are therefore most affected. Cytosine arabinoside also inhibits both DNA and RNA polymerases and nucleotide reductase enzymes needed for DNA synthesis'
+      _ccpn_substance.hmdb_accession     HMDB0015122
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         4-amino-1-[(2R,3S,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]-1,2-dihydropyrimidin-2-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         1-beta-D-Arabinofuranosylcytosine
+         4-Amino-1-beta-D-arabinofuranosyl-2(1H)-pyrimidinone
+         Ara-C
+         Arabinocytosine
+         'Arabinoside C'
+         Citarabina
+         Cytarabinum
+         'Cytosine arabinoside'
+         Cytosine-1-beta-D-arabinofuranoside
+         Cytosine-beta-D-arabinofuranoside
+         Depocyt
+         1-b-D-Arabinofuranosylcytosine
+         1-Β-D-arabinofuranosylcytosine
+         4-Amino-1-b-D-arabinofuranosyl-2(1H)-pyrimidinone
+         4-Amino-1-β-D-arabinofuranosyl-2(1H)-pyrimidinone
+         Cytosine-1-b-D-arabinofuranoside
+         Cytosine-1-β-D-arabinofuranoside
+         Cytosine-b-D-arabinofuranoside
+         Cytosine-β-D-arabinofuranoside
+         (beta-D-Arabinofuranosyl)cytosine
+         1-Arabinofuranosylcytosine
+         '1-beta -D-Arabinofaranosylcytosine'
+         '1-beta -D-Arabinofuranosyl-4-amino-2(1H)pyrimidinone'
+         '1-beta -D-Arabinofuranosylcytosine'
+         1-beta-D-Arabinofaranosylcytosine
+         1-beta-D-Arabinofuranosyl-4-amino-2(1H)pyrimidinone
+         1-beta-D-Arabinofuranosyl-cytosine
+         '1-beta-D-Arabinofuranosylcytosine, cytosine arabinoside'
+         1-beta-D-Arabinosyl-cytosine
+         1-beta-D-Arabinosylcytosine
+         '1beta -Arabinofuranasylcytosine'
+         '1beta -D-Arabinofuranosylcytosine'
+         '1beta -D-Arabinosylcytosine'
+         1beta-Arabinofuranasylcytosine
+         1beta-D-Arabinofuranosylcytosine
+         1beta-D-Arabinosylcytosine
+         '2(1H)-Pyrimidinone, 4-amino-1- -D-arabinofuranosyl'
+         4-Amino-1-arabinofuranosyl-2-oxo-1,2-dihydropyrimidin
+         4-Amino-1-arabinofuranosyl-2-oxo-1,2-dihydropyrimidine
+         4-Amino-1-b-D-arabinofuranosyl-2-(1H)-pyrimidinone
+         4-Amino-1-beta-D-arabinofuranosylpyrimidin-2(1H)-one
+         Alexan
+         Arabinocytidine
+         Arabinofuranosylcytosine
+         Arabinosylcytosine
+         Arabitin
+         AraC
+         Aracytidine
+         Aracytin
+         Aracytine
+         Arafcyt
+         'beta -Arabinosylcytosine'
+         'beta -Cytosine arabinoside'
+         'beta -D-Arabinosylcytosine'
+         'beta-Ara c'
+         beta-Arabinosylcytosine
+         'beta-Cytosine arabinoside'
+         beta-D-Arabinosylcytosine
+         Cytarabin
+         Cytarabina
+         'Cytarabine liposome injection'
+         Cytarabinoside
+         Cytonal
+         Cytosar
+         Cytosar-u
+         'Cytosine 1-beta-D-arabinofuranoside'
+         'Cytosine arabinofuranoside'
+         'Cytosine arabinose'
+         'Cytosine beta-D-arabinofuranoside'
+         'Cytosine beta-D-arabinoside'
+         'Cytosine, beta -D-arabinoside'
+         'Cytosine, beta-D-arabinoside'
+         'Cytosine-1-beta-D-arabinofuranoside hydrochloride'
+         'Cytosine-beta -arabinoside'
+         'Cytosine-beta -D-arabinofuranoside'
+         Cytosine-beta-arabinoside
+         Cytosinearabinoside
+         Depocyte
+         Erpalfa
+         Iretin
+         Spongocytidine
+         Tarabine
+         Udicil
+         'Arabinoside, cytosine'
+         CytosarU
+         'Hydrochloride, cytarabine'
+         'Cytarabine hydrochloride'
+         'Cytosar u'
+         'Ara C'
+         'beta Ara C'
+         Cytarabine
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:cytarabine.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:cytarabine.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                   
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_cytarabine            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:cytarabine               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:46:49 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:46:49 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:cytarabine.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

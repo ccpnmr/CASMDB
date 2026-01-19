@@ -1,0 +1,762 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:42:00.715846
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:42:00.715846-83963195
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_all-trans-retinoic_acid`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_all-trans-retinoic_acid`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               all-trans-retinoic_acid
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#663399'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FF1493'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#663399'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_all-trans-retinoic_acid
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   .
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.4912  .  1.03  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.0377  .  1.46  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.0277  .  1.47  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.0336  .  1.47  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.0291  .  1.48  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.0417  .  1.48  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.0123  .  1.6   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.0105  .  1.61  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.0308  .  1.61  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.0222  .  1.62  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.032   .  1.62  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0202  .  1.63  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0244  .  1.63  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0088  .  1.64  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.0098  .  1.64  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.169   .  1.72  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.1799  .  2     .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.0227  .  2.02  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.0397  .  2.03  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0199  .  2.04  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.1969  .  2.11  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.1762  .  2.11  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0422  .  5.66  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.0276  .  6.16  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.0446  .  6.19  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.0205  .  6.26  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.0423  .  6.28  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.0149  .  6.31  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.0181  .  7.01  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.0185  .  7.03  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.0217  .  7.03  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.0207  .  7.05  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.0324  .  7.74  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.0267  .  7.76  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.4912  .  .  .  0  1  1  '(1.0299999999999994, 0.4912)'                ()  ()  ()  ()  .  .
+         1  2   0.1698  .  .  .  0  1  1  '(1.4720000000000009, 0.033960000000000004)'  ()  ()  ()  ()  .  .
+         1  3   0.171   .  .  .  0  1  1  '(1.6222222222222225, 0.019000000000000003)'  ()  ()  ()  ()  .  .
+         1  4   0.169   .  .  .  0  1  1  '(1.7200000000000006, 0.169)'                 ()  ()  ()  ()  .  .
+         1  5   0.1799  .  .  .  0  1  1  '(2.0, 0.1799)'                               ()  ()  ()  ()  .  .
+         1  6   0.0823  .  .  .  0  1  1  '(2.0299999999999994, 0.027433333333333334)'  ()  ()  ()  ()  .  .
+         1  7   0.3731  .  .  .  0  1  1  '(2.1099999999999994, 0.18655)'               ()  ()  ()  ()  .  .
+         1  8   0.0422  .  .  .  0  1  1  '(5.66, 0.0422)'                              ()  ()  ()  ()  .  .
+         1  9   0.0722  .  .  .  0  1  1  '(6.175000000000001, 0.0361)'                 ()  ()  ()  ()  .  .
+         1  10  0.0777  .  .  .  0  1  1  '(6.283333333333334, 0.025899999999999996)'   ()  ()  ()  ()  .  .
+         1  11  0.079   .  .  .  0  1  1  '(7.03, 0.01975)'                             ()  ()  ()  ()  .  .
+         1  12  0.0591  .  .  .  0  1  1  '(7.75, 0.02955)'                             ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   all-trans-retinoic_acid  1  1
+         1  2   all-trans-retinoic_acid  1  2
+         1  2   all-trans-retinoic_acid  1  3
+         1  2   all-trans-retinoic_acid  1  4
+         1  2   all-trans-retinoic_acid  1  5
+         1  2   all-trans-retinoic_acid  1  6
+         1  3   all-trans-retinoic_acid  1  7
+         1  3   all-trans-retinoic_acid  1  8
+         1  3   all-trans-retinoic_acid  1  9
+         1  3   all-trans-retinoic_acid  1  10
+         1  3   all-trans-retinoic_acid  1  11
+         1  3   all-trans-retinoic_acid  1  12
+         1  3   all-trans-retinoic_acid  1  13
+         1  3   all-trans-retinoic_acid  1  14
+         1  3   all-trans-retinoic_acid  1  15
+         1  4   all-trans-retinoic_acid  1  16
+         1  5   all-trans-retinoic_acid  1  17
+         1  6   all-trans-retinoic_acid  1  18
+         1  6   all-trans-retinoic_acid  1  19
+         1  6   all-trans-retinoic_acid  1  20
+         1  7   all-trans-retinoic_acid  1  21
+         1  7   all-trans-retinoic_acid  1  22
+         1  8   all-trans-retinoic_acid  1  23
+         1  9   all-trans-retinoic_acid  1  24
+         1  9   all-trans-retinoic_acid  1  25
+         1  10  all-trans-retinoic_acid  1  26
+         1  10  all-trans-retinoic_acid  1  27
+         1  10  all-trans-retinoic_acid  1  28
+         1  11  all-trans-retinoic_acid  1  29
+         1  11  all-trans-retinoic_acid  1  30
+         1  11  all-trans-retinoic_acid  1  31
+         1  11  all-trans-retinoic_acid  1  32
+         1  12  all-trans-retinoic_acid  1  33
+         1  12  all-trans-retinoic_acid  1  34
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_all-trans-retinoic_acid_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_all-trans-retinoic_acid_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               all-trans-retinoic_acid_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#C71585'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#F08080'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#C71585'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_all-trans-retinoic_acid_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2192.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8076720245
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  3.86     .  7.074  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  4.619    .  7.051  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  4.647    .  7.044  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  4.396    .  7.021  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  7.271    .  6.332  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  4.748    .  6.313  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  7.307    .  6.301  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  6.333    .  6.282  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  11.366   .  6.164  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  6.304    .  6.147  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  6.536    .  6.132  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  11.189   .  5.8    .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  41.276   .  2.368  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  6.637    .  2.038  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  13.415   .  2.026  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  46.627   .  2.012  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  40.611   .  1.718  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  2.756    .  1.643  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  6.432    .  1.631  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  8.714    .  1.62   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  6.752    .  1.612  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  7.67     .  1.608  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  3.405    .  1.594  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  10.547   .  1.483  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  8.64     .  1.478  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  9.327    .  1.471  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  7.873    .  1.466  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  7.964    .  1.46   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  101.639  .  1.032  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  408.861  .  .  .  0  1  1  '(3.6524482758620693, 14.098655172413793)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  all-trans-retinoic_acid_1  1  1
+         1  1  all-trans-retinoic_acid_1  1  2
+         1  1  all-trans-retinoic_acid_1  1  3
+         1  1  all-trans-retinoic_acid_1  1  4
+         1  1  all-trans-retinoic_acid_1  1  5
+         1  1  all-trans-retinoic_acid_1  1  6
+         1  1  all-trans-retinoic_acid_1  1  7
+         1  1  all-trans-retinoic_acid_1  1  8
+         1  1  all-trans-retinoic_acid_1  1  9
+         1  1  all-trans-retinoic_acid_1  1  10
+         1  1  all-trans-retinoic_acid_1  1  11
+         1  1  all-trans-retinoic_acid_1  1  12
+         1  1  all-trans-retinoic_acid_1  1  13
+         1  1  all-trans-retinoic_acid_1  1  14
+         1  1  all-trans-retinoic_acid_1  1  15
+         1  1  all-trans-retinoic_acid_1  1  16
+         1  1  all-trans-retinoic_acid_1  1  17
+         1  1  all-trans-retinoic_acid_1  1  18
+         1  1  all-trans-retinoic_acid_1  1  19
+         1  1  all-trans-retinoic_acid_1  1  20
+         1  1  all-trans-retinoic_acid_1  1  21
+         1  1  all-trans-retinoic_acid_1  1  22
+         1  1  all-trans-retinoic_acid_1  1  23
+         1  1  all-trans-retinoic_acid_1  1  24
+         1  1  all-trans-retinoic_acid_1  1  25
+         1  1  all-trans-retinoic_acid_1  1  26
+         1  1  all-trans-retinoic_acid_1  1  27
+         1  1  all-trans-retinoic_acid_1  1  28
+         1  1  all-trans-retinoic_acid_1  1  29
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_all-trans-retinoic_acid
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_all-trans-retinoic_acid
+      _ccpn_sample.name          pure_all-trans-retinoic_acid
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        25
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         all-trans-retinoic_acid  metabolite  Compound  25  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_all-trans-retinoic_acid_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_all-trans-retinoic_acid_1
+      _ccpn_sample.name          pure_all-trans-retinoic_acid_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        1
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         all-trans-retinoic_acid  metabolite  Compound  1  .  mol/mol  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_all-trans-retinoic_acid.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_all-trans-retinoic_acid.metabolite
+      _ccpn_substance.name               all-trans-retinoic_acid
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             C\C(\C=C\C1=C(C)CCCC1(C)C)=C/C=C/C(/C)=C/C(O)=O
+      _ccpn_substance.inchi              InChI=1S/C20H28O2/c1-15(8-6-9-16(2)14-19(21)22)11-12-18-17(3)10-7-13-20(18,4)5/h6,8-9,11-12,14H,7,10,13H2,1-5H3,(H,21,22)/b9-6+,12-11+,15-8+,16-14+
+      _ccpn_substance.cas_number         302-79-4
+      _ccpn_substance.empirical_formula  C20H28O2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     300.442
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'all-trans-Retinoic acid is an isomer of retinoic acid, the oxidized form of vitamin A. Retinoic acid functions in determining position along embryonic anterior/posterior axis in chordates. It acts through Hox genes, which ultimately controls anterior/posterior patterning in early developmental stages (PMID:17495912). It is an important regulator of gene expression during growth and development, and in neoplasms. As a drug, all-trans-retinoic acid is known as tretinoin. Tretinoin is derived from maternal vitamin A and is essential for normal growth and embryonic development. An excess of tretinoin can be teratogenic. Tretinoin is used in the treatment of psoriasis, acne vulgaris, and several other skin diseases. It has also been approved for use in promyelocytic leukemia (leukemia, promyelocytic, acute).'
+      _ccpn_substance.hmdb_accession     HMDB0001852
+      _ccpn_substance.bmrb_accession     bmse000562
+      _ccpn_substance.iupac_name         '(2E,4E,6E,8E)-3,7-dimethyl-9-(2,6,6-trimethylcyclohex-1-en-1-yl)nona-2,4,6,8-tetraenoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '(all-e)-3,7-Dimethyl-9-(2,6,6-trimethyl-1-cyclohexen-1-yl)-2,4,6,8-nonatetraenoic acid'
+         '3,7-Dimethyl-9-(2,6,6-trimethyl-1-cyclohexene-1-yl)-2,4,6,8-nonatetraenoic acid (ecl)'
+         'AGN 100335'
+         'all-(e)-Retinoic acid'
+         'all-trans-beta-Retinoic acid'
+         all-trans-Tretinoin
+         'all-trans-Vitamin a acid'
+         'all-trans-Vitamin a1 acid'
+         'beta-Retinoic acid'
+         Eudyna
+         Renova
+         Retin-a
+         'Retinoic acid'
+         Retisol-a
+         'Ro 1-5488'
+         Solage
+         Stieva-a
+         'trans-Retinoic acid'
+         'Tretin m'
+         Tretinoin
+         Vesanoid
+         'Vitamin a acid'
+         Vitinoin
+         all-trans-Retinoate
+         Avita
+         'Retin a'
+         (all-e)-3,7-Dimethyl-9-(2,6,6-trimethyl-1-cyclohexen-1-yl)-2,4,6,8-nonatetraenoate
+         '3,7-Dimethyl-9-(2,6,6-trimethyl-1-cyclohexene-1-yl)-2,4,6,8-nonatetraenoate (ecl)'
+         all-(e)-Retinoate
+         all-trans-b-Retinoate
+         'all-trans-b-Retinoic acid'
+         all-trans-beta-Retinoate
+         all-trans-Β-retinoate
+         'all-trans-Β-retinoic acid'
+         b-Retinoate
+         'b-Retinoic acid'
+         beta-Retinoate
+         Β-retinoate
+         'Β-retinoic acid'
+         Retinoate
+         trans-Retinoate
+         (2E,4E,6E,8E)-3,7-Dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraenoate
+         'Tretinoin zinc salt'
+         'trans Retinoic acid'
+         'Acid, all-trans-retinoic'
+         'Salt, tretinoin sodium'
+         'beta all trans Retinoic acid'
+         'beta-all-trans-Retinoic acid'
+         'Acid, vitamin a'
+         'Potassium salt, tretinoin'
+         'Sodium salt, tretinoin'
+         'Acid, beta-all-trans-retinoic'
+         'Tretinoin potassium salt'
+         'Zinc salt, tretinoin'
+         'Acid, retinoic'
+         'Acid, trans-retinoic'
+         'Salt, tretinoin potassium'
+         'Salt, tretinoin zinc'
+         'Tretinoin sodium salt'
+         'all trans Retinoic acid'
+         'Retin-a micro'
+         Atralin
+         Tretin-X
+         'all-trans-Retinoic acid'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:all-trans-retinoic_acid.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:all-trans-retinoic_acid_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:all-trans-retinoic_acid.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:all-trans-retinoic_acid_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_all-trans-retinoic_acid              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_all-trans-retinoic_acid_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:all-trans-retinoic_acid                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:42:00 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:42:00 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:all-trans-retinoic_acid_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:42:00 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:42:00 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:all-trans-retinoic_acid.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:all-trans-retinoic_acid_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

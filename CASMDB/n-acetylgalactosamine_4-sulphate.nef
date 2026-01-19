@@ -1,0 +1,458 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:38:44.377610
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:38:44.377610-1789704672
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_n-acetylgalactosamine_4-sulphate`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_n-acetylgalactosamine_4-sulphate`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               n-acetylgalactosamine_4-sulphate
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#008B8B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FFA500'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#008B8B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_n-acetylgalactosamine_4-sulphate
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  1       .  2.04  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.0559  .  3.74  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.0891  .  3.74  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.0435  .  3.78  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.0383  .  3.78  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.2003  .  3.8   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.1999  .  3.8   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.178   .  3.81  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.0611  .  3.82  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.0893  .  3.82  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.0201  .  3.83  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.012   .  3.85  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0121  .  3.85  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.1115  .  3.87  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.1472  .  3.87  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.0562  .  3.87  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.0759  .  3.88  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.0032  .  3.89  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.0519  .  4.04  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0519  .  4.04  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.0747  .  4.06  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.0755  .  4.06  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0559  .  4.13  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.0533  .  4.14  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.0359  .  4.15  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.0472  .  4.22  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.0494  .  4.23  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.0447  .  4.24  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.04    .  4.24  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.0713  .  4.68  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.0708  .  4.68  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.1185  .  5.25  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.113   .  5.26  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  1       .  .  .  0  1  1  '(2.039999999999999, 1.0)'                    ()  ()  ()  ()  .  .
+         1  2  0.145   .  .  .  0  1  1  '(3.74, 0.0725)'                              ()  ()  ()  ()  .  .
+         1  3  0.8305  .  .  .  0  1  1  '(3.8049999999999997, 0.1038125)'             ()  ()  ()  ()  .  .
+         1  4  0.4181  .  .  .  0  1  1  '(3.8685714285714288, 0.059728571428571416)'  ()  ()  ()  ()  .  .
+         1  5  0.254   .  .  .  0  1  1  '(4.049999999999999, 0.0635)'                 ()  ()  ()  ()  .  .
+         1  6  0.1451  .  .  .  0  1  1  '(4.14, 0.04836666666666667)'                 ()  ()  ()  ()  .  .
+         1  7  0.1813  .  .  .  0  1  1  '(4.2325, 0.045325)'                          ()  ()  ()  ()  .  .
+         1  8  0.1421  .  .  .  0  1  1  '(4.68, 0.07105)'                             ()  ()  ()  ()  .  .
+         1  9  0.2315  .  .  .  0  1  1  '(5.255, 0.11574999999999999)'                ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  n-acetylgalactosamine_4-sulphate  1  1
+         1  2  n-acetylgalactosamine_4-sulphate  1  2
+         1  2  n-acetylgalactosamine_4-sulphate  1  3
+         1  3  n-acetylgalactosamine_4-sulphate  1  4
+         1  3  n-acetylgalactosamine_4-sulphate  1  5
+         1  3  n-acetylgalactosamine_4-sulphate  1  6
+         1  3  n-acetylgalactosamine_4-sulphate  1  7
+         1  3  n-acetylgalactosamine_4-sulphate  1  8
+         1  3  n-acetylgalactosamine_4-sulphate  1  9
+         1  3  n-acetylgalactosamine_4-sulphate  1  10
+         1  3  n-acetylgalactosamine_4-sulphate  1  11
+         1  4  n-acetylgalactosamine_4-sulphate  1  12
+         1  4  n-acetylgalactosamine_4-sulphate  1  13
+         1  4  n-acetylgalactosamine_4-sulphate  1  14
+         1  4  n-acetylgalactosamine_4-sulphate  1  15
+         1  4  n-acetylgalactosamine_4-sulphate  1  16
+         1  4  n-acetylgalactosamine_4-sulphate  1  17
+         1  4  n-acetylgalactosamine_4-sulphate  1  18
+         1  5  n-acetylgalactosamine_4-sulphate  1  19
+         1  5  n-acetylgalactosamine_4-sulphate  1  20
+         1  5  n-acetylgalactosamine_4-sulphate  1  21
+         1  5  n-acetylgalactosamine_4-sulphate  1  22
+         1  6  n-acetylgalactosamine_4-sulphate  1  23
+         1  6  n-acetylgalactosamine_4-sulphate  1  24
+         1  6  n-acetylgalactosamine_4-sulphate  1  25
+         1  7  n-acetylgalactosamine_4-sulphate  1  26
+         1  7  n-acetylgalactosamine_4-sulphate  1  27
+         1  7  n-acetylgalactosamine_4-sulphate  1  28
+         1  7  n-acetylgalactosamine_4-sulphate  1  29
+         1  8  n-acetylgalactosamine_4-sulphate  1  30
+         1  8  n-acetylgalactosamine_4-sulphate  1  31
+         1  9  n-acetylgalactosamine_4-sulphate  1  32
+         1  9  n-acetylgalactosamine_4-sulphate  1  33
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_n-acetylgalactosamine_4-sulphate
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_n-acetylgalactosamine_4-sulphate
+      _ccpn_sample.name          pure_n-acetylgalactosamine_4-sulphate
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        14
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         n-acetylgalactosamine_4-sulphate  metabolite  Compound  14  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_n-acetylgalactosamine_4-sulphate.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_n-acetylgalactosamine_4-sulphate.metabolite
+      _ccpn_substance.name               n-acetylgalactosamine_4-sulphate
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CC(=O)N[C@H]1[C@H](O)O[C@H](CO)[C@H](OS(O)(=O)=O)[C@@H]1O
+      _ccpn_substance.inchi              InChI=1S/C8H15NO9S/c1-3(11)9-5-6(12)7(18-19(14,15)16)4(2-10)17-8(5)13/h4-8,10,12-13H,2H2,1H3,(H,9,11)(H,14,15,16)/t4-,5-,6-,7+,8-/m1/s1
+      _ccpn_substance.cas_number         45233-43-0
+      _ccpn_substance.empirical_formula  C8H15NO9S
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     301.271
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Also known as GalNAc4S, this molecule is a key component of dermatan, keratan and chondroitin sulfate. It is also a substrate for the enzyme N-acteylgalactosamine-4-sulphate transferase. This molecule is found in elevated concentrations in the urine of patients suffering from muchopolysaccharidosis type III, IV and VI. Levels are typically 300-400 times normal values. GalNAc4S is thought to be derived from the action of beta-N-acetylhexosaminidase on sulphated GlcNAc or GalNAc residues at the non-reducing end of keratan sulphate, dermatan sulphate or chondroitin sulphate.'
+      _ccpn_substance.hmdb_accession     HMDB0000781
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '[(2R,3R,4R,5R,6R)-5-acetamido-4,6-dihydroxy-2-(hydroxymethyl)oxan-3-yl]oxidanesulfonic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         'N-Acetyl-beta-D-galactosamine 4-sulphate'
+         2-(Acetylamino)-2-deoxy-4-O-sulfO-beta-D-galactopyranose
+         2-Deoxy-2-acetamido-beta-D-galactose-4-sulfate
+         beta-D-GalpNAc4S
+         'N-Acetyl-beta-D-galactosamine 4-sulfuric acid'
+         'N-Acetyl-b-D-galactosamine 4-sulfate'
+         'N-Acetyl-b-D-galactosamine 4-sulfuric acid'
+         'N-Acetyl-b-D-galactosamine 4-sulphate'
+         'N-Acetyl-b-D-galactosamine 4-sulphuric acid'
+         'N-Acetyl-beta-D-galactosamine 4-sulfate'
+         'N-Acetyl-beta-D-galactosamine 4-sulphuric acid'
+         'N-Acetyl-β-D-galactosamine 4-sulfate'
+         'N-Acetyl-β-D-galactosamine 4-sulfuric acid'
+         'N-Acetyl-β-D-galactosamine 4-sulphate'
+         'N-Acetyl-β-D-galactosamine 4-sulphuric acid'
+         2-(Acetylamino)-2-deoxy-4-O-sulfO-b-D-galactopyranose
+         2-(Acetylamino)-2-deoxy-4-O-sulfO-β-D-galactopyranose
+         2-(Acetylamino)-2-deoxy-4-O-sulphO-b-D-galactopyranose
+         2-(Acetylamino)-2-deoxy-4-O-sulphO-beta-D-galactopyranose
+         2-(Acetylamino)-2-deoxy-4-O-sulphO-β-D-galactopyranose
+         2-Deoxy-2-acetamido-b-D-galactose-4-sulfate
+         '2-Deoxy-2-acetamido-b-D-galactose-4-sulfuric acid'
+         2-Deoxy-2-acetamido-b-D-galactose-4-sulphate
+         '2-Deoxy-2-acetamido-b-D-galactose-4-sulphuric acid'
+         '2-Deoxy-2-acetamido-beta-D-galactose-4-sulfuric acid'
+         2-Deoxy-2-acetamido-beta-D-galactose-4-sulphate
+         '2-Deoxy-2-acetamido-beta-D-galactose-4-sulphuric acid'
+         2-Deoxy-2-acetamido-β-D-galactose-4-sulfate
+         '2-Deoxy-2-acetamido-β-D-galactose-4-sulfuric acid'
+         2-Deoxy-2-acetamido-β-D-galactose-4-sulphate
+         '2-Deoxy-2-acetamido-β-D-galactose-4-sulphuric acid'
+         b-D-GalpNAc4S
+         Β-D-galpnac4S
+         'N-Acetylgalactosamine 4-sulfate'
+         'N-Acetylgalactosamine 4-sulfuric acid'
+         'N-Acetylgalactosamine 4-sulphuric acid'
+         '2-(Acetylamino)-2-deoxy-D-galactose 4-(hydrogen sulfate)'
+         '2-(Acetylamino)-2-deoxy-D-galactose 4-(hydrogen sulphate)'
+         GalNAc4S
+         'N-Acetyl-D-galactosamine 4-sulfate'
+         'N-Acetyl-D-galactosamine 4-sulphate'
+         N-Acetylgalactosamine-4-sulfate
+         N-Acetylgalactosamine-4-sulphate
+         NAG-4-S
+         N-[(2R,3R,4R,5R,6R)-2,4-Dihydroxy-6-(hydroxymethyl)-5-(sulfooxy)oxan-3-yl]ethanimidate
+         N-[(2R,3R,4R,5R,6R)-2,4-Dihydroxy-6-(hydroxymethyl)-5-(sulphooxy)oxan-3-yl]ethanimidate
+         'N-[(2R,3R,4R,5R,6R)-2,4-Dihydroxy-6-(hydroxymethyl)-5-(sulphooxy)oxan-3-yl]ethanimidic acid'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:n-acetylgalactosamine_4-sulphate.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:n-acetylgalactosamine_4-sulphate.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                         
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_n-acetylgalactosamine_4-sulphate            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:n-acetylgalactosamine_4-sulphate               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:38:44 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:38:44 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:n-acetylgalactosamine_4-sulphate.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

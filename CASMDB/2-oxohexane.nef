@@ -1,0 +1,679 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:45:51.789616
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:45:51.789616-1112215257
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_2-oxohexane`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_2-oxohexane`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               2-oxohexane
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#7B68EE'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#32CD32'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#7B68EE'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_2-oxohexane
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-1378.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.3253014096
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.4106137046   .  0.8789169291  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.8259021653   .  0.8666359209  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.37126457     .  0.8542632634  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.03068606786  .  1.309118813   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.02512402061  .  1.299129037   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.1086114951   .  1.296654506   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.06214520675  .  1.28675638    .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.1715711184   .  1.28409855    .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.06426698731  .  1.274475372   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.1757466955   .  1.271634243   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.02818555113  .  1.262102714   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.1101447055   .  1.259353235   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.03171961455  .  1.247072227   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0547034298   .  1.537783853   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.04819472992  .  1.52751913    .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.1609473596   .  1.525502845   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.03406657998  .  1.522570067   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.2111354864   .  1.513038538   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.06009124601  .  1.51019741    .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.04821832326  .  1.502682166   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.1441263338   .  1.500390933   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.0363453427   .  1.498008051   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  1.60778044    .  .  .  0  1  1  '(0.8666053711154719, 0.5359268133195513)'   ()  ()  ()  ()  .  .
+         1  2  0.8082014628  .  .  .  0  1  1  '(1.27903950768992, 0.08082014627640308)'    ()  ()  ()  ()  .  .
+         1  3  0.7978288315  .  .  .  0  1  1  '(1.5152992213733745, 0.08864764794250554)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  2-oxohexane  1  1
+         1  1  2-oxohexane  1  2
+         1  1  2-oxohexane  1  3
+         1  2  2-oxohexane  1  4
+         1  2  2-oxohexane  1  5
+         1  2  2-oxohexane  1  6
+         1  2  2-oxohexane  1  7
+         1  2  2-oxohexane  1  8
+         1  2  2-oxohexane  1  9
+         1  2  2-oxohexane  1  10
+         1  2  2-oxohexane  1  11
+         1  2  2-oxohexane  1  12
+         1  2  2-oxohexane  1  13
+         1  3  2-oxohexane  1  14
+         1  3  2-oxohexane  1  15
+         1  3  2-oxohexane  1  16
+         1  3  2-oxohexane  1  17
+         1  3  2-oxohexane  1  18
+         1  3  2-oxohexane  1  19
+         1  3  2-oxohexane  1  20
+         1  3  2-oxohexane  1  21
+         1  3  2-oxohexane  1  22
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_2-oxohexane_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_2-oxohexane_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               2-oxohexane_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FF00FF'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#5F9EA0'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FF00FF'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_2-oxohexane_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.8222  .  0.87  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.0799  .  0.87  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.4098  .  0.88  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.0308  .  1.25  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.1088  .  1.26  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.0279  .  1.26  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.1742  .  1.27  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.0649  .  1.27  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.1707  .  1.28  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.0636  .  1.29  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.1087  .  1.3   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0265  .  1.3   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0666  .  1.49  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0339  .  1.5   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.1423  .  1.5   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.0489  .  1.5   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.058   .  1.51  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.2099  .  1.51  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.0337  .  1.52  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.1608  .  1.53  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.0504  .  1.53  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.0554  .  1.54  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.1521  .  2.54  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.2634  .  2.55  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.145   .  2.56  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  1.3119  .  .  .  0  1  1  '(0.8733333333333325, 0.4373)'               ()  ()  ()  ()  .  .
+         1  2  0.7761  .  .  .  0  1  1  '(1.2755555555555556, 0.08623333333333333)'  ()  ()  ()  ()  .  .
+         1  3  0.8599  .  .  .  0  1  1  '(1.5130000000000001, 0.08599)'              ()  ()  ()  ()  .  .
+         1  4  0.5605  .  .  .  0  1  1  '(2.5500000000000003, 0.18683333333333332)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  2-oxohexane_1  1  1
+         1  1  2-oxohexane_1  1  2
+         1  1  2-oxohexane_1  1  3
+         1  2  2-oxohexane_1  1  4
+         1  2  2-oxohexane_1  1  5
+         1  2  2-oxohexane_1  1  6
+         1  2  2-oxohexane_1  1  7
+         1  2  2-oxohexane_1  1  8
+         1  2  2-oxohexane_1  1  9
+         1  2  2-oxohexane_1  1  10
+         1  2  2-oxohexane_1  1  11
+         1  2  2-oxohexane_1  1  12
+         1  3  2-oxohexane_1  1  13
+         1  3  2-oxohexane_1  1  14
+         1  3  2-oxohexane_1  1  15
+         1  3  2-oxohexane_1  1  16
+         1  3  2-oxohexane_1  1  17
+         1  3  2-oxohexane_1  1  18
+         1  3  2-oxohexane_1  1  19
+         1  3  2-oxohexane_1  1  20
+         1  3  2-oxohexane_1  1  21
+         1  3  2-oxohexane_1  1  22
+         1  4  2-oxohexane_1  1  23
+         1  4  2-oxohexane_1  1  24
+         1  4  2-oxohexane_1  1  25
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_2-oxohexane
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_2-oxohexane
+      _ccpn_sample.name          pure_2-oxohexane
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         2-oxohexane  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_2-oxohexane_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_2-oxohexane_1
+      _ccpn_sample.name          pure_2-oxohexane_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        30
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         2-oxohexane  metabolite  Compound  30  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_2-oxohexane.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_2-oxohexane.metabolite
+      _ccpn_substance.name               2-oxohexane
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCCCC(C)=O
+      _ccpn_substance.inchi              InChI=1S/C6H12O/c1-3-4-5-6(2)7/h3-5H2,1-2H3
+      _ccpn_substance.cas_number         591-78-6
+      _ccpn_substance.empirical_formula  C6H12O
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     100.1589
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            "2-Oxohexane, also known as hexan-2-one or MNBK, belongs to the class of organic compounds known as ketones. These are organic compounds in which a carbonyl group is bonded to two carbon atoms R2C=O (neither R may be a hydrogen atom). Ketones that have one or more alpha-hydrogen atoms undergo keto-enol tautomerization, the tautomer being an enol. Thus, 2-oxohexane is considered to be an oxygenated hydrocarbon lipid molecule. 2-Oxohexane is a very hydrophobic molecule, practically insoluble in water, and relatively neutral. 2-Oxohexane is an gasoline tasting compound. 2-Oxohexane is found, on average, in the highest concentration within a few different foods, such as hyssops, milk (cow), and corns. 2-Oxohexane has also been detected, but not quantified, in several different foods, such as green bell peppers, orange bell peppers, red bell peppers, nuts, and peppers. This could make 2-oxohexane a potential biomarker for the consumption of these foods. 2-Oxohexane is a potentially toxic compound. 2-Oxohexane, with regard to humans, has been found to be associated with several diseases such as ulcerative colitis, crohn's disease, and nonalcoholic fatty liver disease; 2-oxohexane has also been linked to the inborn metabolic disorder celiac disease. 2-Oxohexane is absorbed via ingestion, inhalation, and dermal routes, then distributed widely throughout the body, with the highest levels in the liver and blood. The main neurological disorders associated with chronic volatile substance are peripheral neuropathy, cerebellar disease, chronic encephalopathy and dementia. This may include pathologies such as peripheral neuropathy and developmental defects. Apart from peripheral neuropathy, the clinical features are non-specific, evidence for solvent-related toxicity is in most cases circumstantial and there is no clear dose/response relationship. 2-Oxohexane is occasionally found as a volatile component of normal human biofluids. In addition, 2,5-hexanedione can covalently cross-link neurofilaments, causing large axonal swellings. 2-Oxohexane and 2,5-hexanedione may also inhibit sulfhydryl-dependent enzymes such as fructose-6-phosphate kinase and glyceraldehyde-3-phosphate dehydrogenase, as well as certain creatine kinases and adenylate kinases, impairing energy metabolism and subsequently resulting in axon deterioration."
+      _ccpn_substance.hmdb_accession     HMDB0005842
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         hexan-2-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         Hexan-2-one
+         2-Hexanone
+         '2-Hexanone methyl N-butyl ketone'
+         'Butyl methyl ketone'
+         'Methyl butyl ketone'
+         'Methyl n-butyl ketone'
+         MNBK
+         'n-Butyl methyl ketone'
+         N-C4H9COCH3
+         Propylacetone
+         'Butylmethyl ketone'
+         'Ketone, butylmethyl'
+         '2 Hexanone'
+         'Hexan 2 one'
+         'Ketone, methyl N-butyl'
+         'Methyl N butyl ketone'
+         'N-Butyl ketone, methyl'
+         2-Oxohexane
+         MBK
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:2-oxohexane.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:2-oxohexane_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:2-oxohexane.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:2-oxohexane_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                      
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_2-oxohexane              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_2-oxohexane_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:2-oxohexane                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:51 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:51 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:2-oxohexane_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:51 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:51 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:2-oxohexane.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:2-oxohexane_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

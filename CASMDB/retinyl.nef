@@ -1,0 +1,456 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:52:18.961060
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:52:18.961060-1213927633
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_retinyl`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_retinyl`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               retinyl
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#9932CC'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FF0000'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#9932CC'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_retinyl
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2316.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.7530511119
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.968    .  6.664  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  1.248    .  6.642  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  1.299    .  6.635  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  1.309    .  6.612  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  2.15     .  6.294  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  1.885    .  6.262  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.931    .  6.193  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  2.298    .  6.16   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.735    .  6.135  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  3.481    .  6.122  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  2.244    .  6.103  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  1.811    .  6.09   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  2.119    .  6.079  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  1.04     .  6.006  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.94     .  5.981  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.648    .  5.971  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.914    .  5.624  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  1.722    .  5.61   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.979    .  5.595  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  1.197    .  4.738  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  1.022    .  4.724  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.85     .  2.341  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  3.255    .  2.32   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  5.472    .  2.306  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  3.967    .  2.291  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  1.528    .  2.276  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  1.452    .  2.261  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.985    .  2.248  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.608    .  2.23   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  2.259    .  2.026  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  4.62     .  2.014  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  3.577    .  2.001  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  12.704   .  1.958  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  13.391   .  1.891  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  1.434    .  1.834  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  1.635    .  1.792  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  14.904   .  1.709  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  3.765    .  1.692  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  2.362    .  1.676  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  2.082    .  1.667  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  7.109    .  1.618  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  7.21     .  1.614  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  7.055    .  1.605  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  1.289    .  1.554  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  4.422    .  1.476  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  4.192    .  1.471  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  4.664    .  1.465  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  4.267    .  1.46   .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  4.442    .  1.454  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  14.629   .  1.282  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  100.329  .  1.252  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  1.588    .  1.146  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  2.054    .  1.139  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  1.831    .  1.132  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  1.374    .  1.121  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  34.573   .  1.024  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  6.667    .  1.007  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  3.245    .  0.992  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  3.229    .  0.983  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  5.869    .  0.892  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  11.803   .  0.879  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  6.041    .  0.865  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  349.672  .  .  .  0  1  1  '(3.1000645161290334, 5.639870967741933)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  retinyl  1  1
+         1  1  retinyl  1  2
+         1  1  retinyl  1  3
+         1  1  retinyl  1  4
+         1  1  retinyl  1  5
+         1  1  retinyl  1  6
+         1  1  retinyl  1  7
+         1  1  retinyl  1  8
+         1  1  retinyl  1  9
+         1  1  retinyl  1  10
+         1  1  retinyl  1  11
+         1  1  retinyl  1  12
+         1  1  retinyl  1  13
+         1  1  retinyl  1  14
+         1  1  retinyl  1  15
+         1  1  retinyl  1  16
+         1  1  retinyl  1  17
+         1  1  retinyl  1  18
+         1  1  retinyl  1  19
+         1  1  retinyl  1  20
+         1  1  retinyl  1  21
+         1  1  retinyl  1  22
+         1  1  retinyl  1  23
+         1  1  retinyl  1  24
+         1  1  retinyl  1  25
+         1  1  retinyl  1  26
+         1  1  retinyl  1  27
+         1  1  retinyl  1  28
+         1  1  retinyl  1  29
+         1  1  retinyl  1  30
+         1  1  retinyl  1  31
+         1  1  retinyl  1  32
+         1  1  retinyl  1  33
+         1  1  retinyl  1  34
+         1  1  retinyl  1  35
+         1  1  retinyl  1  36
+         1  1  retinyl  1  37
+         1  1  retinyl  1  38
+         1  1  retinyl  1  39
+         1  1  retinyl  1  40
+         1  1  retinyl  1  41
+         1  1  retinyl  1  42
+         1  1  retinyl  1  43
+         1  1  retinyl  1  44
+         1  1  retinyl  1  45
+         1  1  retinyl  1  46
+         1  1  retinyl  1  47
+         1  1  retinyl  1  48
+         1  1  retinyl  1  49
+         1  1  retinyl  1  50
+         1  1  retinyl  1  51
+         1  1  retinyl  1  52
+         1  1  retinyl  1  53
+         1  1  retinyl  1  54
+         1  1  retinyl  1  55
+         1  1  retinyl  1  56
+         1  1  retinyl  1  57
+         1  1  retinyl  1  58
+         1  1  retinyl  1  59
+         1  1  retinyl  1  60
+         1  1  retinyl  1  61
+         1  1  retinyl  1  62
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_retinyl
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_retinyl
+      _ccpn_sample.name          pure_retinyl
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        1
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         retinyl  metabolite  Compound  1  .  mol/mol  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_retinyl.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_retinyl.metabolite
+      _ccpn_substance.name               retinyl
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCCCCCCCCCCCCCCC(=O)OCC=C(C)C=CC=C(C)C=CC1=C(CCCC1(C)C)C
+      _ccpn_substance.inchi              InChI=1S/C36H60O2/c1-7-8-9-10-11-12-13-14-15-16-17-18-19-25-35(37)38-30-28-32(3)23-20-22-31(2)26-27-34-33(4)24-21-29-36(34,5)6/h20,22-23,26-28H,7-19,21,24-25,29-30H2,1-6H3/b23-20+,27-26+,31-22+,32-28+
+      _ccpn_substance.cas_number         .
+      _ccpn_substance.empirical_formula  'C36 H60 O2'
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     524.8604
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            ''
+      _ccpn_substance.hmdb_accession     .
+      _ccpn_substance.bmrb_accession     bmse000501
+      _ccpn_substance.iupac_name         .
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:retinyl.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:retinyl.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_retinyl            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:retinyl               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:52:18 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:52:18 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:retinyl.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

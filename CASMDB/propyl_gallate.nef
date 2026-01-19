@@ -1,0 +1,133 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:48:45.023939
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:48:45.023939-66070539
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_ccpn_substance_propyl_gallate.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_propyl_gallate.metabolite
+      _ccpn_substance.name               propyl_gallate
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCCOC(=O)C1=CC(O)=C(O)C(O)=C1
+      _ccpn_substance.inchi              InChI=1S/C10H12O5/c1-2-3-15-10(14)6-4-7(11)9(13)8(12)5-6/h4-5,11-13H,2-3H2,1H3
+      _ccpn_substance.cas_number         121-79-9
+      _ccpn_substance.empirical_formula  C10H12O5
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     212.1993
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Propyl gallate is found in corn. Propyl gallate is an antioxidant used in foods especially animal fats and vegetable oils. Synergistic with other antioxidants such as Butylated hydroxyanisole <ht>DNB28-K</ht> and 2,6-Di-tert-butyl-4-methylphenol <ht>HCH42-H</ht>. Especially effective with polyunsaturated fats. Indirect food additive arising from paper or board packaging, adhesives and food contact polymers Propyl gallate is an anti-oxidant. It protects against oxidation by hydrogen peroxide and oxygen free radicals, in a catalytic manner similar to superoxide dismutase. Propyl gallate, or propyl 3,4,5-trihydroxybenzoate is an ester formed by the condensation of gallic acid and propanol. It is an antioxidant added to foods containing oils and fats to prevent oxidation.[citation needed] As a food additive, it is used under the E number E310'
+      _ccpn_substance.hmdb_accession     HMDB0033835
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         'propyl 3,4,5-trihydroxybenzoate'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         'Propyl gallic acid'
+         'Gallate, propyl'
+         3,4,5-Trihydroxybenzene-1-propylcarboxylate
+         '3,4,5-Trihydroxybenzoic acid N-propyl ester'
+         '3,4,5-Trihydroxybenzoic acid propyl ester'
+         '3,4,5-Trihydroxybenzoic acid, propyl ester'
+         'Benzoic acid, 3,4,5-trihydroxy-, propyl ester'
+         e310
+         'FEMA 2947'
+         'Gallic acid N-propyl ester'
+         'Gallic acid propyl ester'
+         'Gallic acid, propyl ester'
+         'N-Propyl 3,4,5-trihydroxybenzoate'
+         'N-Propyl ester OF 3,4,5-trihydroxybenzoic acid'
+         'N-Propyl gallate'
+         N-Propyl-3,4,5-trihydroxybenzoate
+         N-Propyl-gallate
+         'Nipa 49'
+         'Nipagallin P'
+         'Nipanox S 1'
+         PG
+         'pro Gallin P'
+         'Progallin P'
+         'Propyl 3,4,5-trihydroxybenzoate'
+         'Propyl galiate'
+         'Propyl gallate (NF)'
+         'Propylester kyseliny gallove'
+         'Sustane PG'
+         'Tenox PG'
+         'Propyl gallate'
+         'N-Propyl gallic acid'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         Project:default  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

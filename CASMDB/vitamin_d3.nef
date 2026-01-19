@@ -1,0 +1,997 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:39:15.213767
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:39:15.213767-1535830343
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_vitamin_d3`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_vitamin_d3`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               vitamin_d3
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#BA55D3'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#1E90FF'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#BA55D3'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_vitamin_d3
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-678.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.5836807335
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600.33  22.66711777  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.0442717144  -7.644981913  15.02213586  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1    1    .  .  0.026   .  6.245564939   .  .  .  .  .  1  .  .  .  1
+         2    2    .  .  0.032   .  6.226908534   .  .  .  .  .  1  .  .  .  1
+         3    3    .  .  0.0281  .  6.043842553   .  .  .  .  .  1  .  .  .  1
+         4    4    .  .  0.0244  .  6.025352723   .  .  .  .  .  1  .  .  .  1
+         5    5    .  .  0.0458  .  5.049056352   .  .  .  .  .  1  .  .  .  1
+         6    6    .  .  0.0465  .  4.822181134   .  .  .  .  .  1  .  .  .  1
+         7    7    .  .  0.0465  .  4.821015108   .  .  .  .  .  1  .  .  .  1
+         8    8    .  .  0.0106  .  3.959822098   .  .  .  .  .  1  .  .  .  1
+         9    9    .  .  0.0164  .  3.953658821   .  .  .  .  .  1  .  .  .  1
+         10   10   .  .  0.021   .  3.947828694   .  .  .  .  .  1  .  .  .  1
+         11   11   .  .  0.0181  .  3.941998567   .  .  .  .  .  1  .  .  .  1
+         12   12   .  .  0.0133  .  3.935835291   .  .  .  .  .  1  .  .  .  1
+         13   13   .  .  0.0142  .  2.834940783   .  .  .  .  .  1  .  .  .  1
+         14   14   .  .  0.0109  .  2.827778055   .  .  .  .  .  1  .  .  .  1
+         15   15   .  .  0.0152  .  2.813619176   .  .  .  .  .  1  .  .  .  1
+         16   16   .  .  0.0147  .  2.586410807   .  .  .  .  .  1  .  .  .  1
+         17   17   .  .  0.0159  .  2.581913281   .  .  .  .  .  1  .  .  .  1
+         18   18   .  .  0.018   .  2.564922626   .  .  .  .  .  1  .  .  .  1
+         19   19   .  .  0.0184  .  2.560258524   .  .  .  .  .  1  .  .  .  1
+         20   20   .  .  0.0068  .  2.421168357   .  .  .  .  .  1  .  .  .  1
+         21   21   .  .  0.0096  .  2.412506455   .  .  .  .  .  1  .  .  .  1
+         22   22   .  .  0.0099  .  2.408841804   .  .  .  .  .  1  .  .  .  1
+         23   23   .  .  0.0156  .  2.399347026   .  .  .  .  .  1  .  .  .  1
+         24   24   .  .  0.0125  .  2.389852248   .  .  .  .  .  1  .  .  .  1
+         25   25   .  .  0.0126  .  2.386021022   .  .  .  .  .  1  .  .  .  1
+         26   26   .  .  0.0105  .  2.377858844   .  .  .  .  .  1  .  .  .  1
+         27   27   .  .  0.0155  .  2.302900072   .  .  .  .  .  1  .  .  .  1
+         28   28   .  .  0.017   .  2.290573518   .  .  .  .  .  1  .  .  .  1
+         29   29   .  .  0.0158  .  2.281245315   .  .  .  .  .  1  .  .  .  1
+         30   30   .  .  0.0145  .  2.268752186   .  .  .  .  .  1  .  .  .  1
+         31   31   .  .  0.0078  .  2.201122716   .  .  .  .  .  1  .  .  .  1
+         32   32   .  .  0.0106  .  2.193293688   .  .  .  .  .  1  .  .  .  1
+         33   33   .  .  0.0112  .  2.187463562   .  .  .  .  .  1  .  .  .  1
+         34   34   .  .  0.0167  .  2.178968234   .  .  .  .  .  1  .  .  .  1
+         35   35   .  .  0.0104  .  2.170639482   .  .  .  .  .  1  .  .  .  1
+         36   36   .  .  0.0101  .  2.16464278    .  .  .  .  .  1  .  .  .  1
+         37   37   .  .  0.0091  .  2.156813752   .  .  .  .  .  1  .  .  .  1
+         38   38   .  .  0.0154  .  2.012892909   .  .  .  .  .  1  .  .  .  1
+         39   39   .  .  0.0273  .  1.993570203   .  .  .  .  .  1  .  .  .  1
+         40   40   .  .  0.0213  .  1.979911049   .  .  .  .  .  1  .  .  .  1
+         41   41   .  .  0.0155  .  1.963086969   .  .  .  .  .  1  .  .  .  1
+         42   42   .  .  0.0084  .  1.940099612   .  .  .  .  .  1  .  .  .  1
+         43   43   .  .  0.0099  .  1.93376976    .  .  .  .  .  1  .  .  .  1
+         44   44   .  .  0.0131  .  1.926440458   .  .  .  .  .  1  .  .  .  1
+         45   45   .  .  0.0142  .  1.919944031   .  .  .  .  .  1  .  .  .  1
+         46   46   .  .  0.0142  .  1.912614729   .  .  .  .  .  1  .  .  .  1
+         47   47   .  .  0.0117  .  1.906951177   .  .  .  .  .  1  .  .  .  1
+         48   48   .  .  0.0088  .  1.890793397   .  .  .  .  .  1  .  .  .  1
+         49   49   .  .  0.0094  .  1.88396382    .  .  .  .  .  1  .  .  .  1
+         50   50   .  .  0.0132  .  1.875635067   .  .  .  .  .  1  .  .  .  1
+         51   51   .  .  0.0102  .  1.867972615   .  .  .  .  .  1  .  .  .  1
+         52   52   .  .  0.0107  .  1.863141939   .  .  .  .  .  1  .  .  .  1
+         53   53   .  .  0.0093  .  1.858311262   .  .  .  .  .  1  .  .  .  1
+         54   54   .  .  0.0109  .  1.705228791   .  .  .  .  .  1  .  .  .  1
+         55   55   .  .  0.0112  .  1.698732364   .  .  .  .  .  1  .  .  .  1
+         56   56   .  .  0.0181  .  1.691902787   .  .  .  .  .  1  .  .  .  1
+         57   57   .  .  0.0316  .  1.679742808   .  .  .  .  .  1  .  .  .  1
+         58   58   .  .  0.0295  .  1.671414056   .  .  .  .  .  1  .  .  .  1
+         59   59   .  .  0.0324  .  1.665250779   .  .  .  .  .  1  .  .  .  1
+         60   60   .  .  0.022   .  1.658254627   .  .  .  .  .  1  .  .  .  1
+         61   61   .  .  0.0213  .  1.651091899   .  .  .  .  .  1  .  .  .  1
+         62   62   .  .  0.0327  .  1.540819216   .  .  .  .  .  1  .  .  .  1
+         63   63   .  .  0.0358  .  1.530491563   .  .  .  .  .  1  .  .  .  1
+         64   64   .  .  0.0381  .  1.51916446    .  .  .  .  .  1  .  .  .  1
+         65   65   .  .  0.0292  .  1.508003931   .  .  .  .  .  1  .  .  .  1
+         66   66   .  .  0.0199  .  1.496510253   .  .  .  .  .  1  .  .  .  1
+         67   67   .  .  0.0262  .  1.488681225   .  .  .  .  .  1  .  .  .  1
+         68   68   .  .  0.0324  .  1.47102427    .  .  .  .  .  1  .  .  .  1
+         69   69   .  .  0.0174  .  1.458697716   .  .  .  .  .  1  .  .  .  1
+         70   70   .  .  0.0165  .  1.367581164   .  .  .  .  .  1  .  .  .  1
+         71   71   .  .  0.0341  .  1.354754885   .  .  .  .  .  1  .  .  .  1
+         72   72   .  .  0.0387  .  1.343261206   .  .  .  .  .  1  .  .  .  1
+         73   73   .  .  0.041   .  1.33843053    .  .  .  .  .  1  .  .  .  1
+         74   74   .  .  0.0216  .  1.322439325   .  .  .  .  .  1  .  .  .  1
+         75   75   .  .  0.0166  .  1.316276048   .  .  .  .  .  1  .  .  .  1
+         76   76   .  .  0.0245  .  1.299951693   .  .  .  .  .  1  .  .  .  1
+         77   77   .  .  0.0211  .  1.293788416   .  .  .  .  .  1  .  .  .  1
+         78   78   .  .  0.0229  .  1.284127063   .  .  .  .  .  1  .  .  .  1
+         79   79   .  .  0.032   .  1.270301334   .  .  .  .  .  1  .  .  .  1
+         80   80   .  .  0.0289  .  1.262139157   .  .  .  .  .  1  .  .  .  1
+         81   81   .  .  0.0119  .  1.247813702   .  .  .  .  .  1  .  .  .  1
+         82   82   .  .  0.0095  .  1.2411507     .  .  .  .  .  1  .  .  .  1
+         83   83   .  .  0.0078  .  1.170023154   .  .  .  .  .  1  .  .  .  1
+         84   84   .  .  0.0147  .  1.161694401   .  .  .  .  .  1  .  .  .  1
+         85   85   .  .  0.0224  .  1.149034698   .  .  .  .  .  1  .  .  .  1
+         86   86   .  .  0.0255  .  1.144204021   .  .  .  .  .  1  .  .  .  1
+         87   87   .  .  0.0269  .  1.126880216   .  .  .  .  .  1  .  .  .  1
+         88   88   .  .  0.0249  .  1.116052838   .  .  .  .  .  1  .  .  .  1
+         89   89   .  .  0.0169  .  1.104059434   .  .  .  .  .  1  .  .  .  1
+         90   90   .  .  0.0119  .  1.094564656   .  .  .  .  .  1  .  .  .  1
+         91   91   .  .  0.0097  .  1.088401379   .  .  .  .  .  1  .  .  .  1
+         92   92   .  .  0.0077  .  1.029766962   .  .  .  .  .  1  .  .  .  1
+         93   93   .  .  0.0168  .  1.014108907   .  .  .  .  .  1  .  .  .  1
+         94   94   .  .  0.0153  .  0.9986174271  .  .  .  .  .  1  .  .  .  1
+         95   95   .  .  0.0058  .  0.9839588226  .  .  .  .  .  1  .  .  .  1
+         96   96   .  .  0.1014  .  0.9243249546  .  .  .  .  .  1  .  .  .  1
+         97   97   .  .  0.1052  .  0.9136641514  .  .  .  .  .  1  .  .  .  1
+         98   98   .  .  0.1479  .  0.8738527143  .  .  .  .  .  1  .  .  .  1
+         99   99   .  .  0.1602  .  0.869521763   .  .  .  .  .  1  .  .  .  1
+         100  100  .  .  0.1692  .  0.862858761   .  .  .  .  .  1  .  .  .  1
+         101  101  .  .  0.1657  .  0.8586943848  .  .  .  .  .  1  .  .  .  1
+         102  102  .  .  0.2177  .  0.5428680892  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.058   .  .  .  0  1  1  '(6.23623673646161, 0.028999999999999998)'    ()  ()  ()  ()  .  .
+         1  2   0.0525  .  .  .  0  1  1  '(6.034597637965785, 0.026250000000000002)'   ()  ()  ()  ()  .  .
+         1  3   0.1388  .  .  .  0  1  1  '(4.897417531468803, 0.04626666666666666)'    ()  ()  ()  ()  .  .
+         1  4   0.0794  .  .  .  0  1  1  '(3.94782869421818, 0.01588)'                 ()  ()  ()  ()  .  .
+         1  5   0.0403  .  .  .  0  1  1  '(2.8254460046974166, 0.013433333333333334)'  ()  ()  ()  ()  .  .
+         1  6   0.067   .  .  .  0  1  1  '(2.573376309696332, 0.01675)'                ()  ()  ()  ()  .  .
+         1  7   0.0775  .  .  .  0  1  1  '(2.3993708222382466, 0.011071428571428569)'  ()  ()  ()  ()  .  .
+         1  8   0.0628  .  .  .  0  1  1  '(2.2858677727250023, 0.015700000000000002)'  ()  ()  ()  ()  .  .
+         1  9   0.0759  .  .  .  0  1  1  '(2.1789920305736605, 0.010842857142857142)'  ()  ()  ()  ()  .  .
+         1  10  0.2126  .  .  .  0  1  1  '(1.9205686872220287, 0.013287499999999999)'  ()  ()  ()  ()  .  .
+         1  11  0.177   .  .  .  0  1  1  '(1.677702263754934, 0.022125)'               ()  ()  ()  ()  .  .
+         1  12  0.2317  .  .  .  0  1  1  '(1.501674079256409, 0.0289625)'              ()  ()  ()  ()  .  .
+         1  13  0.3193  .  .  .  0  1  1  '(1.303231940381508, 0.024561538461538465)'   ()  ()  ()  ()  .  .
+         1  14  0.1607  .  .  .  0  1  1  '(1.1283238663179715, 0.017855555555555555)'  ()  ()  ()  ()  .  .
+         1  15  0.0456  .  .  .  0  1  1  '(1.0066130295004418, 0.0114)'                ()  ()  ()  ()  .  .
+         1  16  0.2066  .  .  .  0  1  1  '(0.9189945529958532, 0.1033)'                ()  ()  ()  ()  .  .
+         1  17  0.3081  .  .  .  0  1  1  '(0.8716872386853893, 0.15405000000000002)'   ()  ()  ()  ()  .  .
+         1  18  0.3349  .  .  .  0  1  1  '(0.8607765728849133, 0.16745)'               ()  ()  ()  ()  .  .
+         1  19  0.2177  .  .  .  0  1  1  '(0.5428680892175972, 0.2177)'                ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   vitamin_d3  1  1
+         1  1   vitamin_d3  1  2
+         1  2   vitamin_d3  1  3
+         1  2   vitamin_d3  1  4
+         1  3   vitamin_d3  1  5
+         1  3   vitamin_d3  1  6
+         1  3   vitamin_d3  1  7
+         1  4   vitamin_d3  1  8
+         1  4   vitamin_d3  1  9
+         1  4   vitamin_d3  1  10
+         1  4   vitamin_d3  1  11
+         1  4   vitamin_d3  1  12
+         1  5   vitamin_d3  1  13
+         1  5   vitamin_d3  1  14
+         1  5   vitamin_d3  1  15
+         1  6   vitamin_d3  1  16
+         1  6   vitamin_d3  1  17
+         1  6   vitamin_d3  1  18
+         1  6   vitamin_d3  1  19
+         1  7   vitamin_d3  1  20
+         1  7   vitamin_d3  1  21
+         1  7   vitamin_d3  1  22
+         1  7   vitamin_d3  1  23
+         1  7   vitamin_d3  1  24
+         1  7   vitamin_d3  1  25
+         1  7   vitamin_d3  1  26
+         1  8   vitamin_d3  1  27
+         1  8   vitamin_d3  1  28
+         1  8   vitamin_d3  1  29
+         1  8   vitamin_d3  1  30
+         1  9   vitamin_d3  1  31
+         1  9   vitamin_d3  1  32
+         1  9   vitamin_d3  1  33
+         1  9   vitamin_d3  1  34
+         1  9   vitamin_d3  1  35
+         1  9   vitamin_d3  1  36
+         1  9   vitamin_d3  1  37
+         1  10  vitamin_d3  1  38
+         1  10  vitamin_d3  1  39
+         1  10  vitamin_d3  1  40
+         1  10  vitamin_d3  1  41
+         1  10  vitamin_d3  1  42
+         1  10  vitamin_d3  1  43
+         1  10  vitamin_d3  1  44
+         1  10  vitamin_d3  1  45
+         1  10  vitamin_d3  1  46
+         1  10  vitamin_d3  1  47
+         1  10  vitamin_d3  1  48
+         1  10  vitamin_d3  1  49
+         1  10  vitamin_d3  1  50
+         1  10  vitamin_d3  1  51
+         1  10  vitamin_d3  1  52
+         1  10  vitamin_d3  1  53
+         1  11  vitamin_d3  1  54
+         1  11  vitamin_d3  1  55
+         1  11  vitamin_d3  1  56
+         1  11  vitamin_d3  1  57
+         1  11  vitamin_d3  1  58
+         1  11  vitamin_d3  1  59
+         1  11  vitamin_d3  1  60
+         1  11  vitamin_d3  1  61
+         1  12  vitamin_d3  1  62
+         1  12  vitamin_d3  1  63
+         1  12  vitamin_d3  1  64
+         1  12  vitamin_d3  1  65
+         1  12  vitamin_d3  1  66
+         1  12  vitamin_d3  1  67
+         1  12  vitamin_d3  1  68
+         1  12  vitamin_d3  1  69
+         1  13  vitamin_d3  1  70
+         1  13  vitamin_d3  1  71
+         1  13  vitamin_d3  1  72
+         1  13  vitamin_d3  1  73
+         1  13  vitamin_d3  1  74
+         1  13  vitamin_d3  1  75
+         1  13  vitamin_d3  1  76
+         1  13  vitamin_d3  1  77
+         1  13  vitamin_d3  1  78
+         1  13  vitamin_d3  1  79
+         1  13  vitamin_d3  1  80
+         1  13  vitamin_d3  1  81
+         1  13  vitamin_d3  1  82
+         1  14  vitamin_d3  1  83
+         1  14  vitamin_d3  1  84
+         1  14  vitamin_d3  1  85
+         1  14  vitamin_d3  1  86
+         1  14  vitamin_d3  1  87
+         1  14  vitamin_d3  1  88
+         1  14  vitamin_d3  1  89
+         1  14  vitamin_d3  1  90
+         1  14  vitamin_d3  1  91
+         1  15  vitamin_d3  1  92
+         1  15  vitamin_d3  1  93
+         1  15  vitamin_d3  1  94
+         1  15  vitamin_d3  1  95
+         1  16  vitamin_d3  1  96
+         1  16  vitamin_d3  1  97
+         1  17  vitamin_d3  1  98
+         1  17  vitamin_d3  1  99
+         1  18  vitamin_d3  1  100
+         1  18  vitamin_d3  1  101
+         1  19  vitamin_d3  1  102
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_vitamin_d3_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_vitamin_d3_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               vitamin_d3_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#6A3B71'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#663399'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#6A3B71'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_vitamin_d3_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2227.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.7817855001
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  8.399   .  6.245  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  10.482  .  6.223  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  9.12    .  6.042  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  7.483   .  6.02   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  13.623  .  5.049  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  9.832   .  4.822  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  9.409   .  4.818  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  2.009   .  3.971  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  3.75    .  3.964  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  5.601   .  3.956  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  7.026   .  3.948  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  5.856   .  3.941  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  4.143   .  3.934  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  2.364   .  3.927  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  5.406   .  2.835  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  4.054   .  2.828  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  5.806   .  2.811  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  5.922   .  2.588  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  6.136   .  2.581  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  7.12    .  2.562  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  7.038   .  2.556  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  3.561   .  2.422  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  4.348   .  2.412  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  4.482   .  2.407  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  6.252   .  2.396  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  5.357   .  2.385  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  5.393   .  2.38   .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  4.622   .  2.37   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  6.593   .  2.305  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  7.094   .  2.29   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  6.836   .  2.279  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  6.326   .  2.263  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  4.226   .  2.201  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  4.995   .  2.193  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  5.292   .  2.185  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  7.11    .  2.175  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  4.877   .  2.166  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  4.972   .  2.157  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  4.953   .  2.148  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  8.127   .  2.014  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  11.307  .  1.995  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  11.276  .  1.983  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  8.758   .  1.958  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  7.643   .  1.931  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  8.542   .  1.921  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  8.167   .  1.914  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  7.977   .  1.906  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  7.442   .  1.894  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  7.411   .  1.885  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  8.486   .  1.876  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  7.337   .  1.861  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  4.923   .  1.842  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  6.846   .  1.706  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  9.323   .  1.69   .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  16.245  .  1.679  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  12.812  .  1.664  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  12.216  .  1.657  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  11.993  .  1.649  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  10.247  .  1.541  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  13.465  .  1.532  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  14.963  .  1.519  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  14.377  .  1.515  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  15.78   .  1.507  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  14.152  .  1.492  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  14.457  .  1.486  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  15.373  .  1.468  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  9.476   .  1.453  .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  20.419  .  1.354  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  23.729  .  1.337  .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  14.19   .  1.3    .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  12.619  .  1.291  .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  12.932  .  1.285  .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  14.638  .  1.274  .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  15.63   .  1.267  .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  13.694  .  1.259  .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  11.163  .  1.162  .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  14.068  .  1.153  .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  17.433  .  1.141  .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  19.288  .  1.128  .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  20.489  .  1.119  .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  6.191   .  1.039  .  .  .  .  .  1  .  .  .  1
+         82  82  .  .  6.382   .  1.034  .  .  .  .  .  1  .  .  .  1
+         83  83  .  .  9.118   .  1.015  .  .  .  .  .  1  .  .  .  1
+         84  84  .  .  9.188   .  0.996  .  .  .  .  .  1  .  .  .  1
+         85  85  .  .  6.843   .  0.975  .  .  .  .  .  1  .  .  .  1
+         86  86  .  .  8.817   .  0.955  .  .  .  .  .  1  .  .  .  1
+         87  87  .  .  10.149  .  0.942  .  .  .  .  .  1  .  .  .  1
+         88  88  .  .  46.767  .  0.924  .  .  .  .  .  1  .  .  .  1
+         89  89  .  .  45.534  .  0.911  .  .  .  .  .  1  .  .  .  1
+         90  90  .  .  96.754  .  0.874  .  .  .  .  .  1  .  .  .  1
+         91  91  .  .  100.81  .  0.87   .  .  .  .  .  1  .  .  .  1
+         92  92  .  .  99.139  .  0.861  .  .  .  .  .  1  .  .  .  1
+         93  93  .  .  89.536  .  0.857  .  .  .  .  .  1  .  .  .  1
+         94  94  .  .  3.918   .  0.706  .  .  .  .  .  1  .  .  .  1
+         95  95  .  .  7.355   .  0.637  .  .  .  .  .  1  .  .  .  1
+         96  96  .  .  82.944  .  0.541  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  1376.726  .  .  .  0  1  1  '(2.1406249999999987, 14.340895833333335)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  vitamin_d3_1  1  1
+         1  1  vitamin_d3_1  1  2
+         1  1  vitamin_d3_1  1  3
+         1  1  vitamin_d3_1  1  4
+         1  1  vitamin_d3_1  1  5
+         1  1  vitamin_d3_1  1  6
+         1  1  vitamin_d3_1  1  7
+         1  1  vitamin_d3_1  1  8
+         1  1  vitamin_d3_1  1  9
+         1  1  vitamin_d3_1  1  10
+         1  1  vitamin_d3_1  1  11
+         1  1  vitamin_d3_1  1  12
+         1  1  vitamin_d3_1  1  13
+         1  1  vitamin_d3_1  1  14
+         1  1  vitamin_d3_1  1  15
+         1  1  vitamin_d3_1  1  16
+         1  1  vitamin_d3_1  1  17
+         1  1  vitamin_d3_1  1  18
+         1  1  vitamin_d3_1  1  19
+         1  1  vitamin_d3_1  1  20
+         1  1  vitamin_d3_1  1  21
+         1  1  vitamin_d3_1  1  22
+         1  1  vitamin_d3_1  1  23
+         1  1  vitamin_d3_1  1  24
+         1  1  vitamin_d3_1  1  25
+         1  1  vitamin_d3_1  1  26
+         1  1  vitamin_d3_1  1  27
+         1  1  vitamin_d3_1  1  28
+         1  1  vitamin_d3_1  1  29
+         1  1  vitamin_d3_1  1  30
+         1  1  vitamin_d3_1  1  31
+         1  1  vitamin_d3_1  1  32
+         1  1  vitamin_d3_1  1  33
+         1  1  vitamin_d3_1  1  34
+         1  1  vitamin_d3_1  1  35
+         1  1  vitamin_d3_1  1  36
+         1  1  vitamin_d3_1  1  37
+         1  1  vitamin_d3_1  1  38
+         1  1  vitamin_d3_1  1  39
+         1  1  vitamin_d3_1  1  40
+         1  1  vitamin_d3_1  1  41
+         1  1  vitamin_d3_1  1  42
+         1  1  vitamin_d3_1  1  43
+         1  1  vitamin_d3_1  1  44
+         1  1  vitamin_d3_1  1  45
+         1  1  vitamin_d3_1  1  46
+         1  1  vitamin_d3_1  1  47
+         1  1  vitamin_d3_1  1  48
+         1  1  vitamin_d3_1  1  49
+         1  1  vitamin_d3_1  1  50
+         1  1  vitamin_d3_1  1  51
+         1  1  vitamin_d3_1  1  52
+         1  1  vitamin_d3_1  1  53
+         1  1  vitamin_d3_1  1  54
+         1  1  vitamin_d3_1  1  55
+         1  1  vitamin_d3_1  1  56
+         1  1  vitamin_d3_1  1  57
+         1  1  vitamin_d3_1  1  58
+         1  1  vitamin_d3_1  1  59
+         1  1  vitamin_d3_1  1  60
+         1  1  vitamin_d3_1  1  61
+         1  1  vitamin_d3_1  1  62
+         1  1  vitamin_d3_1  1  63
+         1  1  vitamin_d3_1  1  64
+         1  1  vitamin_d3_1  1  65
+         1  1  vitamin_d3_1  1  66
+         1  1  vitamin_d3_1  1  67
+         1  1  vitamin_d3_1  1  68
+         1  1  vitamin_d3_1  1  69
+         1  1  vitamin_d3_1  1  70
+         1  1  vitamin_d3_1  1  71
+         1  1  vitamin_d3_1  1  72
+         1  1  vitamin_d3_1  1  73
+         1  1  vitamin_d3_1  1  74
+         1  1  vitamin_d3_1  1  75
+         1  1  vitamin_d3_1  1  76
+         1  1  vitamin_d3_1  1  77
+         1  1  vitamin_d3_1  1  78
+         1  1  vitamin_d3_1  1  79
+         1  1  vitamin_d3_1  1  80
+         1  1  vitamin_d3_1  1  81
+         1  1  vitamin_d3_1  1  82
+         1  1  vitamin_d3_1  1  83
+         1  1  vitamin_d3_1  1  84
+         1  1  vitamin_d3_1  1  85
+         1  1  vitamin_d3_1  1  86
+         1  1  vitamin_d3_1  1  87
+         1  1  vitamin_d3_1  1  88
+         1  1  vitamin_d3_1  1  89
+         1  1  vitamin_d3_1  1  90
+         1  1  vitamin_d3_1  1  91
+         1  1  vitamin_d3_1  1  92
+         1  1  vitamin_d3_1  1  93
+         1  1  vitamin_d3_1  1  94
+         1  1  vitamin_d3_1  1  95
+         1  1  vitamin_d3_1  1  96
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_vitamin_d3
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_vitamin_d3
+      _ccpn_sample.name          pure_vitamin_d3
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         vitamin_d3  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_vitamin_d3_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_vitamin_d3_1
+      _ccpn_sample.name          pure_vitamin_d3_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        1
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         vitamin_d3  metabolite  Compound  1  .  mol/mol  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_vitamin_d3.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_vitamin_d3.metabolite
+      _ccpn_substance.name               vitamin_d3
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]1(CC[C@@]2([H])\C(CCC[C@]12C)=C\C=C1\C[C@@H](O)CCC1=C)[C@H](C)CCCC(C)C'
+      _ccpn_substance.inchi              InChI=1S/C27H44O/c1-19(2)8-6-9-21(4)25-15-16-26-22(10-7-17-27(25,26)5)12-13-23-18-24(28)14-11-20(23)3/h12-13,19,21,24-26,28H,3,6-11,14-18H2,1-2,4-5H3/b22-12+,23-13-/t21-,24+,25-,26+,27-/m1/s1
+      _ccpn_substance.cas_number         67-97-0
+      _ccpn_substance.empirical_formula  C27H44O
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     384.6377
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Vitamin D3, also called cholecalciferol, is one of the forms of vitamin D. Vitamin D3 is a steroid hormone that has long been known for its important role in regulating body levels of calcium and phosphorus, in mineralization of bone, and for the assimilation of Vitamin A. It is structurally similar to steroids such as testosterone, cholesterol, and cortisol (although vitamin D3, itself, is a secosteroid). Vitamin D3 is a derivative of 7-dehydroxycholesterol formed by ultraviolet rays breaking the C9-C10 bond. It differs from ergocalciferol in having a single bond between C22 and C23 and lacking a methyl group at C24. Vitamin D3 can also come from dietary sources, such as beef liver, cheese, egg yolks, and fatty fish (PubChem). The first step involved in the activation of vitamin D3 is a 25-hydroxylation catalyzed by 25-hydroxylase in the liver and then by other enzymes. The mitochondrial sterol 27-hydroxylase catalyzes the first reaction in the oxidation of the side chain of sterol intermediates. The active form of vitamin D3 (calcitriol) binds to intracellular receptors that then function as transcription factors to modulate gene expression. Like the receptors for other steroid hormones and thyroid hormones, the vitamin D receptor has hormone-binding and DNA-binding domains. The vitamin D receptor forms a complex with another intracellular receptor, the retinoid-X receptor, and that heterodimer is what binds to DNA. In most cases studied, the effect is to activate transcription, but situations are also known in which vitamin D suppresses transcription. Calcitriol increases the serum calcium concentrations by (1) increasing GI absorption of phosphorus and calcium, (2) increasing osteoclastic resorption, and (3) increasing distal renal tubular reabsorption of calcium. Calcitriol appears to promote intestinal absorption of calcium through binding to the vitamin D receptor in the mucosal cytoplasm of the intestine. Subsequently, calcium is absorbed through the formation of a calcium-binding protein.'
+      _ccpn_substance.hmdb_accession     HMDB0000876
+      _ccpn_substance.bmrb_accession     bmse000507
+      _ccpn_substance.iupac_name         (1S,3Z)-3-{2-[(1R,3aS,4E,7aR)-7a-methyl-1-[(2R)-6-methylheptan-2-yl]-octahydro-1H-inden-4-ylidene]ethylidene}-4-methylidenecyclohexan-1-ol
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '(+)-Vitamin D3'
+         (1S,3Z)-3-[(2E)-2-[(1R,3AR,7as)-7a-methyl-1-[(2R)-6-methylheptan-2-yl]-2,3,3a,5,6,7-hexahydro-1H-inden-4-ylidene]ethylidene]-4-methylidene-cyclohexan-1-ol
+         (3beta,5Z,7E)-9,10-Secocholesta-5,7,10(19)-trien-3-ol
+         (5Z,7E)-(3S)-9,10-Secocholesta-5,7,10(19)-trien-3-ol
+         'Activated 7-dehydrocholesterol'
+         CC
+         Cholecalciferol
+         Colecalciferol
+         Delta-D
+         'Oleovitamin D3'
+         Calciol
+         (3b,5Z,7E)-9,10-Secocholesta-5,7,10(19)-trien-3-ol
+         (3Β,5Z,7E)-9,10-secocholesta-5,7,10(19)-trien-3-ol
+         δ-D
+         7-DEHYDROCHOLESTEROL
+         ACTIVATED
+         'VITAMIN D'
+         Dihydrocholesterol
+         'Vitamin D 3'
+         '(3 beta,5Z,7E)-9,10-Secocholesta-5,7,10(19)-trien-3-ol'
+         Cholecalciferols
+         'Vitamin D3'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:vitamin_d3.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:vitamin_d3_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:vitamin_d3.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:vitamin_d3_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                     
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_vitamin_d3              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_vitamin_d3_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:vitamin_d3                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:14 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:14 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:vitamin_d3_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:14 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:14 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:vitamin_d3.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:vitamin_d3_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

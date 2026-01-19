@@ -1,0 +1,674 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:40:27.847643
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:40:27.847643-153165090
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_lathosterol`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_lathosterol`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               lathosterol
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#BDB76B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#2E8B57'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#BDB76B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_lathosterol
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-791.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8948632108
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1    1    .  .  0.068   .  0.535  .  .  .  .  .  1  .  .  .  1
+         2    2    .  .  0.0624  .  0.797  .  .  .  .  .  1  .  .  .  1
+         3    3    .  .  0.05    .  0.858  .  .  .  .  .  1  .  .  .  1
+         4    4    .  .  0.0503  .  0.863  .  .  .  .  .  1  .  .  .  1
+         5    5    .  .  0.0519  .  0.869  .  .  .  .  .  1  .  .  .  1
+         6    6    .  .  0.0502  .  0.874  .  .  .  .  .  1  .  .  .  1
+         7    7    .  .  0.0295  .  0.915  .  .  .  .  .  1  .  .  .  1
+         8    8    .  .  0.0308  .  0.926  .  .  .  .  .  1  .  .  .  1
+         9    9    .  .  0.0034  .  0.989  .  .  .  .  .  1  .  .  .  1
+         10   10   .  .  0.0036  .  1.005  .  .  .  .  .  1  .  .  .  1
+         11   11   .  .  0.0016  .  1.021  .  .  .  .  .  1  .  .  .  1
+         12   12   .  .  0.0022  .  1.063  .  .  .  .  .  1  .  .  .  1
+         13   13   .  .  0.0044  .  1.08   .  .  .  .  .  1  .  .  .  1
+         14   14   .  .  0.005   .  1.086  .  .  .  .  .  1  .  .  .  1
+         15   15   .  .  0.0024  .  1.093  .  .  .  .  .  1  .  .  .  1
+         16   16   .  .  0.0055  .  1.103  .  .  .  .  .  1  .  .  .  1
+         17   17   .  .  0.0036  .  1.108  .  .  .  .  .  1  .  .  .  1
+         18   18   .  .  0.0048  .  1.114  .  .  .  .  .  1  .  .  .  1
+         19   19   .  .  0.0036  .  1.122  .  .  .  .  .  1  .  .  .  1
+         20   20   .  .  0.005   .  1.125  .  .  .  .  .  1  .  .  .  1
+         21   21   .  .  0.0038  .  1.129  .  .  .  .  .  1  .  .  .  1
+         22   22   .  .  0.0039  .  1.133  .  .  .  .  .  1  .  .  .  1
+         23   23   .  .  0.0037  .  1.138  .  .  .  .  .  1  .  .  .  1
+         24   24   .  .  0.0046  .  1.144  .  .  .  .  .  1  .  .  .  1
+         25   25   .  .  0.0041  .  1.149  .  .  .  .  .  1  .  .  .  1
+         26   26   .  .  0.0036  .  1.154  .  .  .  .  .  1  .  .  .  1
+         27   27   .  .  0.0027  .  1.162  .  .  .  .  .  1  .  .  .  1
+         28   28   .  .  0.0021  .  1.179  .  .  .  .  .  1  .  .  .  1
+         29   29   .  .  0.0027  .  1.189  .  .  .  .  .  1  .  .  .  1
+         30   30   .  .  0.0053  .  1.194  .  .  .  .  .  1  .  .  .  1
+         31   31   .  .  0.0088  .  1.21   .  .  .  .  .  1  .  .  .  1
+         32   32   .  .  0.0043  .  1.218  .  .  .  .  .  1  .  .  .  1
+         33   33   .  .  0.0034  .  1.225  .  .  .  .  .  1  .  .  .  1
+         34   34   .  .  0.0028  .  1.233  .  .  .  .  .  1  .  .  .  1
+         35   35   .  .  0.0026  .  1.237  .  .  .  .  .  1  .  .  .  1
+         36   36   .  .  0.0039  .  1.241  .  .  .  .  .  1  .  .  .  1
+         37   37   .  .  0.0035  .  1.243  .  .  .  .  .  1  .  .  .  1
+         38   38   .  .  0.0033  .  1.255  .  .  .  .  .  1  .  .  .  1
+         39   39   .  .  0.0034  .  1.258  .  .  .  .  .  1  .  .  .  1
+         40   40   .  .  0.0073  .  1.264  .  .  .  .  .  1  .  .  .  1
+         41   41   .  .  0.0032  .  1.277  .  .  .  .  .  1  .  .  .  1
+         42   42   .  .  0.0079  .  1.282  .  .  .  .  .  1  .  .  .  1
+         43   43   .  .  0.0018  .  1.292  .  .  .  .  .  1  .  .  .  1
+         44   44   .  .  0.0018  .  1.297  .  .  .  .  .  1  .  .  .  1
+         45   45   .  .  0.0041  .  1.303  .  .  .  .  .  1  .  .  .  1
+         46   46   .  .  0.0022  .  1.325  .  .  .  .  .  1  .  .  .  1
+         47   47   .  .  0.0081  .  1.337  .  .  .  .  .  1  .  .  .  1
+         48   48   .  .  0.0068  .  1.343  .  .  .  .  .  1  .  .  .  1
+         49   49   .  .  0.0074  .  1.352  .  .  .  .  .  1  .  .  .  1
+         50   50   .  .  0.0075  .  1.355  .  .  .  .  .  1  .  .  .  1
+         51   51   .  .  0.0092  .  1.363  .  .  .  .  .  1  .  .  .  1
+         52   52   .  .  0.0106  .  1.37   .  .  .  .  .  1  .  .  .  1
+         53   53   .  .  0.0062  .  1.376  .  .  .  .  .  1  .  .  .  1
+         54   54   .  .  0.0089  .  1.38   .  .  .  .  .  1  .  .  .  1
+         55   55   .  .  0.0055  .  1.392  .  .  .  .  .  1  .  .  .  1
+         56   56   .  .  0.0057  .  1.394  .  .  .  .  .  1  .  .  .  1
+         57   57   .  .  0.0077  .  1.4    .  .  .  .  .  1  .  .  .  1
+         58   58   .  .  0.0037  .  1.41   .  .  .  .  .  1  .  .  .  1
+         59   59   .  .  0.0033  .  1.418  .  .  .  .  .  1  .  .  .  1
+         60   60   .  .  0.0023  .  1.425  .  .  .  .  .  1  .  .  .  1
+         61   61   .  .  0.0016  .  1.431  .  .  .  .  .  1  .  .  .  1
+         62   62   .  .  0.0013  .  1.434  .  .  .  .  .  1  .  .  .  1
+         63   63   .  .  0.0028  .  1.449  .  .  .  .  .  1  .  .  .  1
+         64   64   .  .  0.0027  .  1.456  .  .  .  .  .  1  .  .  .  1
+         65   65   .  .  0.0032  .  1.471  .  .  .  .  .  1  .  .  .  1
+         66   66   .  .  0.0034  .  1.478  .  .  .  .  .  1  .  .  .  1
+         67   67   .  .  0.001   .  1.486  .  .  .  .  .  1  .  .  .  1
+         68   68   .  .  0.0034  .  1.493  .  .  .  .  .  1  .  .  .  1
+         69   69   .  .  0.004   .  1.497  .  .  .  .  .  1  .  .  .  1
+         70   70   .  .  0.0027  .  1.5    .  .  .  .  .  1  .  .  .  1
+         71   71   .  .  0.0027  .  1.504  .  .  .  .  .  1  .  .  .  1
+         72   72   .  .  0.0067  .  1.508  .  .  .  .  .  1  .  .  .  1
+         73   73   .  .  0.0035  .  1.513  .  .  .  .  .  1  .  .  .  1
+         74   74   .  .  0.0069  .  1.519  .  .  .  .  .  1  .  .  .  1
+         75   75   .  .  0.0035  .  1.525  .  .  .  .  .  1  .  .  .  1
+         76   76   .  .  0.0059  .  1.53   .  .  .  .  .  1  .  .  .  1
+         77   77   .  .  0.0018  .  1.534  .  .  .  .  .  1  .  .  .  1
+         78   78   .  .  0.0032  .  1.541  .  .  .  .  .  1  .  .  .  1
+         79   79   .  .  0.0019  .  1.545  .  .  .  .  .  1  .  .  .  1
+         80   80   .  .  0.0237  .  1.55   .  .  .  .  .  1  .  .  .  1
+         81   81   .  .  0.0024  .  1.561  .  .  .  .  .  1  .  .  .  1
+         82   82   .  .  0.0024  .  1.565  .  .  .  .  .  1  .  .  .  1
+         83   83   .  .  0.0024  .  1.572  .  .  .  .  .  1  .  .  .  1
+         84   84   .  .  0.0017  .  1.583  .  .  .  .  .  1  .  .  .  1
+         85   85   .  .  0.0017  .  1.587  .  .  .  .  .  1  .  .  .  1
+         86   86   .  .  0.001   .  1.594  .  .  .  .  .  1  .  .  .  1
+         87   87   .  .  0.0025  .  1.632  .  .  .  .  .  1  .  .  .  1
+         88   88   .  .  0.0022  .  1.636  .  .  .  .  .  1  .  .  .  1
+         89   89   .  .  0.0019  .  1.641  .  .  .  .  .  1  .  .  .  1
+         90   90   .  .  0.0018  .  1.647  .  .  .  .  .  1  .  .  .  1
+         91   91   .  .  0.0019  .  1.652  .  .  .  .  .  1  .  .  .  1
+         92   92   .  .  0.0017  .  1.658  .  .  .  .  .  1  .  .  .  1
+         93   93   .  .  0.0013  .  1.662  .  .  .  .  .  1  .  .  .  1
+         94   94   .  .  0.0015  .  1.699  .  .  .  .  .  1  .  .  .  1
+         95   95   .  .  0.0021  .  1.703  .  .  .  .  .  1  .  .  .  1
+         96   96   .  .  0.0031  .  1.709  .  .  .  .  .  1  .  .  .  1
+         97   97   .  .  0.0024  .  1.712  .  .  .  .  .  1  .  .  .  1
+         98   98   .  .  0.0022  .  1.716  .  .  .  .  .  1  .  .  .  1
+         99   99   .  .  0.0022  .  1.719  .  .  .  .  .  1  .  .  .  1
+         100  100  .  .  0.0023  .  1.724  .  .  .  .  .  1  .  .  .  1
+         101  101  .  .  0.0026  .  1.727  .  .  .  .  .  1  .  .  .  1
+         102  102  .  .  0.0028  .  1.73   .  .  .  .  .  1  .  .  .  1
+         103  103  .  .  0.0027  .  1.737  .  .  .  .  .  1  .  .  .  1
+         104  104  .  .  0.003   .  1.744  .  .  .  .  .  1  .  .  .  1
+         105  105  .  .  0.0027  .  1.748  .  .  .  .  .  1  .  .  .  1
+         106  106  .  .  0.0028  .  1.756  .  .  .  .  .  1  .  .  .  1
+         107  107  .  .  0.0046  .  1.761  .  .  .  .  .  1  .  .  .  1
+         108  108  .  .  0.0053  .  1.766  .  .  .  .  .  1  .  .  .  1
+         109  109  .  .  0.0053  .  1.769  .  .  .  .  .  1  .  .  .  1
+         110  110  .  .  0.0052  .  1.773  .  .  .  .  .  1  .  .  .  1
+         111  111  .  .  0.0051  .  1.778  .  .  .  .  .  1  .  .  .  1
+         112  112  .  .  0.0051  .  1.78   .  .  .  .  .  1  .  .  .  1
+         113  113  .  .  0.0046  .  1.784  .  .  .  .  .  1  .  .  .  1
+         114  114  .  .  0.0045  .  1.791  .  .  .  .  .  1  .  .  .  1
+         115  115  .  .  0.0042  .  1.793  .  .  .  .  .  1  .  .  .  1
+         116  116  .  .  0.0046  .  1.798  .  .  .  .  .  1  .  .  .  1
+         117  117  .  .  0.0077  .  1.811  .  .  .  .  .  1  .  .  .  1
+         118  118  .  .  0.0063  .  1.814  .  .  .  .  .  1  .  .  .  1
+         119  119  .  .  0.0026  .  1.82   .  .  .  .  .  1  .  .  .  1
+         120  120  .  .  0.003   .  1.831  .  .  .  .  .  1  .  .  .  1
+         121  121  .  .  0.0045  .  1.836  .  .  .  .  .  1  .  .  .  1
+         122  122  .  .  0.002   .  1.842  .  .  .  .  .  1  .  .  .  1
+         123  123  .  .  0.0014  .  1.848  .  .  .  .  .  1  .  .  .  1
+         124  124  .  .  0.0016  .  1.859  .  .  .  .  .  1  .  .  .  1
+         125  125  .  .  0.0024  .  1.864  .  .  .  .  .  1  .  .  .  1
+         126  126  .  .  0.0017  .  1.869  .  .  .  .  .  1  .  .  .  1
+         127  127  .  .  0.0025  .  1.874  .  .  .  .  .  1  .  .  .  1
+         128  128  .  .  0.0024  .  1.88   .  .  .  .  .  1  .  .  .  1
+         129  129  .  .  0.0021  .  1.885  .  .  .  .  .  1  .  .  .  1
+         130  130  .  .  0.0016  .  1.89   .  .  .  .  .  1  .  .  .  1
+         131  131  .  .  0.0022  .  1.896  .  .  .  .  .  1  .  .  .  1
+         132  132  .  .  0.0013  .  1.9    .  .  .  .  .  1  .  .  .  1
+         133  133  .  .  0.001   .  1.911  .  .  .  .  .  1  .  .  .  1
+         134  134  .  .  0.0022  .  2.009  .  .  .  .  .  1  .  .  .  1
+         135  135  .  .  0.003   .  2.016  .  .  .  .  .  1  .  .  .  1
+         136  136  .  .  0.0023  .  2.021  .  .  .  .  .  1  .  .  .  1
+         137  137  .  .  0.0023  .  2.03   .  .  .  .  .  1  .  .  .  1
+         138  138  .  .  0.0029  .  2.036  .  .  .  .  .  1  .  .  .  1
+         139  139  .  .  0.002   .  2.042  .  .  .  .  .  1  .  .  .  1
+         140  140  .  .  0.0012  .  3.574  .  .  .  .  .  1  .  .  .  1
+         141  141  .  .  0.0014  .  3.581  .  .  .  .  .  1  .  .  .  1
+         142  142  .  .  0.0027  .  3.592  .  .  .  .  .  1  .  .  .  1
+         143  143  .  .  0.0026  .  3.599  .  .  .  .  .  1  .  .  .  1
+         144  144  .  .  0.0015  .  3.61   .  .  .  .  .  1  .  .  .  1
+         145  145  .  .  0.0013  .  3.618  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.068   .  .  .  0  1  1  '(0.5350000000000001, 0.068)'                  ()  ()  ()  ()  .  .
+         1  2   0.0624  .  .  .  0  1  1  '(0.7970000000000006, 0.0624)'                 ()  ()  ()  ()  .  .
+         1  3   0.2024  .  .  .  0  1  1  '(0.8660000000000001, 0.0506)'                 ()  ()  ()  ()  .  .
+         1  4   0.0603  .  .  .  0  1  1  '(0.9205000000000005, 0.03015)'                ()  ()  ()  ()  .  .
+         1  5   0.0086  .  .  .  0  1  1  '(1.0049999999999997, 0.0028666666666666667)'  ()  ()  ()  ()  .  .
+         1  6   0.0629  .  .  .  0  1  1  '(1.1189375, 0.003931249999999999)'            ()  ()  ()  ()  .  .
+         1  7   0.0266  .  .  .  0  1  1  '(1.2024999999999995, 0.004433333333333333)'   ()  ()  ()  ()  .  .
+         1  8   0.0456  .  .  .  0  1  1  '(1.2651666666666663, 0.003800000000000001)'   ()  ()  ()  ()  .  .
+         1  9   0.098   .  .  .  0  1  1  '(1.3826470588235296, 0.005764705882352941)'   ()  ()  ()  ()  .  .
+         1  10  0.0946  .  .  .  0  1  1  '(1.523375, 0.003941666666666667)'             ()  ()  ()  ()  .  .
+         1  11  0.0133  .  .  .  0  1  1  '(1.6468571428571426, 0.0019)'                 ()  ()  ()  ()  .  .
+         1  12  0.0296  .  .  .  0  1  1  '(1.7223333333333326, 0.002466666666666667)'   ()  ()  ()  ()  .  .
+         1  13  0.0334  .  .  .  0  1  1  '(1.769, 0.004771428571428571)'                ()  ()  ()  ()  .  .
+         1  14  0.0179  .  .  .  0  1  1  '(1.7914999999999996, 0.004475)'               ()  ()  ()  ()  .  .
+         1  15  0.0275  .  .  .  0  1  1  '(1.8288571428571436, 0.003928571428571428)'   ()  ()  ()  ()  .  .
+         1  16  0.0188  .  .  .  0  1  1  '(1.8828000000000003, 0.0018800000000000002)'  ()  ()  ()  ()  .  .
+         1  17  0.0147  .  .  .  0  1  1  '(2.0256666666666665, 0.00245)'                ()  ()  ()  ()  .  .
+         1  18  0.0107  .  .  .  0  1  1  '(3.5956666666666663, 0.0017833333333333336)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   lathosterol  1  1
+         1  2   lathosterol  1  2
+         1  3   lathosterol  1  3
+         1  3   lathosterol  1  4
+         1  3   lathosterol  1  5
+         1  3   lathosterol  1  6
+         1  4   lathosterol  1  7
+         1  4   lathosterol  1  8
+         1  5   lathosterol  1  9
+         1  5   lathosterol  1  10
+         1  5   lathosterol  1  11
+         1  6   lathosterol  1  12
+         1  6   lathosterol  1  13
+         1  6   lathosterol  1  14
+         1  6   lathosterol  1  15
+         1  6   lathosterol  1  16
+         1  6   lathosterol  1  17
+         1  6   lathosterol  1  18
+         1  6   lathosterol  1  19
+         1  6   lathosterol  1  20
+         1  6   lathosterol  1  21
+         1  6   lathosterol  1  22
+         1  6   lathosterol  1  23
+         1  6   lathosterol  1  24
+         1  6   lathosterol  1  25
+         1  6   lathosterol  1  26
+         1  6   lathosterol  1  27
+         1  7   lathosterol  1  28
+         1  7   lathosterol  1  29
+         1  7   lathosterol  1  30
+         1  7   lathosterol  1  31
+         1  7   lathosterol  1  32
+         1  7   lathosterol  1  33
+         1  8   lathosterol  1  34
+         1  8   lathosterol  1  35
+         1  8   lathosterol  1  36
+         1  8   lathosterol  1  37
+         1  8   lathosterol  1  38
+         1  8   lathosterol  1  39
+         1  8   lathosterol  1  40
+         1  8   lathosterol  1  41
+         1  8   lathosterol  1  42
+         1  8   lathosterol  1  43
+         1  8   lathosterol  1  44
+         1  8   lathosterol  1  45
+         1  9   lathosterol  1  46
+         1  9   lathosterol  1  47
+         1  9   lathosterol  1  48
+         1  9   lathosterol  1  49
+         1  9   lathosterol  1  50
+         1  9   lathosterol  1  51
+         1  9   lathosterol  1  52
+         1  9   lathosterol  1  53
+         1  9   lathosterol  1  54
+         1  9   lathosterol  1  55
+         1  9   lathosterol  1  56
+         1  9   lathosterol  1  57
+         1  9   lathosterol  1  58
+         1  9   lathosterol  1  59
+         1  9   lathosterol  1  60
+         1  9   lathosterol  1  61
+         1  9   lathosterol  1  62
+         1  10  lathosterol  1  63
+         1  10  lathosterol  1  64
+         1  10  lathosterol  1  65
+         1  10  lathosterol  1  66
+         1  10  lathosterol  1  67
+         1  10  lathosterol  1  68
+         1  10  lathosterol  1  69
+         1  10  lathosterol  1  70
+         1  10  lathosterol  1  71
+         1  10  lathosterol  1  72
+         1  10  lathosterol  1  73
+         1  10  lathosterol  1  74
+         1  10  lathosterol  1  75
+         1  10  lathosterol  1  76
+         1  10  lathosterol  1  77
+         1  10  lathosterol  1  78
+         1  10  lathosterol  1  79
+         1  10  lathosterol  1  80
+         1  10  lathosterol  1  81
+         1  10  lathosterol  1  82
+         1  10  lathosterol  1  83
+         1  10  lathosterol  1  84
+         1  10  lathosterol  1  85
+         1  10  lathosterol  1  86
+         1  11  lathosterol  1  87
+         1  11  lathosterol  1  88
+         1  11  lathosterol  1  89
+         1  11  lathosterol  1  90
+         1  11  lathosterol  1  91
+         1  11  lathosterol  1  92
+         1  11  lathosterol  1  93
+         1  12  lathosterol  1  94
+         1  12  lathosterol  1  95
+         1  12  lathosterol  1  96
+         1  12  lathosterol  1  97
+         1  12  lathosterol  1  98
+         1  12  lathosterol  1  99
+         1  12  lathosterol  1  100
+         1  12  lathosterol  1  101
+         1  12  lathosterol  1  102
+         1  12  lathosterol  1  103
+         1  12  lathosterol  1  104
+         1  12  lathosterol  1  105
+         1  13  lathosterol  1  106
+         1  13  lathosterol  1  107
+         1  13  lathosterol  1  108
+         1  13  lathosterol  1  109
+         1  13  lathosterol  1  110
+         1  13  lathosterol  1  111
+         1  13  lathosterol  1  112
+         1  14  lathosterol  1  113
+         1  14  lathosterol  1  114
+         1  14  lathosterol  1  115
+         1  14  lathosterol  1  116
+         1  15  lathosterol  1  117
+         1  15  lathosterol  1  118
+         1  15  lathosterol  1  119
+         1  15  lathosterol  1  120
+         1  15  lathosterol  1  121
+         1  15  lathosterol  1  122
+         1  15  lathosterol  1  123
+         1  16  lathosterol  1  124
+         1  16  lathosterol  1  125
+         1  16  lathosterol  1  126
+         1  16  lathosterol  1  127
+         1  16  lathosterol  1  128
+         1  16  lathosterol  1  129
+         1  16  lathosterol  1  130
+         1  16  lathosterol  1  131
+         1  16  lathosterol  1  132
+         1  16  lathosterol  1  133
+         1  17  lathosterol  1  134
+         1  17  lathosterol  1  135
+         1  17  lathosterol  1  136
+         1  17  lathosterol  1  137
+         1  17  lathosterol  1  138
+         1  17  lathosterol  1  139
+         1  18  lathosterol  1  140
+         1  18  lathosterol  1  141
+         1  18  lathosterol  1  142
+         1  18  lathosterol  1  143
+         1  18  lathosterol  1  144
+         1  18  lathosterol  1  145
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_lathosterol
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_lathosterol
+      _ccpn_sample.name          pure_lathosterol
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        15
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         lathosterol  metabolite  Compound  15  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_lathosterol.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_lathosterol.metabolite
+      _ccpn_substance.name               lathosterol
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]1(CC[C@@]2([H])C3=CC[C@@]4([H])C[C@@H](O)CC[C@]4(C)[C@@]3([H])CC[C@]12C)[C@H](C)CCCC(C)C'
+      _ccpn_substance.inchi              InChI=1S/C27H46O/c1-18(2)7-6-8-19(3)23-11-12-24-22-10-9-20-17-21(28)13-15-26(20,4)25(22)14-16-27(23,24)5/h10,18-21,23-25,28H,6-9,11-17H2,1-5H3/t19-,20+,21+,23-,24+,25+,26+,27-/m1/s1
+      _ccpn_substance.cas_number         80-99-9
+      _ccpn_substance.empirical_formula  C27H46O
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     386.6535
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Lathosterol is a a sterol (a combination steroid and alcohol) and a lipid found in the cell membranes of all body tissues, and transported in the blood plasma of all animals. It is used as an indicator of whole-body cholesterol synthesis (PMID 14511438). Plasma lathosterol levels are significantly elevated in patients with bile acid malabsorption (PMID:8777839). Lathosterol oxidase (EC 1.14.21.6) is an enzyme that catalyzes the chemical reaction 5alpha-cholest-7-en-3beta-ol + NAD(P)H + H+ + O2 cholesta-5,7-dien-3beta-ol + NAD(P)+ + 2 H2O.'
+      _ccpn_substance.hmdb_accession     HMDB0001170
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         (1R,2S,5S,7S,11R,14R,15R)-2,15-dimethyl-14-[(2R)-6-methylheptan-2-yl]tetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadec-9-en-5-ol
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         gamma-Cholesterol
+         5alpha-Cholest-7-en-3beta-ol
+         g-Cholesterol
+         Γ-cholesterol
+         5a-Cholest-7-en-3b-ol
+         5Α-cholest-7-en-3β-ol
+         (3beta)-Cholest-7-en-3-ol
+         (3beta,5alpha)-Cholest-7-en-3-ol
+         (3beta,alpha)-Cholest-7-en-3-ol
+         (7)-Cholestenol
+         3b-Hydroxy-5-cholestene
+         3beta-Hydroxy-5alpha-cholest-7-ene
+         5-a-Cholest-7-en-3-beta-ol
+         5-alpha-Cholest-7-en-3-beta-ol
+         7-Cholesten-3-beta-ol
+         7-Cholestenol
+         7-Cholesterol
+         Cholest-7-en-3-ol
+         Cholest-7-en-3beta-ol
+         Cholest-7-en-ol
+         'Cholesterol - synthetic'
+         'Cholesterol extra pure'
+         'Cholesterol GR'
+         'Cholesterol pharma'
+         'Cholesterol,NF grade'
+         delta(7)-Cholestenol
+         DELTA7-Cholesten-3beta-ol
+         DELTA7-Cholestenol
+         gamma-Cholestenol
+         Lathosterol
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:lathosterol.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:lathosterol.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                    
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_lathosterol            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:lathosterol               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:40:27 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:40:27 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:lathosterol.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

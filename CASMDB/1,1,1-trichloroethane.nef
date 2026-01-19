@@ -1,0 +1,148 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:49:51.411948
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:49:51.411948-1011305723
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_ccpn_substance_1,1,1-trichloroethane.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_1,1,1-trichloroethane.metabolite
+      _ccpn_substance.name               1,1,1-trichloroethane
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CC(Cl)(Cl)Cl
+      _ccpn_substance.inchi              InChI=1S/C2H3Cl3/c1-2(3,4)5/h1H3
+      _ccpn_substance.cas_number         71-55-6
+      _ccpn_substance.empirical_formula  C2H3Cl3
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     133.404
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            '1,1,1-Trichloroethane is generally considered as a polar solvent. Owing to its unsymmetrical structure, it is a superior solvent for organic compounds that do not dissolve well in hydrocarbons such as hexane. It is an excellent solvent for many organic materials and also one of the least toxic of the chlorinated hydrocarbons. Prior to the Montreal Protocol, it was widely used for cleaning metal parts and circuit boards, as a photoresist solvent in the electronics industry, as an aerosol propellant, as a cutting fluid additive, and as a solvent for inks, paints, adhesives and other coatings. 1,1,1-Trichloroethane is marketed with stabilizers since it is unstable with respect to dehydrochlorination and attacks some metals. Stabilizers comprise up to 8% of the formulation, including acid scavengers (epoxides, amines) and complexants. The Montreal Protocol targeted 1,1,1-trichloroethane as one of those compounds responsible for ozone depletion and banned its use beginning in 1996. Since then, its manufacture and use has been phased out throughout most of the world. The organic compound 1,1,1-trichloroethane, also known as methyl chloroform, is a chloroalkane. This colourless, sweet-smelling liquid was once produced industrially in large quantities for use as a solvent. It is regulated by the Montreal Protocol as an ozone-depleting substance and its use is being rapidly phased out.'
+      _ccpn_substance.hmdb_accession     HMDB0041791
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         1,1,1-trichloroethane
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         1,1,1-TCE
+         1,1,1-Trichloraethan
+         1,1,1-Trichlorethane
+         alpha-T
+         alpha-Trichloroethane
+         Methylchloroform
+         Methyltrichloromethane
+         Trichloro-1,1,1-ethane
+         a-T
+         α-T
+         a-Trichloroethane
+         Α-trichloroethane
+         '1,1,1 Trichloroethane'
+         1,1,1-Trichlorathan
+         1,1,1-Trichloro-2-(O-chlorophenyl)-2-(p-chlorophenyl)ethane
+         1,1,1-Trichloro-ethane
+         '1,1,1-Trichloroethane (acd/name 4.0)'
+         1,1,1-Tricloroetano
+         2-(2-Chlorophenyl)-2-(4-chlorophenyl)-1,1,1-trichloroethane
+         'Aerothene TT'
+         CH3CCL3
+         Chlorotene
+         'Chlorothane nu'
+         Chlorothene
+         'Chlorothene nu'
+         'Chlorothene SM'
+         'Chlorothene VG'
+         'Chlorothene, inhibited'
+         Chlorten
+         Cleanite
+         'Distillex DS1'
+         Ethana
+         'Ethana nu'
+         'Genklene LB'
+         'ICI-CF 2'
+         Inhibisol
+         Methyl-chloroform
+         'Rcra waste number u226'
+         'Solvent 111'
+         Solvethane
+         Tafclean
+         'Three one a'
+         'Three one S'
+         Tri-ethane
+         Trichloroethane
+         Trichloromethylmethane
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         Project:default  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

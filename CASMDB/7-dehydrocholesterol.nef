@@ -1,0 +1,606 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:32:02.058912
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:32:02.058912-532838301
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_7-dehydrocholesterol`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_7-dehydrocholesterol`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               7-dehydrocholesterol
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#BDB76B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#2E8B57'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#BDB76B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_7-dehydrocholesterol
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1    1    .  .  0.0938  .  5.59  .  .  .  .  .  1  .  .  .  1
+         2    2    .  .  0.0959  .  5.58  .  .  .  .  .  1  .  .  .  1
+         3    3    .  .  0.0972  .  5.4   .  .  .  .  .  1  .  .  .  1
+         4    4    .  .  0.0944  .  5.4   .  .  .  .  .  1  .  .  .  1
+         5    5    .  .  0.0806  .  5.39  .  .  .  .  .  1  .  .  .  1
+         6    6    .  .  0.0209  .  3.68  .  .  .  .  .  1  .  .  .  1
+         7    7    .  .  0.0321  .  3.67  .  .  .  .  .  1  .  .  .  1
+         8    8    .  .  0.0347  .  3.66  .  .  .  .  .  1  .  .  .  1
+         9    9    .  .  0.0432  .  3.66  .  .  .  .  .  1  .  .  .  1
+         10   10   .  .  0.061   .  3.65  .  .  .  .  .  1  .  .  .  1
+         11   11   .  .  0.0496  .  3.64  .  .  .  .  .  1  .  .  .  1
+         12   12   .  .  0.0367  .  3.64  .  .  .  .  .  1  .  .  .  1
+         13   13   .  .  0.035   .  3.63  .  .  .  .  .  1  .  .  .  1
+         14   14   .  .  0.0203  .  3.62  .  .  .  .  .  1  .  .  .  1
+         15   15   .  .  0.0414  .  2.5   .  .  .  .  .  1  .  .  .  1
+         16   16   .  .  0.0419  .  2.49  .  .  .  .  .  1  .  .  .  1
+         17   17   .  .  0.038   .  2.49  .  .  .  .  .  1  .  .  .  1
+         18   18   .  .  0.0533  .  2.47  .  .  .  .  .  1  .  .  .  1
+         19   19   .  .  0.053   .  2.46  .  .  .  .  .  1  .  .  .  1
+         20   20   .  .  0.0456  .  2.46  .  .  .  .  .  1  .  .  .  1
+         21   21   .  .  0.0405  .  2.32  .  .  .  .  .  1  .  .  .  1
+         22   22   .  .  0.0404  .  2.32  .  .  .  .  .  1  .  .  .  1
+         23   23   .  .  0.0602  .  2.29  .  .  .  .  .  1  .  .  .  1
+         24   24   .  .  0.0349  .  2.27  .  .  .  .  .  1  .  .  .  1
+         25   25   .  .  0.0632  .  2.11  .  .  .  .  .  1  .  .  .  1
+         26   26   .  .  0.0608  .  2.11  .  .  .  .  .  1  .  .  .  1
+         27   27   .  .  0.0675  .  2.09  .  .  .  .  .  1  .  .  .  1
+         28   28   .  .  0.0663  .  2.09  .  .  .  .  .  1  .  .  .  1
+         29   29   .  .  0.0663  .  2.09  .  .  .  .  .  1  .  .  .  1
+         30   30   .  .  0.0772  .  1.98  .  .  .  .  .  1  .  .  .  1
+         31   31   .  .  0.0798  .  1.97  .  .  .  .  .  1  .  .  .  1
+         32   32   .  .  0.0795  .  1.96  .  .  .  .  .  1  .  .  .  1
+         33   33   .  .  0.0801  .  1.96  .  .  .  .  .  1  .  .  .  1
+         34   34   .  .  0.073   .  1.95  .  .  .  .  .  1  .  .  .  1
+         35   35   .  .  0.0768  .  1.94  .  .  .  .  .  1  .  .  .  1
+         36   36   .  .  0.1665  .  1.91  .  .  .  .  .  1  .  .  .  1
+         37   37   .  .  0.1749  .  1.89  .  .  .  .  .  1  .  .  .  1
+         38   38   .  .  0.0353  .  1.85  .  .  .  .  .  1  .  .  .  1
+         39   39   .  .  0.034   .  1.85  .  .  .  .  .  1  .  .  .  1
+         40   40   .  .  0.034   .  1.85  .  .  .  .  .  1  .  .  .  1
+         41   41   .  .  0.0339  .  1.85  .  .  .  .  .  1  .  .  .  1
+         42   42   .  .  0.039   .  1.78  .  .  .  .  .  1  .  .  .  1
+         43   43   .  .  0.0398  .  1.77  .  .  .  .  .  1  .  .  .  1
+         44   44   .  .  0.0594  .  1.75  .  .  .  .  .  1  .  .  .  1
+         45   45   .  .  0.0608  .  1.74  .  .  .  .  .  1  .  .  .  1
+         46   46   .  .  0.0759  .  1.72  .  .  .  .  .  1  .  .  .  1
+         47   47   .  .  0.0741  .  1.72  .  .  .  .  .  1  .  .  .  1
+         48   48   .  .  0.0867  .  1.71  .  .  .  .  .  1  .  .  .  1
+         49   49   .  .  0.0791  .  1.71  .  .  .  .  .  1  .  .  .  1
+         50   50   .  .  0.0691  .  1.7   .  .  .  .  .  1  .  .  .  1
+         51   51   .  .  0.0707  .  1.7   .  .  .  .  .  1  .  .  .  1
+         52   52   .  .  0.0713  .  1.69  .  .  .  .  .  1  .  .  .  1
+         53   53   .  .  0.0747  .  1.69  .  .  .  .  .  1  .  .  .  1
+         54   54   .  .  0.0707  .  1.62  .  .  .  .  .  1  .  .  .  1
+         55   55   .  .  0.0769  .  1.61  .  .  .  .  .  1  .  .  .  1
+         56   56   .  .  0.0776  .  1.6   .  .  .  .  .  1  .  .  .  1
+         57   57   .  .  0.0813  .  1.6   .  .  .  .  .  1  .  .  .  1
+         58   58   .  .  0.0764  .  1.59  .  .  .  .  .  1  .  .  .  1
+         59   59   .  .  0.0764  .  1.59  .  .  .  .  .  1  .  .  .  1
+         60   60   .  .  0.079   .  1.58  .  .  .  .  .  1  .  .  .  1
+         61   61   .  .  0.0841  .  1.57  .  .  .  .  .  1  .  .  .  1
+         62   62   .  .  0.1029  .  1.56  .  .  .  .  .  1  .  .  .  1
+         63   63   .  .  0.1395  .  1.55  .  .  .  .  .  1  .  .  .  1
+         64   64   .  .  0.1351  .  1.54  .  .  .  .  .  1  .  .  .  1
+         65   65   .  .  0.1582  .  1.53  .  .  .  .  .  1  .  .  .  1
+         66   66   .  .  0.165   .  1.52  .  .  .  .  .  1  .  .  .  1
+         67   67   .  .  0.1075  .  1.5   .  .  .  .  .  1  .  .  .  1
+         68   68   .  .  0.1067  .  1.5   .  .  .  .  .  1  .  .  .  1
+         69   69   .  .  0.0745  .  1.47  .  .  .  .  .  1  .  .  .  1
+         70   70   .  .  0.0769  .  1.47  .  .  .  .  .  1  .  .  .  1
+         71   71   .  .  0.0703  .  1.46  .  .  .  .  .  1  .  .  .  1
+         72   72   .  .  0.112   .  1.42  .  .  .  .  .  1  .  .  .  1
+         73   73   .  .  0.134   .  1.41  .  .  .  .  .  1  .  .  .  1
+         74   74   .  .  0.1552  .  1.4   .  .  .  .  .  1  .  .  .  1
+         75   75   .  .  0.172   .  1.39  .  .  .  .  .  1  .  .  .  1
+         76   76   .  .  0.1933  .  1.37  .  .  .  .  .  1  .  .  .  1
+         77   77   .  .  0.2235  .  1.36  .  .  .  .  .  1  .  .  .  1
+         78   78   .  .  0.2246  .  1.36  .  .  .  .  .  1  .  .  .  1
+         79   79   .  .  0.1714  .  1.34  .  .  .  .  .  1  .  .  .  1
+         80   80   .  .  0.1725  .  1.34  .  .  .  .  .  1  .  .  .  1
+         81   81   .  .  0.1358  .  1.32  .  .  .  .  .  1  .  .  .  1
+         82   82   .  .  0.1287  .  1.31  .  .  .  .  .  1  .  .  .  1
+         83   83   .  .  0.0905  .  1.29  .  .  .  .  .  1  .  .  .  1
+         84   84   .  .  0.0877  .  1.28  .  .  .  .  .  1  .  .  .  1
+         85   85   .  .  0.0822  .  1.26  .  .  .  .  .  1  .  .  .  1
+         86   86   .  .  0.1285  .  1.25  .  .  .  .  .  1  .  .  .  1
+         87   87   .  .  0.1112  .  1.25  .  .  .  .  .  1  .  .  .  1
+         88   88   .  .  0.1386  .  1.23  .  .  .  .  .  1  .  .  .  1
+         89   89   .  .  0.114   .  1.22  .  .  .  .  .  1  .  .  .  1
+         90   90   .  .  0.1015  .  1.2   .  .  .  .  .  1  .  .  .  1
+         91   91   .  .  0.1795  .  1.16  .  .  .  .  .  1  .  .  .  1
+         92   92   .  .  0.1854  .  1.15  .  .  .  .  .  1  .  .  .  1
+         93   93   .  .  0.2038  .  1.15  .  .  .  .  .  1  .  .  .  1
+         94   94   .  .  0.1975  .  1.14  .  .  .  .  .  1  .  .  .  1
+         95   95   .  .  0.1419  .  1.12  .  .  .  .  .  1  .  .  .  1
+         96   96   .  .  0.0919  .  1.09  .  .  .  .  .  1  .  .  .  1
+         97   97   .  .  0.0665  .  1.05  .  .  .  .  .  1  .  .  .  1
+         98   98   .  .  0.0973  .  1.03  .  .  .  .  .  1  .  .  .  1
+         99   99   .  .  0.1203  .  1.02  .  .  .  .  .  1  .  .  .  1
+         100  100  .  .  0.0789  .  1     .  .  .  .  .  1  .  .  .  1
+         101  101  .  .  0.676   .  0.96  .  .  .  .  .  1  .  .  .  1
+         102  102  .  .  0.4138  .  0.95  .  .  .  .  .  1  .  .  .  1
+         103  103  .  .  0.9048  .  0.89  .  .  .  .  .  1  .  .  .  1
+         104  104  .  .  1       .  0.88  .  .  .  .  .  1  .  .  .  1
+         105  105  .  .  0.9408  .  0.88  .  .  .  .  .  1  .  .  .  1
+         106  106  .  .  0.8379  .  0.87  .  .  .  .  .  1  .  .  .  1
+         107  107  .  .  0.4599  .  0.63  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.1897  .  .  .  0  1  1  '(5.585, 0.09484999999999999)'               ()  ()  ()  ()  .  .
+         1  2   0.2722  .  .  .  0  1  1  '(5.396666666666667, 0.09073333333333333)'   ()  ()  ()  ()  .  .
+         1  3   0.3335  .  .  .  0  1  1  '(3.6500000000000004, 0.03705555555555556)'  ()  ()  ()  ()  .  .
+         1  4   0.2732  .  .  .  0  1  1  '(2.478333333333334, 0.045533333333333335)'  ()  ()  ()  ()  .  .
+         1  5   0.176   .  .  .  0  1  1  '(2.3, 0.044)'                               ()  ()  ()  ()  .  .
+         1  6   0.3241  .  .  .  0  1  1  '(2.098, 0.06482000000000002)'               ()  ()  ()  ()  .  .
+         1  7   0.4664  .  .  .  0  1  1  '(1.9600000000000002, 0.07773333333333333)'  ()  ()  ()  ()  .  .
+         1  8   0.4786  .  .  .  0  1  1  '(1.8666666666666665, 0.07976666666666668)'  ()  ()  ()  ()  .  .
+         1  9   0.8006  .  .  .  0  1  1  '(1.7233333333333334, 0.06671666666666667)'  ()  ()  ()  ()  .  .
+         1  10  1.759   .  .  .  0  1  1  '(1.5477777777777777, 0.09772222222222222)'  ()  ()  ()  ()  .  .
+         1  11  2.0012  .  .  .  0  1  1  '(1.3530769230769233, 0.15393846153846152)'  ()  ()  ()  ()  .  .
+         1  12  0.676   .  .  .  0  1  1  '(1.2349999999999997, 0.11266666666666668)'  ()  ()  ()  ()  .  .
+         1  13  1       .  .  .  0  1  1  '(1.1349999999999998, 0.16666666666666666)'  ()  ()  ()  ()  .  .
+         1  14  0.363   .  .  .  0  1  1  '(1.025, 0.09075)'                           ()  ()  ()  ()  .  .
+         1  15  1.0898  .  .  .  0  1  1  '(0.9550000000000001, 0.5449)'               ()  ()  ()  ()  .  .
+         1  16  3.6835  .  .  .  0  1  1  '(0.8800000000000008, 0.920875)'             ()  ()  ()  ()  .  .
+         1  17  0.4599  .  .  .  0  1  1  '(0.6300000000000026, 0.4599)'               ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   7-dehydrocholesterol  1  1
+         1  1   7-dehydrocholesterol  1  2
+         1  2   7-dehydrocholesterol  1  3
+         1  2   7-dehydrocholesterol  1  4
+         1  2   7-dehydrocholesterol  1  5
+         1  3   7-dehydrocholesterol  1  6
+         1  3   7-dehydrocholesterol  1  7
+         1  3   7-dehydrocholesterol  1  8
+         1  3   7-dehydrocholesterol  1  9
+         1  3   7-dehydrocholesterol  1  10
+         1  3   7-dehydrocholesterol  1  11
+         1  3   7-dehydrocholesterol  1  12
+         1  3   7-dehydrocholesterol  1  13
+         1  3   7-dehydrocholesterol  1  14
+         1  4   7-dehydrocholesterol  1  15
+         1  4   7-dehydrocholesterol  1  16
+         1  4   7-dehydrocholesterol  1  17
+         1  4   7-dehydrocholesterol  1  18
+         1  4   7-dehydrocholesterol  1  19
+         1  4   7-dehydrocholesterol  1  20
+         1  5   7-dehydrocholesterol  1  21
+         1  5   7-dehydrocholesterol  1  22
+         1  5   7-dehydrocholesterol  1  23
+         1  5   7-dehydrocholesterol  1  24
+         1  6   7-dehydrocholesterol  1  25
+         1  6   7-dehydrocholesterol  1  26
+         1  6   7-dehydrocholesterol  1  27
+         1  6   7-dehydrocholesterol  1  28
+         1  6   7-dehydrocholesterol  1  29
+         1  7   7-dehydrocholesterol  1  30
+         1  7   7-dehydrocholesterol  1  31
+         1  7   7-dehydrocholesterol  1  32
+         1  7   7-dehydrocholesterol  1  33
+         1  7   7-dehydrocholesterol  1  34
+         1  7   7-dehydrocholesterol  1  35
+         1  8   7-dehydrocholesterol  1  36
+         1  8   7-dehydrocholesterol  1  37
+         1  8   7-dehydrocholesterol  1  38
+         1  8   7-dehydrocholesterol  1  39
+         1  8   7-dehydrocholesterol  1  40
+         1  8   7-dehydrocholesterol  1  41
+         1  9   7-dehydrocholesterol  1  42
+         1  9   7-dehydrocholesterol  1  43
+         1  9   7-dehydrocholesterol  1  44
+         1  9   7-dehydrocholesterol  1  45
+         1  9   7-dehydrocholesterol  1  46
+         1  9   7-dehydrocholesterol  1  47
+         1  9   7-dehydrocholesterol  1  48
+         1  9   7-dehydrocholesterol  1  49
+         1  9   7-dehydrocholesterol  1  50
+         1  9   7-dehydrocholesterol  1  51
+         1  9   7-dehydrocholesterol  1  52
+         1  9   7-dehydrocholesterol  1  53
+         1  10  7-dehydrocholesterol  1  54
+         1  10  7-dehydrocholesterol  1  55
+         1  10  7-dehydrocholesterol  1  56
+         1  10  7-dehydrocholesterol  1  57
+         1  10  7-dehydrocholesterol  1  58
+         1  10  7-dehydrocholesterol  1  59
+         1  10  7-dehydrocholesterol  1  60
+         1  10  7-dehydrocholesterol  1  61
+         1  10  7-dehydrocholesterol  1  62
+         1  10  7-dehydrocholesterol  1  63
+         1  10  7-dehydrocholesterol  1  64
+         1  10  7-dehydrocholesterol  1  65
+         1  10  7-dehydrocholesterol  1  66
+         1  10  7-dehydrocholesterol  1  67
+         1  10  7-dehydrocholesterol  1  68
+         1  10  7-dehydrocholesterol  1  69
+         1  10  7-dehydrocholesterol  1  70
+         1  10  7-dehydrocholesterol  1  71
+         1  11  7-dehydrocholesterol  1  72
+         1  11  7-dehydrocholesterol  1  73
+         1  11  7-dehydrocholesterol  1  74
+         1  11  7-dehydrocholesterol  1  75
+         1  11  7-dehydrocholesterol  1  76
+         1  11  7-dehydrocholesterol  1  77
+         1  11  7-dehydrocholesterol  1  78
+         1  11  7-dehydrocholesterol  1  79
+         1  11  7-dehydrocholesterol  1  80
+         1  11  7-dehydrocholesterol  1  81
+         1  11  7-dehydrocholesterol  1  82
+         1  11  7-dehydrocholesterol  1  83
+         1  11  7-dehydrocholesterol  1  84
+         1  12  7-dehydrocholesterol  1  85
+         1  12  7-dehydrocholesterol  1  86
+         1  12  7-dehydrocholesterol  1  87
+         1  12  7-dehydrocholesterol  1  88
+         1  12  7-dehydrocholesterol  1  89
+         1  12  7-dehydrocholesterol  1  90
+         1  13  7-dehydrocholesterol  1  91
+         1  13  7-dehydrocholesterol  1  92
+         1  13  7-dehydrocholesterol  1  93
+         1  13  7-dehydrocholesterol  1  94
+         1  13  7-dehydrocholesterol  1  95
+         1  13  7-dehydrocholesterol  1  96
+         1  14  7-dehydrocholesterol  1  97
+         1  14  7-dehydrocholesterol  1  98
+         1  14  7-dehydrocholesterol  1  99
+         1  14  7-dehydrocholesterol  1  100
+         1  15  7-dehydrocholesterol  1  101
+         1  15  7-dehydrocholesterol  1  102
+         1  16  7-dehydrocholesterol  1  103
+         1  16  7-dehydrocholesterol  1  104
+         1  16  7-dehydrocholesterol  1  105
+         1  16  7-dehydrocholesterol  1  106
+         1  17  7-dehydrocholesterol  1  107
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_7-dehydrocholesterol
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_7-dehydrocholesterol
+      _ccpn_sample.name          pure_7-dehydrocholesterol
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        51
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         7-dehydrocholesterol  metabolite  Compound  51  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_7-dehydrocholesterol.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_7-dehydrocholesterol.metabolite
+      _ccpn_substance.name               7-dehydrocholesterol
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]1(CC[C@@]2([H])C3=CC=C4C[C@@H](O)CC[C@]4(C)[C@@]3([H])CC[C@]12C)[C@H](C)CCCC(C)C'
+      _ccpn_substance.inchi              InChI=1S/C27H44O/c1-18(2)7-6-8-19(3)23-11-12-24-22-10-9-20-17-21(28)13-15-26(20,4)25(22)14-16-27(23,24)5/h9-10,18-19,21,23-25,28H,6-8,11-17H2,1-5H3/t19-,21+,23-,24+,25+,26+,27-/m1/s1
+      _ccpn_substance.cas_number         434-16-2
+      _ccpn_substance.empirical_formula  C27H44O
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     384.6377
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            '7-Dehydrocholesterol (7-DHC), also known as provitamin D3 or 5,7-cholestadien-3-b-ol, belongs to the class of organic compounds known as cholesterols and derivatives. Cholesterols and derivatives are compounds containing a 3-hydroxylated cholestane core. Thus, 7-dehydrocholesterol is also classified as a sterol. 7-Dehydrocholesterol is known as a zoosterol, meaning that it is a sterol isolated from animals (to distinguish those sterols isolated from plants which are called phytosterols). 7-DHC functions in the serum as a cholesterol precursor and is photochemically converted to vitamin D3 in the skin. Therefore 7-DHC functions as provitamin-D3. The presence of 7-DHC in human skin enables humans and other mammals to manufacture vitamin D3 (cholecalciferol) from ultraviolet rays in the sun light, via an intermediate isomer pre-vitamin D3. 7-DHC absorbs UV light most effectively at wavelengths between 290 and 320 nm and, thus, the production of vitamin D3 will occur primarily at those wavelengths (PMID: 9625080).  The two most important factors that govern the generation of pre-vitamin D3 are the quantity (intensity) and quality (appropriate wavelength) of the UVB irradiation reaching the 7-dehydrocholesterol deep in the stratum basale and stratum spinosum (PMID: 9625080). 7-DHC is also found in the milk of several mammalian species, including cows (PMID: 10999630; PMID: 225459). It was discovered by Nobel-laureate organic chemist Adolf Windaus. 7-DHC can be produced by animals and plants via different pathways (PMID: 23717318). It is not produced by fungi in significant amounts. 7-DHC is made by some algae and can also be produced by some bacteria.'
+      _ccpn_substance.hmdb_accession     HMDB0000032
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         (1S,2R,5S,11R,14R,15R)-2,15-dimethyl-14-[(2R)-6-methylheptan-2-yl]tetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadeca-7,9-dien-5-ol
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (3beta)-Cholesta-5,7-dien-3-ol
+         5,7-Cholestadien-3-beta-ol
+         5,7-Cholestadien-3beta-ol
+         'Provitamin D3'
+         Cholesta-5,7-dien-3beta-ol
+         (3b)-Cholesta-5,7-dien-3-ol
+         (3Β)-cholesta-5,7-dien-3-ol
+         5,7-Cholestadien-3-b-ol
+         5,7-Cholestadien-3-β-ol
+         5,7-Cholestadien-3b-ol
+         5,7-Cholestadien-3β-ol
+         Cholesta-5,7-dien-3b-ol
+         Cholesta-5,7-dien-3β-ol
+         (-)-7-Dehydrocholesterol
+         10,13-Dimethyl-17-(6-methylheptan-2-yl)-2,3,4,9,11,12,14,15,16,17-decahydro-1H-cyclopenta[a]phenanthren-3-ol
+         17-(1,5-Dimethylhexyl)-10,13-dimethyl-2,3,4,9,10,11,12,13,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-ol
+         5,7-Cholestandien-3-ol
+         5,7-Cholestandien-3beta-ol
+         7,8-Dehydro-cholesterol
+         7,8-Didehydrocholesterol
+         7-Dehydro-cholesterol
+         7-Dehydrocholesterin
+         7DHC
+         'Cholesta-5,7-dien-3 beta -ol'
+         Cholesta-5,7-dien-3-beta-ol
+         Cholesta-5,7-dien-3-ol
+         Dehydrocholesterin
+         Dehydrocholesterol
+         Delta5,7-Cholestadien-3beta-ol
+         Delta5,7-Cholesterol
+         Delta7-Cholesterol
+         Provitamin-D3
+         'Provitamin D(3)'
+         'Cholesta-5,7-dien-3 beta-ol'
+         '7-Dehydrocholesterol, (3beta,10alpha)-isomer'
+         '7-Dehydrocholesterol, (3beta,9beta,10alpha)-isomer'
+         7-DHC
+         '7-Dehydrocholesterol, (3alpha)-isomer'
+         '7-Dehydrocholesterol, (3beta,9beta)-isomer'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:7-dehydrocholesterol.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:7-dehydrocholesterol.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                             
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_7-dehydrocholesterol            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:7-dehydrocholesterol               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:32:01 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:32:01 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:7-dehydrocholesterol.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

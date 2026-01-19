@@ -1,0 +1,566 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:45:02.459315
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:45:02.459315-748423236
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_scopolamine`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_scopolamine`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               scopolamine
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#A0522D'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FFA500'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#A0522D'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_scopolamine
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   .
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.0056  .  1.81  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.0062  .  1.84  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.0057  .  2.02  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.0063  .  2.05  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.0078  .  2.38  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.01    .  2.39  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.0095  .  2.39  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.0083  .  2.39  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.0075  .  2.41  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.009   .  2.41  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.0086  .  2.42  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.007   .  2.42  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0079  .  2.44  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0098  .  2.45  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.0094  .  2.45  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.0084  .  2.46  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.0074  .  2.47  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.0086  .  2.48  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.0083  .  2.48  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0069  .  2.49  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.0864  .  2.83  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.0275  .  3.27  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0282  .  3.28  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.016   .  3.78  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.0255  .  3.79  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.0143  .  3.8   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.0441  .  3.81  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.0354  .  3.81  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.0081  .  3.82  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.0236  .  3.83  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.0157  .  3.84  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.0296  .  3.84  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.0289  .  3.85  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.0095  .  3.9   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.0184  .  4.13  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.0221  .  4.14  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.0209  .  4.14  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.0164  .  4.16  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.0106  .  5.02  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.0203  .  5.03  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.01    .  5.04  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.0038  .  7.29  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.0075  .  7.3   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.0043  .  7.3   .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.0047  .  7.3   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.0216  .  7.31  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.0076  .  7.31  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.0077  .  7.32  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.0124  .  7.32  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.0132  .  7.32  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  0.0147  .  7.32  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  0.0158  .  7.32  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  0.0241  .  7.33  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  0.0121  .  7.33  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  0.0101  .  7.33  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  0.061   .  7.34  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  0.0389  .  7.34  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  0.0387  .  7.35  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  0.0418  .  7.35  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  0.0105  .  7.36  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  0.0284  .  7.36  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  0.0355  .  7.36  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  0.021   .  7.36  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  0.0052  .  7.37  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  0.012   .  7.38  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  0.0069  .  7.38  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.0118  .  .  .  0  1  1  '(1.8250000000000002, 0.0059)'               ()  ()  ()  ()  .  .
+         1  2   0.012   .  .  .  0  1  1  '(2.035000000000002, 0.006)'                 ()  ()  ()  ()  .  .
+         1  3   0.0677  .  .  .  0  1  1  '(2.401250000000001, 0.008462500000000001)'  ()  ()  ()  ()  .  .
+         1  4   0.0667  .  .  .  0  1  1  '(2.465, 0.0083375)'                         ()  ()  ()  ()  .  .
+         1  5   0.0864  .  .  .  0  1  1  '(2.83, 0.0864)'                             ()  ()  ()  ()  .  .
+         1  6   0.0557  .  .  .  0  1  1  '(3.2749999999999995, 0.02785)'              ()  ()  ()  ()  .  .
+         1  7   0.2412  .  .  .  0  1  1  '(3.817, 0.02412)'                           ()  ()  ()  ()  .  .
+         1  8   0.0095  .  .  .  0  1  1  '(3.9000000000000004, 0.0095)'               ()  ()  ()  ()  .  .
+         1  9   0.0778  .  .  .  0  1  1  '(4.1425, 0.01945)'                          ()  ()  ()  ()  .  .
+         1  10  0.0409  .  .  .  0  1  1  '(5.03, 0.013633333333333332)'               ()  ()  ()  ()  .  .
+         1  11  0.4595  .  .  .  0  1  1  '(7.334000000000003, 0.01838)'               ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   scopolamine  1  1
+         1  1   scopolamine  1  2
+         1  2   scopolamine  1  3
+         1  2   scopolamine  1  4
+         1  3   scopolamine  1  5
+         1  3   scopolamine  1  6
+         1  3   scopolamine  1  7
+         1  3   scopolamine  1  8
+         1  3   scopolamine  1  9
+         1  3   scopolamine  1  10
+         1  3   scopolamine  1  11
+         1  3   scopolamine  1  12
+         1  4   scopolamine  1  13
+         1  4   scopolamine  1  14
+         1  4   scopolamine  1  15
+         1  4   scopolamine  1  16
+         1  4   scopolamine  1  17
+         1  4   scopolamine  1  18
+         1  4   scopolamine  1  19
+         1  4   scopolamine  1  20
+         1  5   scopolamine  1  21
+         1  6   scopolamine  1  22
+         1  6   scopolamine  1  23
+         1  7   scopolamine  1  24
+         1  7   scopolamine  1  25
+         1  7   scopolamine  1  26
+         1  7   scopolamine  1  27
+         1  7   scopolamine  1  28
+         1  7   scopolamine  1  29
+         1  7   scopolamine  1  30
+         1  7   scopolamine  1  31
+         1  7   scopolamine  1  32
+         1  7   scopolamine  1  33
+         1  8   scopolamine  1  34
+         1  9   scopolamine  1  35
+         1  9   scopolamine  1  36
+         1  9   scopolamine  1  37
+         1  9   scopolamine  1  38
+         1  10  scopolamine  1  39
+         1  10  scopolamine  1  40
+         1  10  scopolamine  1  41
+         1  11  scopolamine  1  42
+         1  11  scopolamine  1  43
+         1  11  scopolamine  1  44
+         1  11  scopolamine  1  45
+         1  11  scopolamine  1  46
+         1  11  scopolamine  1  47
+         1  11  scopolamine  1  48
+         1  11  scopolamine  1  49
+         1  11  scopolamine  1  50
+         1  11  scopolamine  1  51
+         1  11  scopolamine  1  52
+         1  11  scopolamine  1  53
+         1  11  scopolamine  1  54
+         1  11  scopolamine  1  55
+         1  11  scopolamine  1  56
+         1  11  scopolamine  1  57
+         1  11  scopolamine  1  58
+         1  11  scopolamine  1  59
+         1  11  scopolamine  1  60
+         1  11  scopolamine  1  61
+         1  11  scopolamine  1  62
+         1  11  scopolamine  1  63
+         1  11  scopolamine  1  64
+         1  11  scopolamine  1  65
+         1  11  scopolamine  1  66
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_scopolamine
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_scopolamine
+      _ccpn_sample.name          pure_scopolamine
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        18.15
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         scopolamine  metabolite  Compound  18.15  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_scopolamine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_scopolamine.metabolite
+      _ccpn_substance.name               scopolamine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CN1[C@H]2C[C@@H](C[C@@H]1[C@H]1O[C@@H]21)OC(=O)[C@H](CO)C1=CC=CC=C1
+      _ccpn_substance.inchi              InChI=1S/C17H21NO4/c1-18-13-7-11(8-14(18)16-15(13)22-16)21-17(20)12(9-19)10-5-3-2-4-6-10/h2-6,11-16,19H,7-9H2,1H3/t11-,12-,13-,14+,15-,16+/m1/s1
+      _ccpn_substance.cas_number         51-34-3
+      _ccpn_substance.empirical_formula  C17H21NO4
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     303.3529
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            "Scopolamine, also known as hyoscine, is a tropane alkaloid drug obtained from plants of the family Solanaceae (nightshades), such as henbane or jimson weed (Datura species). It is part of the secondary metabolites of plants. Scopolamine is used criminally as a date rape drug and as an aid to robbery, the most common act being the clandestine drugging of a victim's drink. It is preferred because it induces retrograde amnesia, or an inability to recall events prior to its administration. Victims of this crime are often admitted to a hospital in police custody, under the assumption that the patient is experiencing a psychotic episode. A telltale sign is a fever accompanied by a lack of sweat. An alkaloid from Solanaceae, especially Datura metel L. and Scopola carniolica. Scopolamine and its quaternary derivatives act as antimuscarinics like atropine, but may have more central nervous system effects. Among the many uses are as an anesthetic premedication, in urinary incontinence, in motion sickness, as an antispasmodic, and as a mydriatic and cycloplegic."
+      _ccpn_substance.hmdb_accession     HMDB0003573
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '(1R,2R,4S,5S,7S)-9-methyl-3-oxa-9-azatricyclo[3.3.1.0^{2,4}]nonan-7-yl (2S)-3-hydroxy-2-phenylpropanoate'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (-)-Hyoscine
+         (-)-Scopolamine
+         '(1S,3S,5R,6R,7S)-6,7-Epoxytropan-3-yl (2S)-3-hydroxy-2-phenylpropanoate'
+         '6,7-Epoxytropine tropate'
+         '6-beta,7-beta-Epoxy-3-alpha-tropanyl S-(-)-tropate'
+         'alpha-(Hydroxymethyl)benzeneacetic acid 9-methyl-3-oxa-9-azatricyclo(3.3.1.0(2.4))non-7-yl ester'
+         Hyoscine
+         'Scopine (-)-tropate'
+         Transderm-scop
+         '(1S,3S,5R,6R,7S)-6,7-Epoxytropan-3-yl (2S)-3-hydroxy-2-phenylpropanoic acid'
+         '6,7-Epoxytropine tropic acid'
+         '6-b,7-b-Epoxy-3-a-tropanyl S-(-)-tropate'
+         '6-b,7-b-Epoxy-3-a-tropanyl S-(-)-tropic acid'
+         '6-beta,7-beta-Epoxy-3-alpha-tropanyl S-(-)-tropic acid'
+         '6-Β,7-β-epoxy-3-α-tropanyl S-(-)-tropate'
+         '6-Β,7-β-epoxy-3-α-tropanyl S-(-)-tropic acid'
+         'a-(Hydroxymethyl)benzeneacetate 9-methyl-3-oxa-9-azatricyclo(3.3.1.0(2.4))non-7-yl ester'
+         'a-(Hydroxymethyl)benzeneacetic acid 9-methyl-3-oxa-9-azatricyclo(3.3.1.0(2.4))non-7-yl ester'
+         'alpha-(Hydroxymethyl)benzeneacetate 9-methyl-3-oxa-9-azatricyclo(3.3.1.0(2.4))non-7-yl ester'
+         'Α-(hydroxymethyl)benzeneacetate 9-methyl-3-oxa-9-azatricyclo(3.3.1.0(2.4))non-7-yl ester'
+         'Α-(hydroxymethyl)benzeneacetic acid 9-methyl-3-oxa-9-azatricyclo(3.3.1.0(2.4))non-7-yl ester'
+         'Scopine (-)-tropic acid'
+         (+)-Hyoscine
+         (+)-Scopolamine
+         '(-)-Hyoscine hydrobromide'
+         '(-)-Scopolamine bromide'
+         '(-)-Scopolamine hydrobromide'
+         Atrochin
+         Atroquin
+         Beldavrin
+         Buscopan
+         'Epoxytropine tropate'
+         Euscopol
+         'Hydroscine hydrobromide'
+         Hyosceine
+         'Hyoscine bromide'
+         'Hyoscine hydrobromide'
+         'Hyoscyine hydrobromide'
+         Hyosol
+         Hysco
+         'Isopto hyoscine'
+         Isoscopil
+         Kwells
+         'L-Hyoscine hydrobromide'
+         L-Scopolamine-hydrobromide
+         'Methscopolamine bromide'
+         Oscine
+         Pamine
+         S-(-)-Tropate
+         Scop
+         Scopamin
+         'Scopine tropate'
+         'Scopolamine bromide'
+         'Scopolamine hydrobromide'
+         'Scopolaminium bromide'
+         'Scopolammonium bromide'
+         SEE
+         Tranaxine
+         Norhyoscine
+         '6beta,7beta-Epoxy-3alpha-tropanyl S-(-)-tropate'
+         '6β,7β-Epoxy-3α-tropanyl S-(-)-tropate'
+         '9-Methyl-3-oxa-9-azatricyclo[3.3.1.02,4]nonan-7-ol (-)-tropate'
+         l-Scopolamine
+         (-)-Atropine
+         (-)-Hyoscyamine
+         (S)-(-)-Hyoscyamine
+         (S)-Atropine
+         '1alphaH,5alphaH-Tropan-3alpha-yl (-)-tropate'
+         '1αH,5αH-Tropan-3α-yl (-)-tropate'
+         Cystospaz
+         Daturine
+         Duboisine
+         Hyoscyamine
+         L-Hyoscyamin
+         l-Hyoscyamine
+         l-Atropine
+         'l-Tropine tropate'
+         (±)-Atropine
+         (±)-Hyoscyamine
+         Atropin
+         Atropine
+         'Atropinum sulfuricum'
+         'Atropinum sulphuricum'
+         dl-Hyoscyamine
+         'Tropine (±)-tropate'
+         'Tropine tropate'
+         'dl-Tropyl tropate'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:scopolamine.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:scopolamine.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                    
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_scopolamine            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:scopolamine               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:02 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:45:02 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:scopolamine.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

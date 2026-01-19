@@ -1,0 +1,121 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:48:53.619110
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:48:53.619110-1677367196
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_ccpn_substance_di-2-propenyl_disulfide,_9ci.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_di-2-propenyl_disulfide,_9ci.metabolite
+      _ccpn_substance.name               di-2-propenyl_disulfide,_9ci
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             C=CCSSCC=C
+      _ccpn_substance.inchi              InChI=1S/C6H10S2/c1-3-5-7-8-6-4-2/h3-4H,1-2,5-6H2
+      _ccpn_substance.cas_number         2179-57-9
+      _ccpn_substance.empirical_formula  C6H10S2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     146.274
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            "Di-2-propenyl disulfide, also known as allyl disulfide or 3,3'-disulfanediylbis(prop-1-ene), belongs to the class of organic compounds known as allyl sulfur compounds. Allyl sulfur compounds are compounds containing an allylsulfur group, with the general structure H2C(=CH2)CS. Di-2-propenyl disulfide is possibly neutral. An organic disulfide where the organic group specified is allyl. Di-2-propenyl disulfide has been detected, but not quantified, in soft-necked garlics. This could make di-2-propenyl disulfide a potential biomarker for the consumption of these foods."
+      _ccpn_substance.hmdb_accession     HMDB0033966
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         3-(prop-2-en-1-yldisulfanyl)prop-1-ene
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '2-Propenyl disulphide'
+         3,3'-Disulfanediylbis(prop-1-ene)
+         3,3'-Dithiobis(prop-1-ene)
+         3-(Allyldisulfanyl)-1-propene
+         4,5-Dithia-1,7-octadiene
+         'Allyl disulfide'
+         'Diallyl disulphide'
+         '2-Propenyl disulfide'
+         3,3'-Disulphanediylbis(prop-1-ene)
+         3-(Allyldisulphanyl)-1-propene
+         'Allyl disulphide'
+         'Diallyl disulfide'
+         'Di-2-propenyl disulphide, 9ci'
+         'FEMA 2028'
+         Garlicin?
+         Allitin
+         Garlicin
+         'Allyll disulfide'
+         1,2-(2-Propenyl)-disulphane
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         Project:default  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

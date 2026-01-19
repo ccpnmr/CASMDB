@@ -1,0 +1,406 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:38:25.039495
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:38:25.039495-1941075625
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_isobutyryl-l-carnitine`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_isobutyryl-l-carnitine`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               isobutyryl-l-carnitine
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#66CDAA'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#1E90FF'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#66CDAA'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_isobutyryl-l-carnitine
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   .
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.0068  .  5.63  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.0151  .  5.62  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.0156  .  5.61  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.0071  .  5.59  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.0186  .  3.9   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.0192  .  3.88  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.0258  .  3.87  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.0262  .  3.85  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.0394  .  3.63  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.0336  .  3.6   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  1       .  3.18  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0118  .  2.68  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0303  .  2.66  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0418  .  2.65  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.0334  .  2.64  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.028   .  2.63  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.0175  .  2.62  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.0261  .  2.62  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.0455  .  2.6   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0486  .  2.59  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.0521  .  2.53  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.0483  .  2.52  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0268  .  2.5   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.0287  .  2.49  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.2741  .  1.15  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.2556  .  1.13  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  0.0446  .  .  .  0  1  1  '(5.6125, 0.01115)'                           ()  ()  ()  ()  .  .
+         1  2  0.0898  .  .  .  0  1  1  '(3.875, 0.02245)'                            ()  ()  ()  ()  .  .
+         1  3  0.073   .  .  .  0  1  1  '(3.6149999999999993, 0.0365)'                ()  ()  ()  ()  .  .
+         1  4  1       .  .  .  0  1  1  '(3.1799999999999997, 1.0)'                   ()  ()  ()  ()  .  .
+         1  5  0.1889  .  .  .  0  1  1  '(2.642857142857143, 0.026985714285714286)'   ()  ()  ()  ()  .  .
+         1  6  0.0941  .  .  .  0  1  1  '(2.5949999999999998, 0.047049999999999995)'  ()  ()  ()  ()  .  .
+         1  7  0.1559  .  .  .  0  1  1  '(2.51, 0.038975)'                            ()  ()  ()  ()  .  .
+         1  8  0.2741  .  .  .  0  1  1  '(1.1500000000000004, 0.2741)'                ()  ()  ()  ()  .  .
+         1  9  0.2556  .  .  .  0  1  1  '(1.129999999999999, 0.2556)'                 ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  isobutyryl-l-carnitine  1  1
+         1  1  isobutyryl-l-carnitine  1  2
+         1  1  isobutyryl-l-carnitine  1  3
+         1  1  isobutyryl-l-carnitine  1  4
+         1  2  isobutyryl-l-carnitine  1  5
+         1  2  isobutyryl-l-carnitine  1  6
+         1  2  isobutyryl-l-carnitine  1  7
+         1  2  isobutyryl-l-carnitine  1  8
+         1  3  isobutyryl-l-carnitine  1  9
+         1  3  isobutyryl-l-carnitine  1  10
+         1  4  isobutyryl-l-carnitine  1  11
+         1  5  isobutyryl-l-carnitine  1  12
+         1  5  isobutyryl-l-carnitine  1  13
+         1  5  isobutyryl-l-carnitine  1  14
+         1  5  isobutyryl-l-carnitine  1  15
+         1  5  isobutyryl-l-carnitine  1  16
+         1  5  isobutyryl-l-carnitine  1  17
+         1  5  isobutyryl-l-carnitine  1  18
+         1  6  isobutyryl-l-carnitine  1  19
+         1  6  isobutyryl-l-carnitine  1  20
+         1  7  isobutyryl-l-carnitine  1  21
+         1  7  isobutyryl-l-carnitine  1  22
+         1  7  isobutyryl-l-carnitine  1  23
+         1  7  isobutyryl-l-carnitine  1  24
+         1  8  isobutyryl-l-carnitine  1  25
+         1  9  isobutyryl-l-carnitine  1  26
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_isobutyryl-l-carnitine
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_isobutyryl-l-carnitine
+      _ccpn_sample.name          pure_isobutyryl-l-carnitine
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        11
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         isobutyryl-l-carnitine  metabolite  Compound  11  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_isobutyryl-l-carnitine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_isobutyryl-l-carnitine.metabolite
+      _ccpn_substance.name               isobutyryl-l-carnitine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CC(C)C(=O)O[C@H](CC(O)=O)C[N+](C)(C)C
+      _ccpn_substance.inchi              InChI=1S/C11H21NO4/c1-8(2)11(15)16-9(6-10(13)14)7-12(3,4)5/h8-9H,6-7H2,1-5H3/p+1/t9-/m1/s1
+      _ccpn_substance.cas_number         25518-49-4
+      _ccpn_substance.empirical_formula  C11H22NO4
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     232.299
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Isobutyryl-L-carnitine is an acylcarnitine. More specifically, it is an isobutyric acid ester of carnitine. Acylcarnitines were first discovered more than 70 year ago (PMID: 13825279). It is believed that there are more than 1000 types of acylcarnitines in the human body. The general role of acylcarnitines is to transport acyl-groups (organic acids and fatty acids) from the cytoplasm into the mitochondria so that they can be broken down to produce energy.  This process is known as beta-oxidation. According to a recent review [Dambrova et al. 2021, Physiological Reviews], acylcarnitines (ACs) can be classified into 9 different categories depending on the type and size of their acyl-group: 1) short-chain ACs; 2) medium-chain ACs; 3) long-chain ACs; 4) very long-chain ACs; 5) hydroxy ACs; 6) branched chain ACs; 7) unsaturated ACs; 8) dicarboxylic ACs and 9) miscellaneous ACs. Short-chain ACs have acyl-groups with two to five carbons (C2-C5), medium-chain ACs have acyl-groups with six to thirteen carbons (C6-C13), long-chain ACs have acyl-groups with fourteen to twenty once carbons (C14-C21) and very long-chain ACs have acyl groups with more than 22 carbons. Isobutyryl-L-carnitine is therefore classified as a short chain AC. As a short-chain acylcarnitine isobutyryl-L-carnitine is a member of the most abundant group of carnitines in the body, comprising more than 50% of all acylcarnitines quantified in tissues and biofluids (PMID: 31920980). Some short-chain carnitines have been studied as supplements or treatments for a number of diseases, including neurological disorders and inborn errors of metabolism. In particular isobutyryl-L-carnitine is elevated in the blood or plasma of individuals with isobutyryl-coa dehydrogenase deficiency (PMID: 20591710), glutaric aciduria type 2 (PMID: 20591710), ethylmalonic encephalopathy (PMID: 20591710), and gestational diabetes mellitus (PMID: 29626588). It is also decreased in the blood or plasma of individuals with traumatic brain injury (PMID: 23560894). Isobutyryl-L-carnitine is elevated in the urine of individuals with glutaric aciduria type 2 (PMID: 2288224), multiple acyl-CoA dehydrogenation deficiency (PMID: 3383426), and acute coronary syndrome (PMID: 30316136). Carnitine acetyltransferase (CrAT, EC:2.3.1.7) is responsible for the synthesis of all short-chain and short branched-chain acylcarnitines (PMID: 23485643). The study of acylcarnitines is an active area of research and it is likely that many novel acylcarnitines will be discovered in the coming years. It is also likely that many novel roles in health and disease will be uncovered. An excellent review of the current state of knowledge for acylcarnitines is available at [Dambrova et al. 2021, Physiological Reviews].'
+      _ccpn_substance.hmdb_accession     HMDB0000736
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         (3R)-3-[(2-methylpropanoyl)oxy]-4-(trimethylazaniumyl)butanoate
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (R)-Isobutyrylcarnitine
+         Iso-butyryl-L(-)-carnitin
+         Isobutyryl-carnitine
+         Isobutyryl-L-(-)-carnitine
+         O-Isobutanoyl-(R)-carnitine
+         Isobutyryl-1-carnitine
+         Isobutyrylcarnitine
+         O-Isobutyryl-L-carnitine
+         Isobutyryl-L-carnitine
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:isobutyryl-l-carnitine.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:isobutyryl-l-carnitine.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                               
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_isobutyryl-l-carnitine            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:isobutyryl-l-carnitine               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:38:24 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:38:24 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:isobutyryl-l-carnitine.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

@@ -1,0 +1,977 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:43:49.636712
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:43:49.636712-1546879861
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_cortisone`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_cortisone`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               cortisone
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#000000'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#483D8B'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#000000'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_cortisone
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.7962  .  0.47  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.0119  .  1.19  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.0135  .  1.19  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.041   .  1.21  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.0419  .  1.21  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.0431  .  1.23  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.041   .  1.24  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.0158  .  1.25  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.013   .  1.26  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.0237  .  1.3   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  1       .  1.32  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0618  .  1.33  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0457  .  1.34  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0478  .  1.35  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.0207  .  1.36  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.0163  .  1.37  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.0276  .  1.6   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.0308  .  1.61  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.045   .  1.61  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0608  .  1.62  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.0616  .  1.64  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.0413  .  1.65  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0594  .  1.66  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.061   .  1.66  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.035   .  1.68  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.0306  .  1.69  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.0191  .  1.76  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.0226  .  1.76  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.0471  .  1.78  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.0352  .  1.78  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.0424  .  1.79  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.0164  .  1.81  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.0149  .  1.81  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.0694  .  1.87  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.0482  .  1.88  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.1151  .  1.89  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.0768  .  1.9   .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.0537  .  1.91  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.0243  .  1.92  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.0258  .  1.93  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.1469  .  1.93  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.1515  .  1.96  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.0083  .  2.09  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.0336  .  2.09  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.0632  .  2.1   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.0404  .  2.11  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.1988  .  2.13  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.1171  .  2.15  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.0515  .  2.25  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.0641  .  2.27  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  0.0644  .  2.27  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  0.0319  .  2.33  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  0.0419  .  2.34  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  0.0634  .  2.35  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  0.0616  .  2.36  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  0.0413  .  2.37  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  0.0353  .  2.38  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  0.0472  .  2.39  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  0.0737  .  2.39  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  0.0384  .  2.4   .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  0.0374  .  2.4   .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  0.056   .  2.41  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  0.1034  .  2.42  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  0.0901  .  2.42  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  0.0454  .  2.44  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  0.0482  .  2.45  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  0.0451  .  2.52  .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  0.0604  .  2.52  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  0.0432  .  2.53  .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  0.0527  .  2.54  .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  0.0877  .  2.54  .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  0.0855  .  2.55  .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  0.0484  .  2.56  .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  0.0741  .  2.57  .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  0.0479  .  2.57  .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  0.0346  .  2.59  .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  0.0329  .  2.59  .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  0.1066  .  2.86  .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  0.1014  .  2.88  .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  0.083   .  4.06  .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  0.0831  .  4.07  .  .  .  .  .  1  .  .  .  1
+         82  82  .  .  0.0949  .  4.09  .  .  .  .  .  1  .  .  .  1
+         83  83  .  .  0.0908  .  4.1   .  .  .  .  .  1  .  .  .  1
+         84  84  .  .  0.0854  .  4.42  .  .  .  .  .  1  .  .  .  1
+         85  85  .  .  0.0955  .  4.43  .  .  .  .  .  1  .  .  .  1
+         86  86  .  .  0.0737  .  4.45  .  .  .  .  .  1  .  .  .  1
+         87  87  .  .  0.0756  .  4.47  .  .  .  .  .  1  .  .  .  1
+         88  88  .  .  0.2507  .  5.64  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.7962  .  .  .  0  1  1  '(0.47000000000000064, 0.7962)'               ()  ()  ()  ()  .  .
+         1  2   0.2212  .  .  .  0  1  1  '(1.2225, 0.027650000000000004)'              ()  ()  ()  ()  .  .
+         1  3   1.216   .  .  .  0  1  1  '(1.3385714285714285, 0.17371428571428574)'   ()  ()  ()  ()  .  .
+         1  4   0.4531  .  .  .  0  1  1  '(1.6420000000000006, 0.04531)'               ()  ()  ()  ()  .  .
+         1  5   0.1977  .  .  .  0  1  1  '(1.7842857142857145, 0.028242857142857142)'  ()  ()  ()  ()  .  .
+         1  6   0.7117  .  .  .  0  1  1  '(1.9099999999999997, 0.07907777777777776)'   ()  ()  ()  ()  .  .
+         1  7   0.4614  .  .  .  0  1  1  '(2.111666666666666, 0.0769)'                 ()  ()  ()  ()  .  .
+         1  8   0.18    .  .  .  0  1  1  '(2.2633333333333323, 0.06)'                  ()  ()  ()  ()  .  .
+         1  9   0.8152  .  .  .  0  1  1  '(2.3899999999999997, 0.05434666666666667)'   ()  ()  ()  ()  .  .
+         1  10  0.6125  .  .  .  0  1  1  '(2.5527272727272727, 0.055681818181818186)'  ()  ()  ()  ()  .  .
+         1  11  0.208   .  .  .  0  1  1  '(2.869999999999999, 0.10400000000000001)'    ()  ()  ()  ()  .  .
+         1  12  0.3518  .  .  .  0  1  1  '(4.08, 0.08795)'                             ()  ()  ()  ()  .  .
+         1  13  0.3302  .  .  .  0  1  1  '(4.442499999999999, 0.08255)'                ()  ()  ()  ()  .  .
+         1  14  0.2507  .  .  .  0  1  1  '(5.640000000000001, 0.2507)'                 ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   cortisone  1  1
+         1  2   cortisone  1  2
+         1  2   cortisone  1  3
+         1  2   cortisone  1  4
+         1  2   cortisone  1  5
+         1  2   cortisone  1  6
+         1  2   cortisone  1  7
+         1  2   cortisone  1  8
+         1  2   cortisone  1  9
+         1  3   cortisone  1  10
+         1  3   cortisone  1  11
+         1  3   cortisone  1  12
+         1  3   cortisone  1  13
+         1  3   cortisone  1  14
+         1  3   cortisone  1  15
+         1  3   cortisone  1  16
+         1  4   cortisone  1  17
+         1  4   cortisone  1  18
+         1  4   cortisone  1  19
+         1  4   cortisone  1  20
+         1  4   cortisone  1  21
+         1  4   cortisone  1  22
+         1  4   cortisone  1  23
+         1  4   cortisone  1  24
+         1  4   cortisone  1  25
+         1  4   cortisone  1  26
+         1  5   cortisone  1  27
+         1  5   cortisone  1  28
+         1  5   cortisone  1  29
+         1  5   cortisone  1  30
+         1  5   cortisone  1  31
+         1  5   cortisone  1  32
+         1  5   cortisone  1  33
+         1  6   cortisone  1  34
+         1  6   cortisone  1  35
+         1  6   cortisone  1  36
+         1  6   cortisone  1  37
+         1  6   cortisone  1  38
+         1  6   cortisone  1  39
+         1  6   cortisone  1  40
+         1  6   cortisone  1  41
+         1  6   cortisone  1  42
+         1  7   cortisone  1  43
+         1  7   cortisone  1  44
+         1  7   cortisone  1  45
+         1  7   cortisone  1  46
+         1  7   cortisone  1  47
+         1  7   cortisone  1  48
+         1  8   cortisone  1  49
+         1  8   cortisone  1  50
+         1  8   cortisone  1  51
+         1  9   cortisone  1  52
+         1  9   cortisone  1  53
+         1  9   cortisone  1  54
+         1  9   cortisone  1  55
+         1  9   cortisone  1  56
+         1  9   cortisone  1  57
+         1  9   cortisone  1  58
+         1  9   cortisone  1  59
+         1  9   cortisone  1  60
+         1  9   cortisone  1  61
+         1  9   cortisone  1  62
+         1  9   cortisone  1  63
+         1  9   cortisone  1  64
+         1  9   cortisone  1  65
+         1  9   cortisone  1  66
+         1  10  cortisone  1  67
+         1  10  cortisone  1  68
+         1  10  cortisone  1  69
+         1  10  cortisone  1  70
+         1  10  cortisone  1  71
+         1  10  cortisone  1  72
+         1  10  cortisone  1  73
+         1  10  cortisone  1  74
+         1  10  cortisone  1  75
+         1  10  cortisone  1  76
+         1  10  cortisone  1  77
+         1  11  cortisone  1  78
+         1  11  cortisone  1  79
+         1  12  cortisone  1  80
+         1  12  cortisone  1  81
+         1  12  cortisone  1  82
+         1  12  cortisone  1  83
+         1  13  cortisone  1  84
+         1  13  cortisone  1  85
+         1  13  cortisone  1  86
+         1  13  cortisone  1  87
+         1  14  cortisone  1  88
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_cortisone_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_cortisone_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               cortisone_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FA8072'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FF00FF'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FA8072'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_cortisone_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2023.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.7758997283
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  10.355   .  5.635   .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  2.944    .  4.626   .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  3.671    .  4.587   .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  4.101    .  4.242   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  3.306    .  4.202   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  5.864    .  2.998   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  6.667    .  2.973   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  100.037  .  2.922   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  1.792    .  2.764   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  1.928    .  2.758   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  3.877    .  2.735   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  3.867    .  2.71    .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  4.403    .  2.703   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  2.511    .  2.693   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  2.332    .  2.683   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  3.202    .  2.674   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  2.322    .  2.665   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  2.59     .  2.55    .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  5.233    .  2.525   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  5.783    .  2.512   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  3.277    .  2.488   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  1.914    .  2.471   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  1.776    .  2.461   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  2.919    .  2.438   .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  2.682    .  2.431   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  2.662    .  2.427   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  2.505    .  2.408   .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  2.244    .  2.397   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  3.631    .  2.322   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  2.705    .  2.293   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  2.378    .  2.177   .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  4.179    .  2.17    .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  2.536    .  2.163   .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  6.505    .  2.144   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  4.257    .  2.137   .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  7.956    .  2.121   .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  9.448    .  2.039   .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  6.893    .  2.028   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  3.29     .  2.01    .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  3.252    .  2.004   .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  3.25     .  2       .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.934    .  1.958   .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  1.018    .  1.951   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  2.626    .  1.933   .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  2.07     .  1.924   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  2.72     .  1.915   .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  1.421    .  1.898   .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  1.309    .  1.892   .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  2.143    .  1.803   .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  2.398    .  1.791   .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  1.888    .  1.784   .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  3.628    .  1.773   .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  2.406    .  1.761   .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  1.748    .  1.754   .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  1.793    .  1.742   .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  1.944    .  1.731   .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  1.955    .  1.722   .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  3.365    .  1.702   .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  3.305    .  1.694   .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  1.732    .  1.674   .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  1.594    .  1.666   .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  0.978    .  1.53    .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  1.019    .  1.519   .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  2.903    .  1.507   .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  2.757    .  1.495   .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  2.823    .  1.483   .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  2.607    .  1.471   .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  1.118    .  1.459   .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  1.164    .  1.446   .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  45.89    .  1.424   .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  0.879    .  1.365   .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  0.875    .  1.357   .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  2.241    .  1.338   .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  2.472    .  1.332   .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  2.448    .  1.312   .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  2.263    .  1.305   .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  1.012    .  1.288   .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  0.889    .  1.279   .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  40.928   .  0.6     .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  -0.492   .  -1.693  .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  -0.529   .  -1.759  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  413.286  .  .  .  0  1  1  '(2.0791604938271604, 5.102296296296296)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  cortisone_1  1  1
+         1  1  cortisone_1  1  2
+         1  1  cortisone_1  1  3
+         1  1  cortisone_1  1  4
+         1  1  cortisone_1  1  5
+         1  1  cortisone_1  1  6
+         1  1  cortisone_1  1  7
+         1  1  cortisone_1  1  8
+         1  1  cortisone_1  1  9
+         1  1  cortisone_1  1  10
+         1  1  cortisone_1  1  11
+         1  1  cortisone_1  1  12
+         1  1  cortisone_1  1  13
+         1  1  cortisone_1  1  14
+         1  1  cortisone_1  1  15
+         1  1  cortisone_1  1  16
+         1  1  cortisone_1  1  17
+         1  1  cortisone_1  1  18
+         1  1  cortisone_1  1  19
+         1  1  cortisone_1  1  20
+         1  1  cortisone_1  1  21
+         1  1  cortisone_1  1  22
+         1  1  cortisone_1  1  23
+         1  1  cortisone_1  1  24
+         1  1  cortisone_1  1  25
+         1  1  cortisone_1  1  26
+         1  1  cortisone_1  1  27
+         1  1  cortisone_1  1  28
+         1  1  cortisone_1  1  29
+         1  1  cortisone_1  1  30
+         1  1  cortisone_1  1  31
+         1  1  cortisone_1  1  32
+         1  1  cortisone_1  1  33
+         1  1  cortisone_1  1  34
+         1  1  cortisone_1  1  35
+         1  1  cortisone_1  1  36
+         1  1  cortisone_1  1  37
+         1  1  cortisone_1  1  38
+         1  1  cortisone_1  1  39
+         1  1  cortisone_1  1  40
+         1  1  cortisone_1  1  41
+         1  1  cortisone_1  1  42
+         1  1  cortisone_1  1  43
+         1  1  cortisone_1  1  44
+         1  1  cortisone_1  1  45
+         1  1  cortisone_1  1  46
+         1  1  cortisone_1  1  47
+         1  1  cortisone_1  1  48
+         1  1  cortisone_1  1  49
+         1  1  cortisone_1  1  50
+         1  1  cortisone_1  1  51
+         1  1  cortisone_1  1  52
+         1  1  cortisone_1  1  53
+         1  1  cortisone_1  1  54
+         1  1  cortisone_1  1  55
+         1  1  cortisone_1  1  56
+         1  1  cortisone_1  1  57
+         1  1  cortisone_1  1  58
+         1  1  cortisone_1  1  59
+         1  1  cortisone_1  1  60
+         1  1  cortisone_1  1  61
+         1  1  cortisone_1  1  62
+         1  1  cortisone_1  1  63
+         1  1  cortisone_1  1  64
+         1  1  cortisone_1  1  65
+         1  1  cortisone_1  1  66
+         1  1  cortisone_1  1  67
+         1  1  cortisone_1  1  68
+         1  1  cortisone_1  1  69
+         1  1  cortisone_1  1  70
+         1  1  cortisone_1  1  71
+         1  1  cortisone_1  1  72
+         1  1  cortisone_1  1  73
+         1  1  cortisone_1  1  74
+         1  1  cortisone_1  1  75
+         1  1  cortisone_1  1  76
+         1  1  cortisone_1  1  77
+         1  1  cortisone_1  1  78
+         1  1  cortisone_1  1  79
+         1  1  cortisone_1  1  80
+         1  1  cortisone_1  1  81
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_cortisone
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_cortisone
+      _ccpn_sample.name          pure_cortisone
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        50
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         cortisone  metabolite  Compound  50  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_cortisone_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_cortisone_1
+      _ccpn_sample.name          pure_cortisone_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        1
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         cortisone  metabolite  Compound  1  .  mol/mol  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_cortisone.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_cortisone.metabolite
+      _ccpn_substance.name               cortisone
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]12CC[C@](O)(C(=O)CO)[C@@]1(C)CC(=O)[C@@]1([H])[C@@]2([H])CCC2=CC(=O)CC[C@]12C'
+      _ccpn_substance.inchi              InChI=1S/C21H28O5/c1-19-7-5-13(23)9-12(19)3-4-14-15-6-8-21(26,17(25)11-22)20(15,2)10-16(24)18(14)19/h9,14-15,18,22,26H,3-8,10-11H2,1-2H3/t14-,15-,18+,19-,20-,21-/m0/s1
+      _ccpn_substance.cas_number         53-06-5
+      _ccpn_substance.empirical_formula  C21H28O5
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     360.444
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            "Cortisone is a naturally occurring glucocorticoid. It has been used in replacement therapy for adrenal insufficiency and as an anti-inflammatory agent. Cortisone itself is inactive. It is converted in the liver into the active metabolite cortisol. Cortisone is a corticosteroid hormone released by the adrenal gland in response to stress. One of cortisone's effects on the body, and a potentially harmful side effect when administered clinically, is the suppression of the immune system. This is an explanation for the apparent correlation between high stress and sickness."
+      _ccpn_substance.hmdb_accession     HMDB0002802
+      _ccpn_substance.bmrb_accession     bmse000663
+      _ccpn_substance.iupac_name         (1S,2R,10S,11S,14R,15S)-14-hydroxy-14-(2-hydroxyacetyl)-2,15-dimethyltetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadec-6-ene-5,17-dione
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         11-Dehydro-17-hydroxycorticosterone
+         17-Hydroxy-11-dehydrocorticosterone
+         17alpha,21-Dihydroxy-4-pregnene-3,11,20-trione
+         4-Pregnene-17alpha,21-diol-3,11,20-trione
+         Cortison
+         Delta(4)-Pregnene-17alpha,21-diol-3,11,20-trione
+         "Kendall's compound e"
+         Kortison
+         Pregn-4-en-17alpha,21-diol-3,11,20-trione
+         "Reichstein's substance fa"
+         "Wintersteiner's compound F"
+         17a,21-Dihydroxy-4-pregnene-3,11,20-trione
+         17Α,21-dihydroxy-4-pregnene-3,11,20-trione
+         4-Pregnene-17a,21-diol-3,11,20-trione
+         4-Pregnene-17α,21-diol-3,11,20-trione
+         delta(4)-Pregnene-17a,21-diol-3,11,20-trione
+         Δ(4)-pregnene-17α,21-diol-3,11,20-trione
+         Pregn-4-en-17a,21-diol-3,11,20-trione
+         Pregn-4-en-17α,21-diol-3,11,20-trione
+         Δ(4)-pregnene-17a,21-diol-3,11,20-trione
+         Andreson
+         'Anusol HC'
+         Balneol-HC
+         beta-HC
+         Colocort
+         'Compound e'
+         Corlin
+         Cortadren
+         Cortandren
+         Cortef
+         'Cortef acetate'
+         Cortisal
+         Cortisate
+         'Cortisone acetate'
+         Cortistal
+         Cortivite
+         Cortogen
+         Cortone
+         Cortril
+         Dermacort
+         Dricort
+         Flexicort
+         Florinef
+         'Fludrocortisone acetate'
+         Glycort
+         Hemsol-HC
+         Hi-cor
+         Incortin
+         "Kendall'S compound"
+         Locoid
+         'Locoid lipocream'
+         Micort-HC
+         'Nogenic HC'
+         'Orabase hca'
+         Pandel
+         Prestwick_132
+         'Reichstein fa'
+         Scheroson
+         Solu-cortef
+         Stie-cort
+         Texacort
+         Westcort
+         Adreson
+         'Cortone acetate'
+         '17-Hydroxy-3,11,20-trioxopregn-4-en-21-yl acetate'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:cortisone.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:cortisone_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:cortisone.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:cortisone_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                    
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_cortisone              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_cortisone_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:cortisone                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:43:49 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:43:49 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:cortisone_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:43:49 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:43:49 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:cortisone.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:cortisone_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

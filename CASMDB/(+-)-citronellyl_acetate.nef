@@ -1,0 +1,441 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:48:59.451592
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:48:59.451592-476081064
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_(+-)-citronellyl_acetate`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_(+-)-citronellyl_acetate`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               (+-)-citronellyl_acetate
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#9ACD32'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#0000CD'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#9ACD32'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_(+-)-citronellyl_acetate
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  90  151.1972312  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.2953070923  -136.0495777  15.14765355  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  32    .  5.103  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  42    .  5.086  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  34    .  5.073  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  61    .  4.173  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  111   .  4.101  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  76    .  4.025  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  1000  .  2.035  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  64    .  1.943  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  64    .  1.94   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  32    .  1.861  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  35    .  1.736  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  293   .  1.687  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  293   .  1.675  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  349   .  1.601  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  80    .  1.546  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  80    .  1.538  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  51    .  1.503  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  37    .  1.486  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  57    .  1.458  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  39    .  1.43   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  30    .  1.418  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  40    .  1.403  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  30    .  1.39   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  48    .  1.374  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  48    .  1.354  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  45    .  1.334  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  45    .  1.313  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  38    .  1.299  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  32    .  1.289  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  35    .  1.28   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  56    .  1.261  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  33    .  1.238  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  39    .  1.178  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  200   .  0.948  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  83    .  0.911  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  83    .  0.91   .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  172   .  0.882  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  3887  .  .  .  0  1  1  '(1.9400540540540543, 105.05405405405405)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  (+-)-citronellyl_acetate  1  1
+         1  1  (+-)-citronellyl_acetate  1  2
+         1  1  (+-)-citronellyl_acetate  1  3
+         1  1  (+-)-citronellyl_acetate  1  4
+         1  1  (+-)-citronellyl_acetate  1  5
+         1  1  (+-)-citronellyl_acetate  1  6
+         1  1  (+-)-citronellyl_acetate  1  7
+         1  1  (+-)-citronellyl_acetate  1  8
+         1  1  (+-)-citronellyl_acetate  1  9
+         1  1  (+-)-citronellyl_acetate  1  10
+         1  1  (+-)-citronellyl_acetate  1  11
+         1  1  (+-)-citronellyl_acetate  1  12
+         1  1  (+-)-citronellyl_acetate  1  13
+         1  1  (+-)-citronellyl_acetate  1  14
+         1  1  (+-)-citronellyl_acetate  1  15
+         1  1  (+-)-citronellyl_acetate  1  16
+         1  1  (+-)-citronellyl_acetate  1  17
+         1  1  (+-)-citronellyl_acetate  1  18
+         1  1  (+-)-citronellyl_acetate  1  19
+         1  1  (+-)-citronellyl_acetate  1  20
+         1  1  (+-)-citronellyl_acetate  1  21
+         1  1  (+-)-citronellyl_acetate  1  22
+         1  1  (+-)-citronellyl_acetate  1  23
+         1  1  (+-)-citronellyl_acetate  1  24
+         1  1  (+-)-citronellyl_acetate  1  25
+         1  1  (+-)-citronellyl_acetate  1  26
+         1  1  (+-)-citronellyl_acetate  1  27
+         1  1  (+-)-citronellyl_acetate  1  28
+         1  1  (+-)-citronellyl_acetate  1  29
+         1  1  (+-)-citronellyl_acetate  1  30
+         1  1  (+-)-citronellyl_acetate  1  31
+         1  1  (+-)-citronellyl_acetate  1  32
+         1  1  (+-)-citronellyl_acetate  1  33
+         1  1  (+-)-citronellyl_acetate  1  34
+         1  1  (+-)-citronellyl_acetate  1  35
+         1  1  (+-)-citronellyl_acetate  1  36
+         1  1  (+-)-citronellyl_acetate  1  37
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_(+-)-citronellyl_acetate
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_(+-)-citronellyl_acetate
+      _ccpn_sample.name          pure_(+-)-citronellyl_acetate
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         (+-)-citronellyl_acetate  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_(+-)-citronellyl_acetate.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_(+-)-citronellyl_acetate.metabolite
+      _ccpn_substance.name               (+-)-citronellyl_acetate
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CC(CCOC(C)=O)CCC=C(C)C
+      _ccpn_substance.inchi              InChI=1S/C12H22O2/c1-10(2)6-5-7-11(3)8-9-14-12(4)13/h6,11H,5,7-9H2,1-4H3
+      _ccpn_substance.cas_number         150-84-5
+      _ccpn_substance.empirical_formula  C12H22O2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     198.306
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            '(±)-Citronellyl acetate, also known as b-citronellol acetic acid or cephrol acetate, belongs to the class of organic compounds known as fatty alcohol esters. These are ester derivatives of a fatty alcohol. (±)-Citronellol acetate is a monoterpenoid that is the acetate ester of citronellol. It has been isolated from Citrus hystrix.  (±)-Citronellyl acetate is a very hydrophobic molecule, practically insoluble in water, and relatively neutral.'
+      _ccpn_substance.hmdb_accession     HMDB0034160
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '3,7-dimethyloct-6-en-1-yl acetate'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         'beta-Citronellol acetate'
+         'beta-Citronellyl acetate'
+         '3,7-Dimethyl-6-octen-1-yl acetate'
+         'b-Citronellol acetate'
+         'b-Citronellol acetic acid'
+         'beta-Citronellol acetic acid'
+         'Β-citronellol acetate'
+         'Β-citronellol acetic acid'
+         'b-Citronellyl acetate'
+         'b-Citronellyl acetic acid'
+         'beta-Citronellyl acetic acid'
+         'Β-citronellyl acetate'
+         'Β-citronellyl acetic acid'
+         '3,7-Dimethyl-6-octen-1-yl acetic acid'
+         '(±)-citronellyl acetic acid'
+         '(+/-)-citronellyl acetate'
+         1-Acetoxy-3,7-dimethyloct-6-ene
+         '2-Octen-8-ol, 2,6-dimethyl-, acetate'
+         '3,7-Dimethyl-6-octen-1-ol acetate'
+         '3,7-Dimethyl-6-octen-1-yl ethanoate'
+         '6-Octen-1-ol, 3,7-dimethyl-, 1-acetate'
+         '6-Octen-1-ol, 3,7-dimethyl-, acetate'
+         '6-Octen-L-ol, 3,7-dimethyl-, acetate'
+         'Acetic acid, 3,7-dimethyl-6-octen-1-yl ester'
+         'Acetic acid, citronellyl ester'
+         'Cephrol acetate'
+         'DL-Citronellol acetate'
+         'FEMA 2311'
+         'Citronellyl acetic acid'
+         'Citronellyl acetate, (S)-isomer'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:(+-)-citronellyl_acetate.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:(+-)-citronellyl_acetate.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                 
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_(+-)-citronellyl_acetate            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:(+-)-citronellyl_acetate               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:48:59 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:48:59 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:(+-)-citronellyl_acetate.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

@@ -1,0 +1,525 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:49:56.682197
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:49:56.682197-33517835
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_deltamethrin`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_deltamethrin`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               deltamethrin
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#8B008B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#EE82EE'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#8B008B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_deltamethrin
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  400  34.01937703  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.06644409576  -18.98615498  15.03322205  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  66    .  7.422  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  136   .  7.402  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  30    .  7.399  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  110   .  7.393  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  52    .  7.391  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  52    .  7.387  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  102   .  7.382  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  63    .  7.377  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  174   .  7.374  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  145   .  7.371  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  71    .  7.369  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  29    .  7.366  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  63    .  7.358  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  64    .  7.355  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  156   .  7.353  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  23    .  7.347  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  67    .  7.251  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  64    .  7.25   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  56    .  7.249  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  43    .  7.237  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  48    .  7.236  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  48    .  7.235  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  60    .  7.233  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  51    .  7.232  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  46    .  7.23   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  40    .  7.229  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  44    .  7.183  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  86    .  7.18   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  49    .  7.178  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  47    .  7.165  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  51    .  7.164  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  124   .  7.162  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  54    .  7.16   .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  41    .  7.158  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  82    .  7.146  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  94    .  7.145  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  114   .  7.143  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  132   .  7.14   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  119   .  7.139  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  84    .  7.134  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  65    .  7.078  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  67    .  7.075  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  56    .  7.071  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  54    .  7.069  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  61    .  7.057  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  59    .  7.055  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  58    .  7.051  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  61    .  7.048  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  36    .  7.046  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  180   .  7.043  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  217   .  7.04   .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  99    .  7.038  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  54    .  7.034  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  57    .  7.026  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  97    .  7.023  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  179   .  7.021  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  154   .  7.018  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  29    .  7.016  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  19    .  7.012  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  255   .  6.705  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  256   .  6.684  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  261   .  6.379  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  75    .  2.092  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  164   .  2.071  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  96    .  2.051  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  208   .  1.919  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  163   .  1.898  .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  759   .  1.248  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  1000  .  1.198  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  7819  .  .  .  0  1  1  '(6.618710144927537, 113.31884057971014)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  deltamethrin  1  1
+         1  1  deltamethrin  1  2
+         1  1  deltamethrin  1  3
+         1  1  deltamethrin  1  4
+         1  1  deltamethrin  1  5
+         1  1  deltamethrin  1  6
+         1  1  deltamethrin  1  7
+         1  1  deltamethrin  1  8
+         1  1  deltamethrin  1  9
+         1  1  deltamethrin  1  10
+         1  1  deltamethrin  1  11
+         1  1  deltamethrin  1  12
+         1  1  deltamethrin  1  13
+         1  1  deltamethrin  1  14
+         1  1  deltamethrin  1  15
+         1  1  deltamethrin  1  16
+         1  1  deltamethrin  1  17
+         1  1  deltamethrin  1  18
+         1  1  deltamethrin  1  19
+         1  1  deltamethrin  1  20
+         1  1  deltamethrin  1  21
+         1  1  deltamethrin  1  22
+         1  1  deltamethrin  1  23
+         1  1  deltamethrin  1  24
+         1  1  deltamethrin  1  25
+         1  1  deltamethrin  1  26
+         1  1  deltamethrin  1  27
+         1  1  deltamethrin  1  28
+         1  1  deltamethrin  1  29
+         1  1  deltamethrin  1  30
+         1  1  deltamethrin  1  31
+         1  1  deltamethrin  1  32
+         1  1  deltamethrin  1  33
+         1  1  deltamethrin  1  34
+         1  1  deltamethrin  1  35
+         1  1  deltamethrin  1  36
+         1  1  deltamethrin  1  37
+         1  1  deltamethrin  1  38
+         1  1  deltamethrin  1  39
+         1  1  deltamethrin  1  40
+         1  1  deltamethrin  1  41
+         1  1  deltamethrin  1  42
+         1  1  deltamethrin  1  43
+         1  1  deltamethrin  1  44
+         1  1  deltamethrin  1  45
+         1  1  deltamethrin  1  46
+         1  1  deltamethrin  1  47
+         1  1  deltamethrin  1  48
+         1  1  deltamethrin  1  49
+         1  1  deltamethrin  1  50
+         1  1  deltamethrin  1  51
+         1  1  deltamethrin  1  52
+         1  1  deltamethrin  1  53
+         1  1  deltamethrin  1  54
+         1  1  deltamethrin  1  55
+         1  1  deltamethrin  1  56
+         1  1  deltamethrin  1  57
+         1  1  deltamethrin  1  58
+         1  1  deltamethrin  1  59
+         1  1  deltamethrin  1  60
+         1  1  deltamethrin  1  61
+         1  1  deltamethrin  1  62
+         1  1  deltamethrin  1  63
+         1  1  deltamethrin  1  64
+         1  1  deltamethrin  1  65
+         1  1  deltamethrin  1  66
+         1  1  deltamethrin  1  67
+         1  1  deltamethrin  1  68
+         1  1  deltamethrin  1  69
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_deltamethrin
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_deltamethrin
+      _ccpn_sample.name          pure_deltamethrin
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         deltamethrin  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_deltamethrin.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_deltamethrin.metabolite
+      _ccpn_substance.name               deltamethrin
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@](OC(=O)[C@]1([H])[C@]([H])(C=C(Br)Br)C1(C)C)(C#N)C1=CC(OC2=CC=CC=C2)=CC=C1'
+      _ccpn_substance.inchi              InChI=1S/C22H19Br2NO3/c1-22(2)17(12-19(23)24)20(22)21(26)28-18(13-25)14-7-6-10-16(11-14)27-15-8-4-3-5-9-15/h3-12,17-18,20H,1-2H3/t17-,18+,20-/m0/s1
+      _ccpn_substance.cas_number         52918-63-5
+      _ccpn_substance.empirical_formula  C22H19Br2NO3
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     505.199
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            "Deltamethrin is a pyrethroid ester insecticide. Deltamethrin plays key role in controlling malaria vectors, and is used in the manufacture of long-lasting insecticidal mosquito nets. It is used as one of a battery of pyrethroid insecticides in control of malarial vectors, particularly Anopheles gambiae, and whilst being the most employed pyrethroid insecticide, can be used in conjunction with, or as an alternative to, permethrin, cypermethrin and other organophosphate-based insecticides, such as malathion and fenthion. Resistance to deltamethrin (and its counterparts) is now extremely widespread and threatens the success of worldwide vector control programmes. Deltamethrin products are among the most popular and widely used insecticides in the world[citation needed] and have become very popular with pest control operators and individuals in the United States. This material is a member of one of the safest classes of pesticides: synthetic pyrethroids. This pesticide is highly toxic to aquatic life, particularly fish, and therefore must be used with extreme caution around water. It is neurotoxic to humans and has been found in human breast milk. Since deltamethrin is a neurotoxin, it attacks the nervous system. Skin contact can lead to tingling or reddening of the skin local to the application. If taken in through the eyes or mouth, a common symptom is facial paraesthesia, which can feel like many different abnormal sensations, including burning, partial numbness, 'pins and needles', skin crawling, etc. There are no reports indicating that chronic intoxication from pyrethroid insecticides causes motor neuron damage or motor neuron disease. However, in 2011, a case report was published demonstrating pathologically proven motor neuron death in a Japanese woman after acute massive ingestion of pesticides containing pyrethroids and organochlorine. There are many uses for deltamethrin, ranging from agricultural uses to home pest control. Deltamethrin has been instrumental in preventing the spread of diseases carried by tick-infested prairie dogs, rodents and other burrowing animals[citation needed]. It is helpful in eliminating and preventing a wide variety of household pests, especially spiders, fleas, ticks, carpenter ants, carpenter bees, cockroaches and bedbugs. Deltamethrin is also one of the primary ingredients in ant chalk."
+      _ccpn_substance.hmdb_accession     HMDB0041866
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '(S)-cyano(3-phenoxyphenyl)methyl (1R,3R)-3-(2,2-dibromoethenyl)-2,2-dimethylcyclopropane-1-carboxylate'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '(S)-alpha-Cyano-3-phenoxybenzyl (1R)-cis-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropanecarboxylate'
+         '(S)-alpha-Cyano-3-phenoxybenzyl (1R,3R)-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropanecarboxylate'
+         '(S)-Cyano(3-phenoxyphenyl)methyl (1R,3R)-3-(2,2-dibromoethenyl)-2,2-dimethylcyclopropane-1-carboxylate'
+         Ballistic
+         'Cropro D-sect'
+         Decamethrin
+         Decamethrine
+         Decis
+         'Decis options'
+         DeltaGard
+         Deltashield
+         Scalibor
+         '(S)-a-Cyano-3-phenoxybenzyl (1R)-cis-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropanecarboxylate'
+         '(S)-a-Cyano-3-phenoxybenzyl (1R)-cis-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropanecarboxylic acid'
+         '(S)-alpha-Cyano-3-phenoxybenzyl (1R)-cis-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropanecarboxylic acid'
+         '(S)-Α-cyano-3-phenoxybenzyl (1R)-cis-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropanecarboxylate'
+         '(S)-Α-cyano-3-phenoxybenzyl (1R)-cis-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropanecarboxylic acid'
+         '(S)-a-Cyano-3-phenoxybenzyl (1R,3R)-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropanecarboxylate'
+         '(S)-a-Cyano-3-phenoxybenzyl (1R,3R)-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropanecarboxylic acid'
+         '(S)-alpha-Cyano-3-phenoxybenzyl (1R,3R)-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropanecarboxylic acid'
+         '(S)-Α-cyano-3-phenoxybenzyl (1R,3R)-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropanecarboxylate'
+         '(S)-Α-cyano-3-phenoxybenzyl (1R,3R)-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropanecarboxylic acid'
+         '(S)-Cyano(3-phenoxyphenyl)methyl (1R,3R)-3-(2,2-dibromoethenyl)-2,2-dimethylcyclopropane-1-carboxylic acid'
+         '(S)-Cyano(3-phenoxyphenyl)methyl (1R,3R)-3-(2,2-dibromoethenyl)-2,2-dimethylcyclopropanecarboxylate'
+         Butox
+         Cislin
+         Crackdown
+         'Decis 0.5ulv'
+         'Decis 1.5ulv'
+         'Decis 2.5ulv'
+         Dekametrin
+         Deltagran
+         Deltamethrine
+         Esbecythrin
+         'Glossinex 200'
+         K-Obiol
+         K-Othrin
+         K-Othrine
+         'New musigie'
+         'Phagase 1'
+         Suspend
+         Zorcis
+         'Decamethrin, (1S-(1alpha(s*),3alpha))-isomer'
+         'alpha-Cyano-3-phenoxybenzyl (1R,3R)-cis-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropanecarboxylate'
+         'Decamethrin, (1R-(1alpha(r*),3beta))-isomer'
+         Difexon
+         'Decamethrin, (1R-(1alpha(r*),3alpha))-isomer'
+         'Decamethrin, (1R-(1alpha(s*),3beta))-isomer'
+         'Decamethrin, (1S-(1alpha(r*),3alpha))-isomer'
+         'NRDC 161'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:deltamethrin.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:deltamethrin.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                     
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_deltamethrin            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:deltamethrin               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:49:56 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:49:56 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:deltamethrin.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

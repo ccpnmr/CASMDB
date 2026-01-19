@@ -1,0 +1,858 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:55:28.683903
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:55:28.683903-1153079541
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_3-fucosyllactose`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_3-fucosyllactose`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               3-fucosyllactose
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#008080'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#5F9EA0'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#008080'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_3-fucosyllactose
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-3050.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.898268519
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  5.483317  .  5.440971  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  5.310333  .  5.433008  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  3.063921  .  5.383821  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  2.984918  .  5.375843  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  2.916635  .  5.182516  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  2.872573  .  5.174963  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  4.245787  .  4.656146  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  4.376614  .  4.640074  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  6.911262  .  4.43339   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  7.068888  .  4.417848  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  6.428023  .  3.971159  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  4.352467  .  3.966409  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  8.71964   .  3.950466  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  7.978173  .  3.946448  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  3.841468  .  3.936115  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  2.660946  .  3.917192  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  8.129799  .  3.8983    .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  8.325556  .  3.891465  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  3.825179  .  3.878993  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  6.328131  .  3.873585  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  7.417004  .  3.867225  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  3.21888   .  3.852889  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  4.024772  .  3.848098  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  2.985426  .  3.830636  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  3.090413  .  3.821024  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  12.18242  .  3.796756  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  4.327461  .  3.782163  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  8.591717  .  3.769538  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  3.067803  .  3.76353   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  5.724935  .  3.750914  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  5.49653   .  3.745442  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  5.723994  .  3.730462  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  5.470601  .  3.723239  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  6.181734  .  3.71479   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  2.125227  .  3.699859  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  1.802918  .  3.691479  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  2.337993  .  3.662964  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  3.671886  .  3.659423  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  3.216759  .  3.652821  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  2.929827  .  3.643102  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  4.376347  .  3.639735  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  3.874684  .  3.633028  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  4.950631  .  3.593633  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  5.1866    .  3.58696   .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  4.162656  .  3.578343  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  3.464112  .  3.573126  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  2.094252  .  3.496022  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  3.665471  .  3.488441  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  4.75875   .  3.482133  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  4.093103  .  3.47296   .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  5.137292  .  3.466224  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  2.829029  .  3.453126  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  2.880106  .  3.447877  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  9.579933  .  1.188028  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  15        .  1.182762  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  10.42538  .  1.174859  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  14.32538  .  1.16951   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  300.215656  .  .  .  0  1  1  '(3.7719619824561406, 5.2669413333333335)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  3-fucosyllactose  1  1
+         1  1  3-fucosyllactose  1  2
+         1  1  3-fucosyllactose  1  3
+         1  1  3-fucosyllactose  1  4
+         1  1  3-fucosyllactose  1  5
+         1  1  3-fucosyllactose  1  6
+         1  1  3-fucosyllactose  1  7
+         1  1  3-fucosyllactose  1  8
+         1  1  3-fucosyllactose  1  9
+         1  1  3-fucosyllactose  1  10
+         1  1  3-fucosyllactose  1  11
+         1  1  3-fucosyllactose  1  12
+         1  1  3-fucosyllactose  1  13
+         1  1  3-fucosyllactose  1  14
+         1  1  3-fucosyllactose  1  15
+         1  1  3-fucosyllactose  1  16
+         1  1  3-fucosyllactose  1  17
+         1  1  3-fucosyllactose  1  18
+         1  1  3-fucosyllactose  1  19
+         1  1  3-fucosyllactose  1  20
+         1  1  3-fucosyllactose  1  21
+         1  1  3-fucosyllactose  1  22
+         1  1  3-fucosyllactose  1  23
+         1  1  3-fucosyllactose  1  24
+         1  1  3-fucosyllactose  1  25
+         1  1  3-fucosyllactose  1  26
+         1  1  3-fucosyllactose  1  27
+         1  1  3-fucosyllactose  1  28
+         1  1  3-fucosyllactose  1  29
+         1  1  3-fucosyllactose  1  30
+         1  1  3-fucosyllactose  1  31
+         1  1  3-fucosyllactose  1  32
+         1  1  3-fucosyllactose  1  33
+         1  1  3-fucosyllactose  1  34
+         1  1  3-fucosyllactose  1  35
+         1  1  3-fucosyllactose  1  36
+         1  1  3-fucosyllactose  1  37
+         1  1  3-fucosyllactose  1  38
+         1  1  3-fucosyllactose  1  39
+         1  1  3-fucosyllactose  1  40
+         1  1  3-fucosyllactose  1  41
+         1  1  3-fucosyllactose  1  42
+         1  1  3-fucosyllactose  1  43
+         1  1  3-fucosyllactose  1  44
+         1  1  3-fucosyllactose  1  45
+         1  1  3-fucosyllactose  1  46
+         1  1  3-fucosyllactose  1  47
+         1  1  3-fucosyllactose  1  48
+         1  1  3-fucosyllactose  1  49
+         1  1  3-fucosyllactose  1  50
+         1  1  3-fucosyllactose  1  51
+         1  1  3-fucosyllactose  1  52
+         1  1  3-fucosyllactose  1  53
+         1  1  3-fucosyllactose  1  54
+         1  1  3-fucosyllactose  1  55
+         1  1  3-fucosyllactose  1  56
+         1  1  3-fucosyllactose  1  57
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_3-fucosyllactose_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_3-fucosyllactose_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               3-fucosyllactose_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#00008B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#483D8B'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#00008B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_3-fucosyllactose_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-3051.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8595871225
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.2133578   .  6.713886  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.2232741   .  6.700876  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.03205095  .  6.401882  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.03447435  .  6.393974  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.1462669   .  5.137437  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.173722    .  5.129654  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.2449487   .  5.126227  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.225399    .  5.117305  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.03467187  .  5.047942  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.03662965  .  5.040409  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.044989    .  5.010775  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0534687   .  5.00264   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.1717739   .  4.997716  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.1688736   .  4.989589  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.02268919  .  4.907211  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.02326936  .  4.8263    .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.06365366  .  4.466347  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.0924944   .  4.456193  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.09067078  .  4.45349   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.08055628  .  4.443567  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.08252381  .  4.357013  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.1057832   .  4.341671  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.09257089  .  4.328372  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.05432057  .  4.314209  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.05476988  .  4.300567  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.1225897   .  4.280274  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.132598    .  4.265927  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.2138048   .  4.2551    .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.2204568   .  4.24116   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.06658072  .  4.22544   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.06256281  .  4.212738  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.2166862   .  4.199842  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.1916449   .  4.195889  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.3807556   .  4.187401  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.1807746   .  4.124539  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.192094    .  4.115519  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.02663785  .  3.779294  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.03203842  .  3.772037  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.03275399  .  3.76557   .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.05605054  .  3.755474  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.04946498  .  3.748191  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.05165554  .  3.741738  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.04981632  .  3.734496  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.03643141  .  3.703586  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.08335295  .  3.667662  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.07705148  .  3.661829  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.2609273   .  3.641946  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.1884253   .  3.63552   .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.1053648   .  3.622635  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.08419342  .  3.590419  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  0.056214    .  3.585185  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  0.1694615   .  3.571429  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  0.1329548   .  3.552361  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  0.1060888   .  3.543855  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  0.09709183  .  3.536244  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  0.08561728  .  3.529211  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  0.1142203   .  3.522593  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  0.0765595   .  3.508256  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  0.08701226  .  3.494662  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  0.08060241  .  3.487101  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  0.09035527  .  3.480757  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  0.1110176   .  3.473952  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  0.1365881   .  3.460845  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  0.2317386   .  3.452083  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  0.2214716   .  3.433326  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  0.1372407   .  3.426164  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  0.2015554   .  3.415253  .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  0.1077213   .  3.405207  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  0.07365986  .  3.394674  .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  0.05026764  .  3.382544  .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  0.1413854   .  3.285651  .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  0.1713068   .  3.26661   .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  0.1789712   .  3.258517  .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  0.1737088   .  3.252286  .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  0.2331645   .  3.244389  .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  0.2469023   .  3.233973  .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  0.2621997   .  3.223211  .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  0.2329637   .  3.20841   .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  0.1068635   .  3.175925  .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  0.1021592   .  3.167092  .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  0.1135728   .  3.159935  .  .  .  .  .  1  .  .  .  1
+         82  82  .  .  0.1138655   .  3.151107  .  .  .  .  .  1  .  .  .  1
+         83  83  .  .  0.09102482  .  3.142335  .  .  .  .  .  1  .  .  .  1
+         84  84  .  .  0.08633946  .  3.133361  .  .  .  .  .  1  .  .  .  1
+         85  85  .  .  0.09646938  .  2.511109  .  .  .  .  .  1  .  .  .  1
+         86  86  .  .  0.2214727   .  2.507558  .  .  .  .  .  1  .  .  .  1
+         87  87  .  .  0.3204116   .  2.503913  .  .  .  .  .  1  .  .  .  1
+         88  88  .  .  0.2454706   .  2.500325  .  .  .  .  .  1  .  .  .  1
+         89  89  .  .  0.1387357   .  2.496723  .  .  .  .  .  1  .  .  .  1
+         90  90  .  .  0.03294491  .  2.031022  .  .  .  .  .  1  .  .  .  1
+         91  91  .  .  0.1137988   .  1.233515  .  .  .  .  .  1  .  .  .  1
+         92  92  .  .  0.4958889   .  1.000925  .  .  .  .  .  1  .  .  .  1
+         93  93  .  .  0.5224281   .  0.987929  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  12.49140209  .  .  .  0  1  1  '(3.8329139892473125, 0.13431615150537632)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  3-fucosyllactose_1  1  1
+         1  1  3-fucosyllactose_1  1  2
+         1  1  3-fucosyllactose_1  1  3
+         1  1  3-fucosyllactose_1  1  4
+         1  1  3-fucosyllactose_1  1  5
+         1  1  3-fucosyllactose_1  1  6
+         1  1  3-fucosyllactose_1  1  7
+         1  1  3-fucosyllactose_1  1  8
+         1  1  3-fucosyllactose_1  1  9
+         1  1  3-fucosyllactose_1  1  10
+         1  1  3-fucosyllactose_1  1  11
+         1  1  3-fucosyllactose_1  1  12
+         1  1  3-fucosyllactose_1  1  13
+         1  1  3-fucosyllactose_1  1  14
+         1  1  3-fucosyllactose_1  1  15
+         1  1  3-fucosyllactose_1  1  16
+         1  1  3-fucosyllactose_1  1  17
+         1  1  3-fucosyllactose_1  1  18
+         1  1  3-fucosyllactose_1  1  19
+         1  1  3-fucosyllactose_1  1  20
+         1  1  3-fucosyllactose_1  1  21
+         1  1  3-fucosyllactose_1  1  22
+         1  1  3-fucosyllactose_1  1  23
+         1  1  3-fucosyllactose_1  1  24
+         1  1  3-fucosyllactose_1  1  25
+         1  1  3-fucosyllactose_1  1  26
+         1  1  3-fucosyllactose_1  1  27
+         1  1  3-fucosyllactose_1  1  28
+         1  1  3-fucosyllactose_1  1  29
+         1  1  3-fucosyllactose_1  1  30
+         1  1  3-fucosyllactose_1  1  31
+         1  1  3-fucosyllactose_1  1  32
+         1  1  3-fucosyllactose_1  1  33
+         1  1  3-fucosyllactose_1  1  34
+         1  1  3-fucosyllactose_1  1  35
+         1  1  3-fucosyllactose_1  1  36
+         1  1  3-fucosyllactose_1  1  37
+         1  1  3-fucosyllactose_1  1  38
+         1  1  3-fucosyllactose_1  1  39
+         1  1  3-fucosyllactose_1  1  40
+         1  1  3-fucosyllactose_1  1  41
+         1  1  3-fucosyllactose_1  1  42
+         1  1  3-fucosyllactose_1  1  43
+         1  1  3-fucosyllactose_1  1  44
+         1  1  3-fucosyllactose_1  1  45
+         1  1  3-fucosyllactose_1  1  46
+         1  1  3-fucosyllactose_1  1  47
+         1  1  3-fucosyllactose_1  1  48
+         1  1  3-fucosyllactose_1  1  49
+         1  1  3-fucosyllactose_1  1  50
+         1  1  3-fucosyllactose_1  1  51
+         1  1  3-fucosyllactose_1  1  52
+         1  1  3-fucosyllactose_1  1  53
+         1  1  3-fucosyllactose_1  1  54
+         1  1  3-fucosyllactose_1  1  55
+         1  1  3-fucosyllactose_1  1  56
+         1  1  3-fucosyllactose_1  1  57
+         1  1  3-fucosyllactose_1  1  58
+         1  1  3-fucosyllactose_1  1  59
+         1  1  3-fucosyllactose_1  1  60
+         1  1  3-fucosyllactose_1  1  61
+         1  1  3-fucosyllactose_1  1  62
+         1  1  3-fucosyllactose_1  1  63
+         1  1  3-fucosyllactose_1  1  64
+         1  1  3-fucosyllactose_1  1  65
+         1  1  3-fucosyllactose_1  1  66
+         1  1  3-fucosyllactose_1  1  67
+         1  1  3-fucosyllactose_1  1  68
+         1  1  3-fucosyllactose_1  1  69
+         1  1  3-fucosyllactose_1  1  70
+         1  1  3-fucosyllactose_1  1  71
+         1  1  3-fucosyllactose_1  1  72
+         1  1  3-fucosyllactose_1  1  73
+         1  1  3-fucosyllactose_1  1  74
+         1  1  3-fucosyllactose_1  1  75
+         1  1  3-fucosyllactose_1  1  76
+         1  1  3-fucosyllactose_1  1  77
+         1  1  3-fucosyllactose_1  1  78
+         1  1  3-fucosyllactose_1  1  79
+         1  1  3-fucosyllactose_1  1  80
+         1  1  3-fucosyllactose_1  1  81
+         1  1  3-fucosyllactose_1  1  82
+         1  1  3-fucosyllactose_1  1  83
+         1  1  3-fucosyllactose_1  1  84
+         1  1  3-fucosyllactose_1  1  85
+         1  1  3-fucosyllactose_1  1  86
+         1  1  3-fucosyllactose_1  1  87
+         1  1  3-fucosyllactose_1  1  88
+         1  1  3-fucosyllactose_1  1  89
+         1  1  3-fucosyllactose_1  1  90
+         1  1  3-fucosyllactose_1  1  91
+         1  1  3-fucosyllactose_1  1  92
+         1  1  3-fucosyllactose_1  1  93
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_3-fucosyllactose
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_3-fucosyllactose
+      _ccpn_sample.name          pure_3-fucosyllactose
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         3-fucosyllactose  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_3-fucosyllactose_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_3-fucosyllactose_1
+      _ccpn_sample.name          pure_3-fucosyllactose_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         3-fucosyllactose  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_3-fucosyllactose.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_3-fucosyllactose.metabolite
+      _ccpn_substance.name               3-fucosyllactose
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CC1OC(OC2C(O)C(CO)OC(OC3C(CO)OC(O)C(O)C3O)C2O)C(O)C(O)C1O
+      _ccpn_substance.inchi              
+;InChI=1S/C18H32O15/c1-4-7(21)9(23)12(26)17(29-4)33-15-8(22)5(2-19)31-18(13(15)27)32-14-6(3-20)30-16(28)11(25)10(14)24/h4-28H,2-3H2,1H3/t4-,5+,6+,7+,8-,9+,10+,11+,12-,13+,14+,15-,16-,17+,18-/m0/s1
+; 
+      _ccpn_substance.cas_number         .
+      _ccpn_substance.empirical_formula  C18H32O15
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     488.43768
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            ''
+      _ccpn_substance.hmdb_accession     .
+      _ccpn_substance.bmrb_accession     bmse001330
+      _ccpn_substance.iupac_name         .
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:3-fucosyllactose.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:3-fucosyllactose_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:3-fucosyllactose.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:3-fucosyllactose_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                           
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_3-fucosyllactose              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_3-fucosyllactose_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:3-fucosyllactose                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:55:28 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:55:28 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:3-fucosyllactose_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:55:28 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:55:28 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:3-fucosyllactose.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:3-fucosyllactose_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

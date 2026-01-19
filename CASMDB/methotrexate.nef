@@ -1,0 +1,542 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:46:42.598271
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:46:42.598271-1861781990
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_methotrexate`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_methotrexate`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               methotrexate
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#F4A460'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#008080'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#F4A460'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_methotrexate
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  400  34.01937703  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.06644409576  -18.98615498  15.03322205  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  615   .  8.586  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  651   .  8.586  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  103   .  8.189  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  107   .  8.189  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  110   .  8.17   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  105   .  8.17   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  276   .  7.75   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  282   .  7.75   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  316   .  7.727  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  312   .  7.727  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  18    .  7.708  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  22    .  7.491  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  20    .  7.49   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  258   .  6.844  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  264   .  6.844  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  251   .  6.821  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  256   .  6.821  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  53    .  6.702  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  57    .  6.702  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  315   .  4.792  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  330   .  4.792  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  40    .  4.393  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  36    .  4.393  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  42    .  4.381  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  45    .  4.38   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  46    .  4.374  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  48    .  4.374  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  54    .  4.369  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  56    .  4.369  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  52    .  4.362  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  50    .  4.361  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  46    .  4.357  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  48    .  4.357  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  47    .  4.35   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  44    .  4.35   .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  37    .  4.337  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  41    .  4.337  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  1000  .  3.213  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  1000  .  3.213  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  95    .  2.353  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  98    .  2.353  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  232   .  2.334  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  223   .  2.334  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  119   .  2.316  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  126   .  2.316  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  14    .  2.113  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  15    .  2.112  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  18    .  2.1    .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  18    .  2.1    .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  26    .  2.094  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  26    .  2.094  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  39    .  2.079  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  41    .  2.079  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  28    .  2.066  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  26    .  2.065  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  51    .  2.06   .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  53    .  2.059  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  39    .  2.047  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  37    .  2.047  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  20    .  2.04   .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  22    .  2.04   .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  15    .  2.027  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  15    .  2.027  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  19    .  1.979  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  18    .  1.979  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  40    .  1.961  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  41    .  1.961  .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  26    .  1.955  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  25    .  1.955  .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  33    .  1.944  .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  35    .  1.944  .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  46    .  1.937  .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  43    .  1.937  .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  35    .  1.926  .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  33    .  1.926  .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  32    .  1.92   .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  30    .  1.92   .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  16    .  1.908  .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  15    .  1.908  .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  27    .  1.903  .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  29    .  1.902  .  .  .  .  .  1  .  .  .  1
+         82  82  .  .  10    .  1.884  .  .  .  .  .  1  .  .  .  1
+         83  83  .  .  11    .  1.884  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  9413  .  .  .  0  1  1  '(3.8555301204819292, 113.40963855421687)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  methotrexate  1  1
+         1  1  methotrexate  1  2
+         1  1  methotrexate  1  3
+         1  1  methotrexate  1  4
+         1  1  methotrexate  1  5
+         1  1  methotrexate  1  6
+         1  1  methotrexate  1  7
+         1  1  methotrexate  1  8
+         1  1  methotrexate  1  9
+         1  1  methotrexate  1  10
+         1  1  methotrexate  1  11
+         1  1  methotrexate  1  12
+         1  1  methotrexate  1  13
+         1  1  methotrexate  1  14
+         1  1  methotrexate  1  15
+         1  1  methotrexate  1  16
+         1  1  methotrexate  1  17
+         1  1  methotrexate  1  18
+         1  1  methotrexate  1  19
+         1  1  methotrexate  1  20
+         1  1  methotrexate  1  21
+         1  1  methotrexate  1  22
+         1  1  methotrexate  1  23
+         1  1  methotrexate  1  24
+         1  1  methotrexate  1  25
+         1  1  methotrexate  1  26
+         1  1  methotrexate  1  27
+         1  1  methotrexate  1  28
+         1  1  methotrexate  1  29
+         1  1  methotrexate  1  30
+         1  1  methotrexate  1  31
+         1  1  methotrexate  1  32
+         1  1  methotrexate  1  33
+         1  1  methotrexate  1  34
+         1  1  methotrexate  1  35
+         1  1  methotrexate  1  36
+         1  1  methotrexate  1  37
+         1  1  methotrexate  1  38
+         1  1  methotrexate  1  39
+         1  1  methotrexate  1  40
+         1  1  methotrexate  1  41
+         1  1  methotrexate  1  42
+         1  1  methotrexate  1  43
+         1  1  methotrexate  1  44
+         1  1  methotrexate  1  45
+         1  1  methotrexate  1  46
+         1  1  methotrexate  1  47
+         1  1  methotrexate  1  48
+         1  1  methotrexate  1  49
+         1  1  methotrexate  1  50
+         1  1  methotrexate  1  51
+         1  1  methotrexate  1  52
+         1  1  methotrexate  1  53
+         1  1  methotrexate  1  54
+         1  1  methotrexate  1  55
+         1  1  methotrexate  1  56
+         1  1  methotrexate  1  57
+         1  1  methotrexate  1  58
+         1  1  methotrexate  1  59
+         1  1  methotrexate  1  60
+         1  1  methotrexate  1  61
+         1  1  methotrexate  1  62
+         1  1  methotrexate  1  63
+         1  1  methotrexate  1  64
+         1  1  methotrexate  1  65
+         1  1  methotrexate  1  66
+         1  1  methotrexate  1  67
+         1  1  methotrexate  1  68
+         1  1  methotrexate  1  69
+         1  1  methotrexate  1  70
+         1  1  methotrexate  1  71
+         1  1  methotrexate  1  72
+         1  1  methotrexate  1  73
+         1  1  methotrexate  1  74
+         1  1  methotrexate  1  75
+         1  1  methotrexate  1  76
+         1  1  methotrexate  1  77
+         1  1  methotrexate  1  78
+         1  1  methotrexate  1  79
+         1  1  methotrexate  1  80
+         1  1  methotrexate  1  81
+         1  1  methotrexate  1  82
+         1  1  methotrexate  1  83
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_methotrexate
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_methotrexate
+      _ccpn_sample.name          pure_methotrexate
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         methotrexate  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_methotrexate.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_methotrexate.metabolite
+      _ccpn_substance.name               methotrexate
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CN(CC1=CN=C2N=C(N)N=C(N)C2=N1)C1=CC=C(C=C1)C(=O)N[C@@H](CCC(O)=O)C(O)=O
+      _ccpn_substance.inchi              InChI=1S/C20H22N8O5/c1-28(9-11-8-23-17-15(24-11)16(21)26-20(22)27-17)12-4-2-10(3-5-12)18(31)25-13(19(32)33)6-7-14(29)30/h2-5,8,13H,6-7,9H2,1H3,(H,25,31)(H,29,30)(H,32,33)(H4,21,22,23,26,27)/t13-/m0/s1
+      _ccpn_substance.cas_number         59-05-2
+      _ccpn_substance.empirical_formula  C20H22N8O5
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     454.4393
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Methotrexate is only found in individuals that have used or taken this drug. It is an antineoplastic antimetabolite with immunosuppressant properties. It is an inhibitor of tetrahydrofolate dehydrogenase and prevents the formation of tetrahydrofolate, necessary for synthesis of thymidylate, an essential component of DNA. [PubChem]Methotrexate anti-tumor activity is a result of the inhibition of folic acid reductase, leading to inhibition of DNA synthesis and inhibition of cellular replication. The mechanism involved in its activity against rheumatoid arthritis is not known.'
+      _ccpn_substance.hmdb_accession     HMDB0014703
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '(2S)-2-[(4-{[(2,4-diaminopteridin-6-yl)methyl](methyl)amino}phenyl)formamido]pentanedioic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '4-Amino-10-methylfolic acid'
+         '4-Amino-N(10)-methylpteroylglutamic acid'
+         Emtexate
+         Ledertrexate
+         Methotrexatum
+         Metotrexato
+         MTX
+         'N-[4-[[(2,4-Diamino-6-pteridinyl)methyl]methylamino]benzoyl]-L-glutamic acid'
+         Rheumatrex
+         Trexall
+         Otrexup
+         Xatmep
+         4-Amino-10-methylfolate
+         4-Amino-N(10)-methylpteroylglutamate
+         'Emtexic acid'
+         'Ledertrexic acid'
+         N-[4-[[(2,4-Diamino-6-pteridinyl)methyl]methylamino]benzoyl]-L-glutamate
+         'Methotrexic acid'
+         Amethopterin
+         Amethopterine
+         HDMTX
+         L-Amethopterin
+         Methopterin
+         Methotextrate
+         Methotrexat
+         Methylaminopterin
+         Methylaminopterinum
+         'N-Bismethylpteroylglutamic acid'
+         'Hydrate, methotrexate'
+         'Methotrexate, disodium salt'
+         'Methotrexate, sodium salt'
+         'Methotrexate, (DL)-isomer'
+         'Sodium, methotrexate'
+         'Dicesium salt methotrexate'
+         'Methotrexate hydrate'
+         'Methotrexate, dicesium salt'
+         Mexate
+         'Methotrexate sodium'
+         'Methotrexate, (D)-isomer'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:methotrexate.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:methotrexate.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                     
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_methotrexate            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:methotrexate               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:46:42 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:46:42 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:methotrexate.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

@@ -1,0 +1,506 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:37:19.532237
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:37:19.532237-1112527007
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_cholic_acid`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_cholic_acid`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               cholic_acid
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FF7F50'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#B22222'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FF7F50'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_cholic_acid
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2526.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.611852173
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  24.869  .  4.033  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  21.642  .  3.872  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  5.419   .  3.475  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  10.659  .  3.454  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  6.139   .  3.434  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  5.804   .  2.261  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  12.448  .  2.242  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  8.299   .  2.22   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  5.446   .  2.179  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  10.125  .  2.159  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  8.827   .  2.132  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  10.646  .  2.106  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  17.324  .  2.082  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  12.95   .  2.066  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  8.85    .  1.972  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  8.5     .  1.91   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  13.307  .  1.882  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  10.88   .  1.859  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  11.756  .  1.843  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  7.941   .  1.819  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  10.631  .  1.797  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  17.575  .  1.77   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  20.938  .  1.751  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  23.881  .  1.731  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  24.055  .  1.713  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  19.946  .  1.691  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  17.333  .  1.634  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  20.617  .  1.598  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  12.403  .  1.567  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  13.032  .  1.516  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  22.24   .  1.493  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  11.615  .  1.469  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  33.221  .  1.376  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  8.547   .  1.277  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  8.744   .  1.258  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  7.27    .  1.082  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  7.825   .  1.069  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  7.619   .  1.058  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  6.901   .  1.045  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  60.691  .  0.986  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  59.829  .  0.976  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  7.047   .  0.945  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  7.045   .  0.944  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  99.349  .  0.885  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  99.971  .  0.688  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   24.869  .  .  .  0  1  1  '(4.033000000000001, 24.869)'   ()  ()  ()  ()  .  .
+         1  2   21.642  .  .  .  0  1  1  '(3.872, 21.642)'               ()  ()  ()  ()  .  .
+         1  3   5.419   .  .  .  0  1  1  '(3.4749999999999996, 5.419)'   ()  ()  ()  ()  .  .
+         1  4   10.659  .  .  .  0  1  1  '(3.4540000000000006, 10.659)'  ()  ()  ()  ()  .  .
+         1  5   6.139   .  .  .  0  1  1  '(3.434000000000001, 6.139)'    ()  ()  ()  ()  .  .
+         1  6   5.804   .  .  .  0  1  1  '(2.2609999999999992, 5.804)'   ()  ()  ()  ()  .  .
+         1  7   12.448  .  .  .  0  1  1  '(2.242000000000001, 12.448)'   ()  ()  ()  ()  .  .
+         1  8   8.299   .  .  .  0  1  1  '(2.2200000000000006, 8.299)'   ()  ()  ()  ()  .  .
+         1  9   5.446   .  .  .  0  1  1  '(2.1790000000000003, 5.446)'   ()  ()  ()  ()  .  .
+         1  10  10.125  .  .  .  0  1  1  '(2.158999999999999, 10.125)'   ()  ()  ()  ()  .  .
+         1  11  8.827   .  .  .  0  1  1  '(2.1319999999999997, 8.827)'   ()  ()  ()  ()  .  .
+         1  12  10.646  .  .  .  0  1  1  '(2.106, 10.646)'               ()  ()  ()  ()  .  .
+         1  13  17.324  .  .  .  0  1  1  '(2.0820000000000007, 17.324)'  ()  ()  ()  ()  .  .
+         1  14  12.95   .  .  .  0  1  1  '(2.065999999999999, 12.95)'    ()  ()  ()  ()  .  .
+         1  15  8.85    .  .  .  0  1  1  '(1.9719999999999995, 8.85)'    ()  ()  ()  ()  .  .
+         1  16  8.5     .  .  .  0  1  1  '(1.9100000000000001, 8.5)'     ()  ()  ()  ()  .  .
+         1  17  13.307  .  .  .  0  1  1  '(1.8819999999999997, 13.307)'  ()  ()  ()  ()  .  .
+         1  18  10.88   .  .  .  0  1  1  '(1.859, 10.88)'                ()  ()  ()  ()  .  .
+         1  19  11.756  .  .  .  0  1  1  '(1.843, 11.756)'               ()  ()  ()  ()  .  .
+         1  20  7.941   .  .  .  0  1  1  '(1.818999999999999, 7.941)'    ()  ()  ()  ()  .  .
+         1  21  10.631  .  .  .  0  1  1  '(1.7970000000000006, 10.631)'  ()  ()  ()  ()  .  .
+         1  22  17.575  .  .  .  0  1  1  '(1.7699999999999996, 17.575)'  ()  ()  ()  ()  .  .
+         1  23  20.938  .  .  .  0  1  1  '(1.7509999999999994, 20.938)'  ()  ()  ()  ()  .  .
+         1  24  23.881  .  .  .  0  1  1  '(1.7309999999999999, 23.881)'  ()  ()  ()  ()  .  .
+         1  25  24.055  .  .  .  0  1  1  '(1.713000000000001, 24.055)'   ()  ()  ()  ()  .  .
+         1  26  19.946  .  .  .  0  1  1  '(1.6910000000000007, 19.946)'  ()  ()  ()  ()  .  .
+         1  27  17.333  .  .  .  0  1  1  '(1.6340000000000003, 17.333)'  ()  ()  ()  ()  .  .
+         1  28  20.617  .  .  .  0  1  1  '(1.5980000000000008, 20.617)'  ()  ()  ()  ()  .  .
+         1  29  12.403  .  .  .  0  1  1  '(1.5670000000000002, 12.403)'  ()  ()  ()  ()  .  .
+         1  30  13.032  .  .  .  0  1  1  '(1.516, 13.032)'               ()  ()  ()  ()  .  .
+         1  31  22.24   .  .  .  0  1  1  '(1.4930000000000003, 22.24)'   ()  ()  ()  ()  .  .
+         1  32  11.615  .  .  .  0  1  1  '(1.4689999999999994, 11.615)'  ()  ()  ()  ()  .  .
+         1  33  33.221  .  .  .  0  1  1  '(1.3759999999999994, 33.221)'  ()  ()  ()  ()  .  .
+         1  34  8.547   .  .  .  0  1  1  '(1.2769999999999992, 8.547)'   ()  ()  ()  ()  .  .
+         1  35  8.744   .  .  .  0  1  1  '(1.258000000000001, 8.744)'    ()  ()  ()  ()  .  .
+         1  36  7.27    .  .  .  0  1  1  '(1.0820000000000007, 7.27)'    ()  ()  ()  ()  .  .
+         1  37  7.825   .  .  .  0  1  1  '(1.068999999999999, 7.825)'    ()  ()  ()  ()  .  .
+         1  38  7.619   .  .  .  0  1  1  '(1.057999999999998, 7.619)'    ()  ()  ()  ()  .  .
+         1  39  6.901   .  .  .  0  1  1  '(1.0449999999999982, 6.901)'   ()  ()  ()  ()  .  .
+         1  40  60.691  .  .  .  0  1  1  '(0.9860000000000007, 60.691)'  ()  ()  ()  ()  .  .
+         1  41  59.829  .  .  .  0  1  1  '(0.9760000000000009, 59.829)'  ()  ()  ()  ()  .  .
+         1  42  7.047   .  .  .  0  1  1  '(0.9450000000000003, 7.047)'   ()  ()  ()  ()  .  .
+         1  43  7.045   .  .  .  0  1  1  '(0.9439999999999973, 7.045)'   ()  ()  ()  ()  .  .
+         1  44  99.349  .  .  .  0  1  1  '(0.8850000000000016, 99.349)'  ()  ()  ()  ()  .  .
+         1  45  99.971  .  .  .  0  1  1  '(0.6880000000000024, 99.971)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   cholic_acid  1  1
+         1  2   cholic_acid  1  2
+         1  3   cholic_acid  1  3
+         1  4   cholic_acid  1  4
+         1  5   cholic_acid  1  5
+         1  6   cholic_acid  1  6
+         1  7   cholic_acid  1  7
+         1  8   cholic_acid  1  8
+         1  9   cholic_acid  1  9
+         1  10  cholic_acid  1  10
+         1  11  cholic_acid  1  11
+         1  12  cholic_acid  1  12
+         1  13  cholic_acid  1  13
+         1  14  cholic_acid  1  14
+         1  15  cholic_acid  1  15
+         1  16  cholic_acid  1  16
+         1  17  cholic_acid  1  17
+         1  18  cholic_acid  1  18
+         1  19  cholic_acid  1  19
+         1  20  cholic_acid  1  20
+         1  21  cholic_acid  1  21
+         1  22  cholic_acid  1  22
+         1  23  cholic_acid  1  23
+         1  24  cholic_acid  1  24
+         1  25  cholic_acid  1  25
+         1  26  cholic_acid  1  26
+         1  27  cholic_acid  1  27
+         1  28  cholic_acid  1  28
+         1  29  cholic_acid  1  29
+         1  30  cholic_acid  1  30
+         1  31  cholic_acid  1  31
+         1  32  cholic_acid  1  32
+         1  33  cholic_acid  1  33
+         1  34  cholic_acid  1  34
+         1  35  cholic_acid  1  35
+         1  36  cholic_acid  1  36
+         1  37  cholic_acid  1  37
+         1  38  cholic_acid  1  38
+         1  39  cholic_acid  1  39
+         1  40  cholic_acid  1  40
+         1  41  cholic_acid  1  41
+         1  42  cholic_acid  1  42
+         1  43  cholic_acid  1  43
+         1  44  cholic_acid  1  44
+         1  45  cholic_acid  1  45
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_cholic_acid
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_cholic_acid
+      _ccpn_sample.name          pure_cholic_acid
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         cholic_acid  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_cholic_acid.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_cholic_acid.metabolite
+      _ccpn_substance.name               cholic_acid
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             C[C@H](CCC(O)=O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3C[C@H](O)[C@]12C
+      _ccpn_substance.inchi              InChI=1S/C24H40O5/c1-13(4-7-21(28)29)16-5-6-17-22-18(12-20(27)24(16,17)3)23(2)9-8-15(25)10-14(23)11-19(22)26/h13-20,22,25-27H,4-12H2,1-3H3,(H,28,29)/t13-,14+,15-,16-,17+,18+,19-,20+,22+,23+,24-/m1/s1
+      _ccpn_substance.cas_number         81-25-4
+      _ccpn_substance.empirical_formula  C24H40O5
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     408.5714
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Cholic acid is a major primary bile acid produced in the liver and is usually conjugated with glycine or taurine. It facilitates fat absorption and cholesterol excretion. Bile acids are steroid acids found predominantly in the bile of mammals. The distinction between different bile acids is minute, and depends only on the presence or absence of hydroxyl groups on positions 3, 7, and 12. Bile acids are physiological detergents that facilitate excretion, absorption, and transport of fats and sterols in the intestine and liver. Bile acids are also steroidal amphipathic molecules derived from the catabolism of cholesterol. They modulate bile flow and lipid secretion, are essential for the absorption of dietary fats and vitamins, and have been implicated in the regulation of all the key enzymes involved in cholesterol homeostasis. Bile acids recirculate through the liver, bile ducts, small intestine, and portal vein to form an enterohepatic circuit. They exist as anions at physiological pH, and consequently require a carrier for transport across the membranes of the enterohepatic tissues. The unique detergent properties of bile acids are essential for the digestion and intestinal absorption of hydrophobic nutrients. Bile acids have potent toxic properties (e.g. membrane disruption) and there are a plethora of mechanisms to limit their accumulation in blood and tissues (PMID: 11316487, 16037564, 12576301, 11907135). When present in sufficiently high levels, cholic acid can act as a hepatotoxin and a metabotoxin. A hepatotoxin causes damage to the liver or liver cells. A metabotoxin is an endogenously produced metabolite that causes adverse health effects at chronically high levels. Among the primary bile acids, cholic acid is considered to be the least hepatotoxic while deoxycholic acid is the most hepatoxic (PMID: 1641875). The liver toxicity of bile acids appears to be due to their ability to peroxidate lipids and to lyse liver cells. Chronically high levels of cholic acid are associated with familial hypercholanemia. In hypercholanemia, bile acids, including cholic acid, are elevated in the blood. This disease causes liver damage, extensive itching, poor fat absorption, and can lead to rickets due to lack of calcium in bones. The deficiency of normal bile acids in the intestines results in a deficiency of vitamin K, which also adversely affects clotting of the blood. The bile acid ursodiol (ursodeoxycholic acid) can improve symptoms associated with familial hypercholanemia.'
+      _ccpn_substance.hmdb_accession     HMDB0000619
+      _ccpn_substance.bmrb_accession     bmse000650
+      _ccpn_substance.iupac_name         '(4R)-4-[(1S,2S,5R,7S,9R,10R,11S,14R,15R,16S)-5,9,16-trihydroxy-2,15-dimethyltetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadecan-14-yl]pentanoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '(3alpha,5beta,7alpha,12alpha)-3,7,12-Trihydroxycholan-24-Oic acid'
+         3alpha,7alpha,12alpha-Trihydroxy-5beta-cholanate
+         '3alpha,7alpha,12alpha-Trihydroxy-5beta-cholanic acid'
+         Cholsaeure
+         Cholate
+         (3a,5b,7a,12a)-3,7,12-Trihydroxycholan-24-Oate
+         '(3a,5b,7a,12a)-3,7,12-Trihydroxycholan-24-Oic acid'
+         (3alpha,5beta,7alpha,12alpha)-3,7,12-Trihydroxycholan-24-Oate
+         (3Α,5β,7α,12α)-3,7,12-trihydroxycholan-24-Oate
+         '(3Α,5β,7α,12α)-3,7,12-trihydroxycholan-24-Oic acid'
+         3a,7a,12a-Trihydroxy-5b-cholanate
+         '3a,7a,12a-Trihydroxy-5b-cholanic acid'
+         3Α,7α,12α-trihydroxy-5β-cholanate
+         '3Α,7α,12α-trihydroxy-5β-cholanic acid'
+         Allocholate
+         17b-[1-Methyl-3-carboxypropyl]etiocholane-3a,7a,12a-triol
+         3a,7a,12a-Trihydroxy-5b-cholan-24-Oate
+         '3a,7a,12a-Trihydroxy-5b-cholan-24-Oic acid'
+         3a,7a,12a-Trihydroxy-5b-cholanoate
+         '3a,7a,12a-Trihydroxy-5b-cholanoic acid'
+         3a,7a,12a-Trihydroxy-b-cholanate
+         '3a,7a,12a-Trihydroxy-b-cholanic acid'
+         3a,7a,12a-Trihydroxy-beta-cholanate
+         '3a,7a,12a-Trihydroxy-beta-cholanic acid'
+         3a,7a,12a-Trihydroxycholanate
+         '3a,7a,12a-Trihydroxycholanic acid'
+         '5b-Cholanic acid-3a,7a,12a-triol'
+         5b-Cholate
+         '5b-Cholic acid'
+         Cholalate
+         'Cholalic acid'
+         Cholalin
+         Colalin
+         'Acid, cholic'
+         'Cholic acid'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:cholic_acid.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:cholic_acid.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                    
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_cholic_acid            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:cholic_acid               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:37:19 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:37:19 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:cholic_acid.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

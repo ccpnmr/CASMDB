@@ -1,0 +1,426 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:48:51.011961
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:48:51.011961-263143941
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_(+-)-erythro-isoleucine`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_(+-)-erythro-isoleucine`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               (+-)-erythro-isoleucine
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#00008B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#483D8B'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#00008B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_(+-)-erythro-isoleucine
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  44.105   .  0.913  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  99.3575  .  0.926  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  50.8875  .  0.938  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  96.96    .  0.991  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  100      .  1.003  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  1.885    .  1.21   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  5.5675   .  1.223  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  6.765    .  1.235  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  6.8925   .  1.238  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  7.8675   .  1.245  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  7.285    .  1.25   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  7.345    .  1.257  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  8.61     .  1.26   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  6.85     .  1.273  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  1.99     .  1.285  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  2.1625   .  1.423  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  2.735    .  1.432  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  6.7125   .  1.436  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  7.7875   .  1.444  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  7.6525   .  1.448  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  9.255    .  1.457  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  6.6025   .  1.466  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  6.6125   .  1.471  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  5.4375   .  1.479  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  2.1525   .  1.483  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  1.6925   .  1.491  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  1.0325   .  1.936  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  2.08     .  1.943  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  3.5525   .  1.947  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  6.0575   .  1.955  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  6.13     .  1.959  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  7.2175   .  1.963  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  7.6225   .  1.966  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  7.5175   .  1.97   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  7.17     .  1.974  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  6.1225   .  1.977  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  5.7725   .  1.982  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  3.475    .  1.989  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  2.0275   .  1.993  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.9875   .  2.001  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  34.21    .  3.657  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  34.77    .  3.664  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  646.915  .  .  .  0  1  1  '(1.6226904761904763, 15.402738095238098)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  (+-)-erythro-isoleucine  1  1
+         1  1  (+-)-erythro-isoleucine  1  2
+         1  1  (+-)-erythro-isoleucine  1  3
+         1  1  (+-)-erythro-isoleucine  1  4
+         1  1  (+-)-erythro-isoleucine  1  5
+         1  1  (+-)-erythro-isoleucine  1  6
+         1  1  (+-)-erythro-isoleucine  1  7
+         1  1  (+-)-erythro-isoleucine  1  8
+         1  1  (+-)-erythro-isoleucine  1  9
+         1  1  (+-)-erythro-isoleucine  1  10
+         1  1  (+-)-erythro-isoleucine  1  11
+         1  1  (+-)-erythro-isoleucine  1  12
+         1  1  (+-)-erythro-isoleucine  1  13
+         1  1  (+-)-erythro-isoleucine  1  14
+         1  1  (+-)-erythro-isoleucine  1  15
+         1  1  (+-)-erythro-isoleucine  1  16
+         1  1  (+-)-erythro-isoleucine  1  17
+         1  1  (+-)-erythro-isoleucine  1  18
+         1  1  (+-)-erythro-isoleucine  1  19
+         1  1  (+-)-erythro-isoleucine  1  20
+         1  1  (+-)-erythro-isoleucine  1  21
+         1  1  (+-)-erythro-isoleucine  1  22
+         1  1  (+-)-erythro-isoleucine  1  23
+         1  1  (+-)-erythro-isoleucine  1  24
+         1  1  (+-)-erythro-isoleucine  1  25
+         1  1  (+-)-erythro-isoleucine  1  26
+         1  1  (+-)-erythro-isoleucine  1  27
+         1  1  (+-)-erythro-isoleucine  1  28
+         1  1  (+-)-erythro-isoleucine  1  29
+         1  1  (+-)-erythro-isoleucine  1  30
+         1  1  (+-)-erythro-isoleucine  1  31
+         1  1  (+-)-erythro-isoleucine  1  32
+         1  1  (+-)-erythro-isoleucine  1  33
+         1  1  (+-)-erythro-isoleucine  1  34
+         1  1  (+-)-erythro-isoleucine  1  35
+         1  1  (+-)-erythro-isoleucine  1  36
+         1  1  (+-)-erythro-isoleucine  1  37
+         1  1  (+-)-erythro-isoleucine  1  38
+         1  1  (+-)-erythro-isoleucine  1  39
+         1  1  (+-)-erythro-isoleucine  1  40
+         1  1  (+-)-erythro-isoleucine  1  41
+         1  1  (+-)-erythro-isoleucine  1  42
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_(+-)-erythro-isoleucine
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_(+-)-erythro-isoleucine
+      _ccpn_sample.name          pure_(+-)-erythro-isoleucine
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        35
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         (+-)-erythro-isoleucine  metabolite  Compound  35  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_(+-)-erythro-isoleucine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_(+-)-erythro-isoleucine.metabolite
+      _ccpn_substance.name               (+-)-erythro-isoleucine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCC(C)C(N)C(O)=O
+      _ccpn_substance.inchi              InChI=1S/C6H13NO2/c1-3-4(2)5(7)6(8)9/h4-5H,3,7H2,1-2H3,(H,8,9)
+      _ccpn_substance.cas_number         443-79-8
+      _ccpn_substance.empirical_formula  C6H13NO2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     131.1729
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            '(±)-erythro-Isoleucine is a flavouring ingredient, dietary supplement, and a nutrient. Branched-chain amino acids (BCAA) are essential amino acids whose carbon structure is marked by a branch point. These three amino acids are critical to human life and are particularly involved in stress, energy and muscle metabolism. BCAA supplementation as therapy, both oral and intravenous, in human health and disease holds great promise. BCAA denotes valine, isoleucine, and leucine which are branched chain essential amino acids. Despite their structural similarities, the branched amino acids have different metabolic routes, with valine going solely to carbohydrates, leucine solely to fats, and isoleucine to both. The different metabolism accounts for different requirements for these essential amino acids in humans: 12 mg/kg, 14 mg/kg, and 16 mg/kg of valine, leucine, and isoleucine respectively. Furthermore, these amino acids have different deficiency symptoms. Valine deficiency is marked by neurological defects in the brain, while isoleucine deficiency is marked by muscle tremors. BCAA are decreased in patients with liver disease such as hepatitis, hepatic coma, cirrhosis, extrahepatic biliary atresia, or portacaval shunt. Aromatic amino acids (AAA)-tyrosine, tryptophan, and phenylalanine (as well as methionine) are increased in these conditions. Valine, in particular, has been established as a useful supplemental therapy to the ailing liver. All the BCAA probably compete with AAA for absorption into the brain. Supplemental BCAA with vitamin B6 and zinc help normalize the BCAA:AAA ratio. The BCAA are not without side effects. Leucine alone, for example, exacerbates pellagra and can cause psychosis in pellagra patients by increasing excretion of niacin in the urine. Leucine may lower brain serotonin and dopamine. The ratio of leucine to other BCAA is greatest in pork, where leucine is 7 to 8 g and the other BCAA together are only 3 to 4 g (http://www.dcnutrition.com).'
+      _ccpn_substance.hmdb_accession     HMDB0033923
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '2-amino-3-methylpentanoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (+/-)-erythro-form
+         (+/-)-isoleucine
+         'FEMA 3295'
+         Isoleucine
+         '2-Amino-3-methylpentanoic acid'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:(+-)-erythro-isoleucine.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:(+-)-erythro-isoleucine.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_(+-)-erythro-isoleucine            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:(+-)-erythro-isoleucine               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:48:50 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:48:50 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:(+-)-erythro-isoleucine.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

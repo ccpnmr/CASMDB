@@ -1,0 +1,929 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:33:41.221479
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:33:41.221479-1528994825
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_estriol`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_estriol`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               estriol
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#2F705C'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#20B2AA'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#2F705C'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_estriol
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  1       .  0.66  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.0284  .  1.19  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.0254  .  1.2   .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.0838  .  1.21  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.0677  .  1.22  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.1149  .  1.23  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.1546  .  1.24  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.078   .  1.25  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.0774  .  1.25  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.0541  .  1.27  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.0573  .  1.27  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.037   .  1.29  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0404  .  1.3   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0134  .  1.31  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.0125  .  1.32  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.0189  .  1.38  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.0479  .  1.4   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.1578  .  1.41  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.1081  .  1.42  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0414  .  1.43  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.0232  .  1.64  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.027   .  1.66  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0759  .  1.67  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.0714  .  1.68  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.0201  .  1.69  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.0173  .  1.71  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.0342  .  1.72  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.0358  .  1.72  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.0517  .  1.73  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.0533  .  1.74  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.0468  .  1.75  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.0766  .  1.76  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.0453  .  1.77  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.0697  .  1.78  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.0247  .  2.08  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.0328  .  2.08  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.0498  .  2.1   .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.0505  .  2.1   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.0314  .  2.11  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.0462  .  2.19  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.0446  .  2.2   .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.0261  .  2.2   .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.0286  .  2.21  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.0435  .  2.21  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.0385  .  2.22  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.0142  .  2.67  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.1151  .  2.69  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.1129  .  2.7   .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.0371  .  2.71  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.0901  .  3.28  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  0.1646  .  3.29  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  0.0914  .  3.3   .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  0.0299  .  3.82  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  0.0327  .  3.82  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  0.0599  .  3.82  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  0.0642  .  3.83  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  0.0613  .  3.83  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  0.068   .  3.84  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  0.0334  .  3.85  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  0.1938  .  6.42  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  0.1954  .  6.43  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  0.1072  .  6.49  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  0.0904  .  6.49  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  0.11    .  6.5   .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  0.0938  .  6.51  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  0.1493  .  7.02  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  0.1414  .  7.03  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   1       .  .  .  0  1  1  '(0.6600000000000001, 1.0)'                  ()  ()  ()  ()  .  .
+         1  2   0.8449  .  .  .  0  1  1  '(1.2535714285714286, 0.06035)'              ()  ()  ()  ()  .  .
+         1  3   0.3741  .  .  .  0  1  1  '(1.408, 0.07482)'                           ()  ()  ()  ()  .  .
+         1  4   0.6483  .  .  .  0  1  1  '(1.715714285714286, 0.046307142857142866)'  ()  ()  ()  ()  .  .
+         1  5   0.1892  .  .  .  0  1  1  '(2.094, 0.03784)'                           ()  ()  ()  ()  .  .
+         1  6   0.2275  .  .  .  0  1  1  '(2.2050000000000005, 0.03791666666666667)'  ()  ()  ()  ()  .  .
+         1  7   0.2793  .  .  .  0  1  1  '(2.6925000000000003, 0.069825)'             ()  ()  ()  ()  .  .
+         1  8   0.3461  .  .  .  0  1  1  '(3.2899999999999996, 0.11536666666666666)'  ()  ()  ()  ()  .  .
+         1  9   0.3494  .  .  .  0  1  1  '(3.8300000000000005, 0.0499142857142857)'   ()  ()  ()  ()  .  .
+         1  10  0.3892  .  .  .  0  1  1  '(6.425, 0.1946)'                            ()  ()  ()  ()  .  .
+         1  11  0.4014  .  .  .  0  1  1  '(6.4975000000000005, 0.10035)'              ()  ()  ()  ()  .  .
+         1  12  0.2907  .  .  .  0  1  1  '(7.0249999999999995, 0.14534999999999998)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   estriol  1  1
+         1  2   estriol  1  2
+         1  2   estriol  1  3
+         1  2   estriol  1  4
+         1  2   estriol  1  5
+         1  2   estriol  1  6
+         1  2   estriol  1  7
+         1  2   estriol  1  8
+         1  2   estriol  1  9
+         1  2   estriol  1  10
+         1  2   estriol  1  11
+         1  2   estriol  1  12
+         1  2   estriol  1  13
+         1  2   estriol  1  14
+         1  2   estriol  1  15
+         1  3   estriol  1  16
+         1  3   estriol  1  17
+         1  3   estriol  1  18
+         1  3   estriol  1  19
+         1  3   estriol  1  20
+         1  4   estriol  1  21
+         1  4   estriol  1  22
+         1  4   estriol  1  23
+         1  4   estriol  1  24
+         1  4   estriol  1  25
+         1  4   estriol  1  26
+         1  4   estriol  1  27
+         1  4   estriol  1  28
+         1  4   estriol  1  29
+         1  4   estriol  1  30
+         1  4   estriol  1  31
+         1  4   estriol  1  32
+         1  4   estriol  1  33
+         1  4   estriol  1  34
+         1  5   estriol  1  35
+         1  5   estriol  1  36
+         1  5   estriol  1  37
+         1  5   estriol  1  38
+         1  5   estriol  1  39
+         1  6   estriol  1  40
+         1  6   estriol  1  41
+         1  6   estriol  1  42
+         1  6   estriol  1  43
+         1  6   estriol  1  44
+         1  6   estriol  1  45
+         1  7   estriol  1  46
+         1  7   estriol  1  47
+         1  7   estriol  1  48
+         1  7   estriol  1  49
+         1  8   estriol  1  50
+         1  8   estriol  1  51
+         1  8   estriol  1  52
+         1  9   estriol  1  53
+         1  9   estriol  1  54
+         1  9   estriol  1  55
+         1  9   estriol  1  56
+         1  9   estriol  1  57
+         1  9   estriol  1  58
+         1  9   estriol  1  59
+         1  10  estriol  1  60
+         1  10  estriol  1  61
+         1  11  estriol  1  62
+         1  11  estriol  1  63
+         1  11  estriol  1  64
+         1  11  estriol  1  65
+         1  12  estriol  1  66
+         1  12  estriol  1  67
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_estriol_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_estriol_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               estriol_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#800000'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#191970'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#800000'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_estriol_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2402.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8570707776
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  6.42  .  8.9975  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  1.95  .  7.0376  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  2.02  .  7.0206  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  1.3   .  6.5093  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  1.42  .  6.5042  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  1.2   .  6.4925  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  1.34  .  6.4873  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  2.67  .  6.427   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  2.3   .  6.422   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.42  .  4.696   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.43  .  4.6862  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  1.44  .  4.6265  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  1.47  .  4.616   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.48  .  3.853   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.91  .  3.8424  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.8   .  3.8339  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.84  .  3.8266  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.76  .  3.8241  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.43  .  3.816   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.38  .  3.8128  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  2.68  .  3.3667  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  1.35  .  3.2981  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  2.29  .  3.2877  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  1.26  .  3.2773  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.56  .  2.714   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  1.63  .  2.6941  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  1.59  .  2.6858  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.39  .  2.5118  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.76  .  2.5084  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  1     .  2.5049  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.7   .  2.5014  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.32  .  2.498   .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.59  .  2.2225  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.61  .  2.2142  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.42  .  2.2039  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.69  .  2.1959  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.72  .  2.1896  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.42  .  2.1137  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.65  .  2.1002  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.42  .  2.0819  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  1.1   .  1.7784  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.68  .  1.7722  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  1.12  .  1.7546  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.86  .  1.7491  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.79  .  1.7441  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.81  .  1.7394  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.79  .  1.73    .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.61  .  1.7251  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.66  .  1.7142  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.37  .  1.6959  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  1.07  .  1.6839  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  1.1   .  1.6658  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  0.45  .  1.6535  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  0.36  .  1.6354  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  0.61  .  1.4398  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  1.5   .  1.4248  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  1.46  .  1.4227  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  2.12  .  1.4069  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  0.73  .  1.3913  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  0.28  .  1.3757  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  0.62  .  1.2964  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  0.54  .  1.2896  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  0.36  .  1.2831  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  0.83  .  1.2704  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  1.03  .  1.2641  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  1.09  .  1.2605  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  2.62  .  1.2408  .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  1.35  .  1.2294  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  1.26  .  1.2195  .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  0.99  .  1.2104  .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  0.38  .  1.1921  .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  0.39  .  1.1846  .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  15    .  0.6571  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  91.96  .  .  .  0  1  1  '(2.8301698630136976, 1.2597260273972606)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  estriol_1  1  1
+         1  1  estriol_1  1  2
+         1  1  estriol_1  1  3
+         1  1  estriol_1  1  4
+         1  1  estriol_1  1  5
+         1  1  estriol_1  1  6
+         1  1  estriol_1  1  7
+         1  1  estriol_1  1  8
+         1  1  estriol_1  1  9
+         1  1  estriol_1  1  10
+         1  1  estriol_1  1  11
+         1  1  estriol_1  1  12
+         1  1  estriol_1  1  13
+         1  1  estriol_1  1  14
+         1  1  estriol_1  1  15
+         1  1  estriol_1  1  16
+         1  1  estriol_1  1  17
+         1  1  estriol_1  1  18
+         1  1  estriol_1  1  19
+         1  1  estriol_1  1  20
+         1  1  estriol_1  1  21
+         1  1  estriol_1  1  22
+         1  1  estriol_1  1  23
+         1  1  estriol_1  1  24
+         1  1  estriol_1  1  25
+         1  1  estriol_1  1  26
+         1  1  estriol_1  1  27
+         1  1  estriol_1  1  28
+         1  1  estriol_1  1  29
+         1  1  estriol_1  1  30
+         1  1  estriol_1  1  31
+         1  1  estriol_1  1  32
+         1  1  estriol_1  1  33
+         1  1  estriol_1  1  34
+         1  1  estriol_1  1  35
+         1  1  estriol_1  1  36
+         1  1  estriol_1  1  37
+         1  1  estriol_1  1  38
+         1  1  estriol_1  1  39
+         1  1  estriol_1  1  40
+         1  1  estriol_1  1  41
+         1  1  estriol_1  1  42
+         1  1  estriol_1  1  43
+         1  1  estriol_1  1  44
+         1  1  estriol_1  1  45
+         1  1  estriol_1  1  46
+         1  1  estriol_1  1  47
+         1  1  estriol_1  1  48
+         1  1  estriol_1  1  49
+         1  1  estriol_1  1  50
+         1  1  estriol_1  1  51
+         1  1  estriol_1  1  52
+         1  1  estriol_1  1  53
+         1  1  estriol_1  1  54
+         1  1  estriol_1  1  55
+         1  1  estriol_1  1  56
+         1  1  estriol_1  1  57
+         1  1  estriol_1  1  58
+         1  1  estriol_1  1  59
+         1  1  estriol_1  1  60
+         1  1  estriol_1  1  61
+         1  1  estriol_1  1  62
+         1  1  estriol_1  1  63
+         1  1  estriol_1  1  64
+         1  1  estriol_1  1  65
+         1  1  estriol_1  1  66
+         1  1  estriol_1  1  67
+         1  1  estriol_1  1  68
+         1  1  estriol_1  1  69
+         1  1  estriol_1  1  70
+         1  1  estriol_1  1  71
+         1  1  estriol_1  1  72
+         1  1  estriol_1  1  73
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_estriol
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_estriol
+      _ccpn_sample.name          pure_estriol
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        50
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         estriol  metabolite  Compound  50  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_estriol_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_estriol_1
+      _ccpn_sample.name          pure_estriol_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         estriol  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_estriol.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_estriol.metabolite
+      _ccpn_substance.name               estriol
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]12C[C@@H](O)[C@H](O)[C@@]1(C)CC[C@]1([H])C3=C(CC[C@@]21[H])C=C(O)C=C3'
+      _ccpn_substance.inchi              InChI=1S/C18H24O3/c1-18-7-6-13-12-5-3-11(19)8-10(12)2-4-14(13)15(18)9-16(20)17(18)21/h3,5,8,13-17,19-21H,2,4,6-7,9H2,1H3/t13-,14-,15+,16-,17+,18+/m1/s1
+      _ccpn_substance.cas_number         50-27-1
+      _ccpn_substance.empirical_formula  C18H24O3
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     288.3814
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Estriol is a metabolite of estrone metabolized via 16alpha-hydroxyestrone through the enzyme 16alpha-hydroxysteroid dehydrogenase (EC 1.1.1.147) or to 2- or 4-hydroxyestrone (catechol estrogens) by the action of catecho-O-methyltransferase (EC 2.1.1.6). The latter metabolites can be formed in the brain and may compete with receptors for catecholamines. Metabolites are conjugated with sulfate or glucuronide before excretion by the kidney. During pregnancy, estriol constitutes 60-70% of the total estrogens, increasing to 300-500-fold in relation to non-pregnant women. The late term human fetus produces relatively large amounts of 16 alphahydroxy DHEA, which serves the mother as a precursor of estriol. It has been shown that 90% of the precursors for the formation of estriol are of fetal origin. If abnormal maternal serum screening results, specifically low levels of unconjugated estriol in the second trimester are detected, a diagnosis of Smith-Lemli-Opitz syndrome (SLOS),or RSH is suspected. SLOS is an autosomal recessive disorder caused by mutations of the gene encoding 7-dehydrocholesterol reductase (EC 1.3.1.21, DHCR7). (PMID: 16202579, 16112271, 16097001).'
+      _ccpn_substance.hmdb_accession     HMDB0000153
+      _ccpn_substance.bmrb_accession     bmse001139
+      _ccpn_substance.iupac_name         (1S,10R,11S,13R,14R,15S)-15-methyltetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadeca-2(7),3,5-triene-5,13,14-triol
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (16alpha,17beta)-Estra-1,3,5(10)-triene-3,16,17-triol
+         1,3,5(10)-Estratriene-3,16-alpha,17beta-triol
+         16alpha,17beta-Estriol
+         16alpha-Hydroxyestradiol
+         3,16alpha,17beta-Trihydroxy-Delta(1,3,5)-estratriene
+         Deuslon-a
+         Estriel
+         Oestriol
+         Trihydroxyestrin
+         (16a,17b)-Estra-1,3,5(10)-triene-3,16,17-triol
+         (16Α,17β)-estra-1,3,5(10)-triene-3,16,17-triol
+         1,3,5(10)-Estratriene-3,16-a,17b-triol
+         1,3,5(10)-Estratriene-3,16-α,17β-triol
+         16a,17b-Estriol
+         16Α,17β-estriol
+         16a-Hydroxyestradiol
+         16Α-hydroxyestradiol
+         3,16a,17b-Trihydroxy-delta(1,3,5)-estratriene
+         3,16Α,17β-trihydroxy-δ(1,3,5)-estratriene
+         3,16a,17b-Trihydroxy-δ(1,3,5)-estratriene
+         13b-Methyl-1,3,5(10)-gonatriene-3,16a,17b-triol
+         16-alpha,17-beta-Estriol
+         16-alpha,17-beta-Oestriol
+         16-alpha-Hydroxyestradiol
+         16a-Estriol
+         16alpha,17beta-Oestriol
+         16alpha-Hydroxy-17beta-estradiol
+         16alpha-Hydroxyoestradiol
+         3,16a,17b-Estriol
+         3,16a,17b-Trihydroxyestra-1,3,5(10)-triene
+         3,16alpha,17beta-Trihydroxy-1,3,5(10)-estratriene
+         3,16alpha,17beta-Trihydroxyestra-1,3,5(10)-triene
+         Aacifemine
+         Colpogyn
+         Colpovister
+         Destriol
+         'Deuslon a'
+         Estra-1,3,5(10)-triene-3,16a,17b-triol
+         Estratriol
+         'Follicular hormone hydrate'
+         Gynasan
+         Hemostyptanon
+         'Holin V'
+         Hormomed
+         Incurin
+         'Klimax e'
+         Klimoral
+         Oekolp
+         Oestratriol
+         Oestriolum
+         Orestin
+         Orgastyptin
+         Ortho-gynest
+         Ovesterin
+         Ovestin
+         Ovestinon
+         Ovestrion
+         Ovo-vinces
+         Theelol
+         Tridestrin
+         Triovex
+         16-alpha-Hydroxy-estradiol
+         (16beta,17beta)-Estra-1,3,5(10)-triene-3,16,17-triol
+         '16beta Hydroxy estradiol'
+         16beta-Hydroxy-estradiol
+         Epiestriol
+         '16 alpha Hydroxy estradiol'
+         '16alpha,17beta Estriol'
+         Estra-1,3,5(10)-triene-3,16beta,17beta-triol
+         13beta-Methyl-1,3,5(10)-gonatriene-3,16alpha,17beta-triol
+         13β-Methyl-1,3,5(10)-gonatriene-3,16α,17β-triol
+         16alpha-Estriol
+         16α-Estriol
+         3,16alpha,17beta-Estriol
+         3,16α,17β-Estriol
+         3,16α,17β-Trihydroxyestra-1,3,5(10)-triene
+         Estriol
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:estriol.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:estriol_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:estriol.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:estriol_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_estriol              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_estriol_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:estriol                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:33:40 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:33:40 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:estriol_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:33:40 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:33:40 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:estriol.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:estriol_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

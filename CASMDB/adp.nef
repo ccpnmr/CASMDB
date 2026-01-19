@@ -1,0 +1,1611 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:40:54.518356
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:40:54.518356-1074177507
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_adp`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_adp`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               adp
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#00BFFF'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#008080'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#00BFFF'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_adp
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.0128  .  4.06  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.0221  .  4.06  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.0244  .  4.07  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.0432  .  4.07  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.0373  .  4.08  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.04    .  4.09  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.038   .  4.1   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.038   .  4.11  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.0549  .  4.11  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.0431  .  4.13  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.0283  .  4.14  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0163  .  4.15  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0184  .  4.16  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0111  .  4.16  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.0209  .  4.18  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.0254  .  4.19  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.0255  .  4.19  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.0186  .  4.2   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.0473  .  4.22  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0584  .  4.22  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.0439  .  4.23  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.0299  .  4.57  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0514  .  4.58  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.0278  .  4.58  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.1053  .  5.94  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.1432  .  5.95  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.0448  .  5.95  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.1498  .  8.29  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.1528  .  8.54  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  0.6679  .  .  .  0  1  1  '(4.139047619047619, 0.031804761904761905)'  ()  ()  ()  ()  .  .
+         1  2  0.1091  .  .  .  0  1  1  '(4.576666666666667, 0.036366666666666665)'  ()  ()  ()  ()  .  .
+         1  3  0.2933  .  .  .  0  1  1  '(5.946666666666666, 0.09776666666666667)'   ()  ()  ()  ()  .  .
+         1  4  0.1498  .  .  .  0  1  1  '(8.29, 0.1498)'                             ()  ()  ()  ()  .  .
+         1  5  0.1528  .  .  .  0  1  1  '(8.54, 0.1528)'                             ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  adp  1  1
+         1  1  adp  1  2
+         1  1  adp  1  3
+         1  1  adp  1  4
+         1  1  adp  1  5
+         1  1  adp  1  6
+         1  1  adp  1  7
+         1  1  adp  1  8
+         1  1  adp  1  9
+         1  1  adp  1  10
+         1  1  adp  1  11
+         1  1  adp  1  12
+         1  1  adp  1  13
+         1  1  adp  1  14
+         1  1  adp  1  15
+         1  1  adp  1  16
+         1  1  adp  1  17
+         1  1  adp  1  18
+         1  1  adp  1  19
+         1  1  adp  1  20
+         1  1  adp  1  21
+         1  2  adp  1  22
+         1  2  adp  1  23
+         1  2  adp  1  24
+         1  3  adp  1  25
+         1  3  adp  1  26
+         1  3  adp  1  27
+         1  4  adp  1  28
+         1  5  adp  1  29
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_adp_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_adp_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               adp_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#483D8B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#0000CD'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#483D8B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_adp_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-1995.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8820967062
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.41  .  8.6103  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.63  .  8.5364  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.74  .  8.2552  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.39  .  6.1468  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.43  .  6.1363  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.21  .  6.128   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.04  .  4.7674  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.1   .  4.7566  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.06  .  4.7466  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.16  .  4.624   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.26  .  4.6148  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.15  .  4.6055  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.09  .  4.5106  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.12  .  4.5039  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.1   .  4.4938  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.22  .  4.3716  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.21  .  4.3672  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.06  .  4.2765  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.06  .  4.2713  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.06  .  4.2637  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.12  .  4.2533  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.11  .  4.2476  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.12  .  4.2402  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.11  .  4.2349  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.12  .  4.2044  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.17  .  4.1964  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.12  .  4.19    .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.07  .  4.1807  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.08  .  4.173   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.06  .  4.1665  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.19  .  4.0071  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.27  .  3.9987  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.19  .  3.9919  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  6.23  .  .  .  0  1  1  '(4.880945454545454, 0.18878787878787884)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  adp_1  1  1
+         1  1  adp_1  1  2
+         1  1  adp_1  1  3
+         1  1  adp_1  1  4
+         1  1  adp_1  1  5
+         1  1  adp_1  1  6
+         1  1  adp_1  1  7
+         1  1  adp_1  1  8
+         1  1  adp_1  1  9
+         1  1  adp_1  1  10
+         1  1  adp_1  1  11
+         1  1  adp_1  1  12
+         1  1  adp_1  1  13
+         1  1  adp_1  1  14
+         1  1  adp_1  1  15
+         1  1  adp_1  1  16
+         1  1  adp_1  1  17
+         1  1  adp_1  1  18
+         1  1  adp_1  1  19
+         1  1  adp_1  1  20
+         1  1  adp_1  1  21
+         1  1  adp_1  1  22
+         1  1  adp_1  1  23
+         1  1  adp_1  1  24
+         1  1  adp_1  1  25
+         1  1  adp_1  1  26
+         1  1  adp_1  1  27
+         1  1  adp_1  1  28
+         1  1  adp_1  1  29
+         1  1  adp_1  1  30
+         1  1  adp_1  1  31
+         1  1  adp_1  1  32
+         1  1  adp_1  1  33
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_adp_2`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_adp_2`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               adp_2
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#8B008B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#EE82EE'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#8B008B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_adp_2
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-1996.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8273864627
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  9.65   .  8.6086  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  12.73  .  8.5354  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  15     .  8.2525  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  8.25   .  6.1463  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  5.21   .  6.1392  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  8.65   .  6.1357  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  4.09   .  6.1274  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.85   .  4.7675  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  1.97   .  4.7569  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  1.14   .  4.7466  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  3.44   .  4.6235  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  5.3    .  4.6143  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  3.33   .  4.6048  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  2.32   .  4.5112  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  2.77   .  4.5044  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  2.5    .  4.5012  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  2.44   .  4.4944  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  4.12   .  4.376   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  4.52   .  4.3722  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  4.24   .  4.368   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  3.44   .  4.3621  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  2.12   .  4.3559  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  1.36   .  4.277   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  1.41   .  4.2713  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  1.45   .  4.2644  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  1.57   .  4.2582  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  2.65   .  4.2534  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  2.49   .  4.2477  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  2.72   .  4.2407  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  2.29   .  4.235   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  2.58   .  4.2063  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  3.49   .  4.1996  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  2.61   .  4.1914  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  1.62   .  4.1826  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  1.8    .  4.1743  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  1.25   .  4.1678  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  4.29   .  4.0087  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  5.39   .  4.0022  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  5.45   .  4.0001  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  4.2    .  3.9936  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  156.7  .  .  .  0  1  1  '(4.82696, 3.917499999999999)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  adp_2  1  1
+         1  1  adp_2  1  2
+         1  1  adp_2  1  3
+         1  1  adp_2  1  4
+         1  1  adp_2  1  5
+         1  1  adp_2  1  6
+         1  1  adp_2  1  7
+         1  1  adp_2  1  8
+         1  1  adp_2  1  9
+         1  1  adp_2  1  10
+         1  1  adp_2  1  11
+         1  1  adp_2  1  12
+         1  1  adp_2  1  13
+         1  1  adp_2  1  14
+         1  1  adp_2  1  15
+         1  1  adp_2  1  16
+         1  1  adp_2  1  17
+         1  1  adp_2  1  18
+         1  1  adp_2  1  19
+         1  1  adp_2  1  20
+         1  1  adp_2  1  21
+         1  1  adp_2  1  22
+         1  1  adp_2  1  23
+         1  1  adp_2  1  24
+         1  1  adp_2  1  25
+         1  1  adp_2  1  26
+         1  1  adp_2  1  27
+         1  1  adp_2  1  28
+         1  1  adp_2  1  29
+         1  1  adp_2  1  30
+         1  1  adp_2  1  31
+         1  1  adp_2  1  32
+         1  1  adp_2  1  33
+         1  1  adp_2  1  34
+         1  1  adp_2  1  35
+         1  1  adp_2  1  36
+         1  1  adp_2  1  37
+         1  1  adp_2  1  38
+         1  1  adp_2  1  39
+         1  1  adp_2  1  40
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_adp_3`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_adp_3`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               adp_3
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#0C4F83'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#BD9D46'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#0C4F83'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_adp_3
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-1997.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.5939719788
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  609466.6875  .  3.371879572  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  39019.19531  .  4.012953968  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  48109.27734  .  4.019693773  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  43832.02344  .  4.022865445  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  56016.09375  .  4.03000171   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  199821.1875  .  4.036345056  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  407290.3438  .  4.045463615  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  458458.1875  .  4.052996339  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  234493.7656  .  4.059736144  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  63801.06641  .  4.068458244  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  62091.36328  .  4.075198049  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  38128.6875   .  4.083127232  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  82921.25     .  4.22347376   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  128337.1484  .  4.231402942  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  128390.2656  .  4.238935665  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  275860.9375  .  4.247261307  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  396860       .  4.25479403   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  404499.8438  .  4.263119672  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  331255.9375  .  4.270652395  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  293735.625   .  4.276995741  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  280831.5625  .  4.282942627  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  113907.4922  .  4.294439942  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  109298.3672  .  4.300386829  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  98382.15625  .  4.306730175  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  80884.77954  .  4.376199748  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  251008.8906  .  4.38522908   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  359040.25    .  4.392365344  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  443269.9688  .  4.400690986  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  415609.5312  .  4.406241413  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  235224.7344  .  4.516060589  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  295486.125   .  4.525972067  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  227517.1406  .  4.53390125   .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  289010.0938  .  4.613985992  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  523191.375   .  4.62389747   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  304915.8438  .  4.633412489  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  173541.7344  .  4.732923727  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  292344.1875  .  4.743231664  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  140995.1406  .  4.753143142  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  609466.6875  .  .  .  0  1  1  '(3.371879572283893, 609466.6875)'         ()  ()  ()  ()  .  .
+         1  2  1651061.191  .  .  .  0  1  1  '(4.04607632480049, 150096.47194602274)'   ()  ()  ()  ()  .  .
+         1  3  2644280.586  .  .  .  0  1  1  '(4.265927923607747, 220356.71549479166)'  ()  ()  ()  ()  .  .
+         1  4  1549813.42   .  .  .  0  1  1  '(4.392145314275717, 309962.6840332031)'   ()  ()  ()  ()  .  .
+         1  5  758228       .  .  .  0  1  1  '(4.525311302131954, 252742.66666666666)'  ()  ()  ()  ()  .  .
+         1  6  1117117.312  .  .  .  0  1  1  '(4.62376531665267, 372372.4375)'          ()  ()  ()  ()  .  .
+         1  7  606881.0625  .  .  .  0  1  1  '(4.7430995114341545, 202293.6875)'        ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  adp_3  1  1
+         1  2  adp_3  1  2
+         1  2  adp_3  1  3
+         1  2  adp_3  1  4
+         1  2  adp_3  1  5
+         1  2  adp_3  1  6
+         1  2  adp_3  1  7
+         1  2  adp_3  1  8
+         1  2  adp_3  1  9
+         1  2  adp_3  1  10
+         1  2  adp_3  1  11
+         1  2  adp_3  1  12
+         1  3  adp_3  1  13
+         1  3  adp_3  1  14
+         1  3  adp_3  1  15
+         1  3  adp_3  1  16
+         1  3  adp_3  1  17
+         1  3  adp_3  1  18
+         1  3  adp_3  1  19
+         1  3  adp_3  1  20
+         1  3  adp_3  1  21
+         1  3  adp_3  1  22
+         1  3  adp_3  1  23
+         1  3  adp_3  1  24
+         1  4  adp_3  1  25
+         1  4  adp_3  1  26
+         1  4  adp_3  1  27
+         1  4  adp_3  1  28
+         1  4  adp_3  1  29
+         1  5  adp_3  1  30
+         1  5  adp_3  1  31
+         1  5  adp_3  1  32
+         1  6  adp_3  1  33
+         1  6  adp_3  1  34
+         1  6  adp_3  1  35
+         1  7  adp_3  1  36
+         1  7  adp_3  1  37
+         1  7  adp_3  1  38
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_adp_4`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_adp_4`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               adp_4
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FF0000'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FF0000'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FF0000'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_adp_4
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2264.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8528092984
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  8.66   .  8.5422  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  9.21   .  8.4672  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  14.78  .  8.0921  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  12.98  .  8.0902  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  9.02   .  6.0893  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  8.82   .  6.0811  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  1.14   .  4.792   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  2.09   .  4.783   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  1.27   .  4.7741  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  2.04   .  4.7455  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  4.03   .  4.7372  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  2.37   .  4.7288  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  3.56   .  4.6318  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  6.14   .  4.6239  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  3.41   .  4.6158  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  2.48   .  4.5316  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  3.27   .  4.5249  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  2.6    .  4.517   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  4.74   .  4.4031  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  4.85   .  4.3991  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  3.6    .  4.39    .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  1.37   .  4.2964  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  1.46   .  4.2905  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  3.05   .  4.2815  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  3.22   .  4.2766  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  3.47   .  4.2713  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  4.23   .  4.2516  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  1.62   .  4.2378  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  1.74   .  4.2315  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  2.5    .  4.0566  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  4.84   .  4.0498  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  4.09   .  4.0441  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  2.2    .  4.0352  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  144.85  .  .  .  0  1  1  '(4.996448484848485, 4.389393939393939)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  adp_4  1  1
+         1  1  adp_4  1  2
+         1  1  adp_4  1  3
+         1  1  adp_4  1  4
+         1  1  adp_4  1  5
+         1  1  adp_4  1  6
+         1  1  adp_4  1  7
+         1  1  adp_4  1  8
+         1  1  adp_4  1  9
+         1  1  adp_4  1  10
+         1  1  adp_4  1  11
+         1  1  adp_4  1  12
+         1  1  adp_4  1  13
+         1  1  adp_4  1  14
+         1  1  adp_4  1  15
+         1  1  adp_4  1  16
+         1  1  adp_4  1  17
+         1  1  adp_4  1  18
+         1  1  adp_4  1  19
+         1  1  adp_4  1  20
+         1  1  adp_4  1  21
+         1  1  adp_4  1  22
+         1  1  adp_4  1  23
+         1  1  adp_4  1  24
+         1  1  adp_4  1  25
+         1  1  adp_4  1  26
+         1  1  adp_4  1  27
+         1  1  adp_4  1  28
+         1  1  adp_4  1  29
+         1  1  adp_4  1  30
+         1  1  adp_4  1  31
+         1  1  adp_4  1  32
+         1  1  adp_4  1  33
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_adp
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_adp
+      _ccpn_sample.name          pure_adp
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        23
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         adp  metabolite  Compound  23  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_adp_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_adp_1
+      _ccpn_sample.name          pure_adp_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        0.5
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         adp  metabolite  Compound  0.5  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_adp_2
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_adp_2
+      _ccpn_sample.name          pure_adp_2
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        2
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         adp  metabolite  Compound  2  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_adp_3
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_adp_3
+      _ccpn_sample.name          pure_adp_3
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         adp  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_adp_4
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_adp_4
+      _ccpn_sample.name          pure_adp_4
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         adp  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_adp.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_adp.metabolite
+      _ccpn_substance.name               adp
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             NC1=NC=NC2=C1N=CN2[C@@H]1O[C@H](COP(O)(=O)OP(O)(O)=O)[C@@H](O)[C@H]1O
+      _ccpn_substance.inchi              InChI=1S/C10H15N5O10P2/c11-8-5-9(13-2-12-8)15(3-14-5)10-7(17)6(16)4(24-10)1-23-27(21,22)25-26(18,19)20/h2-4,6-7,10,16-17H,1H2,(H,21,22)(H2,11,12,13)(H2,18,19,20)/t4-,6-,7-,10-/m1/s1
+      _ccpn_substance.cas_number         58-64-0
+      _ccpn_substance.empirical_formula  C10H15N5O10P2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     427.2011
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Adenosine diphosphate (ADP), also known as adenosine pyrophosphate (APP), is an important organic compound in metabolism and is essential to the flow of energy in living cells. ADP consists of three important structural components: a sugar backbone attached to adenine and two phosphate groups bonded to the 5 carbon atom of ribose. The diphosphate group of ADP is attached to the 5’ carbon of the sugar backbone, while the adenine attaches to the 1’ carbon. ADP belongs to the class of organic compounds known as purine ribonucleoside diphosphates. These are purine ribobucleotides with diphosphate group linked to the ribose moiety. It is an ester of pyrophosphoric acid with the nucleotide adenine. Adenosine diphosphate is a nucleotide. ADP exists in all living species, ranging from bacteria to humans. In humans, ADP is involved in d4-gdi signaling pathway. ADP is the product of ATP dephosphorylation by ATPases. ADP is converted back to ATP by ATP synthases. ADP consists of the pyrophosphate group, the pentose sugar ribose, and the nucleobase adenine.'
+      _ccpn_substance.hmdb_accession     HMDB0001341
+      _ccpn_substance.bmrb_accession     bmse000004
+      _ccpn_substance.iupac_name         '[({[(2R,3S,4R,5R)-5-(6-amino-9H-purin-9-yl)-3,4-dihydroxyoxolan-2-yl]methoxy}(hydroxy)phosphoryl)oxy]phosphonic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         "5'-Adenylphosphoric acid"
+         "Adenosine 5'-diphosphate"
+         ADENOSINE-5'-diphosphATE
+         H3ADP
+         5'-Adenylphosphate
+         "Adenosine 5'-diphosphoric acid"
+         "ADENOSINE-5'-diphosphoric acid"
+         Adenosindiphosphorsaeure
+         "Adenosine 5'-pyrophosphate"
+         'Adenosine diphosphate'
+         'Adenosine pyrophosphate'
+         Adenosine-5-diphosphate
+         Adenosine-diphosphate
+         "5'-Pyrophosphate, adenosine"
+         "Adenosine 5' pyrophosphate"
+         'Diphosphate, adenosine'
+         'Magnesium ADP'
+         MgADP
+         'Pyrophosphate, adenosine'
+         'ADP, Magnesium'
+         'Adenosine diphosphoric acid'
+         ADP
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:adp.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:adp_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:adp_2.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:adp_3.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:adp_4.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:adp.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:adp_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:adp_2.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:adp_3.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:adp_4.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default              
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_adp              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_adp_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_adp_2            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_adp_3            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_adp_4            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:adp                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:40:53 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:40:53 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:adp_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:40:53 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:40:53 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:adp_2               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:40:53 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:40:53 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:adp_3               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:40:54 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:40:54 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:adp_4               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:40:54 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:40:54 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:adp.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:adp_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:adp_2.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:adp_3.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:adp_4.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

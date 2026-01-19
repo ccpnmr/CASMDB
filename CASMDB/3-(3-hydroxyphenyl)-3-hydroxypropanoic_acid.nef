@@ -1,0 +1,677 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:43:42.110210
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:43:42.110210-335755590
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#DEB887'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#663399'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#DEB887'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-1154.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.663665793
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  12.20311057  .  2.618544304  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  13.17602062  .  2.630458277  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  30           .  2.64804717   .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  29.77127457  .  2.6597731    .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  27.29932213  .  2.689087923  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  26.58363724  .  2.703745335  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  13.60001659  .  2.718402746  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  10.6958065   .  2.733060158  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  16.86885914  .  5.012028006  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  28.96190336  .  5.026866907  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  23.20331088  .  5.040502653  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  25.23128726  .  6.828536169  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  28.78472139  .  6.842766001  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  57.6563724   .  6.90896543   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  34.11487126  .  6.966503447  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  37.22412613  .  6.981970656  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  23.43991688  .  7.281449873  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  20.93261391  .  7.313269261  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  59.37792611  .  7.297285191  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  163.3291882  .  .  .  0  1  1  '(2.675139876568722, 20.416148527525365)'  ()  ()  ()  ()  .  .
+         1  2  69.03407338  .  .  .  0  1  1  '(5.026465855306014, 23.01135779420535)'   ()  ()  ()  ()  .  .
+         1  3  54.01600865  .  .  .  0  1  1  '(6.835651085100835, 27.00800432264805)'   ()  ()  ()  ()  .  .
+         1  4  57.6563724   .  .  .  0  1  1  '(6.90896542975679, 57.656372398138046)'   ()  ()  ()  ()  .  .
+         1  5  71.33899739  .  .  .  0  1  1  '(6.974237051181262, 35.669498696923256)'  ()  ()  ()  ()  .  .
+         1  6  103.7504569  .  .  .  0  1  1  '(7.297334775008494, 34.58348563313484)'   ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  1
+         1  1  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  2
+         1  1  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  3
+         1  1  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  4
+         1  1  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  5
+         1  1  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  6
+         1  1  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  7
+         1  1  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  8
+         1  2  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  9
+         1  2  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  10
+         1  2  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  11
+         1  3  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  12
+         1  3  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  13
+         1  4  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  14
+         1  5  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  15
+         1  5  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  16
+         1  6  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  17
+         1  6  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  18
+         1  6  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  1  19
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#32CD32'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FF1493'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#32CD32'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.5372  .  7.28  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.9287  .  7.3   .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.4709  .  7.31  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.3651  .  5.01  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.4551  .  5.03  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.4764  .  5.03  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.3711  .  5.04  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.4261  .  6.83  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.467   .  6.83  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.4733  .  6.84  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.5123  .  6.85  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  1       .  6.91  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.5955  .  6.97  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.6652  .  6.98  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.2145  .  2.62  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.2314  .  2.63  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.5099  .  2.65  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.5119  .  2.66  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.4975  .  2.69  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.5066  .  2.71  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.2296  .  2.72  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.2248  .  2.74  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  1.9368  .  .  .  0  1  1  '(7.296666666666667, 0.6456)'  ()  ()  ()  ()  .  .
+         1  2  1.6677  .  .  .  0  1  1  '(5.0275, 0.416925)'           ()  ()  ()  ()  .  .
+         1  3  1.8787  .  .  .  0  1  1  '(6.8375, 0.469675)'           ()  ()  ()  ()  .  .
+         1  4  1       .  .  .  0  1  1  '(6.91, 1.0)'                  ()  ()  ()  ()  .  .
+         1  5  1.2607  .  .  .  0  1  1  '(6.975, 0.63035)'             ()  ()  ()  ()  .  .
+         1  6  2.9262  .  .  .  0  1  1  '(2.6775, 0.365775)'           ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  1
+         1  1  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  2
+         1  1  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  3
+         1  2  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  4
+         1  2  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  5
+         1  2  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  6
+         1  2  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  7
+         1  3  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  8
+         1  3  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  9
+         1  3  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  10
+         1  3  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  11
+         1  4  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  12
+         1  5  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  13
+         1  5  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  14
+         1  6  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  15
+         1  6  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  16
+         1  6  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  17
+         1  6  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  18
+         1  6  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  19
+         1  6  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  20
+         1  6  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  21
+         1  6  3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1  1  22
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid
+      _ccpn_sample.name          pure_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1
+      _ccpn_sample.name          pure_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid.metabolite
+      _ccpn_substance.name               3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             OC(CC(O)=O)C1=CC(O)=CC=C1
+      _ccpn_substance.inchi              InChI=1S/C9H10O4/c10-7-3-1-2-6(4-7)8(11)5-9(12)13/h1-4,8,10-11H,5H2,(H,12,13)
+      _ccpn_substance.cas_number         3247-75-4
+      _ccpn_substance.empirical_formula  C9H10O4
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     182.1733
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            '3-(3-Hydroxyphenyl)-3-hydroxypropanoic acid (HPHPA) is an organic acid detected in human urine. It is relatively abundant in adult human urine and it is normally relatively benign. It is thought that the presence of this acid is from nutritional sources (i.e. dietary phenylalanine or polyphenols). However, there has been a considerable degree of ambiguity in the origin and/or significance of this compound (PMID:11978597). Recently, it has been reported that HPHPA is actually an abnormal phenylalanine metabolite arising from bacterial metabolism in the gastrointestinal tract. Specifically, HPHPA appears to arise from the action of the anaerobic bacteria Clostridia sp. (PMID:20423563; PMID:24063620). Elevated levels of HPHPA have been reported in the urine of children with autism as well as in adult patients with schizophrenia. It has been proposed that HPHPA may be a bacterial metabolite of m-tyrosine, a tyrosine analog that causes symptoms of autism in experimental animals. Under certain conditions, HPHPA can act as a neurotoxin and a metabotoxin. A neurotoxin causes damage to nerve cells and nerve tissues. A metabotoxin is an endogenously produced metabolite that causes adverse health effects at chronically high levels. Chronically high levels of HPHPA are associated with autism and schizophrenia. The mechanism by which HPHPA exerts its toxic effects is not clear.  It may function as a catecholamine analog and disrupt catecholamine signalling, especially in younger individuals. Alternately, HPHPA may function as an amino acid analog to tyrosine and phenylalanine.  High plasma concentrations of phenylalanine (and possibly HPHPA) are known to influence the blood-brain barrier transport of large neutral amino acids. This altered transport is believed to interfere with the function of different cerebral enzyme systems in the developing brain. Studies have shown that higher levels of HPHPA are associated with overgrowth of Clostridia in the gut, including Clostridium difficile, Clostridium sporogenes, Clostridium botulinum, Clostridium calortolerans, Clostridium mangenoyi, Clostridium ghoni, Clostridium bifermentans, Clostridium sordelli. (PMID:20423563; PMID:24063620)'
+      _ccpn_substance.hmdb_accession     HMDB0002643
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '3-hydroxy-3-(3-hydroxyphenyl)propanoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '(3-Hydroxyphenyl)hydracrylic acid'
+         "3'-Hydroxyphenylhydracrylic acid"
+         '3-(m-Hydroxyphenyl)hydracrylic acid'
+         '3-Hydroxyphenyl-hydracrylic acid'
+         'b-(m-Hydroxyphenyl)hydracrylic acid'
+         'beta-(m-Hydroxyphenyl)hydracrylic acid'
+         HPHPA
+         (3-Hydroxyphenyl)hydracrylate
+         3'-Hydroxyphenylhydracrylate
+         3-(3-Hydroxyphenyl)-3-hydroxypropionate
+         3-(3-Hydroxyphenyl)hydracrylate
+         3-(m-Hydroxyphenyl)hydracrylate
+         3-Hydroxy-3-(3-hydroxyphenyl)propionate
+         3-Hydroxyphenyl-hydracrylate
+         b-(m-Hydroxyphenyl)hydracrylate
+         beta-(m-Hydroxyphenyl)hydracrylate
+         Β-(m-hydroxyphenyl)hydracrylate
+         'Β-(m-hydroxyphenyl)hydracrylic acid'
+         3-(3-Hydroxyphenyl)-3-hydroxypropanoate
+         'HPHPA CPD'
+         'beta-(Meta-hydroxyphenyl)hydracrylic acid'
+         MHPHA
+         "3-Hydroxy-3-(3'-hydroxyphenyl)propanoic acid"
+         '3-Hydroxy-3-(3-hydroxyphenyl)propanoic acid'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                                      
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:43:41 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:43:41 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:43:41 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:43:41 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:3-(3-hydroxyphenyl)-3-hydroxypropanoic_acid_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

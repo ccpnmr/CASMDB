@@ -1,0 +1,1495 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:41:53.209173
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:41:53.209173-322394238
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_progesterone`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_progesterone`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               progesterone
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#A9A9A9'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#DC143C'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#A9A9A9'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_progesterone
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-934.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.3625540695
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1    1    .  .  0.2337  .  5.743612808   .  .  .  .  .  1  .  .  .  1
+         2    2    .  .  0.0628  .  2.561497658   .  .  .  .  .  1  .  .  .  1
+         3    3    .  .  0.1224  .  2.543291278   .  .  .  .  .  1  .  .  .  1
+         4    4    .  .  0.0607  .  2.525485038   .  .  .  .  .  1  .  .  .  1
+         5    5    .  .  0.0788  .  2.44125552    .  .  .  .  .  1  .  .  .  1
+         6    6    .  .  0.06    .  2.435653557   .  .  .  .  .  1  .  .  .  1
+         7    7    .  .  0.0838  .  2.431252015   .  .  .  .  .  1  .  .  .  1
+         8    8    .  .  0.1113  .  2.412245354   .  .  .  .  .  1  .  .  .  1
+         9    9    .  .  0.1161  .  2.402441918   .  .  .  .  .  1  .  .  .  1
+         10   10   .  .  0.0756  .  2.381034416   .  .  .  .  .  1  .  .  .  1
+         11   11   .  .  0.121   .  2.372431401   .  .  .  .  .  1  .  .  .  1
+         12   12   .  .  0.0738  .  2.365428947   .  .  .  .  .  1  .  .  .  1
+         13   13   .  .  0.0546  .  2.311009877   .  .  .  .  .  1  .  .  .  1
+         14   14   .  .  0.074   .  2.306208194   .  .  .  .  .  1  .  .  .  1
+         15   15   .  .  0.0767  .  2.303607283   .  .  .  .  .  1  .  .  .  1
+         16   16   .  .  0.0655  .  2.2988056     .  .  .  .  .  1  .  .  .  1
+         17   17   .  .  0.0363  .  2.28199971    .  .  .  .  .  1  .  .  .  1
+         18   18   .  .  0.0463  .  2.277198028   .  .  .  .  .  1  .  .  .  1
+         19   19   .  .  0.0461  .  2.274397046   .  .  .  .  .  1  .  .  .  1
+         20   20   .  .  0.0373  .  2.269795433   .  .  .  .  .  1  .  .  .  1
+         21   21   .  .  0.0579  .  2.21077475    .  .  .  .  .  1  .  .  .  1
+         22   22   .  .  0.0612  .  2.206773348   .  .  .  .  .  1  .  .  .  1
+         23   23   .  .  0.0328  .  2.1923683     .  .  .  .  .  1  .  .  .  1
+         24   24   .  .  0.0595  .  2.187366547   .  .  .  .  .  1  .  .  .  1
+         25   25   .  .  0.0555  .  2.184965705   .  .  .  .  .  1  .  .  .  1
+         26   26   .  .  0.0264  .  2.165558904   .  .  .  .  .  1  .  .  .  1
+         27   27   .  .  0.0256  .  2.160357082   .  .  .  .  .  1  .  .  .  1
+         28   28   .  .  1       .  2.133347616   .  .  .  .  .  1  .  .  .  1
+         29   29   .  .  0.0734  .  2.091733033   .  .  .  .  .  1  .  .  .  1
+         30   30   .  .  0.0753  .  2.08713142    .  .  .  .  .  1  .  .  .  1
+         31   31   .  .  0.0679  .  2.075527354   .  .  .  .  .  1  .  .  .  1
+         32   32   .  .  0.0896  .  2.06912511    .  .  .  .  .  1  .  .  .  1
+         33   33   .  .  0.0683  .  2.061722516   .  .  .  .  .  1  .  .  .  1
+         34   34   .  .  0.0506  .  2.05171901    .  .  .  .  .  1  .  .  .  1
+         35   35   .  .  0.0498  .  2.041115294   .  .  .  .  .  1  .  .  .  1
+         36   36   .  .  0.0589  .  2.03451298    .  .  .  .  .  1  .  .  .  1
+         37   37   .  .  0.0573  .  2.031511929   .  .  .  .  .  1  .  .  .  1
+         38   38   .  .  0.0443  .  2.024909615   .  .  .  .  .  1  .  .  .  1
+         39   39   .  .  0.0219  .  1.895464252   .  .  .  .  .  1  .  .  .  1
+         40   40   .  .  0.0384  .  1.889062008   .  .  .  .  .  1  .  .  .  1
+         41   41   .  .  0.0465  .  1.885060606   .  .  .  .  .  1  .  .  .  1
+         42   42   .  .  0.041   .  1.880458993   .  .  .  .  .  1  .  .  .  1
+         43   43   .  .  0.0353  .  1.873056399   .  .  .  .  .  1  .  .  .  1
+         44   44   .  .  0.0354  .  1.871255768   .  .  .  .  .  1  .  .  .  1
+         45   45   .  .  0.043   .  1.863653104   .  .  .  .  .  1  .  .  .  1
+         46   46   .  .  0.05    .  1.859251561   .  .  .  .  .  1  .  .  .  1
+         47   47   .  .  0.0421  .  1.855050089   .  .  .  .  .  1  .  .  .  1
+         48   48   .  .  0.0468  .  1.755815313   .  .  .  .  .  1  .  .  .  1
+         49   49   .  .  0.0586  .  1.745211597   .  .  .  .  .  1  .  .  .  1
+         50   50   .  .  0.0585  .  1.744011176   .  .  .  .  .  1  .  .  .  1
+         51   51   .  .  0.0489  .  1.737408862   .  .  .  .  .  1  .  .  .  1
+         52   52   .  .  0.0942  .  1.727805497   .  .  .  .  .  1  .  .  .  1
+         53   53   .  .  0.0901  .  1.724604375   .  .  .  .  .  1  .  .  .  1
+         54   54   .  .  0.1343  .  1.718602272   .  .  .  .  .  1  .  .  .  1
+         55   55   .  .  0.0885  .  1.710599467   .  .  .  .  .  1  .  .  .  1
+         56   56   .  .  0.0813  .  1.703797083   .  .  .  .  .  1  .  .  .  1
+         57   57   .  .  0.0755  .  1.692593157   .  .  .  .  .  1  .  .  .  1
+         58   58   .  .  0.044   .  1.683790072   .  .  .  .  .  1  .  .  .  1
+         59   59   .  .  0.0451  .  1.677187758   .  .  .  .  .  1  .  .  .  1
+         60   60   .  .  0.0519  .  1.665183552   .  .  .  .  .  1  .  .  .  1
+         61   61   .  .  0.0379  .  1.660581939   .  .  .  .  .  1  .  .  .  1
+         62   62   .  .  0.0378  .  1.658981378   .  .  .  .  .  1  .  .  .  1
+         63   63   .  .  0.0513  .  1.652379064   .  .  .  .  .  1  .  .  .  1
+         64   64   .  .  0.1161  .  1.643375909   .  .  .  .  .  1  .  .  .  1
+         65   65   .  .  0.0744  .  1.635573175   .  .  .  .  .  1  .  .  .  1
+         66   66   .  .  0.0228  .  1.605762728   .  .  .  .  .  1  .  .  .  1
+         67   67   .  .  0.0214  .  1.599360484   .  .  .  .  .  1  .  .  .  1
+         68   68   .  .  0.0468  .  1.583755015   .  .  .  .  .  1  .  .  .  1
+         69   69   .  .  0.0502  .  1.577352772   .  .  .  .  .  1  .  .  .  1
+         70   70   .  .  0.0528  .  1.561347163   .  .  .  .  .  1  .  .  .  1
+         71   71   .  .  0.0528  .  1.554944919   .  .  .  .  .  1  .  .  .  1
+         72   72   .  .  0.0219  .  1.539739591   .  .  .  .  .  1  .  .  .  1
+         73   73   .  .  0.0214  .  1.532737137   .  .  .  .  .  1  .  .  .  1
+         74   74   .  .  0.0428  .  1.48572066    .  .  .  .  .  1  .  .  .  1
+         75   75   .  .  0.0395  .  1.480318767   .  .  .  .  .  1  .  .  .  1
+         76   76   .  .  0.1737  .  1.461712246   .  .  .  .  .  1  .  .  .  1
+         77   77   .  .  0.1324  .  1.443906006   .  .  .  .  .  1  .  .  .  1
+         78   78   .  .  0.0174  .  1.320062606   .  .  .  .  .  1  .  .  .  1
+         79   79   .  .  0.016   .  1.307458189   .  .  .  .  .  1  .  .  .  1
+         80   80   .  .  0.0371  .  1.295053842   .  .  .  .  .  1  .  .  .  1
+         81   81   .  .  0.044   .  1.283449776   .  .  .  .  .  1  .  .  .  1
+         82   82   .  .  0.0356  .  1.270845359   .  .  .  .  .  1  .  .  .  1
+         83   83   .  .  0.0518  .  1.259441362   .  .  .  .  .  1  .  .  .  1
+         84   84   .  .  0.0309  .  1.248237436   .  .  .  .  .  1  .  .  .  1
+         85   85   .  .  0.014   .  1.240434701   .  .  .  .  .  1  .  .  .  1
+         86   86   .  .  0.0081  .  1.226229723   .  .  .  .  .  1  .  .  .  1
+         87   87   .  .  0.8088  .  1.196819417   .  .  .  .  .  1  .  .  .  1
+         88   88   .  .  0.0452  .  1.172010723   .  .  .  .  .  1  .  .  .  1
+         89   89   .  .  0.0303  .  1.161006866   .  .  .  .  .  1  .  .  .  1
+         90   90   .  .  0.0236  .  1.147202029   .  .  .  .  .  1  .  .  .  1
+         91   91   .  .  0.0178  .  1.111189408   .  .  .  .  .  1  .  .  .  1
+         92   92   .  .  0.0202  .  1.102786464   .  .  .  .  .  1  .  .  .  1
+         93   93   .  .  0.0393  .  1.084980223   .  .  .  .  .  1  .  .  .  1
+         94   94   .  .  0.0416  .  1.077177489   .  .  .  .  .  1  .  .  .  1
+         95   95   .  .  0.0369  .  1.059971459   .  .  .  .  .  1  .  .  .  1
+         96   96   .  .  0.0389  .  1.052168725   .  .  .  .  .  1  .  .  .  1
+         97   97   .  .  0.0176  .  1.034562555   .  .  .  .  .  1  .  .  .  1
+         98   98   .  .  0.0178  .  1.02595954    .  .  .  .  .  1  .  .  .  1
+         99   99   .  .  0.0236  .  1.018156806   .  .  .  .  .  1  .  .  .  1
+         100  100  .  .  0.0353  .  1.010354071   .  .  .  .  .  1  .  .  .  1
+         101  101  .  .  0.0435  .  0.9937482519  .  .  .  .  .  1  .  .  .  1
+         102  102  .  .  0.0509  .  0.9879462186  .  .  .  .  .  1  .  .  .  1
+         103  103  .  .  0.025   .  0.9729409601  .  .  .  .  .  1  .  .  .  1
+         104  104  .  .  0.0235  .  0.9649381556  .  .  .  .  .  1  .  .  .  1
+         105  105  .  .  0.7362  .  0.6782376835  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.2337  .  .  .  0  1  1  '(5.743612807593589, 0.2337)'                 ()  ()  ()  ()  .  .
+         1  2   0.2459  .  .  .  0  1  1  '(2.543424658120897, 0.08196666666666666)'    ()  ()  ()  ()  .  .
+         1  3   0.45    .  .  .  0  1  1  '(2.4245696729170825, 0.09)'                  ()  ()  ()  ()  .  .
+         1  4   0.2704  .  .  .  0  1  1  '(2.3729649217383666, 0.09013333333333333)'   ()  ()  ()  ()  .  .
+         1  5   0.4368  .  .  .  0  1  1  '(2.290377646291292, 0.054599999999999996)'   ()  ()  ()  ()  .  .
+         1  6   0.3189  .  .  .  0  1  1  '(2.1868806622355943, 0.04555714285714286)'   ()  ()  ()  ()  .  .
+         1  7   1       .  .  .  0  1  1  '(2.13334761625228, 1.0)'                     ()  ()  ()  ()  .  .
+         1  8   0.4251  .  .  .  0  1  1  '(2.0728264070319553, 0.07085000000000001)'   ()  ()  ()  ()  .  .
+         1  9   0.2103  .  .  .  0  1  1  '(2.0330124545200725, 0.052575)'              ()  ()  ()  ()  .  .
+         1  10  0.3536  .  .  .  0  1  1  '(1.874701420006745, 0.03928888888888888)'    ()  ()  ()  ()  .  .
+         1  11  0.7012  .  .  .  0  1  1  '(1.72976173805394, 0.07791111111111111)'     ()  ()  ()  ()  .  .
+         1  12  0.534   .  .  .  0  1  1  '(1.6632940004712855, 0.059333333333333335)'  ()  ()  ()  ()  .  .
+         1  13  0.2901  .  .  .  0  1  1  '(1.5693749761169375, 0.036262499999999996)'  ()  ()  ()  ()  .  .
+         1  14  0.3884  .  .  .  0  1  1  '(1.4679144199984049, 0.09709999999999999)'   ()  ()  ()  ()  .  .
+         1  15  0.2549  .  .  .  0  1  1  '(1.272356999424963, 0.02832222222222223)'    ()  ()  ()  ()  .  .
+         1  16  0.8088  .  .  .  0  1  1  '(1.1968194167139803, 0.8088)'                ()  ()  ()  ()  .  .
+         1  17  0.0991  .  .  .  0  1  1  '(1.1600732059366756, 0.03303333333333333)'   ()  ()  ()  ()  .  .
+         1  18  0.2537  .  .  .  0  1  1  '(1.0629947410458946, 0.02818888888888889)'   ()  ()  ()  ()  .  .
+         1  19  0.1782  .  .  .  0  1  1  '(0.9859855315028124, 0.03563999999999999)'   ()  ()  ()  ()  .  .
+         1  20  0.7362  .  .  .  0  1  1  '(0.6782376834938759, 0.7362)'                ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   progesterone  1  1
+         1  2   progesterone  1  2
+         1  2   progesterone  1  3
+         1  2   progesterone  1  4
+         1  3   progesterone  1  5
+         1  3   progesterone  1  6
+         1  3   progesterone  1  7
+         1  3   progesterone  1  8
+         1  3   progesterone  1  9
+         1  4   progesterone  1  10
+         1  4   progesterone  1  11
+         1  4   progesterone  1  12
+         1  5   progesterone  1  13
+         1  5   progesterone  1  14
+         1  5   progesterone  1  15
+         1  5   progesterone  1  16
+         1  5   progesterone  1  17
+         1  5   progesterone  1  18
+         1  5   progesterone  1  19
+         1  5   progesterone  1  20
+         1  6   progesterone  1  21
+         1  6   progesterone  1  22
+         1  6   progesterone  1  23
+         1  6   progesterone  1  24
+         1  6   progesterone  1  25
+         1  6   progesterone  1  26
+         1  6   progesterone  1  27
+         1  7   progesterone  1  28
+         1  8   progesterone  1  29
+         1  8   progesterone  1  30
+         1  8   progesterone  1  31
+         1  8   progesterone  1  32
+         1  8   progesterone  1  33
+         1  8   progesterone  1  34
+         1  9   progesterone  1  35
+         1  9   progesterone  1  36
+         1  9   progesterone  1  37
+         1  9   progesterone  1  38
+         1  10  progesterone  1  39
+         1  10  progesterone  1  40
+         1  10  progesterone  1  41
+         1  10  progesterone  1  42
+         1  10  progesterone  1  43
+         1  10  progesterone  1  44
+         1  10  progesterone  1  45
+         1  10  progesterone  1  46
+         1  10  progesterone  1  47
+         1  11  progesterone  1  48
+         1  11  progesterone  1  49
+         1  11  progesterone  1  50
+         1  11  progesterone  1  51
+         1  11  progesterone  1  52
+         1  11  progesterone  1  53
+         1  11  progesterone  1  54
+         1  11  progesterone  1  55
+         1  11  progesterone  1  56
+         1  12  progesterone  1  57
+         1  12  progesterone  1  58
+         1  12  progesterone  1  59
+         1  12  progesterone  1  60
+         1  12  progesterone  1  61
+         1  12  progesterone  1  62
+         1  12  progesterone  1  63
+         1  12  progesterone  1  64
+         1  12  progesterone  1  65
+         1  13  progesterone  1  66
+         1  13  progesterone  1  67
+         1  13  progesterone  1  68
+         1  13  progesterone  1  69
+         1  13  progesterone  1  70
+         1  13  progesterone  1  71
+         1  13  progesterone  1  72
+         1  13  progesterone  1  73
+         1  14  progesterone  1  74
+         1  14  progesterone  1  75
+         1  14  progesterone  1  76
+         1  14  progesterone  1  77
+         1  15  progesterone  1  78
+         1  15  progesterone  1  79
+         1  15  progesterone  1  80
+         1  15  progesterone  1  81
+         1  15  progesterone  1  82
+         1  15  progesterone  1  83
+         1  15  progesterone  1  84
+         1  15  progesterone  1  85
+         1  15  progesterone  1  86
+         1  16  progesterone  1  87
+         1  17  progesterone  1  88
+         1  17  progesterone  1  89
+         1  17  progesterone  1  90
+         1  18  progesterone  1  91
+         1  18  progesterone  1  92
+         1  18  progesterone  1  93
+         1  18  progesterone  1  94
+         1  18  progesterone  1  95
+         1  18  progesterone  1  96
+         1  18  progesterone  1  97
+         1  18  progesterone  1  98
+         1  18  progesterone  1  99
+         1  19  progesterone  1  100
+         1  19  progesterone  1  101
+         1  19  progesterone  1  102
+         1  19  progesterone  1  103
+         1  19  progesterone  1  104
+         1  20  progesterone  1  105
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_progesterone_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_progesterone_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               progesterone_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FF7F50'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#B22222'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FF7F50'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_progesterone_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  400  34.01937703  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.06644409576  -18.98615498  15.03322205  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  106   .  5.739  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  110   .  5.737  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  110   .  5.735  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  39    .  2.567  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  78    .  2.545  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  36    .  2.522  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  32    .  2.445  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  54    .  2.439  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  39    .  2.433  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  50    .  2.426  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  33    .  2.414  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  34    .  2.41   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  77    .  2.403  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  38    .  2.396  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  55    .  2.39   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  53    .  2.38   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  48    .  2.377  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  48    .  2.376  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  48    .  2.371  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  70    .  2.367  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  43    .  2.362  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  46    .  2.359  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  42    .  2.357  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  38    .  2.312  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  43    .  2.305  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  44    .  2.301  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  40    .  2.295  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  40    .  2.207  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  40    .  2.202  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  45    .  2.179  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  39    .  2.175  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  31    .  2.152  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  33    .  2.144  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  1000  .  2.13   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  42    .  2.09   .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  45    .  2.083  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  56    .  2.07   .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  67    .  2.063  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  47    .  2.059  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  32    .  2.051  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  39    .  2.038  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  42    .  2.03   .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  37    .  2.025  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  30    .  1.892  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  31    .  1.884  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  31    .  1.851  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  34    .  1.757  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  36    .  1.745  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  36    .  1.741  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  65    .  1.724  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  54    .  1.719  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  84    .  1.71   .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  35    .  1.702  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  55    .  1.696  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  57    .  1.687  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  47    .  1.675  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  36    .  1.666  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  34    .  1.662  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  52    .  1.651  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  33    .  1.648  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  38    .  1.645  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  32    .  1.639  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  46    .  1.632  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  39    .  1.628  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  33    .  1.585  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  30    .  1.576  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  36    .  1.556  .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  32    .  1.547  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  32    .  1.486  .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  33    .  1.48   .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  97    .  1.459  .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  30    .  1.449  .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  70    .  1.437  .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  44    .  1.25   .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  47    .  1.211  .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  622   .  1.193  .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  40    .  1.18   .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  36    .  1.168  .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  30    .  1.163  .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  31    .  1.021  .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  35    .  1.01   .  .  .  .  .  1  .  .  .  1
+         82  82  .  .  30    .  0.991  .  .  .  .  .  1  .  .  .  1
+         83  83  .  .  33    .  0.982  .  .  .  .  .  1  .  .  .  1
+         84  84  .  .  673   .  0.67   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  6008  .  .  .  0  1  1  '(2.021773809523811, 71.52380952380952)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  progesterone_1  1  1
+         1  1  progesterone_1  1  2
+         1  1  progesterone_1  1  3
+         1  1  progesterone_1  1  4
+         1  1  progesterone_1  1  5
+         1  1  progesterone_1  1  6
+         1  1  progesterone_1  1  7
+         1  1  progesterone_1  1  8
+         1  1  progesterone_1  1  9
+         1  1  progesterone_1  1  10
+         1  1  progesterone_1  1  11
+         1  1  progesterone_1  1  12
+         1  1  progesterone_1  1  13
+         1  1  progesterone_1  1  14
+         1  1  progesterone_1  1  15
+         1  1  progesterone_1  1  16
+         1  1  progesterone_1  1  17
+         1  1  progesterone_1  1  18
+         1  1  progesterone_1  1  19
+         1  1  progesterone_1  1  20
+         1  1  progesterone_1  1  21
+         1  1  progesterone_1  1  22
+         1  1  progesterone_1  1  23
+         1  1  progesterone_1  1  24
+         1  1  progesterone_1  1  25
+         1  1  progesterone_1  1  26
+         1  1  progesterone_1  1  27
+         1  1  progesterone_1  1  28
+         1  1  progesterone_1  1  29
+         1  1  progesterone_1  1  30
+         1  1  progesterone_1  1  31
+         1  1  progesterone_1  1  32
+         1  1  progesterone_1  1  33
+         1  1  progesterone_1  1  34
+         1  1  progesterone_1  1  35
+         1  1  progesterone_1  1  36
+         1  1  progesterone_1  1  37
+         1  1  progesterone_1  1  38
+         1  1  progesterone_1  1  39
+         1  1  progesterone_1  1  40
+         1  1  progesterone_1  1  41
+         1  1  progesterone_1  1  42
+         1  1  progesterone_1  1  43
+         1  1  progesterone_1  1  44
+         1  1  progesterone_1  1  45
+         1  1  progesterone_1  1  46
+         1  1  progesterone_1  1  47
+         1  1  progesterone_1  1  48
+         1  1  progesterone_1  1  49
+         1  1  progesterone_1  1  50
+         1  1  progesterone_1  1  51
+         1  1  progesterone_1  1  52
+         1  1  progesterone_1  1  53
+         1  1  progesterone_1  1  54
+         1  1  progesterone_1  1  55
+         1  1  progesterone_1  1  56
+         1  1  progesterone_1  1  57
+         1  1  progesterone_1  1  58
+         1  1  progesterone_1  1  59
+         1  1  progesterone_1  1  60
+         1  1  progesterone_1  1  61
+         1  1  progesterone_1  1  62
+         1  1  progesterone_1  1  63
+         1  1  progesterone_1  1  64
+         1  1  progesterone_1  1  65
+         1  1  progesterone_1  1  66
+         1  1  progesterone_1  1  67
+         1  1  progesterone_1  1  68
+         1  1  progesterone_1  1  69
+         1  1  progesterone_1  1  70
+         1  1  progesterone_1  1  71
+         1  1  progesterone_1  1  72
+         1  1  progesterone_1  1  73
+         1  1  progesterone_1  1  74
+         1  1  progesterone_1  1  75
+         1  1  progesterone_1  1  76
+         1  1  progesterone_1  1  77
+         1  1  progesterone_1  1  78
+         1  1  progesterone_1  1  79
+         1  1  progesterone_1  1  80
+         1  1  progesterone_1  1  81
+         1  1  progesterone_1  1  82
+         1  1  progesterone_1  1  83
+         1  1  progesterone_1  1  84
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_progesterone_2`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_progesterone_2`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               progesterone_2
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FFA500'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#8B4513'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FFA500'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_progesterone_2
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-3078.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8209633717
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  16.338   .  5.735  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  6.096    .  2.559  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  12.417   .  2.541  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  6.269    .  2.522  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  2.687    .  2.468  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  2.999    .  2.457  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  8.606    .  2.434  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  8.963    .  2.425  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  11.937   .  2.406  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  12.156   .  2.395  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  9.94     .  2.371  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  11.255   .  2.365  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  7.633    .  2.356  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  3.525    .  2.338  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  4.469    .  2.33   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  3.076    .  2.323  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  6.672    .  2.304  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  8.614    .  2.297  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  7.2      .  2.292  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  4.753    .  2.275  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  5.589    .  2.271  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  4.334    .  2.263  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  3.313    .  2.221  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  6.552    .  2.203  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  6.522    .  2.198  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  6.644    .  2.179  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  3.224    .  2.157  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  3.132    .  2.152  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  97.521   .  2.128  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  8.476    .  2.084  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  9.009    .  2.079  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  11.971   .  2.063  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  9.198    .  2.056  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  6.353    .  2.046  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  6.885    .  2.036  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  7.495    .  2.029  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  5.605    .  2.02   .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  4.727    .  1.883  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  5.683    .  1.879  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  4.974    .  1.874  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  4.619    .  1.865  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  9.117    .  1.849  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  5.869    .  1.749  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  7.509    .  1.736  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  6.054    .  1.73   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  11.736   .  1.72   .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  15.234   .  1.711  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  10.705   .  1.702  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  9.555    .  1.693  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  9.987    .  1.684  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  5.926    .  1.674  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  6.103    .  1.668  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  7.661    .  1.655  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  6.907    .  1.648  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  7.913    .  1.637  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  8.782    .  1.63   .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  3.016    .  1.6    .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  2.833    .  1.594  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  5.899    .  1.578  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  5.894    .  1.571  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  6.607    .  1.556  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  6.179    .  1.549  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  3.033    .  1.534  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  2.77     .  1.527  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  5.379    .  1.479  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  5.258    .  1.475  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  21.554   .  1.456  .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  15.616   .  1.439  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  2.189    .  1.312  .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  2.263    .  1.3    .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  4.985    .  1.288  .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  5.815    .  1.276  .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  5.081    .  1.263  .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  7.297    .  1.252  .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  4.307    .  1.241  .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  102.501  .  1.191  .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  7.152    .  1.168  .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  4.682    .  1.157  .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  3.749    .  1.142  .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  2.605    .  1.104  .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  2.757    .  1.096  .  .  .  .  .  1  .  .  .  1
+         82  82  .  .  5.452    .  1.079  .  .  .  .  .  1  .  .  .  1
+         83  83  .  .  5.426    .  1.072  .  .  .  .  .  1  .  .  .  1
+         84  84  .  .  5.229    .  1.053  .  .  .  .  .  1  .  .  .  1
+         85  85  .  .  5.143    .  1.045  .  .  .  .  .  1  .  .  .  1
+         86  86  .  .  2.741    .  1.028  .  .  .  .  .  1  .  .  .  1
+         87  87  .  .  2.691    .  1.019  .  .  .  .  .  1  .  .  .  1
+         88  88  .  .  3.327    .  1.012  .  .  .  .  .  1  .  .  .  1
+         89  89  .  .  4.632    .  1.004  .  .  .  .  .  1  .  .  .  1
+         90  90  .  .  5.806    .  0.988  .  .  .  .  .  1  .  .  .  1
+         91  91  .  .  6.416    .  0.981  .  .  .  .  .  1  .  .  .  1
+         92  92  .  .  3.561    .  0.967  .  .  .  .  .  1  .  .  .  1
+         93  93  .  .  3.109    .  0.96   .  .  .  .  .  1  .  .  .  1
+         94  94  .  .  97.918   .  0.67   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  897.361  .  .  .  0  1  1  '(1.7807553191489358, 9.546393617021279)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  progesterone_2  1  1
+         1  1  progesterone_2  1  2
+         1  1  progesterone_2  1  3
+         1  1  progesterone_2  1  4
+         1  1  progesterone_2  1  5
+         1  1  progesterone_2  1  6
+         1  1  progesterone_2  1  7
+         1  1  progesterone_2  1  8
+         1  1  progesterone_2  1  9
+         1  1  progesterone_2  1  10
+         1  1  progesterone_2  1  11
+         1  1  progesterone_2  1  12
+         1  1  progesterone_2  1  13
+         1  1  progesterone_2  1  14
+         1  1  progesterone_2  1  15
+         1  1  progesterone_2  1  16
+         1  1  progesterone_2  1  17
+         1  1  progesterone_2  1  18
+         1  1  progesterone_2  1  19
+         1  1  progesterone_2  1  20
+         1  1  progesterone_2  1  21
+         1  1  progesterone_2  1  22
+         1  1  progesterone_2  1  23
+         1  1  progesterone_2  1  24
+         1  1  progesterone_2  1  25
+         1  1  progesterone_2  1  26
+         1  1  progesterone_2  1  27
+         1  1  progesterone_2  1  28
+         1  1  progesterone_2  1  29
+         1  1  progesterone_2  1  30
+         1  1  progesterone_2  1  31
+         1  1  progesterone_2  1  32
+         1  1  progesterone_2  1  33
+         1  1  progesterone_2  1  34
+         1  1  progesterone_2  1  35
+         1  1  progesterone_2  1  36
+         1  1  progesterone_2  1  37
+         1  1  progesterone_2  1  38
+         1  1  progesterone_2  1  39
+         1  1  progesterone_2  1  40
+         1  1  progesterone_2  1  41
+         1  1  progesterone_2  1  42
+         1  1  progesterone_2  1  43
+         1  1  progesterone_2  1  44
+         1  1  progesterone_2  1  45
+         1  1  progesterone_2  1  46
+         1  1  progesterone_2  1  47
+         1  1  progesterone_2  1  48
+         1  1  progesterone_2  1  49
+         1  1  progesterone_2  1  50
+         1  1  progesterone_2  1  51
+         1  1  progesterone_2  1  52
+         1  1  progesterone_2  1  53
+         1  1  progesterone_2  1  54
+         1  1  progesterone_2  1  55
+         1  1  progesterone_2  1  56
+         1  1  progesterone_2  1  57
+         1  1  progesterone_2  1  58
+         1  1  progesterone_2  1  59
+         1  1  progesterone_2  1  60
+         1  1  progesterone_2  1  61
+         1  1  progesterone_2  1  62
+         1  1  progesterone_2  1  63
+         1  1  progesterone_2  1  64
+         1  1  progesterone_2  1  65
+         1  1  progesterone_2  1  66
+         1  1  progesterone_2  1  67
+         1  1  progesterone_2  1  68
+         1  1  progesterone_2  1  69
+         1  1  progesterone_2  1  70
+         1  1  progesterone_2  1  71
+         1  1  progesterone_2  1  72
+         1  1  progesterone_2  1  73
+         1  1  progesterone_2  1  74
+         1  1  progesterone_2  1  75
+         1  1  progesterone_2  1  76
+         1  1  progesterone_2  1  77
+         1  1  progesterone_2  1  78
+         1  1  progesterone_2  1  79
+         1  1  progesterone_2  1  80
+         1  1  progesterone_2  1  81
+         1  1  progesterone_2  1  82
+         1  1  progesterone_2  1  83
+         1  1  progesterone_2  1  84
+         1  1  progesterone_2  1  85
+         1  1  progesterone_2  1  86
+         1  1  progesterone_2  1  87
+         1  1  progesterone_2  1  88
+         1  1  progesterone_2  1  89
+         1  1  progesterone_2  1  90
+         1  1  progesterone_2  1  91
+         1  1  progesterone_2  1  92
+         1  1  progesterone_2  1  93
+         1  1  progesterone_2  1  94
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_progesterone
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_progesterone
+      _ccpn_sample.name          pure_progesterone
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        44
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         progesterone  metabolite  Compound  44  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_progesterone_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_progesterone_1
+      _ccpn_sample.name          pure_progesterone_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         progesterone  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_progesterone_2
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_progesterone_2
+      _ccpn_sample.name          pure_progesterone_2
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        1
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         progesterone  metabolite  Compound  1  .  mol/mol  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_progesterone.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_progesterone.metabolite
+      _ccpn_substance.name               progesterone
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]12CC[C@H](C(C)=O)[C@@]1(C)CC[C@@]1([H])[C@@]2([H])CCC2=CC(=O)CC[C@]12C'
+      _ccpn_substance.inchi              InChI=1S/C21H30O2/c1-13(22)17-6-7-18-16-5-4-14-12-15(23)8-10-20(14,2)19(16)9-11-21(17,18)3/h12,16-19H,4-11H2,1-3H3/t16-,17+,18-,19-,20-,21+/m0/s1
+      _ccpn_substance.cas_number         57-83-0
+      _ccpn_substance.empirical_formula  C21H30O2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     314.4617
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'The major progestational steroid that is secreted primarily by the corpus luteum and the placenta. Progesterone acts on the uterus, the mammary glands and the brain. It is required in embryo implantation, pregnancy maintenance, and the development of mammary tissue for milk production. Progesterone, converted from pregnenolone, also serves as an intermediate in the biosynthesis of gonadal steroid hormones and adrenal corticosteroids. Progesterone is a C-21 steroid hormone involved in the female menstrual cycle, pregnancy (supports gestation) and embryogenesis of humans and other species. Progesterone belongs to a class of hormones called progestagens, and is the major naturally occurring human progestagen. During implantation and gestation, progesterone appears to decrease the maternal immune response to allow for the acceptance of the pregnancy. Progesterone decreases contractility of the uterine smooth muscle. The fetus metabolizes placental progesterone in the production of adrenal mineralo- and glucosteroids. A drop in progesterone levels is possibly one step that facilitates the onset of labor. In addition progesterone inhibits lactation during pregnancy. The fall in progesterone levels following delivery is one of the triggers for milk production. Progesterone is found to be associated with pregnene hydroxylation deficiency, which is an inborn error of metabolism.'
+      _ccpn_substance.hmdb_accession     HMDB0001830
+      _ccpn_substance.bmrb_accession     bmse000482
+      _ccpn_substance.iupac_name         (1S,2R,10S,11S,14S,15S)-14-acetyl-2,15-dimethyltetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadec-6-en-5-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (S)-4-Pregnene-3,20-dione
+         (S)-Pregn-4-en-3,20-dione
+         (S)-Progesterone
+         17alpha-Progesterone
+         4-Pregnene-3,20-dione
+         Agolutin
+         Akrolutin
+         'Corpus luteum hormone'
+         Crinone
+         Delta(4)-Pregnene-3,20-dione
+         Gelbkoerperhormon
+         Luteohormone
+         Progesteron
+         Prometrium
+         17a-Progesterone
+         17Α-progesterone
+         Δ(4)-pregnene-3,20-dione
+         3,20-Pregnene-4
+         4-Pregnen-3,20-dione
+         beta-Progesterone
+         Bio-luton
+         CIDR
+         Colprosterone
+         Corlutin
+         Corlutina
+         Corluvite
+         Corporin
+         'Crinone progesterone gel'
+         Curretab
+         Cyclogest
+         Cyclogesterin
+         D4-Pregnene-3,20-dione
+         Delalutin
+         Duraprogen
+         Estima
+         Flavolutan
+         Fologenon
+         Gesterol
+         'Gesterol 100'
+         'Gesterol 50'
+         Gestiron
+         Gestone
+         Gestormone
+         Gestron
+         Glanducorpin
+         Gynlutin
+         Gynoluton
+         Gynolutone
+         Hormoflaveine
+         Hormoluton
+         'Hydroxyprogesterone caproate'
+         'Hydroxyprogesterone caproic acid'
+         Lingusorbs
+         Lipo-lutin
+         Lucorteum
+         'Lucorteum sol'
+         Lugesteron
+         'Luteal hormone'
+         'Luteocrin normale'
+         Luteodyn
+         Luteogan
+         Luteol
+         Luteopur
+         Luteosan
+         Luteostab
+         Luteovis
+         Luteum
+         Lutex
+         Lutidon
+         Lutociclina
+         'Lutocuclin m'
+         Lutocyclin
+         'Lutocyclin m'
+         Lutocylin
+         Lutocylol
+         Lutoform
+         Lutogyl
+         Lutren
+         Lutromone
+         Membrettes
+         Methylpregnone
+         MPA
+         Nalutron
+         Percutacrine
+         'Percutacrine luteinique'
+         Piaponon
+         Pranone
+         Pregn-4-en-3,20-dione
+         Pregn-4-ene-3,20-dione
+         Pregnene-3,20-dione
+         Pregnenedione
+         Primolut
+         Prochieve
+         Progeffik
+         Progekan
+         Progestan
+         Progestasert
+         Progesterol
+         Progesteronum
+         Progestin
+         Progestogel
+         Progestol
+         Progeston
+         Progestone
+         Progestosol
+         Progestron
+         Progestronol
+         Projestaject
+         Prolets
+         Prolidon
+         Prolutin
+         Proluton
+         Prolutone
+         Prontogest
+         Protormone
+         Syngesterone
+         Syngestrets
+         'Synovex S'
+         Syntolutan
+         Utrogest
+         Utrogestan
+         Vitarrine
+         'Progesterone, (13 alpha,17 alpha)-(+-)-isomer'
+         'Progesterone, (17 alpha)-isomer'
+         'Progesterone, (9 beta,10 alpha)-isomer'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:progesterone.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:progesterone_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:progesterone_2.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:progesterone.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:progesterone_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:progesterone_2.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                       
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_progesterone              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_progesterone_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_progesterone_2            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:progesterone                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:52 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:52 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:progesterone_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:52 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:52 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:progesterone_2               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:52 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:52 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:progesterone.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:progesterone_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:progesterone_2.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

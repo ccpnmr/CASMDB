@@ -1,0 +1,976 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:41:44.620128
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:41:44.620128-1869956434
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_trans-2-octenoic_acid`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_trans-2-octenoic_acid`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               trans-2-octenoic_acid
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#F08080'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#0000CD'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#F08080'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_trans-2-octenoic_acid
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-919.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.6367953613
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  599.7251279  22.68997942  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04431636606  -7.667821238  15.02215818  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.3818  .  0.8467212333  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  1       .  0.8587267333  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.3599  .  0.8703987472  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.11    .  1.269081392   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.2979  .  1.278585746   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.2498  .  1.281086892   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.4125  .  1.285088725   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.4719  .  1.290757989   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.2947  .  1.293592621   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.1472  .  1.299928857   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.126   .  1.303763947   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0532  .  1.408645329   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.1713  .  1.420650829   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.2468  .  1.432656329   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.1719  .  1.444995315   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.0494  .  1.457167558   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.1139  .  2.134477847   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.1153  .  2.13681225    .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.2937  .  2.14665009    .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.2947  .  2.148651007   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.3056  .  2.158822333   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.2873  .  2.160989993   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.1121  .  2.17066109    .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.1081  .  2.173162236   .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.1286  .  5.784149835   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.2561  .  5.786650981   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.1292  .  5.789152127   .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.1413  .  5.810161752   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.2736  .  5.812662898   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.1353  .  5.815164043   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.1062  .  6.620366256   .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.2177  .  6.63203827    .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.1107  .  6.643710284   .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.1059  .  6.64621143    .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.2052  .  6.658050187   .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.0975  .  6.669555457   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  1.7417  .  .  .  0  1  1  '(0.8586155712635737, 0.5805666666666666)'   ()  ()  ()  ()  .  .
+         1  2  2.11    .  .  .  0  1  1  '(1.2877357709584738, 0.26375)'              ()  ()  ()  ()  .  .
+         1  3  0.6926  .  .  .  0  1  1  '(1.432823071698838, 0.13852)'               ()  ()  ()  ()  .  .
+         1  4  1.6307  .  .  .  0  1  1  '(2.1537783557972747, 0.20383750000000006)'  ()  ()  ()  ()  .  .
+         1  5  1.0641  .  .  .  0  1  1  '(5.799656939349357, 0.17735)'               ()  ()  ()  ()  .  .
+         1  6  0.8432  .  .  .  0  1  1  '(6.644988647230487, 0.14053333333333334)'   ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  trans-2-octenoic_acid  1  1
+         1  1  trans-2-octenoic_acid  1  2
+         1  1  trans-2-octenoic_acid  1  3
+         1  2  trans-2-octenoic_acid  1  4
+         1  2  trans-2-octenoic_acid  1  5
+         1  2  trans-2-octenoic_acid  1  6
+         1  2  trans-2-octenoic_acid  1  7
+         1  2  trans-2-octenoic_acid  1  8
+         1  2  trans-2-octenoic_acid  1  9
+         1  2  trans-2-octenoic_acid  1  10
+         1  2  trans-2-octenoic_acid  1  11
+         1  3  trans-2-octenoic_acid  1  12
+         1  3  trans-2-octenoic_acid  1  13
+         1  3  trans-2-octenoic_acid  1  14
+         1  3  trans-2-octenoic_acid  1  15
+         1  3  trans-2-octenoic_acid  1  16
+         1  4  trans-2-octenoic_acid  1  17
+         1  4  trans-2-octenoic_acid  1  18
+         1  4  trans-2-octenoic_acid  1  19
+         1  4  trans-2-octenoic_acid  1  20
+         1  4  trans-2-octenoic_acid  1  21
+         1  4  trans-2-octenoic_acid  1  22
+         1  4  trans-2-octenoic_acid  1  23
+         1  4  trans-2-octenoic_acid  1  24
+         1  5  trans-2-octenoic_acid  1  25
+         1  5  trans-2-octenoic_acid  1  26
+         1  5  trans-2-octenoic_acid  1  27
+         1  5  trans-2-octenoic_acid  1  28
+         1  5  trans-2-octenoic_acid  1  29
+         1  5  trans-2-octenoic_acid  1  30
+         1  6  trans-2-octenoic_acid  1  31
+         1  6  trans-2-octenoic_acid  1  32
+         1  6  trans-2-octenoic_acid  1  33
+         1  6  trans-2-octenoic_acid  1  34
+         1  6  trans-2-octenoic_acid  1  35
+         1  6  trans-2-octenoic_acid  1  36
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_trans-2-octenoic_acid_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_trans-2-octenoic_acid_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               trans-2-octenoic_acid_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FF4500'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#EE82EE'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FF4500'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_trans-2-octenoic_acid_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  5.92   .  1.776356839e-15  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  40.5   .  0.844            .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  100    .  0.859            .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  38.92  .  0.872            .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  40.72  .  1.276            .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  61.19  .  1.284            .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  56.57  .  1.291            .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  37.29  .  1.298            .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  7.69   .  1.404            .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  22.18  .  1.418            .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  30.71  .  1.432            .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  20.55  .  1.447            .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  5.73   .  1.461            .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  14.01  .  2.131            .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  13.8   .  2.133            .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  37.43  .  2.146            .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  37.03  .  2.16             .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  12.84  .  2.174            .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  12.14  .  2.177            .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  20.67  .  5.784            .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  21.75  .  5.815            .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  10.09  .  6.617            .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  20.73  .  6.631            .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  12.44  .  6.645            .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  11.39  .  6.648            .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  18.7   .  6.662            .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  8.96   .  6.676            .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  719.95  .  .  .  0  1  1  '(2.936481481481482, 26.66481481481482)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  trans-2-octenoic_acid_1  1  1
+         1  1  trans-2-octenoic_acid_1  1  2
+         1  1  trans-2-octenoic_acid_1  1  3
+         1  1  trans-2-octenoic_acid_1  1  4
+         1  1  trans-2-octenoic_acid_1  1  5
+         1  1  trans-2-octenoic_acid_1  1  6
+         1  1  trans-2-octenoic_acid_1  1  7
+         1  1  trans-2-octenoic_acid_1  1  8
+         1  1  trans-2-octenoic_acid_1  1  9
+         1  1  trans-2-octenoic_acid_1  1  10
+         1  1  trans-2-octenoic_acid_1  1  11
+         1  1  trans-2-octenoic_acid_1  1  12
+         1  1  trans-2-octenoic_acid_1  1  13
+         1  1  trans-2-octenoic_acid_1  1  14
+         1  1  trans-2-octenoic_acid_1  1  15
+         1  1  trans-2-octenoic_acid_1  1  16
+         1  1  trans-2-octenoic_acid_1  1  17
+         1  1  trans-2-octenoic_acid_1  1  18
+         1  1  trans-2-octenoic_acid_1  1  19
+         1  1  trans-2-octenoic_acid_1  1  20
+         1  1  trans-2-octenoic_acid_1  1  21
+         1  1  trans-2-octenoic_acid_1  1  22
+         1  1  trans-2-octenoic_acid_1  1  23
+         1  1  trans-2-octenoic_acid_1  1  24
+         1  1  trans-2-octenoic_acid_1  1  25
+         1  1  trans-2-octenoic_acid_1  1  26
+         1  1  trans-2-octenoic_acid_1  1  27
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_trans-2-octenoic_acid_2`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_trans-2-octenoic_acid_2`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               trans-2-octenoic_acid_2
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#B8860B'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#BD9D46'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#B8860B'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_trans-2-octenoic_acid_2
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2949.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8055391014
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  7.261   .  6.671  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  14.272  .  6.656  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  11.832  .  6.64   .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  16.438  .  6.626  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  9.488   .  6.612  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  21.658  .  5.813  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  20.444  .  5.781  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  17.481  .  2.173  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  49.299  .  2.16   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  53.527  .  2.145  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  25.001  .  2.132  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  8.089   .  1.462  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  28.254  .  1.447  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  43.394  .  1.433  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  34.743  .  1.419  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  16.104  .  1.404  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  77.978  .  1.291  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  85.997  .  1.285  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  66.574  .  1.278  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  42.656  .  0.872  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  99.989  .  0.859  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  52.749  .  0.845  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  803.228  .  .  .  0  1  1  '(3.0456363636363633, 36.510363636363635)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  trans-2-octenoic_acid_2  1  1
+         1  1  trans-2-octenoic_acid_2  1  2
+         1  1  trans-2-octenoic_acid_2  1  3
+         1  1  trans-2-octenoic_acid_2  1  4
+         1  1  trans-2-octenoic_acid_2  1  5
+         1  1  trans-2-octenoic_acid_2  1  6
+         1  1  trans-2-octenoic_acid_2  1  7
+         1  1  trans-2-octenoic_acid_2  1  8
+         1  1  trans-2-octenoic_acid_2  1  9
+         1  1  trans-2-octenoic_acid_2  1  10
+         1  1  trans-2-octenoic_acid_2  1  11
+         1  1  trans-2-octenoic_acid_2  1  12
+         1  1  trans-2-octenoic_acid_2  1  13
+         1  1  trans-2-octenoic_acid_2  1  14
+         1  1  trans-2-octenoic_acid_2  1  15
+         1  1  trans-2-octenoic_acid_2  1  16
+         1  1  trans-2-octenoic_acid_2  1  17
+         1  1  trans-2-octenoic_acid_2  1  18
+         1  1  trans-2-octenoic_acid_2  1  19
+         1  1  trans-2-octenoic_acid_2  1  20
+         1  1  trans-2-octenoic_acid_2  1  21
+         1  1  trans-2-octenoic_acid_2  1  22
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_trans-2-octenoic_acid
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_trans-2-octenoic_acid
+      _ccpn_sample.name          pure_trans-2-octenoic_acid
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         trans-2-octenoic_acid  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_trans-2-octenoic_acid_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_trans-2-octenoic_acid_1
+      _ccpn_sample.name          pure_trans-2-octenoic_acid_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        50
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         trans-2-octenoic_acid  metabolite  Compound  50  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_trans-2-octenoic_acid_2
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_trans-2-octenoic_acid_2
+      _ccpn_sample.name          pure_trans-2-octenoic_acid_2
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         trans-2-octenoic_acid  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_trans-2-octenoic_acid.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_trans-2-octenoic_acid.metabolite
+      _ccpn_substance.name               trans-2-octenoic_acid
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCCCC\C=C\C(O)=O
+      _ccpn_substance.inchi              InChI=1S/C8H14O2/c1-2-3-4-5-6-7-8(9)10/h6-7H,2-5H2,1H3,(H,9,10)/b7-6+
+      _ccpn_substance.cas_number         1871-67-6
+      _ccpn_substance.empirical_formula  C8H14O2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     142.1956
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'trans-2-Octenoic acid or (2E)-oct-2-enoic acid is an olefinic fatty acid that is octanoic acid carrying a double bond at position 2 (the 2E-isomer). It has a role as an animal metabolite. It is a medium-chain fatty acid, a monounsaturated fatty acid, a straight-chain fatty acid and an olefinic fatty acid. It is a conjugate acid of a (2E)-oct-2-enoate.'
+      _ccpn_substance.hmdb_accession     HMDB0001568
+      _ccpn_substance.bmrb_accession     bmse000616
+      _ccpn_substance.iupac_name         '(2E)-oct-2-enoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '(e)-2-Octenoic acid'
+         '2-Octenoic acid'
+         'trans-alpha-Octenoic acid'
+         (e)-2-Octenoate
+         2-Octenoate
+         trans-a-Octenoate
+         'trans-a-Octenoic acid'
+         trans-alpha-Octenoate
+         trans-Α-octenoate
+         'trans-Α-octenoic acid'
+         trans-2-Octenoate
+         '(2E)-2-Octenoic acid'
+         '(2E)-Oct-2-enoic acid'
+         'trans-2-Octenoic acid'
+         (e)-Oct-2-enoate
+         '(e)-Oct-2-enoic acid'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:trans-2-octenoic_acid.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:trans-2-octenoic_acid_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:trans-2-octenoic_acid_2.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:trans-2-octenoic_acid.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:trans-2-octenoic_acid_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:trans-2-octenoic_acid_2.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_trans-2-octenoic_acid              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_trans-2-octenoic_acid_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_trans-2-octenoic_acid_2            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:trans-2-octenoic_acid                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:43 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:43 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:trans-2-octenoic_acid_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:44 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:44 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:trans-2-octenoic_acid_2               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:44 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:41:44 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:trans-2-octenoic_acid.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:trans-2-octenoic_acid_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:trans-2-octenoic_acid_2.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

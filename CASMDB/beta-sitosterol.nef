@@ -1,0 +1,915 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:39:05.519462
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:39:05.519462-667275915
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_beta-sitosterol`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_beta-sitosterol`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               beta-sitosterol
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#DEB887'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#663399'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#DEB887'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_beta-sitosterol
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-661.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.348496035
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.9602258168   .  0.68          .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.2782278194   .  0.861281992   .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.6584351543   .  0.8458901247  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.662398056    .  0.8424697098  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.5864276526   .  0.82878805    .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.2038590435   .  0.8253676351  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.572310473    .  0.8210921164  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.5632116964   .  0.8074104566  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.2016076441   .  0.8039900417  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.2087613611   .  0.8014247305  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.08982526713  .  0.7962941081  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.05882168782  .  0.7791920334  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.05113795028  .  0.7655103736  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.07112606989  .  0.9579087141  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.07785416677  .  0.9459372618  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.4629306909   .  0.9288351871  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.4287067317   .  0.9151535273  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.1769260944   .  0.9117331124  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.08550422017  .  0.9048922825  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.08927125944  .  0.8980514526  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  1              .  1.008359835   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.01511165129  .  1.386315686   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.02198064746  .  1.38032996    .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.03686252825  .  1.364082989   .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.03679457087  .  1.35980747    .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.05255973504  .  1.352111536   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.05219241704  .  1.346980914   .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.05455237866  .  1.344415603   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.05339100905  .  1.334154358   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.05409897054  .  1.331589047   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.05356367317  .  1.323893113   .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.0546960621   .  1.317052283   .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.04903661941  .  1.311066557   .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.04831667227  .  1.308501246   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.084928505    .  1.296529793   .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.1065437376   .  1.281137926   .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.08718409177  .  1.26831137    .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.09082594704  .  1.265746059   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.08008347227  .  1.262325644   .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.1174765769   .  1.253774607   .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.08373670991  .  1.248643984   .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.09686384439  .  1.234962324   .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.07407677891  .  1.220425561   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.05213613255  .  1.205888798   .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.07256104699  .  1.188786723   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.08621400957  .  1.178525478   .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.07996740693  .  1.169974441   .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.1159088341   .  1.162278507   .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.09998133563  .  1.156292781   .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  0.9602258168  .  .  .  0  1  1  '(0.6799999999999997, 0.960225816763048)'    ()  ()  ()  ()  .  .
+         1  2  4.135023806   .  .  .  0  1  1  '(0.8148926143249998, 0.3445853171420383)'   ()  ()  ()  ()  .  .
+         1  3  1.392319233   .  .  .  0  1  1  '(0.9232159339714288, 0.19890274760441154)'  ()  ()  ()  ()  .  .
+         1  4  1             .  .  .  0  1  1  '(1.008359834500002, 1.0)'                   ()  ()  ()  ()  .  .
+         1  5  1.911645365   .  .  .  0  1  1  '(1.280496598457143, 0.06827304873719944)'   ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  beta-sitosterol  1  1
+         1  2  beta-sitosterol  1  2
+         1  2  beta-sitosterol  1  3
+         1  2  beta-sitosterol  1  4
+         1  2  beta-sitosterol  1  5
+         1  2  beta-sitosterol  1  6
+         1  2  beta-sitosterol  1  7
+         1  2  beta-sitosterol  1  8
+         1  2  beta-sitosterol  1  9
+         1  2  beta-sitosterol  1  10
+         1  2  beta-sitosterol  1  11
+         1  2  beta-sitosterol  1  12
+         1  2  beta-sitosterol  1  13
+         1  3  beta-sitosterol  1  14
+         1  3  beta-sitosterol  1  15
+         1  3  beta-sitosterol  1  16
+         1  3  beta-sitosterol  1  17
+         1  3  beta-sitosterol  1  18
+         1  3  beta-sitosterol  1  19
+         1  3  beta-sitosterol  1  20
+         1  4  beta-sitosterol  1  21
+         1  5  beta-sitosterol  1  22
+         1  5  beta-sitosterol  1  23
+         1  5  beta-sitosterol  1  24
+         1  5  beta-sitosterol  1  25
+         1  5  beta-sitosterol  1  26
+         1  5  beta-sitosterol  1  27
+         1  5  beta-sitosterol  1  28
+         1  5  beta-sitosterol  1  29
+         1  5  beta-sitosterol  1  30
+         1  5  beta-sitosterol  1  31
+         1  5  beta-sitosterol  1  32
+         1  5  beta-sitosterol  1  33
+         1  5  beta-sitosterol  1  34
+         1  5  beta-sitosterol  1  35
+         1  5  beta-sitosterol  1  36
+         1  5  beta-sitosterol  1  37
+         1  5  beta-sitosterol  1  38
+         1  5  beta-sitosterol  1  39
+         1  5  beta-sitosterol  1  40
+         1  5  beta-sitosterol  1  41
+         1  5  beta-sitosterol  1  42
+         1  5  beta-sitosterol  1  43
+         1  5  beta-sitosterol  1  44
+         1  5  beta-sitosterol  1  45
+         1  5  beta-sitosterol  1  46
+         1  5  beta-sitosterol  1  47
+         1  5  beta-sitosterol  1  48
+         1  5  beta-sitosterol  1  49
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_beta-sitosterol_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_beta-sitosterol_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               beta-sitosterol_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#32CD32'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FF1493'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#32CD32'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_beta-sitosterol_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2977.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.7857390933
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  9.849   .  5.355   .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  9.748   .  5.345   .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.926   .  3.564   .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  2.128   .  3.554   .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  3.373   .  3.545   .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  4.698   .  3.532   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  6.677   .  3.523   .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  4.766   .  3.513   .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  3.663   .  3.501   .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  2.216   .  3.491   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  1.586   .  3.484   .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  3.173   .  2.311   .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  3.695   .  2.304   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  3.514   .  2.301   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  8.138   .  2.284   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  7.845   .  2.278   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  7.166   .  2.275   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  5.612   .  2.259   .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  5.498   .  2.255   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  6.604   .  2.232   .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  2.492   .  2.21    .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  2.393   .  2.206   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  7.061   .  2.024   .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  5.039   .  2.017   .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  10.451  .  1.998   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  9.358   .  1.993   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  6.434   .  1.958   .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  6.491   .  1.954   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  12.059  .  1.861   .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  13.372  .  1.852   .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  13.081  .  1.84    .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  18.515  .  1.834   .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  5.21    .  1.696   .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  7.554   .  1.683   .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  9.537   .  1.67    .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  9.173   .  1.66    .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  8.165   .  1.646   .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  5.678   .  1.633   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  5.376   .  1.607   .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  5.429   .  1.601   .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  7.386   .  1.587   .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  10.113  .  1.563   .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  8.768   .  1.559   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  7.669   .  1.55    .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  9.427   .  1.543   .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  10.794  .  1.535   .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  14.625  .  1.507   .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  17.538  .  1.497   .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  18.618  .  1.49    .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  13.553  .  1.469   .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  11.55   .  1.461   .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  10.258  .  1.448   .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  10.184  .  1.438   .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  4.127   .  1.418   .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  4.252   .  1.38    .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  8.498   .  1.351   .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  8.876   .  1.344   .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  9.024   .  1.331   .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  8.793   .  1.322   .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  9.018   .  1.317   .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  8.392   .  1.31    .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  11.929  .  1.295   .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  14.198  .  1.28    .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  13.718  .  1.266   .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  16.644  .  1.253   .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  13.429  .  1.233   .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  10.3    .  1.22    .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  8.04    .  1.206   .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  10.443  .  1.187   .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  12.711  .  1.177   .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  16.639  .  1.161   .  .  .  .  .  1  .  .  .  1
+         72  72  .  .  15.957  .  1.156   .  .  .  .  .  1  .  .  .  1
+         73  73  .  .  12.571  .  1.136   .  .  .  .  .  1  .  .  .  1
+         74  74  .  .  14.774  .  1.113   .  .  .  .  .  1  .  .  .  1
+         75  75  .  .  15.091  .  1.093   .  .  .  .  .  1  .  .  .  1
+         76  76  .  .  15.199  .  1.079   .  .  .  .  .  1  .  .  .  1
+         77  77  .  .  12.313  .  1.053   .  .  .  .  .  1  .  .  .  1
+         78  78  .  .  8.945   .  1.042   .  .  .  .  .  1  .  .  .  1
+         79  79  .  .  10.142  .  1.032   .  .  .  .  .  1  .  .  .  1
+         80  80  .  .  102.2   .  1.008   .  .  .  .  .  1  .  .  .  1
+         81  81  .  .  11.443  .  0.984   .  .  .  .  .  1  .  .  .  1
+         82  82  .  .  7.072   .  0.973   .  .  .  .  .  1  .  .  .  1
+         83  83  .  .  10.183  .  0.957   .  .  .  .  .  1  .  .  .  1
+         84  84  .  .  11.217  .  0.944   .  .  .  .  .  1  .  .  .  1
+         85  85  .  .  51.178  .  0.928   .  .  .  .  .  1  .  .  .  1
+         86  86  .  .  49.32   .  0.914   .  .  .  .  .  1  .  .  .  1
+         87  87  .  .  28.945  .  0.86    .  .  .  .  .  1  .  .  .  1
+         88  88  .  .  74.503  .  0.843   .  .  .  .  .  1  .  .  .  1
+         89  89  .  .  66.747  .  0.829   .  .  .  .  .  1  .  .  .  1
+         90  90  .  .  58.661  .  0.821   .  .  .  .  .  1  .  .  .  1
+         91  91  .  .  57.082  .  0.807   .  .  .  .  .  1  .  .  .  1
+         92  92  .  .  7.286   .  0.779   .  .  .  .  .  1  .  .  .  1
+         93  93  .  .  6.064   .  0.766   .  .  .  .  .  1  .  .  .  1
+         94  94  .  .  93.634  .  0.679   .  .  .  .  .  1  .  .  .  1
+         95  95  .  .  16.706  .  0.648   .  .  .  .  .  1  .  .  .  1
+         96  96  .  .  4.116   .  -0.001  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  1364.606  .  .  .  0  1  1  '(1.7186458333333332, 14.214645833333336)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  beta-sitosterol_1  1  1
+         1  1  beta-sitosterol_1  1  2
+         1  1  beta-sitosterol_1  1  3
+         1  1  beta-sitosterol_1  1  4
+         1  1  beta-sitosterol_1  1  5
+         1  1  beta-sitosterol_1  1  6
+         1  1  beta-sitosterol_1  1  7
+         1  1  beta-sitosterol_1  1  8
+         1  1  beta-sitosterol_1  1  9
+         1  1  beta-sitosterol_1  1  10
+         1  1  beta-sitosterol_1  1  11
+         1  1  beta-sitosterol_1  1  12
+         1  1  beta-sitosterol_1  1  13
+         1  1  beta-sitosterol_1  1  14
+         1  1  beta-sitosterol_1  1  15
+         1  1  beta-sitosterol_1  1  16
+         1  1  beta-sitosterol_1  1  17
+         1  1  beta-sitosterol_1  1  18
+         1  1  beta-sitosterol_1  1  19
+         1  1  beta-sitosterol_1  1  20
+         1  1  beta-sitosterol_1  1  21
+         1  1  beta-sitosterol_1  1  22
+         1  1  beta-sitosterol_1  1  23
+         1  1  beta-sitosterol_1  1  24
+         1  1  beta-sitosterol_1  1  25
+         1  1  beta-sitosterol_1  1  26
+         1  1  beta-sitosterol_1  1  27
+         1  1  beta-sitosterol_1  1  28
+         1  1  beta-sitosterol_1  1  29
+         1  1  beta-sitosterol_1  1  30
+         1  1  beta-sitosterol_1  1  31
+         1  1  beta-sitosterol_1  1  32
+         1  1  beta-sitosterol_1  1  33
+         1  1  beta-sitosterol_1  1  34
+         1  1  beta-sitosterol_1  1  35
+         1  1  beta-sitosterol_1  1  36
+         1  1  beta-sitosterol_1  1  37
+         1  1  beta-sitosterol_1  1  38
+         1  1  beta-sitosterol_1  1  39
+         1  1  beta-sitosterol_1  1  40
+         1  1  beta-sitosterol_1  1  41
+         1  1  beta-sitosterol_1  1  42
+         1  1  beta-sitosterol_1  1  43
+         1  1  beta-sitosterol_1  1  44
+         1  1  beta-sitosterol_1  1  45
+         1  1  beta-sitosterol_1  1  46
+         1  1  beta-sitosterol_1  1  47
+         1  1  beta-sitosterol_1  1  48
+         1  1  beta-sitosterol_1  1  49
+         1  1  beta-sitosterol_1  1  50
+         1  1  beta-sitosterol_1  1  51
+         1  1  beta-sitosterol_1  1  52
+         1  1  beta-sitosterol_1  1  53
+         1  1  beta-sitosterol_1  1  54
+         1  1  beta-sitosterol_1  1  55
+         1  1  beta-sitosterol_1  1  56
+         1  1  beta-sitosterol_1  1  57
+         1  1  beta-sitosterol_1  1  58
+         1  1  beta-sitosterol_1  1  59
+         1  1  beta-sitosterol_1  1  60
+         1  1  beta-sitosterol_1  1  61
+         1  1  beta-sitosterol_1  1  62
+         1  1  beta-sitosterol_1  1  63
+         1  1  beta-sitosterol_1  1  64
+         1  1  beta-sitosterol_1  1  65
+         1  1  beta-sitosterol_1  1  66
+         1  1  beta-sitosterol_1  1  67
+         1  1  beta-sitosterol_1  1  68
+         1  1  beta-sitosterol_1  1  69
+         1  1  beta-sitosterol_1  1  70
+         1  1  beta-sitosterol_1  1  71
+         1  1  beta-sitosterol_1  1  72
+         1  1  beta-sitosterol_1  1  73
+         1  1  beta-sitosterol_1  1  74
+         1  1  beta-sitosterol_1  1  75
+         1  1  beta-sitosterol_1  1  76
+         1  1  beta-sitosterol_1  1  77
+         1  1  beta-sitosterol_1  1  78
+         1  1  beta-sitosterol_1  1  79
+         1  1  beta-sitosterol_1  1  80
+         1  1  beta-sitosterol_1  1  81
+         1  1  beta-sitosterol_1  1  82
+         1  1  beta-sitosterol_1  1  83
+         1  1  beta-sitosterol_1  1  84
+         1  1  beta-sitosterol_1  1  85
+         1  1  beta-sitosterol_1  1  86
+         1  1  beta-sitosterol_1  1  87
+         1  1  beta-sitosterol_1  1  88
+         1  1  beta-sitosterol_1  1  89
+         1  1  beta-sitosterol_1  1  90
+         1  1  beta-sitosterol_1  1  91
+         1  1  beta-sitosterol_1  1  92
+         1  1  beta-sitosterol_1  1  93
+         1  1  beta-sitosterol_1  1  94
+         1  1  beta-sitosterol_1  1  95
+         1  1  beta-sitosterol_1  1  96
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_beta-sitosterol
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_beta-sitosterol
+      _ccpn_sample.name          pure_beta-sitosterol
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        50
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         beta-sitosterol  metabolite  Compound  50  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_beta-sitosterol_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_beta-sitosterol_1
+      _ccpn_sample.name          pure_beta-sitosterol_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        1
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         beta-sitosterol  metabolite  Compound  1  .  mol/mol  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_beta-sitosterol.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_beta-sitosterol.metabolite
+      _ccpn_substance.name               beta-sitosterol
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]1(CC[C@@]2([H])[C@]3([H])CC=C4C[C@@H](O)CC[C@]4(C)[C@@]3([H])CC[C@]12C)[C@H](C)CC[C@@H](CC)C(C)C'
+      _ccpn_substance.inchi              InChI=1S/C29H50O/c1-7-21(19(2)3)9-8-20(4)25-12-13-26-24-11-10-22-18-23(30)14-16-28(22,5)27(24)15-17-29(25,26)6/h10,19-21,23-27,30H,7-9,11-18H2,1-6H3/t20-,21-,23+,24+,25-,26+,27+,28+,29-/m1/s1
+      _ccpn_substance.cas_number         83-46-5
+      _ccpn_substance.empirical_formula  C29H50O
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     414.718
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'beta-Sitosterol, a main dietary phytosterol found in plants, may have the potential for prevention and therapy for human cancer. Phytosterols are plant sterols found in foods such as oils, nuts, and vegetables. Phytosterols, in the same way as cholesterol, contain a double bond and are susceptible to oxidation, and are characterized by anti-carcinogenic and anti-atherogenic properties (PMID:13129445, 11432711). beta-Sitosterol is a phytopharmacological extract containing a mixture of phytosterols, with smaller amounts of other sterols, bonded with glucosides. These phytosterols are commonly derived from the South African star grass, Hypoxis rooperi, or from species of Pinus and Picea. The purported active constituent is termed beta-sitosterol. Additionally, the quantity of beta-sitosterol-beta-D-glucoside is often reported. Although the exact mechanism of action of beta-sitosterols is unknown, it may be related to cholesterol metabolism or anti-inflammatory effects (via interference with prostaglandin metabolism). Compared with placebo, beta-sitosterol improved urinary symptom scores and flow measures (PMID:10368239). A plant food-based diet modifies the serum beta-sitosterol concentration in hyperandrogenic postmenopausal women. This finding indicates that beta-sitosterol can be used as a biomarker of exposure in observational studies or as a compliance indicator in dietary intervention studies of cancer prevention (PMID:14652381). beta-Sitosterol induces apoptosis and activates key caspases in MDA-MB-231 human breast cancer cells (PMID:12579296).'
+      _ccpn_substance.hmdb_accession     HMDB0000852
+      _ccpn_substance.bmrb_accession     bmse000477
+      _ccpn_substance.iupac_name         (1S,2R,5S,10S,11S,14R,15R)-14-[(2R,5R)-5-ethyl-6-methylheptan-2-yl]-2,15-dimethyltetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadec-7-en-5-ol
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (-)-beta-Sitosterol
+         (24R)-Ethylcholest-5-en-3beta-ol
+         (24R)-Stigmast-5-en-3beta-ol
+         (3beta)-Stigmast-5-en-3-ol
+         22,23-Dihydrostigmasterol
+         24alpha-Ethylcholesterol
+         alpha-Dihydrofucosterol
+         Azuprostat
+         beta-Sitosterin
+         Cupreol
+         Nimbosterol
+         Triastonal
+         Sitosterol
+         Harzol
+         (-)-b-Sitosterol
+         (-)-Β-sitosterol
+         (24R)-Ethylcholest-5-en-3b-ol
+         (24R)-Ethylcholest-5-en-3β-ol
+         (24R)-Stigmast-5-en-3b-ol
+         (24R)-Stigmast-5-en-3β-ol
+         (3b)-Stigmast-5-en-3-ol
+         (3Β)-stigmast-5-en-3-ol
+         24a-Ethylcholesterol
+         24Α-ethylcholesterol
+         a-Dihydrofucosterol
+         Α-dihydrofucosterol
+         b-Sitosterin
+         Β-sitosterin
+         b-Sitosterol
+         Β-sitosterol
+         '24-Ethylcholest-5-en-3 beta-ol'
+         24-Ethylcholesterol
+         3beta-Sitosterol
+         3beta-Stigmast-5-en-3-ol
+         Clionasterol
+         'Sitosterol, (3beta)-isomer'
+         22,23-Dihydro-stigmasterol
+         a-Phytosterol
+         alpha-Phytosterol
+         Angelicin
+         beta-Phytosterol
+         Cinchol
+         D5-Stigmasten-3b-ol
+         Delta5-Stigmasten-3b-ol
+         Phytosterol
+         Prostasal
+         Quebrachol
+         Rhamnol
+         Sito-lande
+         Sobatum
+         Stigmast-5-en-3-ol
+         Stigmast-5-en-3b-ol
+         Stigmast-5-en-3beta-ol
+         Stigmast-5-en-3β-ol
+         delta5-Stigmasten-3beta-ol
+         Δ5-stigmasten-3β-ol
+         Α-phytosterol
+         Rhammol
+         Δ5-stigmasten-3beta-ol
+         beta-Sitosterol
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:beta-sitosterol.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:beta-sitosterol_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:beta-sitosterol.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:beta-sitosterol_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                          
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_beta-sitosterol              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_beta-sitosterol_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:beta-sitosterol                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:05 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:05 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:beta-sitosterol_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:05 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:05 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:beta-sitosterol.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:beta-sitosterol_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

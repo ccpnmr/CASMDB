@@ -1,0 +1,1041 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:32:01.310394
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:32:01.310394-755810763
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_biotin`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_biotin`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               biotin
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#DC143C'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#696969'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#DC143C'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_biotin
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.1137  .  1.31  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.1688  .  1.32  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.1956  .  1.34  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.1334  .  1.35  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.0778  .  1.36  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.0544  .  1.43  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.0906  .  1.44  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.1173  .  1.45  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.0988  .  1.46  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.1282  .  1.47  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.1205  .  1.48  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0975  .  1.49  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.1879  .  1.5   .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.2447  .  1.51  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.2128  .  1.52  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.0596  .  1.54  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.0591  .  1.58  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.1139  .  1.59  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.0995  .  1.6   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.1128  .  1.61  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.1057  .  1.62  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.0722  .  1.63  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0352  .  1.64  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.4512  .  2.19  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.8142  .  2.2   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.3995  .  2.21  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.3258  .  2.57  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.3793  .  2.59  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.2475  .  2.81  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.2528  .  2.82  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.2162  .  2.83  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.1995  .  2.84  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.119   .  3.08  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.174   .  3.09  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.1719  .  3.1   .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.1704  .  3.11  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.1088  .  3.12  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.1579  .  4.12  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.1557  .  4.12  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.2128  .  4.13  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.1712  .  4.14  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.2084  .  4.29  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.2372  .  4.3   .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.1613  .  4.31  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  0.6893  .  .  .  0  1  1  '(1.3359999999999996, 0.13785999999999998)'  ()  ()  ()  ()  .  .
+         1  2  1.4123  .  .  .  0  1  1  '(1.4809090909090907, 0.1283909090909091)'   ()  ()  ()  ()  .  .
+         1  3  0.5984  .  .  .  0  1  1  '(1.61, 0.08548571428571429)'                ()  ()  ()  ()  .  .
+         1  4  1.6649  .  .  .  0  1  1  '(2.1999999999999997, 0.5549666666666667)'   ()  ()  ()  ()  .  .
+         1  5  0.7051  .  .  .  0  1  1  '(2.580000000000001, 0.35255000000000003)'   ()  ()  ()  ()  .  .
+         1  6  0.916   .  .  .  0  1  1  '(2.8249999999999997, 0.22899999999999998)'  ()  ()  ()  ()  .  .
+         1  7  0.7441  .  .  .  0  1  1  '(3.1, 0.14882)'                             ()  ()  ()  ()  .  .
+         1  8  0.6976  .  .  .  0  1  1  '(4.1275, 0.1744)'                           ()  ()  ()  ()  .  .
+         1  9  0.6069  .  .  .  0  1  1  '(4.3, 0.2023)'                              ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  biotin  1  1
+         1  1  biotin  1  2
+         1  1  biotin  1  3
+         1  1  biotin  1  4
+         1  1  biotin  1  5
+         1  2  biotin  1  6
+         1  2  biotin  1  7
+         1  2  biotin  1  8
+         1  2  biotin  1  9
+         1  2  biotin  1  10
+         1  2  biotin  1  11
+         1  2  biotin  1  12
+         1  2  biotin  1  13
+         1  2  biotin  1  14
+         1  2  biotin  1  15
+         1  2  biotin  1  16
+         1  3  biotin  1  17
+         1  3  biotin  1  18
+         1  3  biotin  1  19
+         1  3  biotin  1  20
+         1  3  biotin  1  21
+         1  3  biotin  1  22
+         1  3  biotin  1  23
+         1  4  biotin  1  24
+         1  4  biotin  1  25
+         1  4  biotin  1  26
+         1  5  biotin  1  27
+         1  5  biotin  1  28
+         1  6  biotin  1  29
+         1  6  biotin  1  30
+         1  6  biotin  1  31
+         1  6  biotin  1  32
+         1  7  biotin  1  33
+         1  7  biotin  1  34
+         1  7  biotin  1  35
+         1  7  biotin  1  36
+         1  7  biotin  1  37
+         1  8  biotin  1  38
+         1  8  biotin  1  39
+         1  8  biotin  1  40
+         1  8  biotin  1  41
+         1  9  biotin  1  42
+         1  9  biotin  1  43
+         1  9  biotin  1  44
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_biotin_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_biotin_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               biotin_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#A52A2A'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#E9967A'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#A52A2A'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_biotin_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  -1  13607.75081  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  26.5776383  1.711180848  13609.46199  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.94   .  4.8366  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  3.82   .  4.6173  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  4.35   .  4.6049  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  5.08   .  4.5977  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  4.85   .  4.5854  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  4.97   .  4.4511  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  5.26   .  4.4399  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  4.26   .  4.4314  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  4.09   .  4.4202  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  2.11   .  3.3718  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  3.27   .  3.3569  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  3.42   .  3.3497  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  3.45   .  3.3385  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  2.19   .  3.3236  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  4.01   .  3.0181  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  4.09   .  3.0057  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  5.42   .  2.9855  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  5.26   .  2.9731  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  8.47   .  2.786   .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  6.46   .  2.7534  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  5.95   .  2.203   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  12.5   .  2.1847  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  7.56   .  2.1661  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.69   .  1.7666  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  1.77   .  1.747   .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  2.79   .  1.7313  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  3.45   .  1.7125  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  2.92   .  1.696   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  1.45   .  1.6775  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  1.97   .  1.6321  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  6.65   .  1.6152  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  10.32  .  1.5964  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  8.04   .  1.5765  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  1.37   .  1.5446  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  2.52   .  1.4417  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  7.26   .  1.4224  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  7.81   .  1.4036  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  4.45   .  1.3844  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  1.34   .  1.3661  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  176.58  .  .  .  0  1  1  '(2.7465256410257655, 4.527692307692307)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  biotin_1  1  1
+         1  1  biotin_1  1  2
+         1  1  biotin_1  1  3
+         1  1  biotin_1  1  4
+         1  1  biotin_1  1  5
+         1  1  biotin_1  1  6
+         1  1  biotin_1  1  7
+         1  1  biotin_1  1  8
+         1  1  biotin_1  1  9
+         1  1  biotin_1  1  10
+         1  1  biotin_1  1  11
+         1  1  biotin_1  1  12
+         1  1  biotin_1  1  13
+         1  1  biotin_1  1  14
+         1  1  biotin_1  1  15
+         1  1  biotin_1  1  16
+         1  1  biotin_1  1  17
+         1  1  biotin_1  1  18
+         1  1  biotin_1  1  19
+         1  1  biotin_1  1  20
+         1  1  biotin_1  1  21
+         1  1  biotin_1  1  22
+         1  1  biotin_1  1  23
+         1  1  biotin_1  1  24
+         1  1  biotin_1  1  25
+         1  1  biotin_1  1  26
+         1  1  biotin_1  1  27
+         1  1  biotin_1  1  28
+         1  1  biotin_1  1  29
+         1  1  biotin_1  1  30
+         1  1  biotin_1  1  31
+         1  1  biotin_1  1  32
+         1  1  biotin_1  1  33
+         1  1  biotin_1  1  34
+         1  1  biotin_1  1  35
+         1  1  biotin_1  1  36
+         1  1  biotin_1  1  37
+         1  1  biotin_1  1  38
+         1  1  biotin_1  1  39
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_biotin_2`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_biotin_2`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               biotin_2
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#A0522D'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FFA500'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#A0522D'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_biotin_2
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            spin_system
+      _nef_nmr_spectrum.ccpn_origin                   GISSMO
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600.13  22.67467184  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04428646844  -7.652528605  15.02214323  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+
+      loop_
+         _ccpn_spin_system_matrix.multiplet_0
+         _ccpn_spin_system_matrix.multiplet_1
+         _ccpn_spin_system_matrix.multiplet_2
+         _ccpn_spin_system_matrix.multiplet_3
+         _ccpn_spin_system_matrix.multiplet_4
+         _ccpn_spin_system_matrix.multiplet_5
+         _ccpn_spin_system_matrix.multiplet_6
+         _ccpn_spin_system_matrix.multiplet_7
+         _ccpn_spin_system_matrix.multiplet_8
+         _ccpn_spin_system_matrix.multiplet_9
+         _ccpn_spin_system_matrix.multiplet_10
+         _ccpn_spin_system_matrix.multiplet_11
+         _ccpn_spin_system_matrix.multiplet_12
+
+         2.773        -13.1932934  1.0907294  0          0          0            0            0            0            0            0            0            0
+         -13.1932934  2.9961       4.9695038  0          0          0            0            0            0            0            0            0            0
+         1.0907294    4.9695038    4.5991     7.956004   0          0            0            0            0            0            0            0            0
+         0            0            7.956004   4.4345     4.5907796  0            0            0            0            0            0            0            0
+         0            0            0          4.5907796  3.3474     9.0078009    6.4146779    0            0            0            0            0            0
+         0            0            0          0          9.0078009  1.5878       -14.4243861  8.2301498    6.9038599    0            0            0            0
+         0            0            0          0          6.4146779  -14.4243861  1.7197       7.4116527    7.6228269    0            0            0            0
+         0            0            0          0          0          8.2301498    7.4116527    1.4075       -12.3987239  8.782744     8.081526     0            0
+         0            0            0          0          0          6.9038599    7.6228269    -12.3987239  1.406        7.2090753    6.8696899    0            0
+         0            0            0          0          0          0            0            8.782744     7.2090753    1.5946       -14.2458109  7.162208     14.391096
+         0            0            0          0          0          0            0            8.081526     6.8696899    -14.2458109  1.5942       1.2216984    7.835971
+         0            0            0          0          0          0            0            0            0            7.162208     1.2216984    2.1843       -14.2610168
+         0            0            0          0          0          0            0            0            0            14.391096    7.835971     -14.2610168  2.1854
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_biotin
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_biotin
+      _ccpn_sample.name          pure_biotin
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        27
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         biotin  metabolite  Compound  27  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_biotin_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_biotin_1
+      _ccpn_sample.name          pure_biotin_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         biotin  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_biotin_2
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_biotin_2
+      _ccpn_sample.name          pure_biotin_2
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         biotin  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_biotin.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_biotin.metabolite
+      _ccpn_substance.name               biotin
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@]12CS[C@@H](CCCCC(O)=O)[C@@]1([H])NC(=O)N2'
+      _ccpn_substance.inchi              InChI=1S/C10H16N2O3S/c13-8(14)4-2-1-3-7-9-6(5-16-7)11-10(15)12-9/h6-7,9H,1-5H2,(H,13,14)(H2,11,12,15)/t6-,7-,9-/m0/s1
+      _ccpn_substance.cas_number         58-85-5
+      _ccpn_substance.empirical_formula  C10H16N2O3S
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     244.311
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            "Biotin is an enzyme co-factor present in minute amounts in every living cell. Biotin is also known as coenzyme R and vitamin H or B7. It occurs mainly bound to proteins or polypeptides and is abundant in liver, kidney, pancreas, yeast, and milk. Biotin has been recognized as an essential nutrient. Humans fulfill their biotin requirement through their diet through endogenous reutilization of biotin and perhaps through the capture of biotin generated in the intestinal flora. The utilization of biotin for covalent attachment to carboxylases and its reutilization through the release of carboxylase biotin after proteolytic degradation constitutes the 'biotin cycle'. Biotin deficiency is associated with neurological manifestations, skin rash, hair loss, and metabolic disturbances that are thought to relate to the various carboxylase deficiencies (metabolic ketoacidosis with lactic acidosis). It has also been suggested that biotin deficiency is associated with protein malnutrition, and that marginal biotin deficiency in pregnant women may be teratogenic. Biotin acts as a carboxyl carrier in carboxylation reactions. There are four biotin-dependent carboxylases in mammals: those of propionyl-CoA (PCC), 3-methylcrotonyl-CoA (MCC), pyruvate (PC), and acetyl-CoA carboxylases (isoforms ACC-1 and ACC-2). All but ACC-2 are mitochondrial enzymes. The biotin moiety is covalently bound to the epsilon amino group of a lysine residue in each of these carboxylases in a domain 60-80 amino acids long. The domain is structurally similar among carboxylases from bacteria to mammals. Evidence is emerging that biotin participates in processes other than classical carboxylation reactions. Specifically, novel roles for biotin in cell signalling, gene expression, and chromatin structure have been identified in recent years. Human cells accumulate biotin by using both the sodium-dependent multivitamin transporter and monocarboxylate transporter 1. These transporters and other biotin-binding proteins partition biotin to compartments involved in biotin signalling: cytoplasm, mitochondria, and nuclei. The activity of cell signals such as biotinyl-AMP, Sp1 and Sp3, nuclear factor (NF)-kappaB, and receptor tyrosine kinases depends on biotin supply. Consistent with a role for biotin and its catabolites in modulating these cell signals, greater than 2000 biotin-dependent genes have been identified in various human tissues. Many biotin-dependent gene products play roles in signal transduction and localize to the cell nucleus, consistent with a role for biotin in cell signalling. Posttranscriptional events related to ribosomal activity and protein folding may further contribute to the effects of biotin on gene expression. Finally, research has shown that biotinidase and holocarboxylase synthetase mediate covalent binding of biotin to histones (DNA-binding proteins), affecting chromatin structure; at least seven biotinylation sites have been identified in human histones. Biotinylation of histones appears to play a role in cell proliferation, gene silencing, and the cellular response to DNA repair. Roles for biotin in cell signalling and chromatin structure are consistent with the notion that biotin has a unique significance in cell biology (PMID: 15992684, 16011464)."
+      _ccpn_substance.hmdb_accession     HMDB0000030
+      _ccpn_substance.bmrb_accession     bmse000227
+      _ccpn_substance.iupac_name         '5-[(3aS,4S,6aR)-2-oxo-hexahydro-1H-thieno[3,4-d]imidazol-4-yl]pentanoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '(+)-cis-Hexahydro-2-oxo-1H-thieno[3,4]imidazole-4-valeric acid'
+         '(3AS,4S,6ar)-hexahydro-2-oxo-1H-thieno[3,4-D]imidazole-4-valeric acid'
+         '5-(2-Oxohexahydro-1H-thieno[3,4-D]imidazol-4-yl)pentanoic acid'
+         Biotina
+         Biotine
+         Biotinum
+         'cis-(+)-Tetrahydro-2-oxothieno[3,4]imidazoline-4-valeric acid'
+         'cis-Hexahydro-2-oxo-1H-thieno(3,4)imidazole-4-valeric acid'
+         'cis-Tetrahydro-2-oxothieno(3,4-D)imidazoline-4-valeric acid'
+         'Coenzyme R'
+         D-(+)-Biotin
+         D-Biotin
+         'Vitamin b7'
+         'Vitamin H'
+         Bioepiderm
+         (+)-cis-Hexahydro-2-oxo-1H-thieno[3,4]imidazole-4-valerate
+         (3AS,4S,6ar)-hexahydro-2-oxo-1H-thieno[3,4-D]imidazole-4-valerate
+         5-(2-Oxohexahydro-1H-thieno[3,4-D]imidazol-4-yl)pentanoate
+         cis-(+)-Tetrahydro-2-oxothieno[3,4]imidazoline-4-valerate
+         cis-Hexahydro-2-oxo-1H-thieno(3,4)imidazole-4-valerate
+         cis-Tetrahydro-2-oxothieno(3,4-D)imidazoline-4-valerate
+         (+)-Biotin
+         -(+)-Biotin
+         1SWK
+         1SWN
+         1SWR
+         Biodermatin
+         'Bios H'
+         'Bios II'
+         D(+)-Biotin
+         'D-Biotin factor S'
+         delta-(+)-Biotin
+         delta-Biotin
+         'delta-Biotin factor S'
+         'Factor S'
+         'Factor S (vitamin)'
+         Hexahydro-2-oxo-1H-thieno(3,4-D)imidazole-4-pentanoate
+         'Hexahydro-2-oxo-1H-thieno(3,4-D)imidazole-4-pentanoic acid'
+         Hexahydro-2-oxo-[3as-(3aa,4b,6aa)]-1H-thieno[3,4-D]imidazole-4-pentanoate
+         'Hexahydro-2-oxo-[3as-(3aa,4b,6aa)]-1H-thieno[3,4-D]imidazole-4-pentanoic acid'
+         Hexahydro-2-oxo-[3as-(3alpha,4beta,6alpha)]-1H-thieno[3,4-D]imidazole-4-pentanoate
+         'Hexahydro-2-oxo-[3as-(3alpha,4beta,6alpha)]-1H-thieno[3,4-D]imidazole-4-pentanoic acid'
+         'Lutavit H2'
+         Meribin
+         'Rovimix H 2'
+         Vitamin-H
+         'Biotin hermes brand'
+         'Biotin roche brand'
+         'Biotin simons brand'
+         'Biotin strathmann brand'
+         'Biotin ziethen brand'
+         'Biotin ratiopharm'
+         'Roche brand OF biotin'
+         'Roche, biotine'
+         'E+b pharma brand OF biotin'
+         Medobiotin
+         Biokur
+         Biotinratiopharm
+         'Gelfert, biotin'
+         'Hermes brand OF biotin'
+         'Hermes, biotin'
+         'Medopharm brand OF biotin'
+         'Ratiopharm brand OF biotin'
+         'Biocur brand OF biotin'
+         'Biotin dermapharm brand'
+         'Biotine roche'
+         Deacura
+         'Dermapharm brand OF biotin'
+         Gabunat
+         Medebiotin
+         Rombellin
+         'Ziethen brand OF biotin'
+         'Biotin biocur brand'
+         'Biotin gelfert'
+         'Biotin hermes'
+         'Biotin medopharm brand'
+         'Biotin ratiopharm brand'
+         Biotin-ratiopharm
+         'H, Vitamin'
+         'Medea brand OF biotin sodium salt'
+         'Simons brand OF biotin'
+         'Strathmann brand OF biotin'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:biotin.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:biotin_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:biotin_2.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:biotin.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:biotin_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:biotin_2.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                 
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_biotin              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_biotin_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_biotin_2            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:biotin                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:32:00 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:32:00 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:biotin_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:32:00 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:32:00 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:biotin_2               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:32:01 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:32:01 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:biotin.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:biotin_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:biotin_2.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

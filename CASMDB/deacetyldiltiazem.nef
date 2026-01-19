@@ -1,0 +1,475 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:43:51.821455
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:43:51.821455-1210113471
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_deacetyldiltiazem`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_deacetyldiltiazem`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               deacetyldiltiazem
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#BA55D3'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#1E90FF'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#BA55D3'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_deacetyldiltiazem
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-1171.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.9654516244
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.4898  .  1.926  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  1       .  2.88   .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.0116  .  3.257  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.0137  .  3.266  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.014   .  3.273  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.0169  .  3.278  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.0163  .  3.282  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.0154  .  3.287  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.0162  .  3.294  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.0141  .  3.303  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.0134  .  3.508  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0166  .  3.517  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0166  .  3.524  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0148  .  3.529  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.0173  .  3.533  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.0135  .  3.539  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.0147  .  3.545  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.0123  .  3.555  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.5613  .  3.869  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0123  .  4.061  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.0137  .  4.07   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.013   .  4.077  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0226  .  4.085  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.0127  .  4.093  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.0136  .  4.1    .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.0112  .  4.109  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.0294  .  5.198  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.0881  .  5.211  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.1179  .  5.224  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.0458  .  5.237  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.118   .  7.037  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.1251  .  7.052  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.0163  .  7.439  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.1208  .  7.445  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.0342  .  7.448  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.0352  .  7.456  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.1116  .  7.459  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.0096  .  7.464  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.0275  .  7.468  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.028   .  7.47   .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.0488  .  7.481  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.0502  .  7.483  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.0304  .  7.494  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.0303  .  7.496  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.0045  .  7.507  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.004   .  7.509  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.0339  .  7.612  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.0352  .  7.614  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.0554  .  7.626  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.0518  .  7.628  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  0.0303  .  7.668  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  0.0315  .  7.671  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  0.0368  .  7.681  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  0.039   .  7.683  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  0.0174  .  7.694  .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  0.0175  .  7.697  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  0.0463  .  7.827  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  0.0463  .  7.829  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  0.044   .  7.839  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  0.0416  .  7.842  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.4898  .  .  .  0  1  1  '(1.9260000000000002, 0.4898)'               ()  ()  ()  ()  .  .
+         1  2   1       .  .  .  0  1  1  '(2.879999999999999, 1.0)'                   ()  ()  ()  ()  .  .
+         1  3   0.1182  .  .  .  0  1  1  '(3.2800000000000002, 0.014775)'             ()  ()  ()  ()  .  .
+         1  4   0.1192  .  .  .  0  1  1  '(3.53125, 0.014900000000000002)'            ()  ()  ()  ()  .  .
+         1  5   0.5613  .  .  .  0  1  1  '(3.8689999999999998, 0.5613)'               ()  ()  ()  ()  .  .
+         1  6   0.0991  .  .  .  0  1  1  '(4.085, 0.014157142857142858)'              ()  ()  ()  ()  .  .
+         1  7   0.2812  .  .  .  0  1  1  '(5.2175, 0.0703)'                           ()  ()  ()  ()  .  .
+         1  8   0.2431  .  .  .  0  1  1  '(7.044499999999999, 0.12154999999999999)'   ()  ()  ()  ()  .  .
+         1  9   0.5514  .  .  .  0  1  1  '(7.472785714285714, 0.039385714285714295)'  ()  ()  ()  ()  .  .
+         1  10  0.1763  .  .  .  0  1  1  '(7.62, 0.044075)'                           ()  ()  ()  ()  .  .
+         1  11  0.1725  .  .  .  0  1  1  '(7.682333333333333, 0.028749999999999998)'  ()  ()  ()  ()  .  .
+         1  12  0.1782  .  .  .  0  1  1  '(7.834249999999999, 0.04455)'               ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   deacetyldiltiazem  1  1
+         1  2   deacetyldiltiazem  1  2
+         1  3   deacetyldiltiazem  1  3
+         1  3   deacetyldiltiazem  1  4
+         1  3   deacetyldiltiazem  1  5
+         1  3   deacetyldiltiazem  1  6
+         1  3   deacetyldiltiazem  1  7
+         1  3   deacetyldiltiazem  1  8
+         1  3   deacetyldiltiazem  1  9
+         1  3   deacetyldiltiazem  1  10
+         1  4   deacetyldiltiazem  1  11
+         1  4   deacetyldiltiazem  1  12
+         1  4   deacetyldiltiazem  1  13
+         1  4   deacetyldiltiazem  1  14
+         1  4   deacetyldiltiazem  1  15
+         1  4   deacetyldiltiazem  1  16
+         1  4   deacetyldiltiazem  1  17
+         1  4   deacetyldiltiazem  1  18
+         1  5   deacetyldiltiazem  1  19
+         1  6   deacetyldiltiazem  1  20
+         1  6   deacetyldiltiazem  1  21
+         1  6   deacetyldiltiazem  1  22
+         1  6   deacetyldiltiazem  1  23
+         1  6   deacetyldiltiazem  1  24
+         1  6   deacetyldiltiazem  1  25
+         1  6   deacetyldiltiazem  1  26
+         1  7   deacetyldiltiazem  1  27
+         1  7   deacetyldiltiazem  1  28
+         1  7   deacetyldiltiazem  1  29
+         1  7   deacetyldiltiazem  1  30
+         1  8   deacetyldiltiazem  1  31
+         1  8   deacetyldiltiazem  1  32
+         1  9   deacetyldiltiazem  1  33
+         1  9   deacetyldiltiazem  1  34
+         1  9   deacetyldiltiazem  1  35
+         1  9   deacetyldiltiazem  1  36
+         1  9   deacetyldiltiazem  1  37
+         1  9   deacetyldiltiazem  1  38
+         1  9   deacetyldiltiazem  1  39
+         1  9   deacetyldiltiazem  1  40
+         1  9   deacetyldiltiazem  1  41
+         1  9   deacetyldiltiazem  1  42
+         1  9   deacetyldiltiazem  1  43
+         1  9   deacetyldiltiazem  1  44
+         1  9   deacetyldiltiazem  1  45
+         1  9   deacetyldiltiazem  1  46
+         1  10  deacetyldiltiazem  1  47
+         1  10  deacetyldiltiazem  1  48
+         1  10  deacetyldiltiazem  1  49
+         1  10  deacetyldiltiazem  1  50
+         1  11  deacetyldiltiazem  1  51
+         1  11  deacetyldiltiazem  1  52
+         1  11  deacetyldiltiazem  1  53
+         1  11  deacetyldiltiazem  1  54
+         1  11  deacetyldiltiazem  1  55
+         1  11  deacetyldiltiazem  1  56
+         1  12  deacetyldiltiazem  1  57
+         1  12  deacetyldiltiazem  1  58
+         1  12  deacetyldiltiazem  1  59
+         1  12  deacetyldiltiazem  1  60
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_deacetyldiltiazem
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_deacetyldiltiazem
+      _ccpn_sample.name          pure_deacetyldiltiazem
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        15
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         deacetyldiltiazem  metabolite  Compound  15  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_deacetyldiltiazem.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_deacetyldiltiazem.metabolite
+      _ccpn_substance.name               deacetyldiltiazem
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             COC1=CC=C(C=C1)[C@@H]1SC2=CC=CC=C2N(CCN(C)C)C(=O)[C@@H]1O
+      _ccpn_substance.inchi              InChI=1S/C20H24N2O3S/c1-21(2)12-13-22-16-6-4-5-7-17(16)26-19(18(23)20(22)24)14-8-10-15(25-3)11-9-14/h4-11,18-19,23H,12-13H2,1-3H3/t18-,19+/m1/s1
+      _ccpn_substance.cas_number         42399-40-6
+      _ccpn_substance.empirical_formula  C20H24N2O3S
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     372.481
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Deacetyldiltiazem is a metabolite product of the drug Diltiazem (a coronary vasodilator), and is present in the plasma of individuals taking that medication. (PMID 2328299). The action mechanisms involved in the effect of Deacetyldiltiazem on blood rheological (erythrocyte deformation) properties appeared to be similar to Diltiazem, but different from other metabolites of this drug. (PMID 3411434).'
+      _ccpn_substance.hmdb_accession     HMDB0002873
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         (2S,3S)-5-[2-(dimethylamino)ethyl]-3-hydroxy-2-(4-methoxyphenyl)-2,3,4,5-tetrahydro-1,5-benzothiazepin-4-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         Diltiazem
+         'Deacetyldiltiazem, (cis)-isomer'
+         Desacetyldiltiazem
+         'Deacetyldiltiazem hydrochloride, (cis-(+-))-isomer'
+         'Deacetyldiltiazem hydrochloride, (cis)-isomer'
+         'Deacetyldiltiazem hydrochloride, (trans)-isomer'
+         Deacetyldiltiazem
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:deacetyldiltiazem.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:deacetyldiltiazem.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                          
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_deacetyldiltiazem            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:deacetyldiltiazem               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:43:51 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:43:51 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:deacetyldiltiazem.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

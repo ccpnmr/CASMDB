@@ -1,0 +1,772 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:39:47.950559
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:39:47.950559-1649723356
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_uridine_diphosphate_glucuronic_acid`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_uridine_diphosphate_glucuronic_acid`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               uridine_diphosphate_glucuronic_acid
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#8A2BE2'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#191970'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#8A2BE2'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_uridine_diphosphate_glucuronic_acid
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  -1  13607.75081  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  26.5776383  1.711180848  13609.46199  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  38705  .  7.956  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  39973  .  7.935  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  31228  .  5.988  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  71583  .  5.979  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  40717  .  5.958  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  18756  .  5.625  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  20483  .  5.617  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  20188  .  5.607  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  19153  .  5.598  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  57396  .  4.368  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  65762  .  4.359  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  10582  .  4.348  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  26111  .  4.279  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  8068   .  4.256  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  8178   .  4.245  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  6512   .  4.239  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  16466  .  4.226  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  18947  .  4.215  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  14821  .  4.195  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  15910  .  4.188  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  16341  .  4.182  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  14277  .  4.175  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  7989   .  4.166  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  7549   .  4.158  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  40237  .  4.145  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  38942  .  4.12   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  15322  .  3.799  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  34345  .  3.776  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  22821  .  3.751  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  13283  .  3.594  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  22003  .  3.586  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  13910  .  3.579  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  11187  .  3.57   .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  17301  .  3.561  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  10193  .  3.554  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  22379  .  3.525  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  31575  .  3.501  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  17772  .  3.477  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  906965  .  .  .  0  1  1  '(4.510526315789585, 23867.5)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  uridine_diphosphate_glucuronic_acid  1  1
+         1  1  uridine_diphosphate_glucuronic_acid  1  2
+         1  1  uridine_diphosphate_glucuronic_acid  1  3
+         1  1  uridine_diphosphate_glucuronic_acid  1  4
+         1  1  uridine_diphosphate_glucuronic_acid  1  5
+         1  1  uridine_diphosphate_glucuronic_acid  1  6
+         1  1  uridine_diphosphate_glucuronic_acid  1  7
+         1  1  uridine_diphosphate_glucuronic_acid  1  8
+         1  1  uridine_diphosphate_glucuronic_acid  1  9
+         1  1  uridine_diphosphate_glucuronic_acid  1  10
+         1  1  uridine_diphosphate_glucuronic_acid  1  11
+         1  1  uridine_diphosphate_glucuronic_acid  1  12
+         1  1  uridine_diphosphate_glucuronic_acid  1  13
+         1  1  uridine_diphosphate_glucuronic_acid  1  14
+         1  1  uridine_diphosphate_glucuronic_acid  1  15
+         1  1  uridine_diphosphate_glucuronic_acid  1  16
+         1  1  uridine_diphosphate_glucuronic_acid  1  17
+         1  1  uridine_diphosphate_glucuronic_acid  1  18
+         1  1  uridine_diphosphate_glucuronic_acid  1  19
+         1  1  uridine_diphosphate_glucuronic_acid  1  20
+         1  1  uridine_diphosphate_glucuronic_acid  1  21
+         1  1  uridine_diphosphate_glucuronic_acid  1  22
+         1  1  uridine_diphosphate_glucuronic_acid  1  23
+         1  1  uridine_diphosphate_glucuronic_acid  1  24
+         1  1  uridine_diphosphate_glucuronic_acid  1  25
+         1  1  uridine_diphosphate_glucuronic_acid  1  26
+         1  1  uridine_diphosphate_glucuronic_acid  1  27
+         1  1  uridine_diphosphate_glucuronic_acid  1  28
+         1  1  uridine_diphosphate_glucuronic_acid  1  29
+         1  1  uridine_diphosphate_glucuronic_acid  1  30
+         1  1  uridine_diphosphate_glucuronic_acid  1  31
+         1  1  uridine_diphosphate_glucuronic_acid  1  32
+         1  1  uridine_diphosphate_glucuronic_acid  1  33
+         1  1  uridine_diphosphate_glucuronic_acid  1  34
+         1  1  uridine_diphosphate_glucuronic_acid  1  35
+         1  1  uridine_diphosphate_glucuronic_acid  1  36
+         1  1  uridine_diphosphate_glucuronic_acid  1  37
+         1  1  uridine_diphosphate_glucuronic_acid  1  38
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_uridine_diphosphate_glucuronic_acid_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_uridine_diphosphate_glucuronic_acid_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               uridine_diphosphate_glucuronic_acid_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#FF1493'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#9932CC'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#FF1493'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_uridine_diphosphate_glucuronic_acid_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2625.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8875643859
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  400  34.01937703  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.06644409576  -18.98615498  15.03322205  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  38705  .  7.956  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  39973  .  7.935  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  31228  .  5.988  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  71583  .  5.979  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  40717  .  5.958  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  18756  .  5.625  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  20483  .  5.617  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  20188  .  5.607  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  19153  .  5.598  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  57396  .  4.368  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  65762  .  4.359  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  10582  .  4.348  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  26111  .  4.279  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  8068   .  4.256  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  8178   .  4.245  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  6512   .  4.239  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  16466  .  4.226  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  18947  .  4.215  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  14821  .  4.195  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  15910  .  4.188  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  16341  .  4.182  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  14277  .  4.175  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  7989   .  4.166  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  7549   .  4.158  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  40237  .  4.145  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  38942  .  4.12   .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  15322  .  3.799  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  34345  .  3.776  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  22821  .  3.751  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  13283  .  3.594  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  22003  .  3.586  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  13910  .  3.579  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  11187  .  3.57   .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  17301  .  3.561  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  10193  .  3.554  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  22379  .  3.525  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  31575  .  3.501  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  17772  .  3.477  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  906965  .  .  .  0  1  1  '(4.510526315789474, 23867.5)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  1
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  2
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  3
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  4
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  5
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  6
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  7
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  8
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  9
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  10
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  11
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  12
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  13
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  14
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  15
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  16
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  17
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  18
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  19
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  20
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  21
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  22
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  23
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  24
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  25
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  26
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  27
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  28
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  29
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  30
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  31
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  32
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  33
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  34
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  35
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  36
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  37
+         1  1  uridine_diphosphate_glucuronic_acid_1  1  38
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_uridine_diphosphate_glucuronic_acid
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_uridine_diphosphate_glucuronic_acid
+      _ccpn_sample.name          pure_uridine_diphosphate_glucuronic_acid
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         uridine_diphosphate_glucuronic_acid  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_uridine_diphosphate_glucuronic_acid_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_uridine_diphosphate_glucuronic_acid_1
+      _ccpn_sample.name          pure_uridine_diphosphate_glucuronic_acid_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         uridine_diphosphate_glucuronic_acid  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_uridine_diphosphate_glucuronic_acid.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_uridine_diphosphate_glucuronic_acid.metabolite
+      _ccpn_substance.name               uridine_diphosphate_glucuronic_acid
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             O[C@@H]1[C@@H](COP(O)(=O)OP(O)(=O)O[C@H]2O[C@@H]([C@@H](O)[C@H](O)[C@H]2O)C(O)=O)O[C@H]([C@@H]1O)N1C=CC(=O)NC1=O
+      _ccpn_substance.inchi              InChI=1S/C15H22N2O18P2/c18-5-1-2-17(15(26)16-5)12-9(22)6(19)4(32-12)3-31-36(27,28)35-37(29,30)34-14-10(23)7(20)8(21)11(33-14)13(24)25/h1-2,4,6-12,14,19-23H,3H2,(H,24,25)(H,27,28)(H,29,30)(H,16,18,26)/t4-,6-,7+,8+,9-,10-,11+,12-,14-/m1/s1
+      _ccpn_substance.cas_number         2616-64-0
+      _ccpn_substance.empirical_formula  C15H22N2O18P2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     580.2853
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Uridine diphosphate glucuronic acid is a nucleoside diphosphate sugar which serves as a source of glucuronic acid for polysaccharide biosynthesis. It may also be epimerized to UDP Iduronic acid, which donates Iduronic acid to polysaccharides. In animals, UDP glucuronic acid is used for formation of many glucosiduronides with various aglycones. The transfer of glucuronic acid from UDP-alpha-D-glucuronic acid onto a terminal galactose residue is done by beta1,3-glucuronosyltransferases, responsible for the completion of the protein-glycosaminoglycan linkage region of proteoglycans and of the HNK1 epitope of glycoproteins and glycolipids. In humans the enzyme galactose-beta-1,3-glucuronosyltransferase I completes the synthesis of the common linker region of glycosaminoglycans (GAGs) by transferring glucuronic acid (GlcA) onto the terminal galactose of the glycopeptide primer of proteoglycans. The GAG chains of proteoglycans regulate major biological processes such as cell proliferation and recognition, extracellular matrix deposition, and morphogenesis. (PMID:16815917).'
+      _ccpn_substance.hmdb_accession     HMDB0000935
+      _ccpn_substance.bmrb_accession     bmse000292
+      _ccpn_substance.iupac_name         '(2S,3S,4S,5R,6R)-6-({[({[(2R,3S,4R,5R)-5-(2,4-dioxo-1,2,3,4-tetrahydropyrimidin-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy}(hydroxy)phosphoryl)oxy](hydroxy)phosphoryl}oxy)-3,4,5-trihydroxyoxane-2-carboxylic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         UDP-alpha-D-Glucuronate
+         UDP-D-Glucuronate
+         UDP-Glucuronate
+         UDPglucuronate
+         "URIDINE-5'-diphosphATE-glucuronIC ACID"
+         UDP-a-D-Glucuronate
+         'UDP-a-D-Glucuronic acid'
+         'UDP-alpha-D-Glucuronic acid'
+         UDP-Α-D-glucuronate
+         'UDP-Α-D-glucuronic acid'
+         'UDP-D-Glucuronic acid'
+         'UDP-Glucuronic acid'
+         'UDPglucuronic acid'
+         URIDINE-5'-diphosphate-glucuronate
+         "URIDINE-5'-diphosphoric acid-glucuronic acid"
+         'Uridine diphosphate glucuronate'
+         'Uridine diphosphoric acid glucuronic acid'
+         "a-D-Glucopyranuronic acid 1->5'-ester with uridine 5'-(trihydrogen pyrophosphate)"
+         "a-D-Glucopyranuronic acid ester with uridine 5'-pyrophosphate"
+         "alpha-D-Glucopyranuronic acid 1-p'-ester with uridine 5'-(trihydrogen diphosphate)"
+         "alpha-delta-Glucopyranuronic acid 1->5'-ester with uridine 5'-(trihydrogen pyrophosphate)"
+         "alpha-delta-Glucopyranuronic acid 1-p'-ester with uridine 5'-(trihydrogen diphosphate)"
+         "alpha-delta-Glucopyranuronic acid ester with uridine 5'-pyrophosphate"
+         "Glucopyranuronic acid 1-ester with uridine 5'-pyrophosphate"
+         'UDP Glucuronate'
+         'UDP Glucuronic acid'
+         UDP-alpha-delta-Glucuronate
+         UDP-delta-Glucuronate
+         'UDP-delta-Glucuronic acid'
+         UDP-GlcUA
+         UDPGA
+         UGA
+         "Uridine 5'-diphospho-a-D-glucuronate"
+         "Uridine 5'-diphospho-a-D-glucuronic acid"
+         "Uridine 5'-diphospho-alpha-delta-glucuronate"
+         "Uridine 5'-diphospho-alpha-delta-glucuronic acid"
+         "Uridine 5'-diphospho-glucuronic acid"
+         "Uridine 5'-diphosphoglucuronate"
+         "Uridine 5'-diphosphoglucuronic acid"
+         "Uridine 5'-[3-(D-glucopyranosyloxyuronic acid) dihydrogen diphosphate]"
+         'Uridine diphosphate-glucuronate'
+         'Uridine diphospho-D-glucuronate'
+         'Uridine diphospho-D-glucuronic acid'
+         'Uridine diphospho-delta-glucuronate'
+         'Uridine diphospho-delta-glucuronic acid'
+         'Uridine diphosphoglucuronate'
+         'Uridine diphosphoglucuronic acid'
+         'Uridine pyrophosphoglucuronate'
+         'Uridine pyrophosphoglucuronic acid'
+         'Uridinediphosphoglucuronic acid'
+         'Acid, UDP glucuronic'
+         'Acid, uridine diphosphoglucuronic'
+         'Glucuronic acid, UDP'
+         'Diphosphoglucuronic acid, uridine'
+         "Uridine 5'-diphospho-alpha-D-glucuronic acid"
+         "Uridine 5'-diphospho-α-D-glucuronic acid"
+         'Uridine 5’-diphospho-α-D-glucuronic acid'
+         'Uridine 5’-diphosphoglucuronic acid'
+         'Uridine diphosphate glucuronic acid'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:uridine_diphosphate_glucuronic_acid.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:uridine_diphosphate_glucuronic_acid_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:uridine_diphosphate_glucuronic_acid.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:uridine_diphosphate_glucuronic_acid_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                              
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_uridine_diphosphate_glucuronic_acid              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_uridine_diphosphate_glucuronic_acid_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:uridine_diphosphate_glucuronic_acid                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:47 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:47 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:uridine_diphosphate_glucuronic_acid_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:47 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:39:47 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:uridine_diphosphate_glucuronic_acid.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:uridine_diphosphate_glucuronic_acid_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

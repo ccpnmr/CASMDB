@@ -1,0 +1,582 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:42:33.599741
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:42:33.599741-1495998044
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_dextromethorphan`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_dextromethorphan`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               dextromethorphan
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#800080'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#B22222'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#800080'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_dextromethorphan
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   .
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  600  22.67958469  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.04429606384  -7.657436653  15.02214803  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.0054  .  1.11  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.0061  .  1.12  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.0178  .  1.13  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.0187  .  1.14  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.0201  .  1.16  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.0206  .  1.16  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.0082  .  1.18  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.008   .  1.18  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.0026  .  1.26  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.0047  .  1.27  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.0033  .  1.27  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0107  .  1.28  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0175  .  1.29  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0123  .  1.29  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.0145  .  1.31  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.0227  .  1.31  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.0157  .  1.32  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.0074  .  1.33  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.0109  .  1.33  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0074  .  1.34  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.0087  .  1.4   .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.0094  .  1.4   .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0082  .  1.41  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.0115  .  1.42  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.0178  .  1.42  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.0169  .  1.43  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.0183  .  1.43  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.0223  .  1.44  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.0178  .  1.44  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.0137  .  1.45  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.0185  .  1.46  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.0117  .  1.47  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.0035  .  1.47  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.0058  .  1.48  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.0039  .  1.49  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.0149  .  1.55  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.0141  .  1.57  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.0277  .  1.6   .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.025   .  1.6   .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.0141  .  1.61  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.0274  .  1.62  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.0255  .  1.62  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.0162  .  1.71  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  0.0171  .  1.71  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  0.0132  .  1.72  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  0.0083  .  1.72  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  0.0119  .  1.73  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  0.0152  .  1.73  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  0.011   .  1.74  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  0.0057  .  1.91  .  .  .  .  .  1  .  .  .  1
+         51  51  .  .  0.0095  .  1.93  .  .  .  .  .  1  .  .  .  1
+         52  52  .  .  0.0057  .  1.95  .  .  .  .  .  1  .  .  .  1
+         53  53  .  .  0.0092  .  2.04  .  .  .  .  .  1  .  .  .  1
+         54  54  .  .  0.0093  .  2.06  .  .  .  .  .  1  .  .  .  1
+         55  55  .  .  0.0192  .  2.5   .  .  .  .  .  1  .  .  .  1
+         56  56  .  .  0.0184  .  2.52  .  .  .  .  .  1  .  .  .  1
+         57  57  .  .  0.0064  .  2.73  .  .  .  .  .  1  .  .  .  1
+         58  58  .  .  0.0755  .  2.94  .  .  .  .  .  1  .  .  .  1
+         59  59  .  .  0.0152  .  3.15  .  .  .  .  .  1  .  .  .  1
+         60  60  .  .  0.0452  .  3.17  .  .  .  .  .  1  .  .  .  1
+         61  61  .  .  0.0293  .  3.63  .  .  .  .  .  1  .  .  .  1
+         62  62  .  .  0.0297  .  3.63  .  .  .  .  .  1  .  .  .  1
+         63  63  .  .  0.7262  .  3.78  .  .  .  .  .  1  .  .  .  1
+         64  64  .  .  0.0355  .  6.83  .  .  .  .  .  1  .  .  .  1
+         65  65  .  .  0.044   .  6.83  .  .  .  .  .  1  .  .  .  1
+         66  66  .  .  0.0384  .  6.84  .  .  .  .  .  1  .  .  .  1
+         67  67  .  .  0.05    .  6.85  .  .  .  .  .  1  .  .  .  1
+         68  68  .  .  0.0754  .  6.88  .  .  .  .  .  1  .  .  .  1
+         69  69  .  .  0.0673  .  6.88  .  .  .  .  .  1  .  .  .  1
+         70  70  .  .  0.0502  .  7.16  .  .  .  .  .  1  .  .  .  1
+         71  71  .  .  0.0467  .  7.17  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1   0.1049  .  .  .  0  1  1  '(1.1474999999999995, 0.0131125)'             ()  ()  ()  ()  .  .
+         1  2   0.1297  .  .  .  0  1  1  '(1.2999999999999996, 0.010808333333333335)'  ()  ()  ()  ()  .  .
+         1  3   0.188   .  .  .  0  1  1  '(1.4406666666666665, 0.01253333333333333)'   ()  ()  ()  ()  .  .
+         1  4   0.029   .  .  .  0  1  1  '(1.5600000000000005, 0.014499999999999999)'  ()  ()  ()  ()  .  .
+         1  5   0.1197  .  .  .  0  1  1  '(1.6100000000000008, 0.02394)'               ()  ()  ()  ()  .  .
+         1  6   0.0929  .  .  .  0  1  1  '(1.7228571428571429, 0.013271428571428573)'  ()  ()  ()  ()  .  .
+         1  7   0.0209  .  .  .  0  1  1  '(1.929999999999999, 0.006966666666666667)'   ()  ()  ()  ()  .  .
+         1  8   0.0185  .  .  .  0  1  1  '(2.05, 0.00925)'                             ()  ()  ()  ()  .  .
+         1  9   0.0376  .  .  .  0  1  1  '(2.51, 0.018799999999999997)'                ()  ()  ()  ()  .  .
+         1  10  0.0064  .  .  .  0  1  1  '(2.7300000000000004, 0.0064)'                ()  ()  ()  ()  .  .
+         1  11  0.0755  .  .  .  0  1  1  '(2.9399999999999977, 0.0755)'                ()  ()  ()  ()  .  .
+         1  12  0.0604  .  .  .  0  1  1  '(3.16, 0.030199999999999998)'                ()  ()  ()  ()  .  .
+         1  13  0.059   .  .  .  0  1  1  '(3.629999999999999, 0.0295)'                 ()  ()  ()  ()  .  .
+         1  14  0.7262  .  .  .  0  1  1  '(3.7799999999999994, 0.7262)'                ()  ()  ()  ()  .  .
+         1  15  0.1679  .  .  .  0  1  1  '(6.8375, 0.041975)'                          ()  ()  ()  ()  .  .
+         1  16  0.1427  .  .  .  0  1  1  '(6.879999999999999, 0.07135)'                ()  ()  ()  ()  .  .
+         1  17  0.0969  .  .  .  0  1  1  '(7.164999999999999, 0.04845)'                ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1   dextromethorphan  1  1
+         1  1   dextromethorphan  1  2
+         1  1   dextromethorphan  1  3
+         1  1   dextromethorphan  1  4
+         1  1   dextromethorphan  1  5
+         1  1   dextromethorphan  1  6
+         1  1   dextromethorphan  1  7
+         1  1   dextromethorphan  1  8
+         1  2   dextromethorphan  1  9
+         1  2   dextromethorphan  1  10
+         1  2   dextromethorphan  1  11
+         1  2   dextromethorphan  1  12
+         1  2   dextromethorphan  1  13
+         1  2   dextromethorphan  1  14
+         1  2   dextromethorphan  1  15
+         1  2   dextromethorphan  1  16
+         1  2   dextromethorphan  1  17
+         1  2   dextromethorphan  1  18
+         1  2   dextromethorphan  1  19
+         1  2   dextromethorphan  1  20
+         1  3   dextromethorphan  1  21
+         1  3   dextromethorphan  1  22
+         1  3   dextromethorphan  1  23
+         1  3   dextromethorphan  1  24
+         1  3   dextromethorphan  1  25
+         1  3   dextromethorphan  1  26
+         1  3   dextromethorphan  1  27
+         1  3   dextromethorphan  1  28
+         1  3   dextromethorphan  1  29
+         1  3   dextromethorphan  1  30
+         1  3   dextromethorphan  1  31
+         1  3   dextromethorphan  1  32
+         1  3   dextromethorphan  1  33
+         1  3   dextromethorphan  1  34
+         1  3   dextromethorphan  1  35
+         1  4   dextromethorphan  1  36
+         1  4   dextromethorphan  1  37
+         1  5   dextromethorphan  1  38
+         1  5   dextromethorphan  1  39
+         1  5   dextromethorphan  1  40
+         1  5   dextromethorphan  1  41
+         1  5   dextromethorphan  1  42
+         1  6   dextromethorphan  1  43
+         1  6   dextromethorphan  1  44
+         1  6   dextromethorphan  1  45
+         1  6   dextromethorphan  1  46
+         1  6   dextromethorphan  1  47
+         1  6   dextromethorphan  1  48
+         1  6   dextromethorphan  1  49
+         1  7   dextromethorphan  1  50
+         1  7   dextromethorphan  1  51
+         1  7   dextromethorphan  1  52
+         1  8   dextromethorphan  1  53
+         1  8   dextromethorphan  1  54
+         1  9   dextromethorphan  1  55
+         1  9   dextromethorphan  1  56
+         1  10  dextromethorphan  1  57
+         1  11  dextromethorphan  1  58
+         1  12  dextromethorphan  1  59
+         1  12  dextromethorphan  1  60
+         1  13  dextromethorphan  1  61
+         1  13  dextromethorphan  1  62
+         1  14  dextromethorphan  1  63
+         1  15  dextromethorphan  1  64
+         1  15  dextromethorphan  1  65
+         1  15  dextromethorphan  1  66
+         1  15  dextromethorphan  1  67
+         1  16  dextromethorphan  1  68
+         1  16  dextromethorphan  1  69
+         1  17  dextromethorphan  1  70
+         1  17  dextromethorphan  1  71
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_dextromethorphan
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_dextromethorphan
+      _ccpn_sample.name          pure_dextromethorphan
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        30
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         dextromethorphan  metabolite  Compound  30  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_dextromethorphan.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_dextromethorphan.metabolite
+      _ccpn_substance.name               dextromethorphan
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             '[H][C@@]12CCCC[C@@]11CCN(C)[C@@H]2CC2=C1C=C(OC)C=C2'
+      _ccpn_substance.inchi              InChI=1S/C18H25NO/c1-19-10-9-18-8-4-3-5-15(18)17(19)11-13-6-7-14(20-2)12-16(13)18/h6-7,12,15,17H,3-5,8-11H2,1-2H3/t15-,17+,18+/m0/s1
+      _ccpn_substance.cas_number         125-71-3
+      _ccpn_substance.empirical_formula  C18H25NO
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     271.3972
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'Dextromethorphan is an antitussive drug that is found in many over-the-counter cold and cough preparations, usually in the form of dextromethorphan hydrobromide. Dextromethorphan is a salt of the methyl ether dextrorotatory isomer of levorphanol, a narcotic analgesic. Dextromethorphan occurs as white crystals, is sparingly soluble in water, and freely soluble in alcohol. The drug is dextrorotatory in water (at 20 degrees Celsius, Sodium D-line) with a specific rotation of +27.6 degrees. Following oral administration, dextromethorphan is rapidly absorbed from the gastrointestinal tract, where it enters the bloodstream and crosses the blood-brain barrier. Dextromethorphan shows high affinity binding to several regions of the brain, including the medullary cough center. The first-pass through the hepatic portal vein results in some of the drug being metabolized into an active metabolite of dextromethorphan, dextrorphan, the 3-hydroxy derivative of dextromethorphan. The therapeutic activity of dextromethorphan is believed to be caused by both the drug and this metabolite. Dextromethorphan is predominantly metabolized by the liver, by various hepatic enzymes. Through various pathways, the drug undergoes (O-demethylation (which produces dextrorphan), N-demethylation, and partial conjugation with glucuronic acid and sulfate ions. The inactive metabolite (+)-3-hydroxy-N-methylmorphinan is formed as a product of DXM metabolism by these pathways. One well known metabolic catalyst involved is a specific cytochrome P450 enzyme known as 2D6, or CYP2D6. A significant portion of the population has a functional deficiency in this enzyme (and are known as poor CYP2D6 metabolizers). As CYP2D6 is the primary metabolic pathway in the inactivation of dextromethorphan, the duration of action and effects of dextromethorphan are significantly increased in such poor metabolizers. Deaths and hospitalizations have been reported in recreational use by poor CYP2D6 metabolizers. -- Wikipedia. This compound is an NMDA receptor antagonist (receptors, N-methyl-D-aspartate) and acts as a non-competitive channel blocker. It is also used to study the involvement of glutamate receptors in neurotoxicity. [PubChem]'
+      _ccpn_substance.hmdb_accession     HMDB0001920
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         (1R,9R,10R)-4-methoxy-17-methyl-17-azatetracyclo[7.5.3.0^{1,10}.0^{2,7}]heptadeca-2(7),3,5-triene
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (-)-3-Methoxy-17-methylmorphinan
+         (-)-3-Methoxy-N-methylmorphinan
+         L-3-Methoxy-17-methylmorphinan
+         L-Methorphan
+         Levomethorphane
+         Levomethorphanum
+         Levometorfano
+         D-Methorphan
+         delta-Methorphan
+         DXM
+         Δ-methorphan
+         'Robitussin pediatric cough'
+         Triaminic
+         'Bayer select flu relief'
+         'Bayer select head & chest cold'
+         'Bayer select night time cold'
+         'Benylin DM'
+         Cerose-DM
+         'Chloraseptic DM'
+         'Contac day & night cold/flu day caplets'
+         'Contac jr. non-drowsy formula'
+         'Contac nighttime cold medicine'
+         'Contac severe cold formula maximum strength'
+         'Contac severe cold formula non-drowsy'
+         'Coricidin syrup'
+         Cough-X
+         'D-Methorphan hydrobromide'
+         Demorphan
+         'Demorphan hydrobromide'
+         Demorphine
+         Destrometerfano
+         'Dextromethorphan bromhydrate'
+         'Dextromethorphan bromide'
+         'Dextromethorphan hydrobromide monohydrate'
+         'Dextromethorphan hydrobromide oros tablets'
+         'Dextromethorphan hydrobromide'
+         Dextrometorphan
+         Dextromorphan
+         Dexyromethorphan
+         Dimacol
+         'Dimetapp DM'
+         'Drixoral cough'
+         'Drixoral cough & congestion'
+         'Drixoral cough & sore throat'
+         Endotussin-NN
+         'Endotussin-NN pediatric'
+         Hold
+         Levomethorphan
+         Methorate
+         Naldecon-DX
+         'Ornex severe cold formula'
+         Orthoxicol
+         'PediaCare 1'
+         'PediaCare cough-cold formula'
+         Prestwick_686
+         'Robitussin CF'
+         'Robitussin cold & cough'
+         'Robitussin cough calmers'
+         'Robitussin DM'
+         'Robitussin maximum strength cough'
+         'Robitussin pediatric cough & cold'
+         'Robitussin pediatric night relief'
+         Romilar
+         'Rondec DM'
+         'Ru-tuss expectorant'
+         'St. joseph cough syrup'
+         'Sudafed cough syrup'
+         Trind-DM
+         'Tussar DM'
+         Tussi-organidin
+         'Tussi-organidin DM NR'
+         'Tussi-organidin DM-S NR'
+         'Tylenol cold and flu multi-symptom'
+         'Tylenol cold and flu no drowsiness'
+         'Tylenol cold no drowsiness'
+         'Tylenol cough + decongestant liquid'
+         'Tylenol cough liquid'
+         'Tylenol flu no drowsiness gelcaps'
+         Viro-med
+         'Dextromethorphan, (+-)-isomer'
+         'Dextromethorphan hydrobromide, monohydrate'
+         'Hydrochloride, dextromethorphan'
+         Racemethorphan
+         Delsym
+         'Dextromethorphan hydrobromide, (+-)-isomer'
+         'Dextromethorphan hydrochloride'
+         'Hydrobromide, dextromethorphan'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:dextromethorphan.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:dextromethorphan.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                         
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_dextromethorphan            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:dextromethorphan               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:42:33 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:42:33 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:dextromethorphan.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

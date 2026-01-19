@@ -1,0 +1,409 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:48:27.346427
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:48:27.346427-1438797524
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_1-(2-furanyl)-2-propanone`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_1-(2-furanyl)-2-propanone`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               1-(2-furanyl)-2-propanone
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#DB7093'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FF8C00'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#DB7093'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_1-(2-furanyl)-2-propanone
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   SDBS
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  400  34.01937703  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.06644409576  -18.98615498  15.03322205  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  142   .  7.372  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  142   .  7.37   .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  143   .  7.368  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  139   .  7.366  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  49    .  6.354  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  89    .  6.353  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  52    .  6.352  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  89    .  6.349  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  51    .  6.349  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  55    .  6.347  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  57    .  6.346  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  98    .  6.345  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  56    .  6.344  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  53    .  6.341  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  53    .  6.34   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  96    .  6.34   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  47    .  6.204  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  123   .  6.202  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  121   .  6.2    .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  47    .  6.198  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  43    .  6.196  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  112   .  6.194  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  110   .  6.192  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  40    .  6.19   .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  310   .  3.706  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  345   .  3.705  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  312   .  3.704  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  585   .  2.16   .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  1000  .  2.159  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  606   .  2.158  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  5165  .  .  .  0  1  1  '(5.760133333333333, 172.16666666666666)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  1-(2-furanyl)-2-propanone  1  1
+         1  1  1-(2-furanyl)-2-propanone  1  2
+         1  1  1-(2-furanyl)-2-propanone  1  3
+         1  1  1-(2-furanyl)-2-propanone  1  4
+         1  1  1-(2-furanyl)-2-propanone  1  5
+         1  1  1-(2-furanyl)-2-propanone  1  6
+         1  1  1-(2-furanyl)-2-propanone  1  7
+         1  1  1-(2-furanyl)-2-propanone  1  8
+         1  1  1-(2-furanyl)-2-propanone  1  9
+         1  1  1-(2-furanyl)-2-propanone  1  10
+         1  1  1-(2-furanyl)-2-propanone  1  11
+         1  1  1-(2-furanyl)-2-propanone  1  12
+         1  1  1-(2-furanyl)-2-propanone  1  13
+         1  1  1-(2-furanyl)-2-propanone  1  14
+         1  1  1-(2-furanyl)-2-propanone  1  15
+         1  1  1-(2-furanyl)-2-propanone  1  16
+         1  1  1-(2-furanyl)-2-propanone  1  17
+         1  1  1-(2-furanyl)-2-propanone  1  18
+         1  1  1-(2-furanyl)-2-propanone  1  19
+         1  1  1-(2-furanyl)-2-propanone  1  20
+         1  1  1-(2-furanyl)-2-propanone  1  21
+         1  1  1-(2-furanyl)-2-propanone  1  22
+         1  1  1-(2-furanyl)-2-propanone  1  23
+         1  1  1-(2-furanyl)-2-propanone  1  24
+         1  1  1-(2-furanyl)-2-propanone  1  25
+         1  1  1-(2-furanyl)-2-propanone  1  26
+         1  1  1-(2-furanyl)-2-propanone  1  27
+         1  1  1-(2-furanyl)-2-propanone  1  28
+         1  1  1-(2-furanyl)-2-propanone  1  29
+         1  1  1-(2-furanyl)-2-propanone  1  30
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_1-(2-furanyl)-2-propanone
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_1-(2-furanyl)-2-propanone
+      _ccpn_sample.name          pure_1-(2-furanyl)-2-propanone
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         1-(2-furanyl)-2-propanone  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_1-(2-furanyl)-2-propanone.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_1-(2-furanyl)-2-propanone.metabolite
+      _ccpn_substance.name               1-(2-furanyl)-2-propanone
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CC(=O)CC1=CC=CO1
+      _ccpn_substance.inchi              InChI=1S/C7H8O2/c1-6(8)5-7-3-2-4-9-7/h2-4H,5H2,1H3
+      _ccpn_substance.cas_number         6975-60-6
+      _ccpn_substance.empirical_formula  C7H8O2
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     124.1372
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            '1-(2-Furanyl)-2-propanone, also known as 2-acetonylfuran or 2-furfuryl methyl ketone, belongs to the class of organic compounds known as heteroaromatic compounds. Heteroaromatic compounds are compounds containing an aromatic ring where a carbon atom is linked to an hetero atom. 1-(2-Furanyl)-2-propanone is a radish and spicy tasting compound. 1-(2-Furanyl)-2-propanone has been detected, but not quantified, in several different foods, such as alcoholic beverages, cereals and cereal products, coffee and coffee products, onion-family vegetables, and potato. This could make 1-(2-furanyl)-2-propanone a potential biomarker for the consumption of these foods.'
+      _ccpn_substance.hmdb_accession     HMDB0032917
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         1-(furan-2-yl)propan-2-one
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         (2-Furyl)-2-propanone
+         (Furyl-2)-1-propanone-2
+         1-(2-Furyl)-2-propanone
+         1-(2-Furyl)propan-2-one
+         2-Acetonylfuran
+         '2-Furfuryl methyl ketone'
+         2-Furylacetone
+         Acetonylfuran
+         'FEMA 2496'
+         'Furfuryl methyl ketone'
+         Furylacetone
+         'Methyl furfuryl ketone'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:1-(2-furanyl)-2-propanone.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:1-(2-furanyl)-2-propanone.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_1-(2-furanyl)-2-propanone            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:1-(2-furanyl)-2-propanone               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:48:27 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:48:27 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:1-(2-furanyl)-2-propanone.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

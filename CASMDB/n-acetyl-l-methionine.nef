@@ -1,0 +1,775 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:46:17.792071
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:46:17.792071-880929771
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_n-acetyl-l-methionine`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_n-acetyl-l-methionine`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               n-acetyl-l-methionine
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#EE82EE'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#BDB76B'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#EE82EE'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_n-acetyl-l-methionine
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   .
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  -1  13607.75081  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  26.5776383  1.711180848  13609.46199  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.0306  .  2.12  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.0193  .  2.12  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.012   .  2.13  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.0183  .  2.13  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.016   .  2.14  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.0122  .  2.14  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.0144  .  2.14  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.0119  .  2.15  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.0144  .  2.16  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.0256  .  8.17  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.028   .  8.18  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0097  .  1.93  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0128  .  1.94  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0154  .  1.95  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.0312  .  1.96  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.0155  .  1.96  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.0197  .  1.97  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.0334  .  1.97  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.0244  .  1.99  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0175  .  1.99  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.0158  .  2     .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.0262  .  4.35  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0312  .  4.36  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.0349  .  4.37  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.0371  .  4.37  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.0387  .  4.38  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.0343  .  4.38  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.0333  .  4.39  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.0259  .  4.39  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.0211  .  2.53  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.0216  .  2.53  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.0398  .  2.54  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.0189  .  2.55  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.0458  .  2.56  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  0.0508  .  2.56  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  0.035   .  2.57  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  0.0384  .  2.58  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  0.0428  .  2.59  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  0.0412  .  2.6   .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  0.0462  .  2.61  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.0186  .  2.62  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  0.0194  .  2.63  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  0.6911  .  2.03  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  0.1491  .  .  .  0  1  1  '(2.1366666666664216, 0.016566666666666664)'  ()  ()  ()  ()  .  .
+         1  2  0.0536  .  .  .  0  1  1  '(8.174999999998905, 0.0268)'                 ()  ()  ()  ()  .  .
+         1  3  0.1954  .  .  .  0  1  1  '(1.9659999999999662, 0.01954)'               ()  ()  ()  ()  .  .
+         1  4  0.2616  .  .  .  0  1  1  '(4.373750000000132, 0.03269999999999999)'    ()  ()  ()  ()  .  .
+         1  5  0.4396  .  .  .  0  1  1  '(2.574615384615434, 0.03381538461538462)'    ()  ()  ()  ()  .  .
+         1  6  0.6911  .  .  .  0  1  1  '(2.030000000000328, 0.6911)'                 ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  n-acetyl-l-methionine  1  1
+         1  1  n-acetyl-l-methionine  1  2
+         1  1  n-acetyl-l-methionine  1  3
+         1  1  n-acetyl-l-methionine  1  4
+         1  1  n-acetyl-l-methionine  1  5
+         1  1  n-acetyl-l-methionine  1  6
+         1  1  n-acetyl-l-methionine  1  7
+         1  1  n-acetyl-l-methionine  1  8
+         1  1  n-acetyl-l-methionine  1  9
+         1  2  n-acetyl-l-methionine  1  10
+         1  2  n-acetyl-l-methionine  1  11
+         1  3  n-acetyl-l-methionine  1  12
+         1  3  n-acetyl-l-methionine  1  13
+         1  3  n-acetyl-l-methionine  1  14
+         1  3  n-acetyl-l-methionine  1  15
+         1  3  n-acetyl-l-methionine  1  16
+         1  3  n-acetyl-l-methionine  1  17
+         1  3  n-acetyl-l-methionine  1  18
+         1  3  n-acetyl-l-methionine  1  19
+         1  3  n-acetyl-l-methionine  1  20
+         1  3  n-acetyl-l-methionine  1  21
+         1  4  n-acetyl-l-methionine  1  22
+         1  4  n-acetyl-l-methionine  1  23
+         1  4  n-acetyl-l-methionine  1  24
+         1  4  n-acetyl-l-methionine  1  25
+         1  4  n-acetyl-l-methionine  1  26
+         1  4  n-acetyl-l-methionine  1  27
+         1  4  n-acetyl-l-methionine  1  28
+         1  4  n-acetyl-l-methionine  1  29
+         1  5  n-acetyl-l-methionine  1  30
+         1  5  n-acetyl-l-methionine  1  31
+         1  5  n-acetyl-l-methionine  1  32
+         1  5  n-acetyl-l-methionine  1  33
+         1  5  n-acetyl-l-methionine  1  34
+         1  5  n-acetyl-l-methionine  1  35
+         1  5  n-acetyl-l-methionine  1  36
+         1  5  n-acetyl-l-methionine  1  37
+         1  5  n-acetyl-l-methionine  1  38
+         1  5  n-acetyl-l-methionine  1  39
+         1  5  n-acetyl-l-methionine  1  40
+         1  5  n-acetyl-l-methionine  1  41
+         1  5  n-acetyl-l-methionine  1  42
+         1  6  n-acetyl-l-methionine  1  43
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_n-acetyl-l-methionine_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_n-acetyl-l-methionine_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               n-acetyl-l-methionine_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#2F705C'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#20B2AA'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#2F705C'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                .
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_n-acetyl-l-methionine_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                .
+      _nef_nmr_spectrum.ccpn_similarity_score         .
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.97   .  1.93  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  1.28   .  1.94  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  1.54   .  1.95  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  3.12   .  1.96  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  1.55   .  1.96  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  1.97   .  1.97  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  3.34   .  1.97  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  2.44   .  1.99  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  1.75   .  1.99  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  1.58   .  2     .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  1.04   .  2.02  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  69.11  .  2.03  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  1.56   .  2.09  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  5.03   .  2.1   .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  100    .  2.1   .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  2.74   .  2.11  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  3.06   .  2.12  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  1.93   .  2.12  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  1.2    .  2.13  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  1.83   .  2.13  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  1.6    .  2.14  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  1.22   .  2.14  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  1.44   .  2.14  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  1.19   .  2.15  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  1.44   .  2.16  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  1.75   .  2.51  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  2.11   .  2.53  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  2.16   .  2.53  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  3.98   .  2.54  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  1.89   .  2.55  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  4.58   .  2.56  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  5.08   .  2.56  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  3.5    .  2.57  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  3.84   .  2.58  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  4.28   .  2.59  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  4.12   .  2.6   .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  4.62   .  2.61  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  1.86   .  2.62  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  1.94   .  2.63  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  1.53   .  2.64  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  2.62   .  4.35  .  .  .  .  .  1  .  .  .  1
+         42  42  .  .  3.12   .  4.36  .  .  .  .  .  1  .  .  .  1
+         43  43  .  .  3.49   .  4.37  .  .  .  .  .  1  .  .  .  1
+         44  44  .  .  3.71   .  4.37  .  .  .  .  .  1  .  .  .  1
+         45  45  .  .  3.87   .  4.38  .  .  .  .  .  1  .  .  .  1
+         46  46  .  .  3.43   .  4.38  .  .  .  .  .  1  .  .  .  1
+         47  47  .  .  3.33   .  4.39  .  .  .  .  .  1  .  .  .  1
+         48  48  .  .  2.59   .  4.39  .  .  .  .  .  1  .  .  .  1
+         49  49  .  .  2.56   .  8.17  .  .  .  .  .  1  .  .  .  1
+         50  50  .  .  2.8    .  8.18  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  292.69  .  .  .  0  1  1  '(2.8259999999999996, 5.8538)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  n-acetyl-l-methionine_1  1  1
+         1  1  n-acetyl-l-methionine_1  1  2
+         1  1  n-acetyl-l-methionine_1  1  3
+         1  1  n-acetyl-l-methionine_1  1  4
+         1  1  n-acetyl-l-methionine_1  1  5
+         1  1  n-acetyl-l-methionine_1  1  6
+         1  1  n-acetyl-l-methionine_1  1  7
+         1  1  n-acetyl-l-methionine_1  1  8
+         1  1  n-acetyl-l-methionine_1  1  9
+         1  1  n-acetyl-l-methionine_1  1  10
+         1  1  n-acetyl-l-methionine_1  1  11
+         1  1  n-acetyl-l-methionine_1  1  12
+         1  1  n-acetyl-l-methionine_1  1  13
+         1  1  n-acetyl-l-methionine_1  1  14
+         1  1  n-acetyl-l-methionine_1  1  15
+         1  1  n-acetyl-l-methionine_1  1  16
+         1  1  n-acetyl-l-methionine_1  1  17
+         1  1  n-acetyl-l-methionine_1  1  18
+         1  1  n-acetyl-l-methionine_1  1  19
+         1  1  n-acetyl-l-methionine_1  1  20
+         1  1  n-acetyl-l-methionine_1  1  21
+         1  1  n-acetyl-l-methionine_1  1  22
+         1  1  n-acetyl-l-methionine_1  1  23
+         1  1  n-acetyl-l-methionine_1  1  24
+         1  1  n-acetyl-l-methionine_1  1  25
+         1  1  n-acetyl-l-methionine_1  1  26
+         1  1  n-acetyl-l-methionine_1  1  27
+         1  1  n-acetyl-l-methionine_1  1  28
+         1  1  n-acetyl-l-methionine_1  1  29
+         1  1  n-acetyl-l-methionine_1  1  30
+         1  1  n-acetyl-l-methionine_1  1  31
+         1  1  n-acetyl-l-methionine_1  1  32
+         1  1  n-acetyl-l-methionine_1  1  33
+         1  1  n-acetyl-l-methionine_1  1  34
+         1  1  n-acetyl-l-methionine_1  1  35
+         1  1  n-acetyl-l-methionine_1  1  36
+         1  1  n-acetyl-l-methionine_1  1  37
+         1  1  n-acetyl-l-methionine_1  1  38
+         1  1  n-acetyl-l-methionine_1  1  39
+         1  1  n-acetyl-l-methionine_1  1  40
+         1  1  n-acetyl-l-methionine_1  1  41
+         1  1  n-acetyl-l-methionine_1  1  42
+         1  1  n-acetyl-l-methionine_1  1  43
+         1  1  n-acetyl-l-methionine_1  1  44
+         1  1  n-acetyl-l-methionine_1  1  45
+         1  1  n-acetyl-l-methionine_1  1  46
+         1  1  n-acetyl-l-methionine_1  1  47
+         1  1  n-acetyl-l-methionine_1  1  48
+         1  1  n-acetyl-l-methionine_1  1  49
+         1  1  n-acetyl-l-methionine_1  1  50
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_n-acetyl-l-methionine
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_n-acetyl-l-methionine
+      _ccpn_sample.name          pure_n-acetyl-l-methionine
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         n-acetyl-l-methionine  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_n-acetyl-l-methionine_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_n-acetyl-l-methionine_1
+      _ccpn_sample.name          pure_n-acetyl-l-methionine_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        .
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         n-acetyl-l-methionine  metabolite  Compound  .  .  .  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_n-acetyl-l-methionine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_n-acetyl-l-methionine.metabolite
+      _ccpn_substance.name               n-acetyl-l-methionine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CSCC[C@H](NC(C)=O)C(O)=O
+      _ccpn_substance.inchi              InChI=1S/C7H13NO3S/c1-5(9)8-6(7(10)11)3-4-12-2/h6H,3-4H2,1-2H3,(H,8,9)(H,10,11)/t6-/m0/s1
+      _ccpn_substance.cas_number         65-82-7
+      _ccpn_substance.empirical_formula  C7H13NO3S
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     191.248
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            'N-Acetyl-L-methionine or N-Acetylmethionine, belongs to the class of organic compounds known as N-acyl-alpha amino acids. N-acyl-alpha amino acids are compounds containing an alpha amino acid which bears an acyl group at its terminal nitrogen atom. N-Acetylmethionine can also be classified as an alpha amino acid or a derivatized alpha amino acid. Technically, N-Acetylmethionine is a biologically available N-terminal capped form of the proteinogenic alpha amino acid L-methionine. N-acetyl amino acids can be produced either via direct synthesis of specific N-acetyltransferases or via the proteolytic degradation of N-acetylated proteins by specific hydrolases. N-terminal acetylation of proteins is a widespread and highly conserved process in eukaryotes that is involved in protection and stability of proteins (PMID: 16465618).  About 85% of all human proteins and 68% of all yeast proteins are acetylated at their N-terminus (PMID: 21750686). Several proteins from prokaryotes and archaea are also modified by N-terminal acetylation. The majority of eukaryotic N-terminal-acetylation reactions occur through N-acetyltransferase enzymes or NAT‚Äôs (PMID: 30054468).  These enzymes consist of three main oligomeric complexes NatA, NatB, and NatC, which are composed of at least a unique catalytic subunit and one unique ribosomal anchor. The substrate specificities of different NAT enzymes are mainly determined by the identities of the first two N-terminal residues of the target protein. The human NatA complex co-translationally acetylates N-termini that bear a small amino acid (A, S, T, C, and occasionally V and G) (PMID: 30054468). NatA also exists in a monomeric state and can post-translationally acetylate acidic N-termini residues (D-, E-). NatB and NatC acetylate N-terminal methionine with further specificity determined by the identity of the second amino acid.  N-acetylated amino acids, such as N-acetylmethionine can be released by an N-acylpeptide hydrolase from peptides generated by proteolytic degradation (PMID: 16465618). In addition to the NAT enzymes and protein-based acetylation, N-acetylation of free methionine can also occur. In particular, N-Acetylmethionine can be biosynthesized from L-methionine and acetyl-CoA by the enzyme methionine N-acetyltransferase (EC 2.3.1.66). Excessive amounts N-acetyl amino acids including N-acetylmethionine (as well as N-acetylglycine, N-acetylserine, N-acetylglutamine, N-acetylglutamate, N-acetylalanine, N-acetylleucine and smaller amounts of N-acetylthreonine, N-acetylisoleucine, and N-acetylvaline) can be detected in the urine with individuals with acylase I deficiency, a genetic disorder (PMID: 16465618). Aminoacylase I is a soluble homodimeric zinc binding enzyme that catalyzes the formation of free aliphatic amino acids from N-acetylated precursors. In humans, Aminoacylase I is encoded by the aminoacylase 1 gene (ACY1) on chromosome 3p21 that consists of 15 exons (OMIM 609924). Individuals with aminoacylase I deficiency will experience convulsions, hearing loss and difficulty feeding (PMID: 16465618). ACY1 can also catalyze the reverse reaction, the synthesis of acetylated amino acids. Many N-acetylamino acids, including N-acetylmethionine are classified as uremic toxins if present in high abundance in the serum or plasma (PMID: 26317986; PMID: 20613759). Uremic toxins are a diverse group of endogenously produced molecules that, if not properly cleared or eliminated by the kidneys, can cause kidney damage, cardiovascular disease and neurological deficits (PMID: 18287557).'
+      _ccpn_substance.hmdb_accession     HMDB0011745
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         '(2S)-2-acetamido-4-(methylsulfanyl)butanoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '(2S)-2-Acetamido-4-(methylsulfanyl)butanoic acid'
+         Acetyl-L-methionine
+         Acetylmethionine
+         AcMet
+         L-(N-Acetyl)methionine
+         Methionamine
+         N-Ac-met
+         N-Acetylmethionine
+         Nalpha-acetyl-L-methionine
+         (2S)-2-Acetamido-4-(methylsulfanyl)butanoate
+         (2S)-2-Acetamido-4-(methylsulphanyl)butanoate
+         '(2S)-2-Acetamido-4-(methylsulphanyl)butanoic acid'
+         N-Ac-L-methionine
+         N-Acetyl-methionine
+         'N-Acetylmethionine monopotassium salt'
+         'N-Acetylmethionine monosodium salt'
+         Hepsan
+         'N-Acetylmethionine, (D)-isomer'
+         'N-Acetylmethionine, (DL)-isomer'
+         N-Acetyl-L-methionine
+         '(2S)-2-Acetamido-4-methylsulfanylbutanoic acid'
+         '(S)-2-Acetamido-4-(methylthio)butanoic acid'
+         Methionin
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:n-acetyl-l-methionine.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:n-acetyl-l-methionine_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:n-acetyl-l-methionine.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:n-acetyl-l-methionine_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                                
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_n-acetyl-l-methionine              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_n-acetyl-l-methionine_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:n-acetyl-l-methionine                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:46:17 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:46:17 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:n-acetyl-l-methionine_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:46:17 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:46:17 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:n-acetyl-l-methionine.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:n-acetyl-l-methionine_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

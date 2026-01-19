@@ -1,0 +1,127 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:47:49.129391
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:47:49.129391-1631954242
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_ccpn_substance_(s)-2-methyl-1-butanol.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_(s)-2-methyl-1-butanol.metabolite
+      _ccpn_substance.name               (s)-2-methyl-1-butanol
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CCC(C)CO
+      _ccpn_substance.inchi              InChI=1S/C5H12O/c1-3-5(2)4-6/h5-6H,3-4H2,1-2H3
+      _ccpn_substance.cas_number         1565-80-6
+      _ccpn_substance.empirical_formula  C5H12O
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     88.1482
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            '(S)-2-Methyl-1-butanol, also known as sec-butylcarbinol or 2-methyl butanol-1, belongs to the class of organic compounds known as primary alcohols. Primary alcohols are compounds comprising the primary alcohol functional group, with the general structure RCOH (R=alkyl, aryl). (S)-2-Methyl-1-butanol is a very hydrophobic molecule, practically insoluble in water, and relatively neutral. Thus, (S)-2-methyl-1-butanol is considered to be a fatty alcohol lipid molecule. (S)-2-Methyl-1-butanol exists in all eukaryotes, ranging from yeast to humans. (S)-2-Methyl-1-butanol is a malt tasting compound. (S)-2-Methyl-1-butanol is found, on average, in the highest concentration within milk (cow) and it has also been detected, but not quantified, in several different foods, such as red raspberries, nectarines, carobs, wild leeks, and black-eyed pea. This could make (S)-2-methyl-1-butanol a potential biomarker for the consumption of these foods. '
+      _ccpn_substance.hmdb_accession     HMDB0031527
+      _ccpn_substance.bmrb_accession     .
+      _ccpn_substance.iupac_name         2-methylbutan-1-ol
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '2-Methyl butanol-1'
+         2-Methyl-1-butanol
+         2-Methyl-N-butanol
+         2-Methylbutanol
+         '2-Methylbutyl alcohol'
+         'Active amyl alcohol'
+         'Active primary amyl alcohol'
+         CH3CH2CH(CH3)CH2OH
+         Methyl-2-butan-1-ol
+         'Primary active amyl alcohol'
+         Sec-butylcarbinol
+         (+/-)-2-methyl-1-butanol
+         (1)-2-Methylbutan-1-ol
+         (S)-(-)-2-Methyl-1-butanol
+         (S)-2-Methylbutan-1-ol
+         2-Methyl-(.+/-.)-1-butanol
+         2-Methyl-(2S)-1-butanol
+         2-Methyl-(S)-1-butanol
+         2-Methylbutan-1-ol
+         D-2-METHYL-1-butanol
+         DL-2-Methyl-1-butanol
+         'DL-2-METHYL-1-butanol, pract'
+         'DL-Sec-butyl carbinol'
+         L-2-Methyl-1-butanol
+         'Sec-butyl carbinol'
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         Project:default  
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default

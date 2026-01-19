@@ -1,0 +1,759 @@
+data_default
+
+
+   save_nef_nmr_meta_data
+
+      _nef_nmr_meta_data.sf_category      nef_nmr_meta_data
+      _nef_nmr_meta_data.sf_framecode     nef_nmr_meta_data
+      _nef_nmr_meta_data.format_name      nmr_exchange_format
+      _nef_nmr_meta_data.format_version   1.1
+      _nef_nmr_meta_data.program_name     AnalysisMetabolomics
+      _nef_nmr_meta_data.program_version  3.2.1
+      _nef_nmr_meta_data.creation_date    2024-01-02T17:34:37.313249
+      _nef_nmr_meta_data.uuid             AnalysisMetabolomics-2024-01-02T17:34:37.313249-57537531
+      _nef_nmr_meta_data.coordinate_file_name  .
+
+      loop_
+         _nef_program_script.program_name
+         _nef_program_script.script_name
+         _nef_program_script.script
+
+         CcpNmr  exportProject  .
+      stop_
+   save_
+
+
+   save_nef_molecular_system
+
+      _nef_molecular_system.sf_category   nef_molecular_system
+      _nef_molecular_system.sf_framecode  nef_molecular_system
+   save_
+
+
+   save_nef_chemical_shift_list_default
+
+      _nef_chemical_shift_list.sf_category   nef_chemical_shift_list
+      _nef_chemical_shift_list.sf_framecode  nef_chemical_shift_list_default
+      _nef_chemical_shift_list.ccpn_serial   1
+      _nef_chemical_shift_list.ccpn_auto_update  true
+      _nef_chemical_shift_list.ccpn_is_simulated  false
+      _nef_chemical_shift_list.ccpn_comment  ''
+   save_
+
+
+   save_nef_nmr_spectrum_n6-acetyl-l-lysine`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_n6-acetyl-l-lysine`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               n6-acetyl-l-lysine
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#0000FF'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#FFA07A'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#0000FF'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_n6-acetyl-l-lysine
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   HMDB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-224.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.6429202407
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  0.0986  .  3.73  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  0.1616  .  3.74  .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  0.1012  .  3.75  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  0.0396  .  1.54  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  0.1086  .  1.55  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  0.1363  .  1.56  .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  0.0859  .  1.57  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  0.0259  .  1.59  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  0.0102  .  1.82  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  0.0184  .  1.83  .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  0.0377  .  1.84  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  0.0525  .  1.85  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  0.0604  .  1.86  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  0.0745  .  1.87  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  0.069   .  1.88  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  0.0579  .  1.89  .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  0.0365  .  1.9   .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  0.0192  .  1.92  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  0.0097  .  1.92  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  0.0106  .  1.36  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  0.0213  .  1.36  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  0.0318  .  1.37  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  0.0357  .  1.38  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  0.0436  .  1.39  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  0.0553  .  1.41  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  0.0523  .  1.42  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  0.0381  .  1.43  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  0.0303  .  1.45  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  0.017   .  1.46  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  0.0087  .  1.47  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  0.0837  .  3.18  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  0.205   .  3.19  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  0.1894  .  3.2   .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  0.0721  .  3.21  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  1       .  1.99  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  0.3614  .  .  .  0  1  1  '(3.74, 0.12046666666666667)'                 ()  ()  ()  ()  .  .
+         1  2  0.3963  .  .  .  0  1  1  '(1.562, 0.07925999999999998)'                ()  ()  ()  ()  .  .
+         1  3  0.446   .  .  .  0  1  1  '(1.8709090909090913, 0.040545454545454544)'  ()  ()  ()  ()  .  .
+         1  4  0.3447  .  .  .  0  1  1  '(1.4090909090909094, 0.03133636363636364)'   ()  ()  ()  ()  .  .
+         1  5  0.5502  .  .  .  0  1  1  '(3.195, 0.13755)'                            ()  ()  ()  ()  .  .
+         1  6  1       .  .  .  0  1  1  '(1.9900000000000002, 1.0)'                   ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  n6-acetyl-l-lysine  1  1
+         1  1  n6-acetyl-l-lysine  1  2
+         1  1  n6-acetyl-l-lysine  1  3
+         1  2  n6-acetyl-l-lysine  1  4
+         1  2  n6-acetyl-l-lysine  1  5
+         1  2  n6-acetyl-l-lysine  1  6
+         1  2  n6-acetyl-l-lysine  1  7
+         1  2  n6-acetyl-l-lysine  1  8
+         1  3  n6-acetyl-l-lysine  1  9
+         1  3  n6-acetyl-l-lysine  1  10
+         1  3  n6-acetyl-l-lysine  1  11
+         1  3  n6-acetyl-l-lysine  1  12
+         1  3  n6-acetyl-l-lysine  1  13
+         1  3  n6-acetyl-l-lysine  1  14
+         1  3  n6-acetyl-l-lysine  1  15
+         1  3  n6-acetyl-l-lysine  1  16
+         1  3  n6-acetyl-l-lysine  1  17
+         1  3  n6-acetyl-l-lysine  1  18
+         1  3  n6-acetyl-l-lysine  1  19
+         1  4  n6-acetyl-l-lysine  1  20
+         1  4  n6-acetyl-l-lysine  1  21
+         1  4  n6-acetyl-l-lysine  1  22
+         1  4  n6-acetyl-l-lysine  1  23
+         1  4  n6-acetyl-l-lysine  1  24
+         1  4  n6-acetyl-l-lysine  1  25
+         1  4  n6-acetyl-l-lysine  1  26
+         1  4  n6-acetyl-l-lysine  1  27
+         1  4  n6-acetyl-l-lysine  1  28
+         1  4  n6-acetyl-l-lysine  1  29
+         1  4  n6-acetyl-l-lysine  1  30
+         1  5  n6-acetyl-l-lysine  1  31
+         1  5  n6-acetyl-l-lysine  1  32
+         1  5  n6-acetyl-l-lysine  1  33
+         1  5  n6-acetyl-l-lysine  1  34
+         1  6  n6-acetyl-l-lysine  1  35
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_nef_nmr_spectrum_n6-acetyl-l-lysine_1`1`
+
+      _nef_nmr_spectrum.sf_category                   nef_nmr_spectrum
+      _nef_nmr_spectrum.sf_framecode                  nef_nmr_spectrum_n6-acetyl-l-lysine_1`1`
+      _nef_nmr_spectrum.num_dimensions                1
+      _nef_nmr_spectrum.chemical_shift_list           nef_chemical_shift_list_default
+      _nef_nmr_spectrum.experiment_classification     .
+      _nef_nmr_spectrum.experiment_type               n6-acetyl-l-lysine_1
+      _nef_nmr_spectrum.ccpn_reference_experiment_dimensions  (None,)
+      _nef_nmr_spectrum.ccpn_positive_contour_count   10
+      _nef_nmr_spectrum.ccpn_positive_contour_base    1
+      _nef_nmr_spectrum.ccpn_positive_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_positive_contour_colour  '#EE82EE'
+      _nef_nmr_spectrum.ccpn_negative_contour_count   10
+      _nef_nmr_spectrum.ccpn_negative_contour_base    -1
+      _nef_nmr_spectrum.ccpn_negative_contour_factor  1.41
+      _nef_nmr_spectrum.ccpn_negative_contour_colour  '#BDB76B'
+      _nef_nmr_spectrum.ccpn_slice_colour             '#EE82EE'
+      _nef_nmr_spectrum.ccpn_spectrum_scale           1
+      _nef_nmr_spectrum.ccpn_spinning_rate            .
+      _nef_nmr_spectrum.ccpn_spectrum_comment         ''
+      _nef_nmr_spectrum.ccpn_spectrum_file_path       '_Undefined_'
+      _nef_nmr_spectrum.ccpn_file_type                HDF5
+      _nef_nmr_spectrum.ccpn_file_scale_factor        1
+      _nef_nmr_spectrum.ccpn_sample                   ccpn_sample_pure_n6-acetyl-l-lysine_1
+      _nef_nmr_spectrum.ccpn_peaklist_serial          1
+      _nef_nmr_spectrum.ccpn_peaklist_comment         ''
+      _nef_nmr_spectrum.ccpn_peaklist_name            .
+      _nef_nmr_spectrum.ccpn_peaklist_is_simulated    false
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_colour   '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_peaklist_symbol_style    cross
+      _nef_nmr_spectrum.ccpn_peaklist_text_colour     '#7a7a7a'
+      _nef_nmr_spectrum.ccpn_file_header_size         0
+      _nef_nmr_spectrum.ccpn_file_number_type         float
+      _nef_nmr_spectrum.ccpn_file_is_big_endian       false
+      _nef_nmr_spectrum.ccpn_file_byte_number         4
+      _nef_nmr_spectrum.ccpn_file_block_header_size   0
+      _nef_nmr_spectrum.ccpn_spectrum_type            peak_list
+      _nef_nmr_spectrum.ccpn_origin                   BMRB
+      _nef_nmr_spectrum.ccpn_file_path                /Users/mh653/Desktop/DatabaseTest/Ndf5_spectra/SP-2886.ndf5
+      _nef_nmr_spectrum.ccpn_similarity_score         0.8141623075
+
+      loop_
+         _nef_spectrum_dimension.dimension_id
+         _nef_spectrum_dimension.axis_unit
+         _nef_spectrum_dimension.axis_code
+         _nef_spectrum_dimension.spectrometer_frequency
+         _nef_spectrum_dimension.spectral_width
+         _nef_spectrum_dimension.value_first_point
+         _nef_spectrum_dimension.folding
+         _nef_spectrum_dimension.absolute_peak_positions
+         _nef_spectrum_dimension.is_acquisition
+         _nef_spectrum_dimension.ccpn_axis_code
+
+         1  ppm  1H  500  27.21550162  15  circular  true  true  H
+      stop_
+
+      loop_
+         _ccpn_spectrum_dimension.dimension_id
+         _ccpn_spectrum_dimension.point_count
+         _ccpn_spectrum_dimension.reference_point
+         _ccpn_spectrum_dimension.total_point_count
+         _ccpn_spectrum_dimension.assignment_tolerance
+         _ccpn_spectrum_dimension.lower_aliasing_limit
+         _ccpn_spectrum_dimension.higher_aliasing_limit
+         _ccpn_spectrum_dimension.measurement_type
+         _ccpn_spectrum_dimension.phase_0
+         _ccpn_spectrum_dimension.phase_1
+         _ccpn_spectrum_dimension.window_function
+         _ccpn_spectrum_dimension.lorentzian_broadening
+         _ccpn_spectrum_dimension.gaussian_broadening
+         _ccpn_spectrum_dimension.sine_window_shift
+
+         1  512  .  .  0.05315527661  -12.18892398  15.02657764  Shift  .  .  .  .  .  .
+      stop_
+
+      loop_
+         _nef_spectrum_dimension_transfer.dimension_1
+         _nef_spectrum_dimension_transfer.dimension_2
+         _nef_spectrum_dimension_transfer.transfer_type
+         _nef_spectrum_dimension_transfer.is_indirect
+
+      stop_
+
+      loop_
+         _nef_peak.index
+         _nef_peak.peak_id
+         _nef_peak.volume
+         _nef_peak.volume_uncertainty
+         _nef_peak.height
+         _nef_peak.height_uncertainty
+         _nef_peak.position_1
+         _nef_peak.position_uncertainty_1
+         _nef_peak.chain_code_1
+         _nef_peak.sequence_code_1
+         _nef_peak.residue_name_1
+         _nef_peak.atom_name_1
+         _nef_peak.ccpn_figure_of_merit
+         _nef_peak.ccpn_linked_integral
+         _nef_peak.ccpn_annotation
+         _nef_peak.ccpn_comment
+         _nef_peak.ccpn_peak_list_serial
+
+         1   1   .  .  7.764    .  3.733  .  .  .  .  .  1  .  .  .  1
+         2   2   .  .  12.179   .  3.72   .  .  .  .  .  1  .  .  .  1
+         3   3   .  .  7.745    .  3.708  .  .  .  .  .  1  .  .  .  1
+         4   4   .  .  15.128   .  3.187  .  .  .  .  .  1  .  .  .  1
+         5   5   .  .  30.772   .  3.173  .  .  .  .  .  1  .  .  .  1
+         6   6   .  .  16.056   .  3.16   .  .  .  .  .  1  .  .  .  1
+         7   7   .  .  103.468  .  1.969  .  .  .  .  .  1  .  .  .  1
+         8   8   .  .  1.379    .  1.919  .  .  .  .  .  1  .  .  .  1
+         9   9   .  .  2.158    .  1.906  .  .  .  .  .  1  .  .  .  1
+         10  10  .  .  4.813    .  1.89   .  .  .  .  .  1  .  .  .  1
+         11  11  .  .  8.192    .  1.878  .  .  .  .  .  1  .  .  .  1
+         12  12  .  .  7.329    .  1.872  .  .  .  .  .  1  .  .  .  1
+         13  13  .  .  8.679    .  1.868  .  .  .  .  .  1  .  .  .  1
+         14  14  .  .  11.63    .  1.857  .  .  .  .  .  1  .  .  .  1
+         15  15  .  .  8.739    .  1.847  .  .  .  .  .  1  .  .  .  1
+         16  16  .  .  8.535    .  1.84   .  .  .  .  .  1  .  .  .  1
+         17  17  .  .  5.387    .  1.828  .  .  .  .  .  1  .  .  .  1
+         18  18  .  .  2.496    .  1.811  .  .  .  .  .  1  .  .  .  1
+         19  19  .  .  1.392    .  1.798  .  .  .  .  .  1  .  .  .  1
+         20  20  .  .  3.233    .  1.575  .  .  .  .  .  1  .  .  .  1
+         21  21  .  .  11.126   .  1.559  .  .  .  .  .  1  .  .  .  1
+         22  22  .  .  18.051   .  1.544  .  .  .  .  .  1  .  .  .  1
+         23  23  .  .  15.729   .  1.531  .  .  .  .  .  1  .  .  .  1
+         24  24  .  .  6.131    .  1.516  .  .  .  .  .  1  .  .  .  1
+         25  25  .  .  1.236    .  1.462  .  .  .  .  .  1  .  .  .  1
+         26  26  .  .  2.048    .  1.447  .  .  .  .  .  1  .  .  .  1
+         27  27  .  .  3.852    .  1.436  .  .  .  .  .  1  .  .  .  1
+         28  28  .  .  5.253    .  1.421  .  .  .  .  .  1  .  .  .  1
+         29  29  .  .  4.994    .  1.416  .  .  .  .  .  1  .  .  .  1
+         30  30  .  .  6.965    .  1.408  .  .  .  .  .  1  .  .  .  1
+         31  31  .  .  6.642    .  1.402  .  .  .  .  .  1  .  .  .  1
+         32  32  .  .  6.732    .  1.394  .  .  .  .  .  1  .  .  .  1
+         33  33  .  .  7.433    .  1.388  .  .  .  .  .  1  .  .  .  1
+         34  34  .  .  5.545    .  1.382  .  .  .  .  .  1  .  .  .  1
+         35  35  .  .  6.561    .  1.375  .  .  .  .  .  1  .  .  .  1
+         36  36  .  .  4.997    .  1.369  .  .  .  .  .  1  .  .  .  1
+         37  37  .  .  4.714    .  1.364  .  .  .  .  .  1  .  .  .  1
+         38  38  .  .  4.252    .  1.356  .  .  .  .  .  1  .  .  .  1
+         39  39  .  .  2.926    .  1.344  .  .  .  .  .  1  .  .  .  1
+         40  40  .  .  1.564    .  1.335  .  .  .  .  .  1  .  .  .  1
+         41  41  .  .  0.76     .  1.317  .  .  .  .  .  1  .  .  .  1
+      stop_
+
+      loop_
+         _ccpn_multiplet_list.serial
+         _ccpn_multiplet_list.name
+         _ccpn_multiplet_list.symbol_colour
+         _ccpn_multiplet_list.text_colour
+         _ccpn_multiplet_list.comment
+
+         1  .  '#7a7a7a'  '#7a7a7a'  .
+      stop_
+
+      loop_
+         _ccpn_multiplet.multiplet_list_serial
+         _ccpn_multiplet.multiplet_serial
+         _ccpn_multiplet.height
+         _ccpn_multiplet.height_uncertainty
+         _ccpn_multiplet.volume
+         _ccpn_multiplet.volume_uncertainty
+         _ccpn_multiplet.offset
+         _ccpn_multiplet.figure_of_merit
+         _ccpn_multiplet.constraint_weight
+         _ccpn_multiplet.position
+         _ccpn_multiplet.position_uncertainty
+         _ccpn_multiplet.slopes
+         _ccpn_multiplet.limits
+         _ccpn_multiplet.point_limits
+         _ccpn_multiplet.annotation
+         _ccpn_multiplet.comment
+
+         1  1  394.585  .  .  .  0  1  1  '(1.86109756097561, 9.624024390243898)'  ()  ()  ()  ()  .  .
+      stop_
+
+      loop_
+         _ccpn_multiplet_peaks.multiplet_list_serial
+         _ccpn_multiplet_peaks.multiplet_serial
+         _ccpn_multiplet_peaks.peak_spectrum
+         _ccpn_multiplet_peaks.peak_list_serial
+         _ccpn_multiplet_peaks.peak_serial
+
+         1  1  n6-acetyl-l-lysine_1  1  1
+         1  1  n6-acetyl-l-lysine_1  1  2
+         1  1  n6-acetyl-l-lysine_1  1  3
+         1  1  n6-acetyl-l-lysine_1  1  4
+         1  1  n6-acetyl-l-lysine_1  1  5
+         1  1  n6-acetyl-l-lysine_1  1  6
+         1  1  n6-acetyl-l-lysine_1  1  7
+         1  1  n6-acetyl-l-lysine_1  1  8
+         1  1  n6-acetyl-l-lysine_1  1  9
+         1  1  n6-acetyl-l-lysine_1  1  10
+         1  1  n6-acetyl-l-lysine_1  1  11
+         1  1  n6-acetyl-l-lysine_1  1  12
+         1  1  n6-acetyl-l-lysine_1  1  13
+         1  1  n6-acetyl-l-lysine_1  1  14
+         1  1  n6-acetyl-l-lysine_1  1  15
+         1  1  n6-acetyl-l-lysine_1  1  16
+         1  1  n6-acetyl-l-lysine_1  1  17
+         1  1  n6-acetyl-l-lysine_1  1  18
+         1  1  n6-acetyl-l-lysine_1  1  19
+         1  1  n6-acetyl-l-lysine_1  1  20
+         1  1  n6-acetyl-l-lysine_1  1  21
+         1  1  n6-acetyl-l-lysine_1  1  22
+         1  1  n6-acetyl-l-lysine_1  1  23
+         1  1  n6-acetyl-l-lysine_1  1  24
+         1  1  n6-acetyl-l-lysine_1  1  25
+         1  1  n6-acetyl-l-lysine_1  1  26
+         1  1  n6-acetyl-l-lysine_1  1  27
+         1  1  n6-acetyl-l-lysine_1  1  28
+         1  1  n6-acetyl-l-lysine_1  1  29
+         1  1  n6-acetyl-l-lysine_1  1  30
+         1  1  n6-acetyl-l-lysine_1  1  31
+         1  1  n6-acetyl-l-lysine_1  1  32
+         1  1  n6-acetyl-l-lysine_1  1  33
+         1  1  n6-acetyl-l-lysine_1  1  34
+         1  1  n6-acetyl-l-lysine_1  1  35
+         1  1  n6-acetyl-l-lysine_1  1  36
+         1  1  n6-acetyl-l-lysine_1  1  37
+         1  1  n6-acetyl-l-lysine_1  1  38
+         1  1  n6-acetyl-l-lysine_1  1  39
+         1  1  n6-acetyl-l-lysine_1  1  40
+         1  1  n6-acetyl-l-lysine_1  1  41
+      stop_
+
+      loop_
+         _ccpn_spectrum_reference_substances.serial
+         _ccpn_spectrum_reference_substances.name
+         _ccpn_spectrum_reference_substances.labelling
+
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_n6-acetyl-l-lysine
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_n6-acetyl-l-lysine
+      _ccpn_sample.name          pure_n6-acetyl-l-lysine
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        50
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         n6-acetyl-l-lysine  metabolite  Compound  50  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_sample_pure_n6-acetyl-l-lysine_1
+
+      _ccpn_sample.sf_category   ccpn_sample
+      _ccpn_sample.sf_framecode  ccpn_sample_pure_n6-acetyl-l-lysine_1
+      _ccpn_sample.name          pure_n6-acetyl-l-lysine_1
+      _ccpn_sample.ionic_strength  .
+      _ccpn_sample.amount        100
+      _ccpn_sample.amount_unit   .
+      _ccpn_sample.is_hazardous  .
+      _ccpn_sample.is_virtual    false
+      _ccpn_sample.creation_date  .
+      _ccpn_sample.batch_identifier  .
+      _ccpn_sample.plate_identifier  .
+      _ccpn_sample.row_number    .
+      _ccpn_sample.column_number  .
+      _ccpn_sample.comment       ''
+
+      loop_
+         _ccpn_sample_component.name
+         _ccpn_sample_component.labelling
+         _ccpn_sample_component.role
+         _ccpn_sample_component.concentration
+         _ccpn_sample_component.concentration_error
+         _ccpn_sample_component.concentration_unit
+         _ccpn_sample_component.purity
+         _ccpn_sample_component.comment
+
+         n6-acetyl-l-lysine  metabolite  Compound  100  .  mM  .  .
+      stop_
+   save_
+
+
+   save_ccpn_substance_n6-acetyl-l-lysine.metabolite
+
+      _ccpn_substance.sf_category        ccpn_substance
+      _ccpn_substance.sf_framecode       ccpn_substance_n6-acetyl-l-lysine.metabolite
+      _ccpn_substance.name               n6-acetyl-l-lysine
+      _ccpn_substance.labelling          metabolite
+      _ccpn_substance.substance_type     Molecule
+      _ccpn_substance.user_code          .
+      _ccpn_substance.smiles             CC(=O)NCCCC[C@H](N)C(O)=O
+      _ccpn_substance.inchi              InChI=1S/C8H16N2O3/c1-6(11)10-5-3-2-4-7(9)8(12)13/h7H,2-5,9H2,1H3,(H,10,11)(H,12,13)/t7-/m0/s1
+      _ccpn_substance.cas_number         692-04-6
+      _ccpn_substance.empirical_formula  C8H16N2O3
+      _ccpn_substance.sequence_string    .
+      _ccpn_substance.mol_type           .
+      _ccpn_substance.start_number       .
+      _ccpn_substance.is_cyclic          .
+      _ccpn_substance.molecular_mass     188.2242
+      _ccpn_substance.atom_count         0
+      _ccpn_substance.bond_count         0
+      _ccpn_substance.ring_count         0
+      _ccpn_substance.h_bond_donor_count  0
+      _ccpn_substance.h_bond_acceptor_count  0
+      _ccpn_substance.polar_surface_area  .
+      _ccpn_substance.log_partition_coefficient  .
+      _ccpn_substance.comment            "N-epsilon-Acetyl-L-lysine also known as Nepsilon-Acetyllysine or N6-Acetyllysine, belongs to the class of organic compounds known as N-acyl-alpha amino acids. N-acyl-alpha amino acids are compounds containing an alpha amino acid which bears an acyl group at one of its nitrogen atoms. N-epsilon-Acetyl-L-lysine can also be classified as an alpha amino acid or a derivatized alpha amino acid. Technically, N-epsilon-Acetyl-L-lysine is a biologically available sidechain, N-capped form of the proteinogenic alpha amino acid L-lysine. Unlike L-lysine, acetylated lysine derivatives such as N-epsilon-Acetyl-L-lysine are zwitterionic compounds. These are molecules that contains an equal number of positively- and negatively-charged functional groups. N-epsilon-Acetyl-L-lysine is found naturally in eukaryotes ranging from yeast to plants to humans.  N-acetyl amino acids can be produced either via direct synthesis of specific N-acetyltransferases or via the proteolytic degradation of N-acetylated proteins (often histones) by specific hydrolases. N-epsilon-Acetyl-L-lysine can be biosynthesized from L-lysine and acetyl-CoA via the enzyme known as Lysine N-acetyltransferase. Post-translational lysine-acetylation is one of two major modifications of lysine residues in various proteins ‚Äì either N-terminal or N-alpha acetylation or N6 (sidechain) acetylation. Side-chain acetylation of specific lysine residues in the N-terminal domains of core histones is a biochemical marker of active genes. Acetylation is now known to play a major role in eukaryotic transcription. Specifically, acetyltransferase enzymes that act on particular lysine side chains of histones and other proteins are intimately involved in transcriptional activation. By modifying chromatin proteins and transcription-related factors, these acetylases are believed to regulate the transcription of many genes. The best-characterized mechanism is acetylation, catalyzed by histone acetyltransferase (HAT) enzymes. HATs function enzymatically by transferring an acetyl group from acetyl-coenzyme A (acetyl-CoA) to the amino group of certain lysine side chains within a histone's basic N-terminal tail region. Within a histone octamer, these regions extend out from the associated globular domains, and in the context of a nucleosome, they are believed to bind the DNA through charge interactions (positively charged histone tails associated with negatively charged DNA) or mediate interactions between nucleosomes. Lysine acetylation, which neutralizes part of a tail region's positive charge, is postulated to weaken histone-DNA or nucleosome-nucleosome interactions and/or signal a conformational change, thereby destabilizing nucleosome structure or arrangement and giving other nuclear factors, such as the transcription complex, more access to a genetic locus. In agreement with this is the fact that acetylated chromatin has long been associated with states of transcriptional activation. Specific recognition of N6-acetyl-L-lysine is a conserved function of all bromodomains found in different proteins, recognized as an emerging intracellular signalling mechanism that plays critical roles in regulating gene transcription, cell-cycle progression, apoptosis, DNA repair, and cytoskeletal organization (PMID: 9169194 , 10827952 , 17340003 , 16247734 , 9478947 , 10839822 ). N-acetylated amino acids, such as N-epsilon-Acetyl-L-lysine can be released by an N-acylpeptide hydrolase from histones going through proteolytic degradation (PMID: 16465618). Many N-acetylamino acids are classified as uremic toxins if present in high abundance in the serum or plasma (PMID: 26317986; PMID: 20613759). Uremic toxins are a diverse group of endogenously produced molecules that, if not properly cleared or eliminated by the kidneys, can cause kidney damage, cardiovascular disease and neurological deficits (PMID: 18287557)."
+      _ccpn_substance.hmdb_accession     HMDB0000206
+      _ccpn_substance.bmrb_accession     bmse000353
+      _ccpn_substance.iupac_name         '(2S)-2-amino-6-acetamidohexanoic acid'
+
+      loop_
+         _ccpn_substance_synonym.synonym
+
+         '(2S)-6-(Acetylamino)-2-aminohexanoic acid'
+         N(6)-ACETYLLYSINE
+         N(zeta)-Acetyllysine
+         N-epsilon-Acetyl-L-lysine
+         N-Epsilon-Acetyllysine
+         N(epsilon)-Acetyl-L-lysine
+         N(zeta)-Acetyl-L-lysine
+         (2S)-6-(Acetylamino)-2-aminohexanoate
+         N(Z)-Acetyllysine
+         N(Ζ)-acetyllysine
+         N(Z)-Acetyl-L-lysine
+         N(Ζ)-acetyl-L-lysine
+         e-Acetyl-L-lysine
+         e-N-Acetyl-L-lysine
+         e-N-Acetyllysine
+         epsilon-Acetyl-L-lysine
+         epsilon-N-Acetyl-L-lysine
+         epsilon-N-Acetyllysine
+         L-e-N-Acetyllysine
+         L-epsilon-N-Acetyllysine
+         N-e-Acetyl-L-lysine
+         N-e-Acetyllysine
+         N6-Acetyllysine
+         Ne-acetyl-L-lysine
+         Ne-acetyllysine
+         Omega-N-acetyl-L-lysine
+         W-N-Acetyl-L-lysine
+         N(6)-Acetyllsine
+         Omega-acetyllsine
+         '(2S)-6-Acetamido-2-aminohexanoic acid'
+         '6-Acetamido-2-aminohexanoic acid'
+         L-Ε-N-acetyllysine
+         Nepsilon-acetyl-L-lysine
+         Nepsilon-acetyllysine
+         Nε-acetyl-L-lysine
+         Nε-acetyllysine
+         Ε-acetyl-L-lysine
+         Ε-N-acetyl-L-lysine
+         Ε-N-acetyllysine
+         Ω-N-acetyl-L-lysine
+         N6-Acetyl-L-lysine
+      stop_
+   save_
+
+
+   save_ccpn_additional_data
+
+      _ccpn_additional_data.sf_category   ccpn_additional_data
+      _ccpn_additional_data.sf_framecode  ccpn_additional_data
+
+      loop_
+         _ccpn_internal_data.ccpn_object_pid
+         _ccpn_internal_data.internal_data_string
+
+         MultipletList:n6-acetyl-l-lysine.1          
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         MultipletList:n6-acetyl-l-lysine_1.1        
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:n6-acetyl-l-lysine.1               
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         PeakList:n6-acetyl-l-lysine_1.1             
+;{
+  "_ccpNmrV3internal": {
+    "meritEnabled": false
+  }
+}
+;
+         Project:default                             
+;{
+  "_ccpNmrV3internal": {
+    "_references": {
+      "_MarkStrip": {
+        "__type__": "ccpn._MarkStrip",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GS:1D_H_1.1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Strip\"}"
+      },
+      "_MarkSpectrumDisplay": {
+        "__type__": "ccpn._MarkSpectrumDisplay",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GD:1D_H_1\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"SpectrumDisplay\"}"
+      },
+      "_MarkWindow": {
+        "__type__": "ccpn._MarkWindow",
+        "__data__": "{\"indices\": [], \"indptr\": [0], \"data\": [], \"shape\": [0, 1], \"dtype\": \"int8\", \"dformat\": \"csr\", \"rowPids\": [], \"columnPids\": [\"GW:Main\"], \"rowClassName\": \"Mark\", \"columnClassName\": \"Window\"}"
+      }
+    }
+  }
+}
+;
+         Sample:pure_n6-acetyl-l-lysine              
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Sample:pure_n6-acetyl-l-lysine_1            
+;{
+  "_ccpNmrV3internal": {
+    "amountUnits": "\u00b5L",
+    "ionicStrengthUnits": "mM"
+  }
+}
+;
+         Spectrum:n6-acetyl-l-lysine                 
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:34:36 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:34:36 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         Spectrum:n6-acetyl-l-lysine_1               
+;{
+  "_ccpNmrV3internal": {
+    "_dataStore": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"DataStore\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:34:37 2024\"\n    }\n  ],\n  [\n    \"_path\",\n    null\n  ],\n  [\n    \"dataFormat\",\n    \"Empty\"\n  ],\n  [\n    \"useBuffer\",\n    false\n  ],\n  [\n    \"apiDataStoreName\",\n    null\n  ],\n  [\n    \"apiDataStoreDir\",\n    null\n  ],\n  [\n    \"apiDataStorePath\",\n    null\n  ],\n  [\n    \"pathRedirections\",\n    {\n      \"$DATA\": \"/Users/mh653\",\n      \"$ALONGSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc\",\n      \"$INSIDE\": \"/var/folders/x9/ymycj01s49j9lmjwn2z25tsh0000gq/T/CcpNmr_fa3v8kxc/default_1x1usiny.ccpn\"\n    }\n  ]\n]",
+    "_peakPickerParameters": "[\n  [\n    \"_metadata\",\n    {\n      \"jsonVersion\": 3.0,\n      \"className\": \"PeakPicker1D\",\n      \"classVersion\": 1.0,\n      \"user\": \"mh653\",\n      \"lastPath\": \"undefined\",\n      \"timestamp\": \"Tue Jan  2 17:34:37 2024\"\n    }\n  ],\n  [\n    \"dimensionCount\",\n    1\n  ],\n  [\n    \"pointExtension\",\n    1\n  ],\n  [\n    \"autoFit\",\n    false\n  ],\n  [\n    \"dropFactor\",\n    0.1\n  ],\n  [\n    \"fitMethod\",\n    null\n  ],\n  [\n    \"positiveThreshold\",\n    0.0\n  ],\n  [\n    \"negativeThreshold\",\n    0.0\n  ]\n]"
+  }
+}
+;
+         SpectrumReference:n6-acetyl-l-lysine.1.1    
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+         SpectrumReference:n6-acetyl-l-lysine_1.1.1  
+;{
+  "_ccpNmrV3internal": {
+    "dimensionType": "Frequency",
+    "foldingMode": "circular"
+  }
+}
+;
+      stop_
+   save_
+
+
+# End of data_default
