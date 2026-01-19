@@ -17,8 +17,7 @@ In order to maintain robustness the CASMDB changes will be versioned, the workfl
 5. We will then review the request and once satifsfied with the content we will integrate it
 
 ## Licensing
-THe CASMDB is licensed under the creative commons license. We plan to reintegrate data with GISSMO and HMRDB so please notethat there terms of use must also be acceptablr to you wjen youupload data.
+The CASMDB is licensed under the creative commons license. We plan to reintegrate data with GISSMO and HMRDB so please notethat there terms of use must also be acceptablr to you wjen youupload data.
 
 ## Acknowledgements
-
-MH was supported by the MRC ccpn grant ####### and the University of Leicester PhD programme. 
+MH was supported by the MRC ccpn grant MR/V000950/1 at the University of Leicester. 
