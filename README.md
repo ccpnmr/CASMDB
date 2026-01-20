@@ -24,8 +24,17 @@ In order to maintain robustness, the CASMDB changes will be versioned, the workf
 4. Make a pull request and log an issue describing what you are providing.
 5. We will then review the request and once satifsfied with the content, we will integrate it.
 
+We require all submissions to the CASMDB to fall under the CC BY 4.0 Licensing condition (see Licensing).
+
 ## Licensing
-The CASMDB is licensed under the creative commons license. We plan to reintegrate data with the HMDB, BMRB and GISSMO libraries, so please note that their terms of use must also be acceptable to you when you upload data.
+The unmodified data within the CASMDB inherit the licenses from their respective databases of origin:
+Unmodified HMDB - Creative Commons Attribution-NonCommercial 4.0 International Licensing condition (CC BY-NC 4.0).
+Unmodified BMRB/GISSMO - Creative Commons No Copyright 1.0 Universal Licensing condition (CC0 1.0).
+
+The remediated data provided by the developers of the CASMDB and data contributed to the CASMDB by external users are/must be sharable, adaptable and attributable to allow re-use and re-integration into the HMDB, BMRB, GISSMO and other publicly available databases:
+Remediated/Contributed - Creative Commons Attribution 4.0 International Licensing condition (CC BY 4.0).
+
+License documentation can be found in CASMDB/Licenses.
 
 ## Acknowledgements
 MH was supported by the MRC ccpn grant MR/V000950/1 at the University of Leicester. 
