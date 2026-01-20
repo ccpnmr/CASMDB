@@ -1,7 +1,7 @@
 # CASMDB [1.0]
 
 ## Overview
-The CASMDB is a derived database designed to provide abstracted NMR spectra data of metabolite standards, for the purpose of generating simulated spectra to aid in metabolomics profiling. Entries in the CASMDB are in human-readable and expandable NEF files.
+The CASMDB is a derived database designed to provide abstracted NMR spectra data of metabolite standards, for the purpose of generating simulated spectra to aid in metabolomics profiling. Entries in the CASMDB are in human-readable and expandable NMR Exchange Format (NEF) files [doi: 10.1038/nsmb.3041].
 
 ## Downloading the Database
 External users can retrieve the database by cloning this repository. Links to this repository are also available on the CCPN website: https://ccpn.ac.uk/software/analysismetabolomics/
@@ -9,7 +9,7 @@ External users can retrieve the database by cloning this repository. Links to th
 ## Using the Database
 The CASMDB was initially built for use in the CcpNmr AnalysisMetabolomics program, which contains an intuitive API for reading, writing and utilising the data in the CASMDB. Graphical tutorials can be found at: https://ccpn.ac.uk/support/tutorials/. 
 
-Alternatively, the NEF is based on STAR format and can be read by STAR file parsers. For use outside of CcpNmr Analysis, we recommend the official the PyNMRSTAR package: https://github.com/bmrb-io/PyNMRSTAR.
+Alternatively, the NEF is based on STAR format [doi: https://doi.org/10.1021/ci00002a020] and can be read by STAR file parsers. For use outside of CcpNmr Analysis, we recommend the official the PyNMRSTAR package: https://github.com/bmrb-io/PyNMRSTAR.
 
 ## Referencing the Database
 The CASMDB paper is currently undergoing peer-review and awaiting publication. DOI to be included here in due course.
