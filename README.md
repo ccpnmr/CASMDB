@@ -37,4 +37,4 @@ Remediated/Contributed - Creative Commons Attribution 4.0 International Licensin
 License documentation can be found in CASMDB/Licenses.
 
 ## Acknowledgements
-MH was supported by the MRC ccpn grant MR/V000950/1 at the University of Leicester. 
+This project is supported by the MRC ccpn grant MR/V000950/1 at the University of Leicester. 
